@@ -1,0 +1,2922 @@
+[
+  {
+    "seed": 3,
+    "world": "polarity",
+    "stage": "init",
+    "observed": 374,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.974220321431539,
+          "relative_rmse": 0.2256259679417388,
+          "sum_cos": 0.9985405114820526,
+          "ref_energy": 1278.388635014706,
+          "estimate_energy": 1204.6009902753285
+        },
+        "null": {
+          "stream_cos": -0.004688168610408078,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.028008069587794046,
+          "ref_energy": 2774.243197181089,
+          "estimate_energy": 4.551696840289055e-29
+        },
+        "gate": {
+          "stream_cos": 0.5779314646907647,
+          "relative_rmse": 0.8170984381534381,
+          "sum_cos": 0.785055258363795,
+          "ref_energy": 132.86176592748782,
+          "estimate_energy": 38.349503494921606
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 1278.388635014706,
+          "estimate_energy": 1278.388635014706
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 2774.243197181089,
+          "estimate_energy": 2774.243197181089
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 132.86176592748782,
+          "estimate_energy": 132.86176592748782
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.08564773350195526,
+          "relative_rmse": 8.949723803212034,
+          "sum_cos": 0.5989217700789506,
+          "ref_energy": 1278.388635014706,
+          "estimate_energy": 103083.82004752663
+        },
+        "null": {
+          "stream_cos": 0.04257382195136225,
+          "relative_rmse": 24.353153712702696,
+          "sum_cos": 0.11314924224580618,
+          "ref_energy": 2774.243197181089,
+          "estimate_energy": 1648321.0031119117
+        },
+        "gate": {
+          "stream_cos": 0.03623248238107591,
+          "relative_rmse": 19.384986758738464,
+          "sum_cos": 0.11331814739449318,
+          "ref_energy": 132.86176592748782,
+          "estimate_energy": 49980.364492255954
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.3023057614932371,
+          "relative_rmse": 3.194510442788743,
+          "sum_cos": 0.8387000547024707,
+          "ref_energy": 1278.388635014706,
+          "estimate_energy": 14357.740796578908
+        },
+        "null": {
+          "stream_cos": 0.11120439710440348,
+          "relative_rmse": 8.751821030830458,
+          "sum_cos": 0.3571333589789192,
+          "ref_energy": 2774.243197181089,
+          "estimate_energy": 215150.87196520108
+        },
+        "gate": {
+          "stream_cos": 0.14827968729508442,
+          "relative_rmse": 6.981099140510381,
+          "sum_cos": 0.6030223176739944,
+          "ref_energy": 132.86176592748782,
+          "estimate_energy": 6620.3889833569765
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.3690660033559765,
+          "relative_rmse": 2.371747701612767,
+          "sum_cos": 0.9629980575974157,
+          "ref_energy": 1278.388635014706,
+          "estimate_energy": 8320.081504043394
+        },
+        "null": {
+          "stream_cos": 0.2530369893356407,
+          "relative_rmse": 3.6290772211647204,
+          "sum_cos": 0.5936349098800086,
+          "ref_energy": 2774.243197181089,
+          "estimate_energy": 39029.09447335993
+        },
+        "gate": {
+          "stream_cos": 0.3069512484623851,
+          "relative_rmse": 2.9439926934877976,
+          "sum_cos": 0.7016972408687898,
+          "ref_energy": 132.86176592748782,
+          "estimate_energy": 1270.9304294212784
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6285194440574392,
+          "relative_rmse": 1.2362854037690825,
+          "sum_cos": 0.9923381158735137,
+          "ref_energy": 1278.388635014706,
+          "estimate_energy": 3229.766122418116
+        },
+        "null": {
+          "stream_cos": 0.4590079269213702,
+          "relative_rmse": 1.8975963551828856,
+          "sum_cos": 0.8381663241772318,
+          "ref_energy": 2774.243197181089,
+          "estimate_energy": 12654.850799103622
+        },
+        "gate": {
+          "stream_cos": 0.5332433955299624,
+          "relative_rmse": 1.5664327427996287,
+          "sum_cos": 0.9461109960084914,
+          "ref_energy": 132.86176592748782,
+          "estimate_energy": 455.50551434216834
+        }
+      }
+    }
+  },
+  {
+    "seed": 4,
+    "world": "polarity",
+    "stage": "init",
+    "observed": 381,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.981678761959,
+          "relative_rmse": 0.19055041501546655,
+          "sum_cos": 0.9990046718827938,
+          "ref_energy": 1501.9927418956756,
+          "estimate_energy": 1442.6614997873387
+        },
+        "null": {
+          "stream_cos": -0.0017043035226758521,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.000984930229511139,
+          "ref_energy": 3385.4998522254346,
+          "estimate_energy": 5.859303753507923e-29
+        },
+        "gate": {
+          "stream_cos": 0.5851393569725398,
+          "relative_rmse": 0.8119667193064477,
+          "sum_cos": 0.9169140178626078,
+          "ref_energy": 158.0204665676436,
+          "estimate_energy": 46.794158908277225
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 1501.9927418956756,
+          "estimate_energy": 1501.9927418956756
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0000000000000002,
+          "ref_energy": 3385.4998522254346,
+          "estimate_energy": 3385.4998522254346
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 158.0204665676436,
+          "estimate_energy": 158.0204665676436
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.10589493136224229,
+          "relative_rmse": 9.532694194333144,
+          "sum_cos": 0.7198552622092326,
+          "ref_energy": 1501.9927418956756,
+          "estimate_energy": 138037.03814870957
+        },
+        "null": {
+          "stream_cos": 0.03640918078324877,
+          "relative_rmse": 24.56360386627693,
+          "sum_cos": 0.015208048720118555,
+          "ref_energy": 3385.4998522254346,
+          "estimate_energy": 2045385.2382904254
+        },
+        "gate": {
+          "stream_cos": 0.03583570187768047,
+          "relative_rmse": 19.80533022378891,
+          "sum_cos": 0.08738189089303426,
+          "ref_energy": 158.0204665676436,
+          "estimate_energy": 62050.10855403119
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.2605417742011917,
+          "relative_rmse": 3.331290495428936,
+          "sum_cos": 0.9213461421497092,
+          "ref_energy": 1501.9927418956756,
+          "estimate_energy": 17865.664453209425
+        },
+        "null": {
+          "stream_cos": 0.11531316693584188,
+          "relative_rmse": 8.526169058121914,
+          "sum_cos": 0.45169088565853815,
+          "ref_energy": 3385.4998522254346,
+          "estimate_energy": 249427.1139736352
+        },
+        "gate": {
+          "stream_cos": 0.13735876718061785,
+          "relative_rmse": 6.803058937740501,
+          "sum_cos": 0.4071087292660065,
+          "ref_energy": 158.0204665676436,
+          "estimate_energy": 7453.564586578478
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.3499699941128711,
+          "relative_rmse": 2.5146815526620516,
+          "sum_cos": 0.9200781565129098,
+          "ref_energy": 1501.9927418956756,
+          "estimate_energy": 10817.386648488735
+        },
+        "null": {
+          "stream_cos": 0.2654961096158003,
+          "relative_rmse": 3.9205577072397246,
+          "sum_cos": 0.5057801957991566,
+          "ref_energy": 3385.4998522254346,
+          "estimate_energy": 55960.98419749759
+        },
+        "gate": {
+          "stream_cos": 0.28828547026271034,
+          "relative_rmse": 2.9882375014126854,
+          "sum_cos": 0.7517181508792238,
+          "ref_energy": 158.0204665676436,
+          "estimate_energy": 1537.2010293680726
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6225515775489939,
+          "relative_rmse": 1.2831044684559236,
+          "sum_cos": 0.976557864161947,
+          "ref_energy": 1501.9927418956756,
+          "estimate_energy": 4036.6755408833587
+        },
+        "null": {
+          "stream_cos": 0.46072822512687234,
+          "relative_rmse": 1.972024977362607,
+          "sum_cos": 0.8328515708934293,
+          "ref_energy": 3385.4998522254346,
+          "estimate_energy": 16711.222322832153
+        },
+        "gate": {
+          "stream_cos": 0.5360746432713859,
+          "relative_rmse": 1.6181242411094428,
+          "sum_cos": 0.9394498028277625,
+          "ref_energy": 158.0204665676436,
+          "estimate_energy": 580.4328517946129
+        }
+      }
+    }
+  },
+  {
+    "seed": 5,
+    "world": "polarity",
+    "stage": "init",
+    "observed": 384,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.9787410285465656,
+          "relative_rmse": 0.20510164317041094,
+          "sum_cos": 0.9992272841870435,
+          "ref_energy": 1198.2520925084023,
+          "estimate_energy": 1149.7885238315753
+        },
+        "null": {
+          "stream_cos": -0.0034071841735906997,
+          "relative_rmse": 1.0,
+          "sum_cos": 0.003798097403739679,
+          "ref_energy": 3100.08939793192,
+          "estimate_energy": 5.76945642920991e-29
+        },
+        "gate": {
+          "stream_cos": 0.5327331099558259,
+          "relative_rmse": 0.8463152350413363,
+          "sum_cos": 0.835434866959486,
+          "ref_energy": 127.31352883417588,
+          "estimate_energy": 35.14183275761999
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 1198.2520925084023,
+          "estimate_energy": 1198.2520925084023
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999999,
+          "ref_energy": 3100.08939793192,
+          "estimate_energy": 3100.08939793192
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0000000000000002,
+          "ref_energy": 127.31352883417588,
+          "estimate_energy": 127.31352883417588
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.10730395046696843,
+          "relative_rmse": 9.864061413487034,
+          "sum_cos": 0.20131439133833445,
+          "ref_energy": 1198.2520925084023,
+          "estimate_energy": 117942.58852506353
+        },
+        "null": {
+          "stream_cos": 0.031697120952748827,
+          "relative_rmse": 22.413673807539286,
+          "sum_cos": 0.08459555485505664,
+          "ref_energy": 3100.08939793192,
+          "estimate_energy": 1558707.1775716136
+        },
+        "gate": {
+          "stream_cos": 0.05905758684610263,
+          "relative_rmse": 19.50102499894616,
+          "sum_cos": 0.12529416740634594,
+          "ref_energy": 127.31352883417588,
+          "estimate_energy": 48582.49869230004
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.24729675848032054,
+          "relative_rmse": 3.375054631186646,
+          "sum_cos": 0.7828705390375428,
+          "ref_energy": 1198.2520925084023,
+          "estimate_energy": 14513.607156873948
+        },
+        "null": {
+          "stream_cos": 0.1186754155808933,
+          "relative_rmse": 8.320241204427788,
+          "sum_cos": 0.22600677138917394,
+          "ref_energy": 3100.08939793192,
+          "estimate_energy": 217673.65926954188
+        },
+        "gate": {
+          "stream_cos": 0.12482611808683423,
+          "relative_rmse": 7.044893404074067,
+          "sum_cos": 0.31464249692398627,
+          "ref_energy": 127.31352883417588,
+          "estimate_energy": 6416.974836337732
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.39708414473605846,
+          "relative_rmse": 2.453722720265738,
+          "sum_cos": 0.8591909940979924,
+          "ref_energy": 1198.2520925084023,
+          "estimate_energy": 8559.509381105501
+        },
+        "null": {
+          "stream_cos": 0.2656091502241206,
+          "relative_rmse": 3.8015461031996147,
+          "sum_cos": 0.46544300782546455,
+          "ref_energy": 3100.08939793192,
+          "estimate_energy": 48194.86198831951
+        },
+        "gate": {
+          "stream_cos": 0.30241363557422174,
+          "relative_rmse": 3.500291457620902,
+          "sum_cos": 0.7011171446192243,
+          "ref_energy": 127.31352883417588,
+          "estimate_energy": 1715.1694981269395
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6406079626163838,
+          "relative_rmse": 1.2447635077678598,
+          "sum_cos": 0.9706584981755173,
+          "ref_energy": 1198.2520925084023,
+          "estimate_energy": 3145.8937953533073
+        },
+        "null": {
+          "stream_cos": 0.47277931745709423,
+          "relative_rmse": 1.9132127097812608,
+          "sum_cos": 0.7375089341600781,
+          "ref_energy": 3100.08939793192,
+          "estimate_energy": 14611.268985838162
+        },
+        "gate": {
+          "stream_cos": 0.5361559144431414,
+          "relative_rmse": 1.6056965411848814,
+          "sum_cos": 0.8666395746497041,
+          "ref_energy": 127.31352883417588,
+          "estimate_energy": 460.6044104090668
+        }
+      }
+    }
+  },
+  {
+    "seed": 6,
+    "world": "polarity",
+    "stage": "init",
+    "observed": 390,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.981731474961471,
+          "relative_rmse": 0.1903964502101493,
+          "sum_cos": 0.9989099600494391,
+          "ref_energy": 1341.9233013525163,
+          "estimate_energy": 1275.2462899499849
+        },
+        "null": {
+          "stream_cos": -0.0005994562995726641,
+          "relative_rmse": 1.0,
+          "sum_cos": 0.003727550609908628,
+          "ref_energy": 3485.554243605758,
+          "estimate_energy": 9.256470244662681e-29
+        },
+        "gate": {
+          "stream_cos": 0.5131981290766887,
+          "relative_rmse": 0.8588284124415976,
+          "sum_cos": 0.8186370193962493,
+          "ref_energy": 141.7625736837125,
+          "estimate_energy": 32.967310162462724
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 1341.9233013525163,
+          "estimate_energy": 1341.9233013525163
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999999,
+          "ref_energy": 3485.554243605758,
+          "estimate_energy": 3485.554243605758
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999999,
+          "ref_energy": 141.7625736837125,
+          "estimate_energy": 141.7625736837125
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.11203058537033753,
+          "relative_rmse": 10.595321823899011,
+          "sum_cos": 0.6638380843884377,
+          "ref_energy": 1341.9233013525163,
+          "estimate_energy": 152508.88878713685
+        },
+        "null": {
+          "stream_cos": 0.04854438630330351,
+          "relative_rmse": 24.510827911440813,
+          "sum_cos": -0.003335658926227877,
+          "ref_energy": 3485.554243605758,
+          "estimate_energy": 2098872.31423259
+        },
+        "gate": {
+          "stream_cos": 0.04717431086843011,
+          "relative_rmse": 21.12941182143576,
+          "sum_cos": 0.20157053537745429,
+          "ref_energy": 141.7625736837125,
+          "estimate_energy": 63431.351252106004
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.27146765831843633,
+          "relative_rmse": 3.47502248935801,
+          "sum_cos": 0.7258213218445869,
+          "ref_energy": 1341.9233013525163,
+          "estimate_energy": 17493.41524859969
+        },
+        "null": {
+          "stream_cos": 0.11334587284773355,
+          "relative_rmse": 8.260161911038354,
+          "sum_cos": 0.3117364790541515,
+          "ref_energy": 3485.554243605758,
+          "estimate_energy": 240903.68015064741
+        },
+        "gate": {
+          "stream_cos": 0.13300557905757257,
+          "relative_rmse": 7.080802831531745,
+          "sum_cos": 0.5537712085551401,
+          "ref_energy": 141.7625736837125,
+          "estimate_energy": 7235.303657091457
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.3614865966619458,
+          "relative_rmse": 2.490699501653962,
+          "sum_cos": 0.9072063376955031,
+          "ref_energy": 1341.9233013525163,
+          "estimate_energy": 9574.231857924406
+        },
+        "null": {
+          "stream_cos": 0.26066128022029705,
+          "relative_rmse": 3.7865289791066425,
+          "sum_cos": 0.6175998799926242,
+          "ref_energy": 3485.554243605758,
+          "estimate_energy": 53616.37551009692
+        },
+        "gate": {
+          "stream_cos": 0.2979130713529907,
+          "relative_rmse": 3.121423674046541,
+          "sum_cos": 0.6768303067912018,
+          "ref_energy": 141.7625736837125,
+          "estimate_energy": 1515.6560676867484
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6316683242673595,
+          "relative_rmse": 1.187046452172235,
+          "sum_cos": 0.9797620103653898,
+          "ref_energy": 1341.9233013525163,
+          "estimate_energy": 3143.7862056331905
+        },
+        "null": {
+          "stream_cos": 0.4662512987934457,
+          "relative_rmse": 1.8619577390512025,
+          "sum_cos": 0.8363191571583433,
+          "ref_energy": 3485.554243605758,
+          "estimate_energy": 15439.113770744832
+        },
+        "gate": {
+          "stream_cos": 0.5488871104529867,
+          "relative_rmse": 1.673372251561827,
+          "sum_cos": 0.9375477984854967,
+          "ref_energy": 141.7625736837125,
+          "estimate_energy": 566.2145443312415
+        }
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "world": "polarity",
+    "stage": "init",
+    "observed": 382,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.9838863816601134,
+          "relative_rmse": 0.17880774669649777,
+          "sum_cos": 0.9996268281527828,
+          "ref_energy": 1412.4127272769267,
+          "estimate_energy": 1373.2432058590261
+        },
+        "null": {
+          "stream_cos": -0.0023586404427028405,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.04034720444400919,
+          "ref_energy": 3063.7490292614666,
+          "estimate_energy": 5.825974203644731e-29
+        },
+        "gate": {
+          "stream_cos": 0.5834060132625223,
+          "relative_rmse": 0.8129282530288011,
+          "sum_cos": 0.8449435986345651,
+          "ref_energy": 137.9552035457619,
+          "estimate_energy": 41.5117456830624
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 1412.4127272769267,
+          "estimate_energy": 1412.4127272769267
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999998,
+          "ref_energy": 3063.7490292614666,
+          "estimate_energy": 3063.7490292614666
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 137.9552035457619,
+          "estimate_energy": 137.9552035457619
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.12130951006530848,
+          "relative_rmse": 9.029795263867026,
+          "sum_cos": 0.8458275527579736,
+          "ref_energy": 1412.4127272769267,
+          "estimate_energy": 116868.90143046659
+        },
+        "null": {
+          "stream_cos": 0.04717191976688609,
+          "relative_rmse": 23.226682609456024,
+          "sum_cos": 0.05204971247464118,
+          "ref_energy": 3063.7490292614666,
+          "estimate_energy": 1656484.8546282859
+        },
+        "gate": {
+          "stream_cos": 0.05511669222094601,
+          "relative_rmse": 18.991177976907597,
+          "sum_cos": 0.1454111891923864,
+          "ref_energy": 137.9552035457619,
+          "estimate_energy": 49906.879030722834
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.2924925870487741,
+          "relative_rmse": 3.1926294692284296,
+          "sum_cos": 0.9148608989726519,
+          "ref_energy": 1412.4127272769267,
+          "estimate_energy": 15742.58589233546
+        },
+        "null": {
+          "stream_cos": 0.10623851048907194,
+          "relative_rmse": 8.464091630614936,
+          "sum_cos": 0.30593240839411495,
+          "ref_energy": 3063.7490292614666,
+          "estimate_energy": 221966.75510303694
+        },
+        "gate": {
+          "stream_cos": 0.14651447611985094,
+          "relative_rmse": 6.87453359026159,
+          "sum_cos": 0.6610347640249805,
+          "ref_energy": 137.9552035457619,
+          "estimate_energy": 6662.631841939205
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.3838358768665244,
+          "relative_rmse": 2.5180373224336203,
+          "sum_cos": 0.9651930162705381,
+          "ref_energy": 1412.4127272769267,
+          "estimate_energy": 10499.213475545745
+        },
+        "null": {
+          "stream_cos": 0.2718555566545798,
+          "relative_rmse": 4.029026299323005,
+          "sum_cos": 0.612286759015476,
+          "ref_energy": 3063.7490292614666,
+          "estimate_energy": 53640.37856541412
+        },
+        "gate": {
+          "stream_cos": 0.300205660853371,
+          "relative_rmse": 3.1818366017164483,
+          "sum_cos": 0.7136939356435233,
+          "ref_energy": 137.9552035457619,
+          "estimate_energy": 1535.0102223440388
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6207229522542103,
+          "relative_rmse": 1.2219422804476994,
+          "sum_cos": 0.9892004213409036,
+          "ref_energy": 1412.4127272769267,
+          "estimate_energy": 3428.3263045988915
+        },
+        "null": {
+          "stream_cos": 0.45715264010255735,
+          "relative_rmse": 1.8930687626477507,
+          "sum_cos": 0.734767957257893,
+          "ref_energy": 3063.7490292614666,
+          "estimate_energy": 13877.605162492013
+        },
+        "gate": {
+          "stream_cos": 0.5308350404987505,
+          "relative_rmse": 1.6405091718626776,
+          "sum_cos": 0.9026690838840853,
+          "ref_energy": 137.9552035457619,
+          "estimate_energy": 516.7970789359251
+        }
+      }
+    }
+  },
+  {
+    "seed": 3,
+    "world": "momentum",
+    "stage": "init",
+    "observed": 389,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.979075041876522,
+          "relative_rmse": 0.2035536645223139,
+          "sum_cos": 0.999291753428498,
+          "ref_energy": 1521.504029508058,
+          "estimate_energy": 1472.5133917003604
+        },
+        "null": {
+          "stream_cos": -0.004831686058885876,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.02421505175161393,
+          "ref_energy": 2994.1584660609483,
+          "estimate_energy": 5.549215786751934e-29
+        },
+        "gate": {
+          "stream_cos": 0.5743933763759861,
+          "relative_rmse": 0.8188815062406304,
+          "sum_cos": 0.7519836424047337,
+          "ref_energy": 159.77382421547026,
+          "estimate_energy": 48.71056506749043
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0000000000000002,
+          "ref_energy": 1521.504029508058,
+          "estimate_energy": 1521.504029508058
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999999,
+          "ref_energy": 2994.1584660609483,
+          "estimate_energy": 2994.1584660609483
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 159.77382421547026,
+          "estimate_energy": 159.77382421547026
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.08167633236670478,
+          "relative_rmse": 9.198757963751357,
+          "sum_cos": 0.7004668778249483,
+          "ref_energy": 1521.504029508058,
+          "estimate_energy": 129516.94397857056
+        },
+        "null": {
+          "stream_cos": 0.046625868258362936,
+          "relative_rmse": 26.45954463142085,
+          "sum_cos": 0.3011026697415573,
+          "ref_energy": 2994.1584660609483,
+          "estimate_energy": 2100634.180013889
+        },
+        "gate": {
+          "stream_cos": 0.053193210710936197,
+          "relative_rmse": 19.685686091108504,
+          "sum_cos": 0.24103049468797988,
+          "ref_energy": 159.77382421547026,
+          "estimate_energy": 62091.86108032362
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.24968843344296573,
+          "relative_rmse": 3.392623191229048,
+          "sum_cos": 0.9500836648967765,
+          "ref_energy": 1521.504029508058,
+          "estimate_energy": 18651.058038117877
+        },
+        "null": {
+          "stream_cos": 0.09972373611540708,
+          "relative_rmse": 9.021584174992615,
+          "sum_cos": 0.612001241293547,
+          "ref_energy": 2994.1584660609483,
+          "estimate_energy": 246111.51823067435
+        },
+        "gate": {
+          "stream_cos": 0.1293629751847868,
+          "relative_rmse": 6.968329017032218,
+          "sum_cos": 0.5194248451803484,
+          "ref_energy": 159.77382421547026,
+          "estimate_energy": 7888.93151762313
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.37642658327399237,
+          "relative_rmse": 2.2600131156055023,
+          "sum_cos": 0.967379469205916,
+          "ref_energy": 1521.504029508058,
+          "estimate_energy": 9042.271429780092
+        },
+        "null": {
+          "stream_cos": 0.2268273130085794,
+          "relative_rmse": 3.55224572174746,
+          "sum_cos": 0.8701988354198711,
+          "ref_energy": 2994.1584660609483,
+          "estimate_energy": 39735.750045082255
+        },
+        "gate": {
+          "stream_cos": 0.2963855210179552,
+          "relative_rmse": 2.887622983178803,
+          "sum_cos": 0.9066708356520772,
+          "ref_energy": 159.77382421547026,
+          "estimate_energy": 1458.642355497805
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6419367878317176,
+          "relative_rmse": 1.1965905912188464,
+          "sum_cos": 0.9933156111530083,
+          "ref_energy": 1521.504029508058,
+          "estimate_energy": 3705.5029132630207
+        },
+        "null": {
+          "stream_cos": 0.46610014789854004,
+          "relative_rmse": 1.9497642295642736,
+          "sum_cos": 0.9637876573656597,
+          "ref_energy": 2994.1584660609483,
+          "estimate_energy": 14538.905267583325
+        },
+        "gate": {
+          "stream_cos": 0.5302377215280031,
+          "relative_rmse": 1.543300853050584,
+          "sum_cos": 0.9669147244380135,
+          "ref_energy": 159.77382421547026,
+          "estimate_energy": 529.1091932037025
+        }
+      }
+    }
+  },
+  {
+    "seed": 4,
+    "world": "momentum",
+    "stage": "init",
+    "observed": 386,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.9828406136096959,
+          "relative_rmse": 0.1845715973398009,
+          "sum_cos": 0.9993084657313882,
+          "ref_energy": 1802.6505917612674,
+          "estimate_energy": 1764.451523872956
+        },
+        "null": {
+          "stream_cos": -0.002469873351089972,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.0266539269545069,
+          "ref_energy": 3476.157525324419,
+          "estimate_energy": 7.4031549702914e-29
+        },
+        "gate": {
+          "stream_cos": 0.5917262188249218,
+          "relative_rmse": 0.8071854981651485,
+          "sum_cos": 0.9098000484011176,
+          "ref_energy": 196.3769287729189,
+          "estimate_energy": 59.54164250453415
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 1802.6505917612674,
+          "estimate_energy": 1802.6505917612674
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 3476.157525324419,
+          "estimate_energy": 3476.157525324419
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0000000000000002,
+          "ref_energy": 196.3769287729189,
+          "estimate_energy": 196.3769287729189
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.0716918520558683,
+          "relative_rmse": 9.760597191382374,
+          "sum_cos": 0.7998309887690929,
+          "ref_energy": 1802.6505917612674,
+          "estimate_energy": 172462.68466026316
+        },
+        "null": {
+          "stream_cos": 0.03917465003117601,
+          "relative_rmse": 27.824829247768157,
+          "sum_cos": 0.1067141535114623,
+          "ref_energy": 3476.157525324419,
+          "estimate_energy": 2695422.423244006
+        },
+        "gate": {
+          "stream_cos": 0.046738799633272717,
+          "relative_rmse": 20.409169626947143,
+          "sum_cos": 0.0395912927789272,
+          "ref_energy": 196.3769287729189,
+          "estimate_energy": 81976.38786051817
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.2845071402231063,
+          "relative_rmse": 3.457764103407688,
+          "sum_cos": 0.9569293636830487,
+          "ref_energy": 1802.6505917612674,
+          "estimate_energy": 23449.610682949376
+        },
+        "null": {
+          "stream_cos": 0.09911695734550574,
+          "relative_rmse": 9.810954240216068,
+          "sum_cos": 0.509038801270874,
+          "ref_energy": 3476.157525324419,
+          "estimate_energy": 337914.8606537488
+        },
+        "gate": {
+          "stream_cos": 0.12836570616432935,
+          "relative_rmse": 7.190124706594676,
+          "sum_cos": 0.46038767257009305,
+          "ref_energy": 196.3769287729189,
+          "estimate_energy": 10321.401801223803
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.36427375110506105,
+          "relative_rmse": 2.5360361417288813,
+          "sum_cos": 0.9618752079069909,
+          "ref_energy": 1802.6505917612674,
+          "estimate_energy": 13367.383361529153
+        },
+        "null": {
+          "stream_cos": 0.22229941620627974,
+          "relative_rmse": 4.119920549214487,
+          "sum_cos": 0.7087045163688819,
+          "ref_energy": 3476.157525324419,
+          "estimate_energy": 62057.27316337637
+        },
+        "gate": {
+          "stream_cos": 0.28635363923348817,
+          "relative_rmse": 3.008000269493053,
+          "sum_cos": 0.9089868644916298,
+          "ref_energy": 196.3769287729189,
+          "estimate_energy": 1933.3383254778857
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6342857264807839,
+          "relative_rmse": 1.2579192232914227,
+          "sum_cos": 0.9898465212846149,
+          "ref_energy": 1802.6505917612674,
+          "estimate_energy": 4769.477611483482
+        },
+        "null": {
+          "stream_cos": 0.4351581565575635,
+          "relative_rmse": 2.2136899922155955,
+          "sum_cos": 0.9363872617046493,
+          "ref_energy": 3476.157525324419,
+          "estimate_energy": 20993.239703018
+        },
+        "gate": {
+          "stream_cos": 0.5195773644813164,
+          "relative_rmse": 1.703881205448353,
+          "sum_cos": 0.9447659724521248,
+          "ref_energy": 196.3769287729189,
+          "estimate_energy": 780.6024678439721
+        }
+      }
+    }
+  },
+  {
+    "seed": 5,
+    "world": "momentum",
+    "stage": "init",
+    "observed": 379,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.9774252794110239,
+          "relative_rmse": 0.21310874099057112,
+          "sum_cos": 0.9972915172070815,
+          "ref_energy": 1157.542356577282,
+          "estimate_energy": 1169.782684201377
+        },
+        "null": {
+          "stream_cos": 0.005122270026674722,
+          "relative_rmse": 1.0,
+          "sum_cos": 0.016903672890420773,
+          "ref_energy": 2551.123511046245,
+          "estimate_energy": 5.241193474399064e-29
+        },
+        "gate": {
+          "stream_cos": 0.5554265693168461,
+          "relative_rmse": 0.8316039156898725,
+          "sum_cos": 0.7559304331010135,
+          "ref_energy": 127.19587354067916,
+          "estimate_energy": 38.119740054904874
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 1157.542356577282,
+          "estimate_energy": 1157.542356577282
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0000000000000002,
+          "ref_energy": 2551.123511046245,
+          "estimate_energy": 2551.123511046245
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 127.19587354067916,
+          "estimate_energy": 127.19587354067916
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.12402862475942926,
+          "relative_rmse": 9.446862318424795,
+          "sum_cos": 0.8423229067565422,
+          "ref_energy": 1157.542356577282,
+          "estimate_energy": 104878.40010589978
+        },
+        "null": {
+          "stream_cos": 0.03600038272079098,
+          "relative_rmse": 23.78309667036135,
+          "sum_cos": 0.11425279782627992,
+          "ref_energy": 2551.123511046245,
+          "estimate_energy": 1444826.6780723755
+        },
+        "gate": {
+          "stream_cos": 0.057408703225578984,
+          "relative_rmse": 18.533893347890285,
+          "sum_cos": 0.13151124631267497,
+          "ref_energy": 127.19587354067916,
+          "estimate_energy": 43836.368423426546
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.24080442563771928,
+          "relative_rmse": 3.4583733830256924,
+          "sum_cos": 0.9676781351344227,
+          "ref_energy": 1157.542356577282,
+          "estimate_energy": 14671.810463876558
+        },
+        "null": {
+          "stream_cos": 0.11291299199809207,
+          "relative_rmse": 9.012071708701129,
+          "sum_cos": 0.6193924333499153,
+          "ref_energy": 2551.123511046245,
+          "estimate_energy": 209869.9307251192
+        },
+        "gate": {
+          "stream_cos": 0.13140961215630442,
+          "relative_rmse": 7.090330562908762,
+          "sum_cos": 0.4692781984983625,
+          "ref_energy": 127.19587354067916,
+          "estimate_energy": 6506.386433211843
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.4106472380110425,
+          "relative_rmse": 2.3297944234655117,
+          "sum_cos": 0.9785317892392251,
+          "ref_energy": 1157.542356577282,
+          "estimate_energy": 7554.154455683278
+        },
+        "null": {
+          "stream_cos": 0.23660790358648365,
+          "relative_rmse": 3.741477831938557,
+          "sum_cos": 0.801727412462651,
+          "ref_energy": 2551.123511046245,
+          "estimate_energy": 37808.69306642936
+        },
+        "gate": {
+          "stream_cos": 0.29656226207245484,
+          "relative_rmse": 3.5856555278692697,
+          "sum_cos": 0.7506954570788014,
+          "ref_energy": 127.19587354067916,
+          "estimate_energy": 1791.2667752234267
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6491385340663878,
+          "relative_rmse": 1.1866971178278674,
+          "sum_cos": 0.9948226913879494,
+          "ref_energy": 1157.542356577282,
+          "estimate_energy": 2816.920290978279
+        },
+        "null": {
+          "stream_cos": 0.4697982970094112,
+          "relative_rmse": 2.02671838037744,
+          "sum_cos": 0.9515367231831919,
+          "ref_energy": 2551.123511046245,
+          "estimate_energy": 13427.004088532858
+        },
+        "gate": {
+          "stream_cos": 0.5241788058611035,
+          "relative_rmse": 1.5773172731880654,
+          "sum_cos": 0.9250053260663781,
+          "ref_energy": 127.19587354067916,
+          "estimate_energy": 436.1958459726828
+        }
+      }
+    }
+  },
+  {
+    "seed": 6,
+    "world": "momentum",
+    "stage": "init",
+    "observed": 365,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.9794310665099889,
+          "relative_rmse": 0.20215569153436688,
+          "sum_cos": 0.9994943017109568,
+          "ref_energy": 1361.264313418841,
+          "estimate_energy": 1338.937890658955
+        },
+        "null": {
+          "stream_cos": -0.0021519448397899635,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.008476182556662543,
+          "ref_energy": 3291.625961777444,
+          "estimate_energy": 9.719103559560627e-29
+        },
+        "gate": {
+          "stream_cos": 0.5040890387915696,
+          "relative_rmse": 0.8642295587232388,
+          "sum_cos": 0.7416615741637722,
+          "ref_energy": 144.96180632403758,
+          "estimate_energy": 32.36228118651198
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999999,
+          "ref_energy": 1361.264313418841,
+          "estimate_energy": 1361.264313418841
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 3291.625961777444,
+          "estimate_energy": 3291.625961777444
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999998,
+          "ref_energy": 144.96180632403758,
+          "estimate_energy": 144.96180632403758
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.0766088202815916,
+          "relative_rmse": 10.963680956451748,
+          "sum_cos": 0.7268179130956673,
+          "ref_energy": 1361.264313418841,
+          "estimate_energy": 164559.03156452885
+        },
+        "null": {
+          "stream_cos": 0.030993772532986418,
+          "relative_rmse": 26.295640276896933,
+          "sum_cos": 0.20004438881149023,
+          "ref_energy": 3291.625961777444,
+          "estimate_energy": 2278106.16179273
+        },
+        "gate": {
+          "stream_cos": 0.04391922424936509,
+          "relative_rmse": 22.2646049495318,
+          "sum_cos": 0.22702126973626854,
+          "ref_energy": 144.96180632403758,
+          "estimate_energy": 71998.21077741355
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.24944011010369474,
+          "relative_rmse": 3.491525620153815,
+          "sum_cos": 0.9501111783895281,
+          "ref_energy": 1361.264313418841,
+          "estimate_energy": 17681.064670365744
+        },
+        "null": {
+          "stream_cos": 0.11066019260942545,
+          "relative_rmse": 8.942182423650593,
+          "sum_cos": 0.6468467899408141,
+          "ref_energy": 3291.625961777444,
+          "estimate_energy": 266470.1024429778
+        },
+        "gate": {
+          "stream_cos": 0.133862201645098,
+          "relative_rmse": 7.35887552441703,
+          "sum_cos": 0.46896546331376415,
+          "ref_energy": 144.96180632403758,
+          "estimate_energy": 7993.352206658486
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.39430449580915483,
+          "relative_rmse": 2.4614458159151127,
+          "sum_cos": 0.9612938460148363,
+          "ref_energy": 1361.264313418841,
+          "estimate_energy": 9760.84366922257
+        },
+        "null": {
+          "stream_cos": 0.2470212513189831,
+          "relative_rmse": 4.155284651829553,
+          "sum_cos": 0.7595313890000682,
+          "ref_energy": 3291.625961777444,
+          "estimate_energy": 60515.61000661508
+        },
+        "gate": {
+          "stream_cos": 0.29281367330500063,
+          "relative_rmse": 3.254149750548929,
+          "sum_cos": 0.7952629099137636,
+          "ref_energy": 144.96180632403758,
+          "estimate_energy": 1679.0296974026103
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6383687703785456,
+          "relative_rmse": 1.214723659661272,
+          "sum_cos": 0.9954303623894484,
+          "ref_energy": 1361.264313418841,
+          "estimate_energy": 3390.031473395287
+        },
+        "null": {
+          "stream_cos": 0.45720334976897437,
+          "relative_rmse": 1.9444876831172386,
+          "sum_cos": 0.9396434408604483,
+          "ref_energy": 3291.625961777444,
+          "estimate_energy": 15734.883654337775
+        },
+        "gate": {
+          "stream_cos": 0.5355128909679617,
+          "relative_rmse": 1.6769677716751037,
+          "sum_cos": 0.9171963481523089,
+          "ref_energy": 144.96180632403758,
+          "estimate_energy": 570.7815149223609
+        }
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "world": "momentum",
+    "stage": "init",
+    "observed": 375,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.9866048895332297,
+          "relative_rmse": 0.16338257210970075,
+          "sum_cos": 0.999648440895264,
+          "ref_energy": 1516.2395982087671,
+          "estimate_energy": 1503.2863218805646
+        },
+        "null": {
+          "stream_cos": -0.0027557406673003842,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.020261370817798913,
+          "ref_energy": 3073.565543720493,
+          "estimate_energy": 6.273818977428725e-29
+        },
+        "gate": {
+          "stream_cos": 0.5889742189773571,
+          "relative_rmse": 0.8094844028793773,
+          "sum_cos": 0.7936963272795139,
+          "ref_energy": 161.73435065634044,
+          "estimate_energy": 47.60740898489776
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 1516.2395982087671,
+          "estimate_energy": 1516.2395982087671
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0000000000000002,
+          "ref_energy": 3073.565543720493,
+          "estimate_energy": 3073.565543720493
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999999,
+          "ref_energy": 161.73435065634044,
+          "estimate_energy": 161.73435065634044
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.1282707061489364,
+          "relative_rmse": 9.464313746214986,
+          "sum_cos": 0.7865731482842129,
+          "ref_energy": 1516.2395982087671,
+          "estimate_energy": 138009.28505636632
+        },
+        "null": {
+          "stream_cos": 0.03743384568377176,
+          "relative_rmse": 25.51315826963345,
+          "sum_cos": 0.10161065522722766,
+          "ref_energy": 3073.565543720493,
+          "estimate_energy": 2003450.5054535968
+        },
+        "gate": {
+          "stream_cos": 0.03929073641905668,
+          "relative_rmse": 19.12335998952661,
+          "sum_cos": 0.09771982795075744,
+          "ref_energy": 161.73435065634044,
+          "estimate_energy": 59228.19859022264
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.28129512709429216,
+          "relative_rmse": 3.3542699902681483,
+          "sum_cos": 0.9358632986304799,
+          "ref_energy": 1516.2395982087671,
+          "estimate_energy": 18524.78804607382
+        },
+        "null": {
+          "stream_cos": 0.11203580545785057,
+          "relative_rmse": 9.112475262482668,
+          "sum_cos": 0.6145175163044074,
+          "ref_energy": 3073.565543720493,
+          "estimate_energy": 258462.21133341055
+        },
+        "gate": {
+          "stream_cos": 0.15942174300376732,
+          "relative_rmse": 6.867292883456513,
+          "sum_cos": 0.7348136747693107,
+          "ref_energy": 161.73435065634044,
+          "estimate_energy": 7824.2859178141325
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.3875790963583929,
+          "relative_rmse": 2.553226110714205,
+          "sum_cos": 0.9692087001639095,
+          "ref_energy": 1516.2395982087671,
+          "estimate_energy": 11622.05781747633
+        },
+        "null": {
+          "stream_cos": 0.254517286243156,
+          "relative_rmse": 4.24065745052405,
+          "sum_cos": 0.8716738710775452,
+          "ref_energy": 3073.565543720493,
+          "estimate_energy": 59057.010242868244
+        },
+        "gate": {
+          "stream_cos": 0.29545033020978995,
+          "relative_rmse": 3.0736358716466152,
+          "sum_cos": 0.8967522860358497,
+          "ref_energy": 161.73435065634044,
+          "estimate_energy": 1673.6386150189808
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6195846823335176,
+          "relative_rmse": 1.2261986059326169,
+          "sum_cos": 0.9963053452544708,
+          "ref_energy": 1516.2395982087671,
+          "estimate_energy": 3697.632734980144
+        },
+        "null": {
+          "stream_cos": 0.43563617319111203,
+          "relative_rmse": 1.9139704662597006,
+          "sum_cos": 0.9457856181753963,
+          "ref_energy": 3073.565543720493,
+          "estimate_energy": 13875.634985843122
+        },
+        "gate": {
+          "stream_cos": 0.5181674966224341,
+          "relative_rmse": 1.6097005015753496,
+          "sum_cos": 0.9637563821369725,
+          "ref_energy": 161.73435065634044,
+          "estimate_energy": 572.760200778481
+        }
+      }
+    }
+  },
+  {
+    "seed": 3,
+    "world": "polarity",
+    "stage": "trained_rtrl",
+    "observed": 374,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.9021169948579183,
+          "relative_rmse": 0.437140217159075,
+          "sum_cos": 0.9671454259058635,
+          "ref_energy": 76.61636513915552,
+          "estimate_energy": 53.04455643903722
+        },
+        "null": {
+          "stream_cos": -0.0025146843436001836,
+          "relative_rmse": 1.0,
+          "sum_cos": 0.011131767198662327,
+          "ref_energy": 507.9681125992565,
+          "estimate_energy": 2.407204325943026e-30
+        },
+        "gate": {
+          "stream_cos": 0.31197261439183727,
+          "relative_rmse": 0.9506617196970377,
+          "sum_cos": 0.39149159351859036,
+          "ref_energy": 70.22524951911852,
+          "estimate_energy": 5.467935286345958
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 76.61636513915552,
+          "estimate_energy": 76.61636513915552
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999999,
+          "ref_energy": 507.9681125992565,
+          "estimate_energy": 507.9681125992565
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0000000000000002,
+          "ref_energy": 70.22524951911852,
+          "estimate_energy": 70.22524951911852
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.1371029938626259,
+          "relative_rmse": 9.685246027717156,
+          "sum_cos": 0.6329399083039401,
+          "ref_energy": 76.61636513915552,
+          "estimate_energy": 7315.591901021058
+        },
+        "null": {
+          "stream_cos": 0.02843161211334964,
+          "relative_rmse": 18.500860212795914,
+          "sum_cos": 0.06959354492406022,
+          "ref_energy": 507.9681125992565,
+          "estimate_energy": 173894.7188971503
+        },
+        "gate": {
+          "stream_cos": 0.07080673267965733,
+          "relative_rmse": 9.878211850206252,
+          "sum_cos": 0.23336836893278043,
+          "ref_energy": 70.22524951911852,
+          "estimate_energy": 6880.7285191481305
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.2454409481962003,
+          "relative_rmse": 3.982113101156592,
+          "sum_cos": 0.5112260131772445,
+          "ref_energy": 76.61636513915552,
+          "estimate_energy": 1292.7975052691772
+        },
+        "null": {
+          "stream_cos": 0.07800064877231025,
+          "relative_rmse": 6.391877326275585,
+          "sum_cos": 0.2139149218276968,
+          "ref_energy": 507.9681125992565,
+          "estimate_energy": 20752.123706560033
+        },
+        "gate": {
+          "stream_cos": 0.09260850642353924,
+          "relative_rmse": 3.749143312945882,
+          "sum_cos": 0.48692206852434383,
+          "ref_energy": 70.22524951911852,
+          "estimate_energy": 965.0842705825324
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.42822985211214504,
+          "relative_rmse": 1.9962508435317732,
+          "sum_cos": 0.6980152105720333,
+          "ref_energy": 76.61636513915552,
+          "estimate_energy": 373.6026108809378
+        },
+        "null": {
+          "stream_cos": 0.31752412455491086,
+          "relative_rmse": 2.6574654021836133,
+          "sum_cos": 0.541140662227419,
+          "ref_energy": 507.9681125992565,
+          "estimate_energy": 3982.617512589034
+        },
+        "gate": {
+          "stream_cos": 0.6121493713016618,
+          "relative_rmse": 4.332860924440583,
+          "sum_cos": 0.5273158467003318,
+          "ref_energy": 70.22524951911852,
+          "estimate_energy": 1667.0608095410953
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6988023095015662,
+          "relative_rmse": 1.1895272043667364,
+          "sum_cos": 0.9681894207011698,
+          "ref_energy": 76.61636513915552,
+          "estimate_energy": 208.3916681032748
+        },
+        "null": {
+          "stream_cos": 0.6776331649919028,
+          "relative_rmse": 1.6419889867646407,
+          "sum_cos": 0.8347351487147604,
+          "ref_energy": 507.9681125992565,
+          "estimate_energy": 2338.769679113208
+        },
+        "gate": {
+          "stream_cos": 0.5405838382455322,
+          "relative_rmse": 1.3752942332753466,
+          "sum_cos": 0.8576663722482021,
+          "ref_energy": 70.22524951911852,
+          "estimate_energy": 186.2491059573927
+        }
+      }
+    }
+  },
+  {
+    "seed": 4,
+    "world": "polarity",
+    "stage": "trained_rtrl",
+    "observed": 381,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.9573152350286053,
+          "relative_rmse": 0.2935397585453948,
+          "sum_cos": 0.9938117081061655,
+          "ref_energy": 69.61067271909086,
+          "estimate_energy": 57.15766104810714
+        },
+        "null": {
+          "stream_cos": -0.009638236895485697,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.02964439155784021,
+          "ref_energy": 86.90544268588752,
+          "estimate_energy": 2.129771403792446e-30
+        },
+        "gate": {
+          "stream_cos": 0.5068942983315645,
+          "relative_rmse": 0.862032860825489,
+          "sum_cos": 0.5208176964224808,
+          "ref_energy": 18.809103047746827,
+          "estimate_energy": 4.709358425306606
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 69.61067271909086,
+          "estimate_energy": 69.61067271909086
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999998,
+          "ref_energy": 86.90544268588752,
+          "estimate_energy": 86.90544268588752
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0000000000000002,
+          "ref_energy": 18.809103047746827,
+          "estimate_energy": 18.809103047746827
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.1316323247463014,
+          "relative_rmse": 6.33328945411473,
+          "sum_cos": 0.6300519859979972,
+          "ref_energy": 69.61067271909086,
+          "estimate_energy": 2839.5578627043246
+        },
+        "null": {
+          "stream_cos": 0.0447390547128105,
+          "relative_rmse": 21.504103236089886,
+          "sum_cos": 0.20420409618153673,
+          "ref_energy": 86.90544268588752,
+          "estimate_energy": 40267.85658375755
+        },
+        "gate": {
+          "stream_cos": 0.10013056110654699,
+          "relative_rmse": 10.756600652730123,
+          "sum_cos": 0.36778166114774635,
+          "ref_energy": 18.809103047746827,
+          "estimate_energy": 2198.2086546463865
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.4299480871933795,
+          "relative_rmse": 2.032086184244464,
+          "sum_cos": 0.9608791855829161,
+          "ref_energy": 69.61067271909086,
+          "estimate_energy": 352.5452131582398
+        },
+        "null": {
+          "stream_cos": 0.1464012562558751,
+          "relative_rmse": 7.161445608533811,
+          "sum_cos": 0.5184311697508655,
+          "ref_energy": 86.90544268588752,
+          "estimate_energy": 4554.362976411026
+        },
+        "gate": {
+          "stream_cos": 0.29233828220597363,
+          "relative_rmse": 3.5000238056223707,
+          "sum_cos": 0.3552226746964097,
+          "ref_energy": 18.809103047746827,
+          "estimate_energy": 251.84643912472194
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.5669282043756646,
+          "relative_rmse": 1.4230377339802385,
+          "sum_cos": 0.9935397071294639,
+          "ref_energy": 69.61067271909086,
+          "estimate_energy": 207.68604686340208
+        },
+        "null": {
+          "stream_cos": 0.34808346711910304,
+          "relative_rmse": 3.7283859614537413,
+          "sum_cos": 0.7856975935441917,
+          "ref_energy": 86.90544268588752,
+          "estimate_energy": 1360.5374661751332
+        },
+        "gate": {
+          "stream_cos": 0.4035047750173781,
+          "relative_rmse": 2.2572747493057337,
+          "sum_cos": 0.6857427027800144,
+          "ref_energy": 18.809103047746827,
+          "estimate_energy": 114.47596317085375
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.8137746924424014,
+          "relative_rmse": 0.7407060117886095,
+          "sum_cos": 0.9935687440793475,
+          "ref_energy": 69.61067271909086,
+          "estimate_energy": 112.80355952081631
+        },
+        "null": {
+          "stream_cos": 0.46406938503626166,
+          "relative_rmse": 1.7434052884543803,
+          "sum_cos": 0.9399734381104801,
+          "ref_energy": 86.90544268588752,
+          "estimate_energy": 335.7923839408795
+        },
+        "gate": {
+          "stream_cos": 0.6767275031093958,
+          "relative_rmse": 1.1318977455635306,
+          "sum_cos": 0.9214466791933402,
+          "ref_energy": 18.809103047746827,
+          "estimate_energy": 44.40325042907935
+        }
+      }
+    }
+  },
+  {
+    "seed": 5,
+    "world": "polarity",
+    "stage": "trained_rtrl",
+    "observed": 384,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.9075333797846178,
+          "relative_rmse": 0.4256716058456172,
+          "sum_cos": 0.9871523312536981,
+          "ref_energy": 68.04663737969263,
+          "estimate_energy": 47.80319271316973
+        },
+        "null": {
+          "stream_cos": 0.0007504559318230164,
+          "relative_rmse": 1.0,
+          "sum_cos": 0.004382564463742579,
+          "ref_energy": 219.38808880563914,
+          "estimate_energy": 1.647464528860998e-30
+        },
+        "gate": {
+          "stream_cos": 0.35033820166479035,
+          "relative_rmse": 0.9376971862449143,
+          "sum_cos": 0.5738020471978185,
+          "ref_energy": 39.03287200908782,
+          "estimate_energy": 3.6423085055015116
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0000000000000002,
+          "ref_energy": 68.04663737969263,
+          "estimate_energy": 68.04663737969263
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 219.38808880563914,
+          "estimate_energy": 219.38808880563914
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0000000000000002,
+          "ref_energy": 39.03287200908782,
+          "estimate_energy": 39.03287200908782
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.06799870737700708,
+          "relative_rmse": 11.224883791426539,
+          "sum_cos": 0.10956450022285447,
+          "ref_energy": 68.04663737969263,
+          "estimate_energy": 8609.789770613701
+        },
+        "null": {
+          "stream_cos": 0.03226013744058099,
+          "relative_rmse": 26.531803899489173,
+          "sum_cos": 0.12798385718437916,
+          "ref_energy": 219.38808880563914,
+          "estimate_energy": 154591.6684276201
+        },
+        "gate": {
+          "stream_cos": 0.00280669421697992,
+          "relative_rmse": 13.614321083598222,
+          "sum_cos": -0.05789287410005723,
+          "ref_energy": 39.03287200908782,
+          "estimate_energy": 7198.675296221609
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.2853960281636637,
+          "relative_rmse": 3.9967182867903137,
+          "sum_cos": 0.6988933739018901,
+          "ref_energy": 68.04663737969263,
+          "estimate_energy": 1180.703842528926
+        },
+        "null": {
+          "stream_cos": 0.12012050067506579,
+          "relative_rmse": 8.413022608250046,
+          "sum_cos": 0.3448998572486863,
+          "ref_energy": 219.38808880563914,
+          "estimate_energy": 15755.320278797632
+        },
+        "gate": {
+          "stream_cos": 0.18680866038585345,
+          "relative_rmse": 4.5240858205395345,
+          "sum_cos": 0.5758083977857972,
+          "ref_energy": 39.03287200908782,
+          "estimate_energy": 826.9930525999986
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.40828947420677975,
+          "relative_rmse": 2.3680632144343114,
+          "sum_cos": 0.812560847970691,
+          "ref_energy": 68.04663737969263,
+          "estimate_energy": 457.6399095090265
+        },
+        "null": {
+          "stream_cos": 0.20186533824105013,
+          "relative_rmse": 4.1769728103232895,
+          "sum_cos": 0.31562185108603347,
+          "ref_energy": 219.38808880563914,
+          "estimate_energy": 3985.833803849691
+        },
+        "gate": {
+          "stream_cos": 0.32443094445004644,
+          "relative_rmse": 3.3768821545486145,
+          "sum_cos": 0.48256984300715955,
+          "ref_energy": 39.03287200908782,
+          "estimate_energy": 496.39104555562585
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6614281180680448,
+          "relative_rmse": 1.1831366088613158,
+          "sum_cos": 0.9711604765594756,
+          "ref_energy": 68.04663737969263,
+          "estimate_energy": 169.1131624743139
+        },
+        "null": {
+          "stream_cos": 0.46156369363948047,
+          "relative_rmse": 2.0645265220177147,
+          "sum_cos": 0.8874669760789123,
+          "ref_energy": 219.38808880563914,
+          "estimate_energy": 1186.7278815903983
+        },
+        "gate": {
+          "stream_cos": 0.5737084538762265,
+          "relative_rmse": 1.674442529883757,
+          "sum_cos": 0.8565694735807503,
+          "ref_energy": 39.03287200908782,
+          "estimate_energy": 161.50942488595044
+        }
+      }
+    }
+  },
+  {
+    "seed": 6,
+    "world": "polarity",
+    "stage": "trained_rtrl",
+    "observed": 390,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.9251631835634953,
+          "relative_rmse": 0.3868448434743484,
+          "sum_cos": 0.9901895596773906,
+          "ref_energy": 43.52774852740993,
+          "estimate_energy": 31.485183980221098
+        },
+        "null": {
+          "stream_cos": -0.006225782510596936,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.0594203431019886,
+          "ref_energy": 108.93003252848564,
+          "estimate_energy": 1.15191375739801e-30
+        },
+        "gate": {
+          "stream_cos": 0.38844581599827344,
+          "relative_rmse": 0.9220098202736347,
+          "sum_cos": 0.5993950525884867,
+          "ref_energy": 22.619762130058827,
+          "estimate_energy": 2.8819883016890477
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999999,
+          "ref_energy": 43.52774852740993,
+          "estimate_energy": 43.52774852740993
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999999,
+          "ref_energy": 108.93003252848564,
+          "estimate_energy": 108.93003252848564
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999998,
+          "ref_energy": 22.619762130058827,
+          "estimate_energy": 22.619762130058827
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.1861711693500744,
+          "relative_rmse": 8.165229789739819,
+          "sum_cos": 0.6516132614888868,
+          "ref_energy": 43.52774852740993,
+          "estimate_energy": 2992.9012696685168
+        },
+        "null": {
+          "stream_cos": 0.04499410230300274,
+          "relative_rmse": 21.2134383928041,
+          "sum_cos": 0.15518368008818462,
+          "ref_energy": 108.93003252848564,
+          "estimate_energy": 49118.82380798098
+        },
+        "gate": {
+          "stream_cos": 0.08412317024811175,
+          "relative_rmse": 11.134057420396138,
+          "sum_cos": 0.39365364256587626,
+          "ref_energy": 22.619762130058827,
+          "estimate_energy": 2824.012504815532
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.2462174132338972,
+          "relative_rmse": 3.3034387678664765,
+          "sum_cos": 0.8072015880068644,
+          "ref_energy": 43.52774852740993,
+          "estimate_energy": 504.44706024429905
+        },
+        "null": {
+          "stream_cos": 0.15883570780816975,
+          "relative_rmse": 7.684140458415711,
+          "sum_cos": 0.48981146073970244,
+          "ref_energy": 108.93003252848564,
+          "estimate_energy": 6592.148296246881
+        },
+        "gate": {
+          "stream_cos": 0.33804402766618735,
+          "relative_rmse": 3.9634311922342915,
+          "sum_cos": 0.2407324463673286,
+          "ref_energy": 22.619762130058827,
+          "estimate_energy": 396.7579244080687
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.4959597731444918,
+          "relative_rmse": 2.032341450063922,
+          "sum_cos": 0.9482943182062813,
+          "ref_energy": 43.52774852740993,
+          "estimate_energy": 237.0090768120425
+        },
+        "null": {
+          "stream_cos": 0.2587531241631612,
+          "relative_rmse": 3.784767373867724,
+          "sum_cos": 0.7681974873777353,
+          "ref_energy": 108.93003252848564,
+          "estimate_energy": 1672.3099340274334
+        },
+        "gate": {
+          "stream_cos": 0.33117154175067814,
+          "relative_rmse": 2.3876827737355213,
+          "sum_cos": 0.26939086391181377,
+          "ref_energy": 22.619762130058827,
+          "estimate_energy": 144.1583733736131
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.74963429760612,
+          "relative_rmse": 0.9804876891436943,
+          "sum_cos": 0.9817219047400506,
+          "ref_energy": 43.52774852740993,
+          "estimate_energy": 94.44782782015146
+        },
+        "null": {
+          "stream_cos": 0.5084043621360522,
+          "relative_rmse": 1.8950846819889375,
+          "sum_cos": 0.9184889068999269,
+          "ref_energy": 108.93003252848564,
+          "estimate_energy": 525.5670058676642
+        },
+        "gate": {
+          "stream_cos": 0.6502453073921208,
+          "relative_rmse": 1.4080069926184213,
+          "sum_cos": 0.8653295506631837,
+          "ref_energy": 22.619762130058827,
+          "estimate_energy": 76.22394358493585
+        }
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "world": "polarity",
+    "stage": "trained_rtrl",
+    "observed": 382,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.9557642821161553,
+          "relative_rmse": 0.3023718032066299,
+          "sum_cos": 0.9961881162854359,
+          "ref_energy": 60.26154327438159,
+          "estimate_energy": 47.26918215758266
+        },
+        "null": {
+          "stream_cos": -0.004801061355889,
+          "relative_rmse": 0.9999999999999999,
+          "sum_cos": 0.004261300152307416,
+          "ref_energy": 82.27016707274905,
+          "estimate_energy": 2.0754632744326436e-30
+        },
+        "gate": {
+          "stream_cos": 0.5158389131992526,
+          "relative_rmse": 0.8581925712100701,
+          "sum_cos": 0.5302254060288982,
+          "ref_energy": 17.235079499702348,
+          "estimate_energy": 3.726705739504349
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 60.26154327438159,
+          "estimate_energy": 60.26154327438159
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 82.27016707274905,
+          "estimate_energy": 82.27016707274905
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 17.235079499702348,
+          "estimate_energy": 17.235079499702348
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.16199347806071981,
+          "relative_rmse": 5.935915313067562,
+          "sum_cos": 0.6995647773740695,
+          "ref_energy": 60.26154327438159,
+          "estimate_energy": 2180.5020598532547
+        },
+        "null": {
+          "stream_cos": 0.04269091182754608,
+          "relative_rmse": 19.039061703624686,
+          "sum_cos": 0.22298325078404196,
+          "ref_energy": 82.27016707274905,
+          "estimate_energy": 29873.35612367399
+        },
+        "gate": {
+          "stream_cos": 0.10253640570962858,
+          "relative_rmse": 9.38451316185434,
+          "sum_cos": 0.145789243820079,
+          "ref_energy": 17.235079499702348,
+          "estimate_energy": 1533.9872485103067
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.4134038962492175,
+          "relative_rmse": 2.288703401562251,
+          "sum_cos": 0.8838975767718323,
+          "ref_energy": 60.26154327438159,
+          "estimate_energy": 380.6168077666588
+        },
+        "null": {
+          "stream_cos": 0.15484543426841688,
+          "relative_rmse": 7.171486957199696,
+          "sum_cos": 0.5089956773091708,
+          "ref_energy": 82.27016707274905,
+          "estimate_energy": 4333.823613194015
+        },
+        "gate": {
+          "stream_cos": 0.2795947366528664,
+          "relative_rmse": 3.513517820840178,
+          "sum_cos": 0.5272224935674784,
+          "ref_energy": 17.235079499702348,
+          "estimate_energy": 230.79662003125333
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.49967975880102405,
+          "relative_rmse": 1.5331879660936187,
+          "sum_cos": 0.9224701268923436,
+          "ref_energy": 60.26154327438159,
+          "estimate_energy": 187.67025420929227
+        },
+        "null": {
+          "stream_cos": 0.2521899285035178,
+          "relative_rmse": 3.6024052135302598,
+          "sum_cos": 0.7311016761000712,
+          "ref_energy": 82.27016707274905,
+          "estimate_energy": 1139.8303450175802
+        },
+        "gate": {
+          "stream_cos": 0.36783524738720297,
+          "relative_rmse": 2.4587365875760057,
+          "sum_cos": 0.45889756682977045,
+          "ref_energy": 17.235079499702348,
+          "estimate_energy": 120.48113379072085
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.7905894781874095,
+          "relative_rmse": 0.7896546887413555,
+          "sum_cos": 0.9921974357317008,
+          "ref_energy": 60.26154327438159,
+          "estimate_energy": 100.15281027134512
+        },
+        "null": {
+          "stream_cos": 0.5143953349415223,
+          "relative_rmse": 1.8878036548219976,
+          "sum_cos": 0.9033396983076862,
+          "ref_energy": 82.27016707274905,
+          "estimate_energy": 396.8066073802937
+        },
+        "gate": {
+          "stream_cos": 0.6245787460268463,
+          "relative_rmse": 1.1683346630763947,
+          "sum_cos": 0.6859659077037796,
+          "ref_energy": 17.235079499702348,
+          "estimate_energy": 38.445953217507245
+        }
+      }
+    }
+  },
+  {
+    "seed": 3,
+    "world": "momentum",
+    "stage": "trained_rtrl",
+    "observed": 389,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.7119653420437705,
+          "relative_rmse": 0.8470601813004132,
+          "sum_cos": 0.9939149552337667,
+          "ref_energy": 135.53826750244062,
+          "estimate_energy": 7.693609840833365
+        },
+        "null": {
+          "stream_cos": -0.006942236043683865,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.0294183739104444,
+          "ref_energy": 150.64554542675683,
+          "estimate_energy": 3.279547337381909e-31
+        },
+        "gate": {
+          "stream_cos": 0.35122679716586797,
+          "relative_rmse": 0.9362958804668179,
+          "sum_cos": 0.4276593426054139,
+          "ref_energy": 23.146671640413576,
+          "estimate_energy": 2.8035891977208993
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 135.53826750244062,
+          "estimate_energy": 135.53826750244062
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 150.64554542675683,
+          "estimate_energy": 150.64554542675683
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 23.146671640413576,
+          "estimate_energy": 23.146671640413576
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.10926286340668083,
+          "relative_rmse": 3.274968658105109,
+          "sum_cos": 0.6277470497819824,
+          "ref_energy": 135.53826750244062,
+          "estimate_energy": 1413.8268180657994
+        },
+        "null": {
+          "stream_cos": 0.11023040049938125,
+          "relative_rmse": 14.483471203351527,
+          "sum_cos": 0.24502845557168365,
+          "ref_energy": 150.64554542675683,
+          "estimate_energy": 31933.95571510694
+        },
+        "gate": {
+          "stream_cos": 0.24002046103390132,
+          "relative_rmse": 13.750401307392337,
+          "sum_cos": 0.46154003141985667,
+          "ref_energy": 23.146671640413576,
+          "estimate_energy": 4508.347615563252
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.7116366960730744,
+          "relative_rmse": 1.25795255554242,
+          "sum_cos": 0.993350048384403,
+          "ref_energy": 135.53826750244062,
+          "estimate_energy": 417.52153775560424
+        },
+        "null": {
+          "stream_cos": 0.1969874612439646,
+          "relative_rmse": 4.666114468083479,
+          "sum_cos": 0.5478636340186038,
+          "ref_energy": 150.64554542675683,
+          "estimate_energy": 3411.74920736108
+        },
+        "gate": {
+          "stream_cos": 0.2056204519866994,
+          "relative_rmse": 4.373644773212255,
+          "sum_cos": 0.3981551829445544,
+          "ref_energy": 23.146671640413576,
+          "estimate_energy": 462.1544507315158
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.553700537203659,
+          "relative_rmse": 0.996269186975737,
+          "sum_cos": 0.9577614881994017,
+          "ref_energy": 135.53826750244062,
+          "estimate_energy": 164.19050651359348
+        },
+        "null": {
+          "stream_cos": 0.28762717867591125,
+          "relative_rmse": 1.5609060093272111,
+          "sum_cos": 0.8632838118218082,
+          "ref_energy": 150.64554542675683,
+          "estimate_energy": 348.12842638167257
+        },
+        "gate": {
+          "stream_cos": 0.25495097393761573,
+          "relative_rmse": 2.5925742972222783,
+          "sum_cos": 0.5584914752914024,
+          "ref_energy": 23.146671640413576,
+          "estimate_energy": 163.8324152629466
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.6637315020722588,
+          "relative_rmse": 0.9030143660712056,
+          "sum_cos": 0.99083205722608,
+          "ref_energy": 135.53826750244062,
+          "estimate_energy": 185.43390223082895
+        },
+        "null": {
+          "stream_cos": 0.5518554379597959,
+          "relative_rmse": 1.158520202656506,
+          "sum_cos": 0.9433833475613141,
+          "ref_energy": 150.64554542675683,
+          "estimate_energy": 277.0139012356186
+        },
+        "gate": {
+          "stream_cos": 0.5204825624212714,
+          "relative_rmse": 1.3284726964354137,
+          "sum_cos": 0.865303563074245,
+          "ref_energy": 23.146671640413576,
+          "estimate_energy": 54.76615212620524
+        }
+      }
+    }
+  },
+  {
+    "seed": 4,
+    "world": "momentum",
+    "stage": "trained_rtrl",
+    "observed": 386,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.7036525706283133,
+          "relative_rmse": 0.8558988931291927,
+          "sum_cos": 0.9635533845295766,
+          "ref_energy": 152.9893493688717,
+          "estimate_energy": 7.847588250128034
+        },
+        "null": {
+          "stream_cos": 0.007988506808317745,
+          "relative_rmse": 1.0,
+          "sum_cos": 0.107725360207523,
+          "ref_energy": 143.79749076390598,
+          "estimate_energy": 3.081500244938078e-31
+        },
+        "gate": {
+          "stream_cos": 0.47975927277531377,
+          "relative_rmse": 0.8804324406314079,
+          "sum_cos": 0.5025159617220204,
+          "ref_energy": 20.94708797388781,
+          "estimate_energy": 3.465615774242462
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 152.9893493688717,
+          "estimate_energy": 152.9893493688717
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 143.79749076390598,
+          "estimate_energy": 143.79749076390598
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 20.94708797388781,
+          "estimate_energy": 20.94708797388781
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": -0.08321086844819536,
+          "relative_rmse": 2.961466425276441,
+          "sum_cos": -0.25249368072398504,
+          "ref_energy": 152.9893493688717,
+          "estimate_energy": 1119.8851665331485
+        },
+        "null": {
+          "stream_cos": 0.009301855058837266,
+          "relative_rmse": 11.132515067758845,
+          "sum_cos": 0.15686081526239365,
+          "ref_energy": 143.79749076390598,
+          "estimate_energy": 17707.12719881336
+        },
+        "gate": {
+          "stream_cos": 0.04717573767846033,
+          "relative_rmse": 11.68758724082475,
+          "sum_cos": 0.19202171599948697,
+          "ref_energy": 20.94708797388781,
+          "estimate_energy": 2863.526686334772
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.7147552644288532,
+          "relative_rmse": 1.3708842119406086,
+          "sum_cos": 0.930642285807818,
+          "ref_energy": 152.9893493688717,
+          "estimate_energy": 548.7058111809921
+        },
+        "null": {
+          "stream_cos": 0.1594841374862407,
+          "relative_rmse": 4.927395799876717,
+          "sum_cos": 0.3679269478172575,
+          "ref_energy": 143.79749076390598,
+          "estimate_energy": 3576.231525961196
+        },
+        "gate": {
+          "stream_cos": 0.014310890610759203,
+          "relative_rmse": 5.382333956551536,
+          "sum_cos": 0.09882913030334022,
+          "ref_energy": 20.94708797388781,
+          "estimate_energy": 589.0593188284599
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.6357011146287884,
+          "relative_rmse": 1.8688254615258868,
+          "sum_cos": 0.8376899485673738,
+          "ref_energy": 152.9893493688717,
+          "estimate_energy": 836.0255946106831
+        },
+        "null": {
+          "stream_cos": 0.3883113496801324,
+          "relative_rmse": 1.8297523801040747,
+          "sum_cos": 0.8509375510552906,
+          "ref_energy": 143.79749076390598,
+          "estimate_energy": 557.5336016302014
+        },
+        "gate": {
+          "stream_cos": 0.26832803695611995,
+          "relative_rmse": 2.4046603665014383,
+          "sum_cos": 0.6239296846221825,
+          "ref_energy": 20.94708797388781,
+          "estimate_energy": 127.96133411401613
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.7737001908389818,
+          "relative_rmse": 1.0433471234647915,
+          "sum_cos": 0.9396991229533825,
+          "ref_energy": 152.9893493688717,
+          "estimate_energy": 392.95926851108436
+        },
+        "null": {
+          "stream_cos": 0.5929218245714906,
+          "relative_rmse": 1.1887887894573033,
+          "sum_cos": 0.8820681925484513,
+          "ref_energy": 143.79749076390598,
+          "estimate_energy": 309.64898259197724
+        },
+        "gate": {
+          "stream_cos": 0.49437060612792055,
+          "relative_rmse": 1.9065121596237393,
+          "sum_cos": 0.5452128139388901,
+          "ref_energy": 20.94708797388781,
+          "estimate_energy": 100.57339954973217
+        }
+      }
+    }
+  },
+  {
+    "seed": 5,
+    "world": "momentum",
+    "stage": "trained_rtrl",
+    "observed": 379,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.7416447079528814,
+          "relative_rmse": 0.8520413665679147,
+          "sum_cos": 0.9646593056057547,
+          "ref_energy": 151.3287802537151,
+          "estimate_energy": 7.078507403677554
+        },
+        "null": {
+          "stream_cos": -0.0012782773741806506,
+          "relative_rmse": 1.0,
+          "sum_cos": 0.008110281286188889,
+          "ref_energy": 124.51665066972667,
+          "estimate_energy": 2.4996570114547626e-31
+        },
+        "gate": {
+          "stream_cos": 0.4622617451068509,
+          "relative_rmse": 0.8899152966218344,
+          "sum_cos": 0.54460673312277,
+          "ref_energy": 21.417089575383695,
+          "estimate_energy": 3.2108339264595207
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 151.3287802537151,
+          "estimate_energy": 151.3287802537151
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 124.51665066972667,
+          "estimate_energy": 124.51665066972667
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 21.417089575383695,
+          "estimate_energy": 21.417089575383695
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.2920456164676957,
+          "relative_rmse": 3.865824673666358,
+          "sum_cos": 0.6624183358092567,
+          "ref_energy": 151.3287802537151,
+          "estimate_energy": 2467.1105007696406
+        },
+        "null": {
+          "stream_cos": 0.06723588674473494,
+          "relative_rmse": 17.59483267088768,
+          "sum_cos": 0.05984008221998805,
+          "ref_energy": 124.51665066972667,
+          "estimate_energy": 38718.3752343054
+        },
+        "gate": {
+          "stream_cos": 0.10439928347820927,
+          "relative_rmse": 17.651530235668712,
+          "sum_cos": 0.21134396112701026,
+          "ref_energy": 21.417089575383695,
+          "estimate_energy": 6730.921740638822
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.6886620110040893,
+          "relative_rmse": 1.2022111665056323,
+          "sum_cos": 0.9698327952843374,
+          "ref_energy": 151.3287802537151,
+          "estimate_energy": 410.7962487405579
+        },
+        "null": {
+          "stream_cos": 0.21232847679812017,
+          "relative_rmse": 5.792324437167888,
+          "sum_cos": 0.4135114794751933,
+          "ref_energy": 124.51665066972667,
+          "estimate_energy": 4366.261409052006
+        },
+        "gate": {
+          "stream_cos": 0.19298139208125367,
+          "relative_rmse": 5.432751683976211,
+          "sum_cos": 0.30487648394245775,
+          "ref_energy": 21.417089575383695,
+          "estimate_energy": 656.4687476806181
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.43584900558236855,
+          "relative_rmse": 1.5160046684037933,
+          "sum_cos": 0.766772121689257,
+          "ref_energy": 151.3287802537151,
+          "estimate_energy": 414.88469640902065
+        },
+        "null": {
+          "stream_cos": 0.14251511101914724,
+          "relative_rmse": 1.984957963450312,
+          "sum_cos": 0.45627097171813175,
+          "ref_energy": 124.51665066972667,
+          "estimate_energy": 432.2090369910984
+        },
+        "gate": {
+          "stream_cos": 0.312135565706291,
+          "relative_rmse": 2.3143759409663085,
+          "sum_cos": 0.17028180655729527,
+          "ref_energy": 21.417089575383695,
+          "estimate_energy": 125.68943552855401
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.9078882978247814,
+          "relative_rmse": 0.6117848841285014,
+          "sum_cos": 0.9840111855537913,
+          "ref_energy": 151.3287802537151,
+          "estimate_energy": 277.21579600403214
+        },
+        "null": {
+          "stream_cos": 0.7391513447513093,
+          "relative_rmse": 1.0993567724272966,
+          "sum_cos": 0.8615537631075895,
+          "ref_energy": 124.51665066972667,
+          "estimate_energy": 321.9656039874379
+        },
+        "gate": {
+          "stream_cos": 0.6718297768890328,
+          "relative_rmse": 1.2649475530158378,
+          "sum_cos": 0.7707129738770506,
+          "ref_energy": 21.417089575383695,
+          "estimate_energy": 61.693915947994775
+        }
+      }
+    }
+  },
+  {
+    "seed": 6,
+    "world": "momentum",
+    "stage": "trained_rtrl",
+    "observed": 365,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.679023112899946,
+          "relative_rmse": 0.8930845688592609,
+          "sum_cos": 0.9378311740373412,
+          "ref_energy": 241.84113262892976,
+          "estimate_energy": 7.024166486390921
+        },
+        "null": {
+          "stream_cos": -0.008218735908976352,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.11894156617497327,
+          "ref_energy": 290.9085195115364,
+          "estimate_energy": 2.596887250691505e-31
+        },
+        "gate": {
+          "stream_cos": 0.32691661334069605,
+          "relative_rmse": 0.9452180995551525,
+          "sum_cos": -0.043497861825143244,
+          "ref_energy": 44.87501810119278,
+          "estimate_energy": 4.291947312459146
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 241.84113262892976,
+          "estimate_energy": 241.84113262892976
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 0.9999999999999999,
+          "ref_energy": 290.9085195115364,
+          "estimate_energy": 290.9085195115364
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0000000000000002,
+          "ref_energy": 44.87501810119278,
+          "estimate_energy": 44.87501810119278
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.1336943174746755,
+          "relative_rmse": 5.617853537335885,
+          "sum_cos": -0.31844493994801915,
+          "ref_energy": 241.84113262892976,
+          "estimate_energy": 7756.96229270942
+        },
+        "null": {
+          "stream_cos": -0.03582538514619501,
+          "relative_rmse": 18.976345856564606,
+          "sum_cos": -0.02048840893566898,
+          "ref_energy": 290.9085195115364,
+          "estimate_energy": 104071.50059383038
+        },
+        "gate": {
+          "stream_cos": -0.028343771730701045,
+          "relative_rmse": 19.977782268080027,
+          "sum_cos": 0.31787928203234644,
+          "ref_energy": 44.87501810119278,
+          "estimate_energy": 17814.588715181133
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.36525384408345546,
+          "relative_rmse": 1.896032134005513,
+          "sum_cos": 0.8046336372140166,
+          "ref_energy": 241.84113262892976,
+          "estimate_energy": 983.9040898610855
+        },
+        "null": {
+          "stream_cos": 0.12560621807961556,
+          "relative_rmse": 6.554222534677874,
+          "sum_cos": 0.2815141495505509,
+          "ref_energy": 290.9085195115364,
+          "estimate_energy": 12688.533034963906
+        },
+        "gate": {
+          "stream_cos": 0.027988965877868758,
+          "relative_rmse": 7.92776079085116,
+          "sum_cos": 0.027510265102537085,
+          "ref_energy": 44.87501810119278,
+          "estimate_energy": 2795.3185347953813
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.3470317181715789,
+          "relative_rmse": 1.2884517476419879,
+          "sum_cos": 0.9549056426994932,
+          "ref_energy": 241.84113262892976,
+          "estimate_energy": 366.1866256679758
+        },
+        "null": {
+          "stream_cos": 0.23216271271107491,
+          "relative_rmse": 2.4034070317085696,
+          "sum_cos": 0.7168129518467912,
+          "ref_energy": 290.9085195115364,
+          "estimate_energy": 1717.7137161662654
+        },
+        "gate": {
+          "stream_cos": 0.1709152811013971,
+          "relative_rmse": 3.7530376921392508,
+          "sum_cos": -0.01789307231553215,
+          "ref_energy": 44.87501810119278,
+          "estimate_energy": 645.3754388945854
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.7474705527216639,
+          "relative_rmse": 1.1742491601905194,
+          "sum_cos": 0.9265876122549632,
+          "ref_energy": 241.84113262892976,
+          "estimate_energy": 711.934984213605
+        },
+        "null": {
+          "stream_cos": 0.557324522055458,
+          "relative_rmse": 1.900420728103703,
+          "sum_cos": 0.8553279970423525,
+          "ref_energy": 290.9085195115364,
+          "estimate_energy": 1494.761812786461
+        },
+        "gate": {
+          "stream_cos": 0.5244077382376813,
+          "relative_rmse": 2.5912645490688697,
+          "sum_cos": 0.5803598526984864,
+          "ref_energy": 44.87501810119278,
+          "estimate_energy": 396.3139942700931
+        }
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "world": "momentum",
+    "stage": "trained_rtrl",
+    "observed": 375,
+    "results": {
+      "local": {
+        "parallel": {
+          "stream_cos": 0.6720988665408925,
+          "relative_rmse": 0.8689938378470744,
+          "sum_cos": 0.8801042920934063,
+          "ref_energy": 100.69651480186707,
+          "estimate_energy": 4.7536071801976405
+        },
+        "null": {
+          "stream_cos": 0.0014362660884084588,
+          "relative_rmse": 1.0,
+          "sum_cos": -0.14960043459232292,
+          "ref_energy": 83.5777908078472,
+          "estimate_energy": 2.090018539794636e-31
+        },
+        "gate": {
+          "stream_cos": 0.37194115219841944,
+          "relative_rmse": 0.9296415682102196,
+          "sum_cos": 0.6350123929602096,
+          "ref_energy": 14.412713088313485,
+          "estimate_energy": 2.5748601945827736
+        }
+      },
+      "rtrl": {
+        "parallel": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 100.69651480186707,
+          "estimate_energy": 100.69651480186707
+        },
+        "null": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 83.5777908078472,
+          "estimate_energy": 83.5777908078472
+        },
+        "gate": {
+          "stream_cos": 1.0,
+          "relative_rmse": 0.0,
+          "sum_cos": 1.0,
+          "ref_energy": 14.412713088313485,
+          "estimate_energy": 14.412713088313485
+        }
+      },
+      "uoro1": {
+        "parallel": {
+          "stream_cos": 0.1202507962579103,
+          "relative_rmse": 4.833825622236557,
+          "sum_cos": 0.7213966506607784,
+          "ref_energy": 100.69651480186707,
+          "estimate_energy": 2369.6459782637608
+        },
+        "null": {
+          "stream_cos": 0.06820217029145434,
+          "relative_rmse": 22.788306715820312,
+          "sum_cos": 0.06272371098718497,
+          "ref_energy": 83.5777908078472,
+          "estimate_energy": 43579.271227127334
+        },
+        "gate": {
+          "stream_cos": 0.020013838274834377,
+          "relative_rmse": 28.18277365091989,
+          "sum_cos": 0.0700039120563774,
+          "ref_energy": 14.412713088313485,
+          "estimate_energy": 11449.414779992516
+        }
+      },
+      "uoro8": {
+        "parallel": {
+          "stream_cos": 0.6737097839732757,
+          "relative_rmse": 1.2244895494087722,
+          "sum_cos": 0.7415666742691136,
+          "ref_energy": 100.69651480186707,
+          "estimate_energy": 274.16616328239303
+        },
+        "null": {
+          "stream_cos": 0.1282942163012841,
+          "relative_rmse": 6.70467880498646,
+          "sum_cos": 0.1496036012005649,
+          "ref_energy": 83.5777908078472,
+          "estimate_energy": 3818.423171702214
+        },
+        "gate": {
+          "stream_cos": 0.14617092574333712,
+          "relative_rmse": 7.981674649659543,
+          "sum_cos": 0.5214262367421181,
+          "ref_energy": 14.412713088313485,
+          "estimate_energy": 937.7667549313863
+        }
+      },
+      "kf1": {
+        "parallel": {
+          "stream_cos": 0.5212805940983634,
+          "relative_rmse": 1.8143145199947404,
+          "sum_cos": 0.9746074142632827,
+          "ref_energy": 100.69651480186707,
+          "estimate_energy": 453.5806383444458
+        },
+        "null": {
+          "stream_cos": 0.4031090838464911,
+          "relative_rmse": 2.9087078763233736,
+          "sum_cos": 0.8241357998092819,
+          "ref_energy": 83.5777908078472,
+          "estimate_energy": 836.7421888796812
+        },
+        "gate": {
+          "stream_cos": 0.30251557905399407,
+          "relative_rmse": 4.055305210383283,
+          "sum_cos": 0.7575239411665129,
+          "ref_energy": 14.412713088313485,
+          "estimate_energy": 259.6217401191352
+        }
+      },
+      "kf4": {
+        "parallel": {
+          "stream_cos": 0.8040293886794811,
+          "relative_rmse": 0.7391953509650135,
+          "sum_cos": 0.9880655028305524,
+          "ref_energy": 100.69651480186707,
+          "estimate_energy": 155.6317466303156
+        },
+        "null": {
+          "stream_cos": 0.636547737312022,
+          "relative_rmse": 1.158166184267914,
+          "sum_cos": 0.8854701677961809,
+          "ref_energy": 83.5777908078472,
+          "estimate_energy": 188.19405759194677
+        },
+        "gate": {
+          "stream_cos": 0.47259405231185353,
+          "relative_rmse": 1.944173702366869,
+          "sum_cos": 0.5781568708792043,
+          "ref_energy": 14.412713088313485,
+          "estimate_energy": 70.1103044027498
+        }
+      }
+    }
+  }
+]
