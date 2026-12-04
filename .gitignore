@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.py[cod]
+*.incomplete
+Papers/*.pdf
+*.npz
+*.csv
+*.json
+*.png
+!**/*report*/**/*.csv
+!**/*report*/**/*.json
+!**/*report*/**/*.png
+!**/summary.csv
+!**/summary.json

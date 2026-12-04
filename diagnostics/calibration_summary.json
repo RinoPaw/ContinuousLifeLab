@@ -1,0 +1,512 @@
+[
+  {
+    "config": "original",
+    "policy": "random",
+    "mean_H": 0.2361473,
+    "loss": 0.2889798265,
+    "exhaust": 76.6,
+    "forced_fraction": 0.3822,
+    "toxin_clipped_fraction": 0.6762943701947821,
+    "max_exhaust": 83
+  },
+  {
+    "config": "original",
+    "policy": "nutri",
+    "mean_H": 0.7481995999999886,
+    "loss": 0.004473577599998915,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "original",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7527273999999895,
+    "loss": 0.004787766399998896,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.25_t0.075",
+    "policy": "random",
+    "mean_H": 0.8705037499999992,
+    "loss": 0.046284723237499804,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.25_t0.075",
+    "policy": "nutri",
+    "mean_H": 0.7120498999999721,
+    "loss": 0.0002795985999993311,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.25_t0.075",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7131818499999751,
+    "loss": 0.0002992353999993504,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.25_t0.095",
+    "policy": "random",
+    "mean_H": 0.6314627749999994,
+    "loss": 0.061080372793749914,
+    "exhaust": 1.2,
+    "forced_fraction": 0.006,
+    "toxin_clipped_fraction": 0.008460985262874015,
+    "max_exhaust": 3
+  },
+  {
+    "config": "s0.25_t0.095",
+    "policy": "nutri",
+    "mean_H": 0.7120498999999721,
+    "loss": 0.0002795985999993311,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.25_t0.095",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7131818499999751,
+    "loss": 0.0002992353999993504,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.25_t0.115",
+    "policy": "random",
+    "mean_H": 0.4022207000000003,
+    "loss": 0.15033457166249947,
+    "exhaust": 5.8,
+    "forced_fraction": 0.029000000000000005,
+    "toxin_clipped_fraction": 0.03453488641406357,
+    "max_exhaust": 11
+  },
+  {
+    "config": "s0.25_t0.115",
+    "policy": "nutri",
+    "mean_H": 0.7120498999999721,
+    "loss": 0.0002795985999993311,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.25_t0.115",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7131818499999751,
+    "loss": 0.0002992353999993504,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.25_t0.135",
+    "policy": "random",
+    "mean_H": 0.2892709250000012,
+    "loss": 0.21146147705624907,
+    "exhaust": 10.8,
+    "forced_fraction": 0.054000000000000006,
+    "toxin_clipped_fraction": 0.06151664113334143,
+    "max_exhaust": 16
+  },
+  {
+    "config": "s0.25_t0.135",
+    "policy": "nutri",
+    "mean_H": 0.7120498999999721,
+    "loss": 0.0002795985999993311,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.25_t0.135",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7131818499999751,
+    "loss": 0.0002992353999993504,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.5_t0.075",
+    "policy": "random",
+    "mean_H": 0.7524383000000036,
+    "loss": 0.05414097454999957,
+    "exhaust": 1.2,
+    "forced_fraction": 0.006,
+    "toxin_clipped_fraction": 0.007506685215240745,
+    "max_exhaust": 3
+  },
+  {
+    "config": "s0.5_t0.075",
+    "policy": "nutri",
+    "mean_H": 0.7236410000000443,
+    "loss": 0.0010948772000020958,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.5_t0.075",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7257297000000451,
+    "loss": 0.001166366300002322,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.5_t0.095",
+    "policy": "random",
+    "mean_H": 0.6415987000000032,
+    "loss": 0.07269361634999941,
+    "exhaust": 3.4,
+    "forced_fraction": 0.016999999999999998,
+    "toxin_clipped_fraction": 0.019602784061844132,
+    "max_exhaust": 8
+  },
+  {
+    "config": "s0.5_t0.095",
+    "policy": "nutri",
+    "mean_H": 0.7236410000000443,
+    "loss": 0.0010948772000020958,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.5_t0.095",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7257297000000451,
+    "loss": 0.001166366300002322,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.5_t0.115",
+    "policy": "random",
+    "mean_H": 0.46023895000000203,
+    "loss": 0.13258309727499912,
+    "exhaust": 9.2,
+    "forced_fraction": 0.046,
+    "toxin_clipped_fraction": 0.05181718872703648,
+    "max_exhaust": 12
+  },
+  {
+    "config": "s0.5_t0.115",
+    "policy": "nutri",
+    "mean_H": 0.7236410000000443,
+    "loss": 0.0010948772000020958,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.5_t0.115",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7257297000000451,
+    "loss": 0.001166366300002322,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.5_t0.135",
+    "policy": "random",
+    "mean_H": 0.3568369000000006,
+    "loss": 0.18626854424999975,
+    "exhaust": 20.8,
+    "forced_fraction": 0.10400000000000001,
+    "toxin_clipped_fraction": 0.1332094140659076,
+    "max_exhaust": 28
+  },
+  {
+    "config": "s0.5_t0.135",
+    "policy": "nutri",
+    "mean_H": 0.7236410000000443,
+    "loss": 0.0010948772000020958,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.5_t0.135",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7257297000000451,
+    "loss": 0.001166366300002322,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.75_t0.075",
+    "policy": "random",
+    "mean_H": 0.7290321500000017,
+    "loss": 0.06546327744999977,
+    "exhaust": 2.8,
+    "forced_fraction": 0.013999999999999999,
+    "toxin_clipped_fraction": 0.015283077926795063,
+    "max_exhaust": 6
+  },
+  {
+    "config": "s0.75_t0.075",
+    "policy": "nutri",
+    "mean_H": 0.7354615000000166,
+    "loss": 0.00246347370000118,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.75_t0.075",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7385945500000206,
+    "loss": 0.002624324175001598,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.75_t0.095",
+    "policy": "random",
+    "mean_H": 0.6106327750000016,
+    "loss": 0.09067464909374963,
+    "exhaust": 7.8,
+    "forced_fraction": 0.039,
+    "toxin_clipped_fraction": 0.04161171555107993,
+    "max_exhaust": 13
+  },
+  {
+    "config": "s0.75_t0.095",
+    "policy": "nutri",
+    "mean_H": 0.7354615000000166,
+    "loss": 0.00246347370000118,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.75_t0.095",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7385945500000206,
+    "loss": 0.002624324175001598,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.75_t0.115",
+    "policy": "random",
+    "mean_H": 0.5002084000000014,
+    "loss": 0.12514539701249947,
+    "exhaust": 14.4,
+    "forced_fraction": 0.072,
+    "toxin_clipped_fraction": 0.09021385693777399,
+    "max_exhaust": 17
+  },
+  {
+    "config": "s0.75_t0.115",
+    "policy": "nutri",
+    "mean_H": 0.7354615000000166,
+    "loss": 0.00246347370000118,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.75_t0.115",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7385945500000206,
+    "loss": 0.002624324175001598,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.75_t0.135",
+    "policy": "random",
+    "mean_H": 0.4036358500000009,
+    "loss": 0.1736431725124996,
+    "exhaust": 23.4,
+    "forced_fraction": 0.1166,
+    "toxin_clipped_fraction": 0.15438213922273777,
+    "max_exhaust": 33
+  },
+  {
+    "config": "s0.75_t0.135",
+    "policy": "nutri",
+    "mean_H": 0.7354615000000166,
+    "loss": 0.00246347370000118,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s0.75_t0.135",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7385945500000206,
+    "loss": 0.002624324175001598,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s1.0_t0.075",
+    "policy": "random",
+    "mean_H": 0.7128074999999999,
+    "loss": 0.07185578450000005,
+    "exhaust": 4.8,
+    "forced_fraction": 0.024,
+    "toxin_clipped_fraction": 0.026981839285368975,
+    "max_exhaust": 9
+  },
+  {
+    "config": "s1.0_t0.075",
+    "policy": "nutri",
+    "mean_H": 0.7481995999999886,
+    "loss": 0.004473577599998915,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s1.0_t0.075",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7527273999999895,
+    "loss": 0.004787766399998896,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s1.0_t0.095",
+    "policy": "random",
+    "mean_H": 0.5787221999999999,
+    "loss": 0.10838452839999999,
+    "exhaust": 12.0,
+    "forced_fraction": 0.06,
+    "toxin_clipped_fraction": 0.07778172357624862,
+    "max_exhaust": 20
+  },
+  {
+    "config": "s1.0_t0.095",
+    "policy": "nutri",
+    "mean_H": 0.7481995999999886,
+    "loss": 0.004473577599998915,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s1.0_t0.095",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7527273999999895,
+    "loss": 0.004787766399998896,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s1.0_t0.115",
+    "policy": "random",
+    "mean_H": 0.48547869999999993,
+    "loss": 0.14915899530000004,
+    "exhaust": 22.8,
+    "forced_fraction": 0.11400000000000002,
+    "toxin_clipped_fraction": 0.14780962003833292,
+    "max_exhaust": 39
+  },
+  {
+    "config": "s1.0_t0.115",
+    "policy": "nutri",
+    "mean_H": 0.7481995999999886,
+    "loss": 0.004473577599998915,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s1.0_t0.115",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7527273999999895,
+    "loss": 0.004787766399998896,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s1.0_t0.135",
+    "policy": "random",
+    "mean_H": 0.4430463999999999,
+    "loss": 0.16804408380000008,
+    "exhaust": 28.6,
+    "forced_fraction": 0.14300000000000002,
+    "toxin_clipped_fraction": 0.1938709438830381,
+    "max_exhaust": 34
+  },
+  {
+    "config": "s1.0_t0.135",
+    "policy": "nutri",
+    "mean_H": 0.7481995999999886,
+    "loss": 0.004473577599998915,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  },
+  {
+    "config": "s1.0_t0.135",
+    "policy": "avoid_toxin",
+    "mean_H": 0.7527273999999895,
+    "loss": 0.004787766399998896,
+    "exhaust": 0.0,
+    "forced_fraction": 0.0,
+    "toxin_clipped_fraction": 0.0,
+    "max_exhaust": 0
+  }
+]

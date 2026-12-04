@@ -1,0 +1,830 @@
+[
+  {
+    "split": "dyn_interval_pilot",
+    "rho": 0.5,
+    "mode": "reservoir",
+    "n": 3,
+    "p5_silent_mse": 0.4989476076208094,
+    "p5_last_mse": 0.5000000612165504,
+    "p5_reset_mse": 0.5000000616362273,
+    "p5_osc_rms": 4.122440310730514e-16,
+    "p5_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p10_silent_mse": 0.48406007152357994,
+    "p10_last_mse": 0.5000000616362271,
+    "p10_reset_mse": 0.5000000616362273,
+    "p10_osc_rms": 7.503848722969111e-16,
+    "p10_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p6_silent_mse": 0.492926634980622,
+    "p6_last_mse": 0.5000000616222098,
+    "p6_reset_mse": 0.5000000616362272,
+    "p6_osc_rms": 4.839466482050385e-16,
+    "p6_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p8_silent_mse": 0.4854094444409603,
+    "p8_last_mse": 0.5000000616362198,
+    "p8_reset_mse": 0.5000000616362272,
+    "p8_osc_rms": 6.227700111798426e-16,
+    "p8_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p15_silent_mse": 0.49108584879816525,
+    "p15_last_mse": 0.5000000616362273,
+    "p15_reset_mse": 0.5000000616362272,
+    "p15_osc_rms": 1.009030785624017e-15,
+    "p15_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p20_silent_mse": 0.49805452186612104,
+    "p20_last_mse": 0.5000000616362272,
+    "p20_reset_mse": 0.5000000616362273,
+    "p20_osc_rms": 1.1902258038667455e-15,
+    "p20_freqs": [
+      null,
+      null,
+      null
+    ],
+    "train_state_updates": 360000,
+    "core_change": 0.0,
+    "spectral_radius": 0.5000000000000008
+  },
+  {
+    "split": "dyn_interval_pilot",
+    "rho": 0.5,
+    "mode": "bptt",
+    "n": 3,
+    "p5_silent_mse": 0.41611256311045847,
+    "p5_last_mse": 0.7310924903338775,
+    "p5_reset_mse": 0.5002114246263586,
+    "p5_osc_rms": 0.5877338777754354,
+    "p5_freqs": [
+      0.105,
+      0.105,
+      0.1
+    ],
+    "p10_silent_mse": 0.03506150536149217,
+    "p10_last_mse": 1.0030243156121925,
+    "p10_reset_mse": 0.5086698982944348,
+    "p10_osc_rms": 0.587195414569513,
+    "p10_freqs": [
+      0.105,
+      0.105,
+      0.1
+    ],
+    "p6_silent_mse": 0.7628386851014888,
+    "p6_last_mse": 1.281165071053705,
+    "p6_reset_mse": 0.5011774522657065,
+    "p6_osc_rms": 0.5873474134150052,
+    "p6_freqs": [
+      0.105,
+      0.105,
+      0.1
+    ],
+    "p8_silent_mse": 0.9320563177615281,
+    "p8_last_mse": 1.21191061329886,
+    "p8_reset_mse": 0.5018970135462798,
+    "p8_osc_rms": 0.5871362984186295,
+    "p8_freqs": [
+      0.105,
+      0.105,
+      0.1
+    ],
+    "p15_silent_mse": 0.7874002589100274,
+    "p15_last_mse": 1.1455896400392451,
+    "p15_reset_mse": 0.5640790316028118,
+    "p15_osc_rms": 0.5871324830427301,
+    "p15_freqs": [
+      0.105,
+      0.105,
+      0.1
+    ],
+    "p20_silent_mse": 0.8399164802956237,
+    "p20_last_mse": 0.831939450041783,
+    "p20_reset_mse": 0.6285746452086542,
+    "p20_osc_rms": 0.5873726566478878,
+    "p20_freqs": [
+      0.105,
+      0.105,
+      0.1
+    ],
+    "train_state_updates": 360000,
+    "core_change": 2.5128957802032406,
+    "spectral_radius": 1.5600708942767418
+  },
+  {
+    "split": "dyn_interval_pilot",
+    "rho": 0.5,
+    "mode": "eligibility",
+    "n": 3,
+    "p5_silent_mse": 0.49528076367457813,
+    "p5_last_mse": 0.500088716303538,
+    "p5_reset_mse": 0.5000040927620114,
+    "p5_osc_rms": 0.00025908266050097536,
+    "p5_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p10_silent_mse": 0.4878828825416597,
+    "p10_last_mse": 0.5001083013037522,
+    "p10_reset_mse": 0.500005907419987,
+    "p10_osc_rms": 0.0006878425233840384,
+    "p10_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p6_silent_mse": 0.49326563246306315,
+    "p6_last_mse": 0.5000955592119322,
+    "p6_reset_mse": 0.5000045997674731,
+    "p6_osc_rms": 0.0003344450097056371,
+    "p6_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p8_silent_mse": 0.48960569397917836,
+    "p8_last_mse": 0.5001051127256992,
+    "p8_reset_mse": 0.5000050712972769,
+    "p8_osc_rms": 0.0005052446015623363,
+    "p8_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p15_silent_mse": 0.49666366124124134,
+    "p15_last_mse": 0.5000871170597131,
+    "p15_reset_mse": 0.5000095190155812,
+    "p15_osc_rms": 0.0010338782475178443,
+    "p15_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p20_silent_mse": 0.5062128462828583,
+    "p20_last_mse": 0.5000563988182726,
+    "p20_reset_mse": 0.5000120780645544,
+    "p20_osc_rms": 0.0011972274758713301,
+    "p20_freqs": [
+      null,
+      null,
+      null
+    ],
+    "train_state_updates": 360000,
+    "core_change": 2.036120063209809,
+    "spectral_radius": 0.8920177060346609
+  },
+  {
+    "split": "dyn_interval_pilot",
+    "rho": 0.95,
+    "mode": "reservoir",
+    "n": 3,
+    "p5_silent_mse": 0.49696729547734897,
+    "p5_last_mse": 0.500011405822456,
+    "p5_reset_mse": 0.5000003979179217,
+    "p5_osc_rms": 0.00013391594094122928,
+    "p5_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p10_silent_mse": 0.47764983720491233,
+    "p10_last_mse": 0.5001373719690291,
+    "p10_reset_mse": 0.5000003979179217,
+    "p10_osc_rms": 0.00029683827076020186,
+    "p10_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p6_silent_mse": 0.49100186384109845,
+    "p6_last_mse": 0.4999759849973997,
+    "p6_reset_mse": 0.5000003979179216,
+    "p6_osc_rms": 0.0001643514809155572,
+    "p6_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p8_silent_mse": 0.48214560562832115,
+    "p8_last_mse": 0.49997923566377883,
+    "p8_reset_mse": 0.5000003979179216,
+    "p8_osc_rms": 0.00022722680291656602,
+    "p8_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p15_silent_mse": 0.501018312785359,
+    "p15_last_mse": 0.500007865243122,
+    "p15_reset_mse": 0.5000003979179216,
+    "p15_osc_rms": 0.0004636054130760468,
+    "p15_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p20_silent_mse": 0.501589096334199,
+    "p20_last_mse": 0.5000125895370289,
+    "p20_reset_mse": 0.5000003979179217,
+    "p20_osc_rms": 0.0006111554436789309,
+    "p20_freqs": [
+      null,
+      null,
+      null
+    ],
+    "train_state_updates": 360000,
+    "core_change": 0.0,
+    "spectral_radius": 0.9500000000000015
+  },
+  {
+    "split": "dyn_interval_pilot",
+    "rho": 0.95,
+    "mode": "bptt",
+    "n": 3,
+    "p5_silent_mse": 0.01156341499029611,
+    "p5_last_mse": 0.4669955343471559,
+    "p5_reset_mse": 0.5032767931160738,
+    "p5_osc_rms": 0.6424027702838925,
+    "p5_freqs": [
+      0.095,
+      0.1,
+      0.1
+    ],
+    "p10_silent_mse": 0.1276867860641612,
+    "p10_last_mse": 0.6774138903896385,
+    "p10_reset_mse": 0.6386609856754001,
+    "p10_osc_rms": 0.6422983527868023,
+    "p10_freqs": [
+      0.095,
+      0.1,
+      0.1
+    ],
+    "p6_silent_mse": 1.2368572183281386,
+    "p6_last_mse": 0.699452425842713,
+    "p6_reset_mse": 0.516460638510916,
+    "p6_osc_rms": 0.6419132703773563,
+    "p6_freqs": [
+      0.095,
+      0.1,
+      0.1
+    ],
+    "p8_silent_mse": 0.9784354842993128,
+    "p8_last_mse": 1.2635810566056536,
+    "p8_reset_mse": 0.5723883283370563,
+    "p8_osc_rms": 0.6422722237513252,
+    "p8_freqs": [
+      0.095,
+      0.1,
+      0.1
+    ],
+    "p15_silent_mse": 0.879165394432881,
+    "p15_last_mse": 0.7113957077396832,
+    "p15_reset_mse": 0.726739017006353,
+    "p15_osc_rms": 0.6426948566096004,
+    "p15_freqs": [
+      0.095,
+      0.1,
+      0.1
+    ],
+    "p20_silent_mse": 0.8816538022656292,
+    "p20_last_mse": 0.926858988796627,
+    "p20_reset_mse": 0.7719100295808777,
+    "p20_osc_rms": 0.642460352559087,
+    "p20_freqs": [
+      0.095,
+      0.1,
+      0.1
+    ],
+    "train_state_updates": 360000,
+    "core_change": 2.979219358788031,
+    "spectral_radius": 2.374047391653779
+  },
+  {
+    "split": "dyn_interval_pilot",
+    "rho": 0.95,
+    "mode": "eligibility",
+    "n": 3,
+    "p5_silent_mse": 0.47079449211750396,
+    "p5_last_mse": 0.5052808126432176,
+    "p5_reset_mse": 0.5000060215881633,
+    "p5_osc_rms": 0.004729378595246443,
+    "p5_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p10_silent_mse": 0.43170920886411007,
+    "p10_last_mse": 0.5091873733276225,
+    "p10_reset_mse": 0.500122827146183,
+    "p10_osc_rms": 0.005542165587746408,
+    "p10_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p6_silent_mse": 0.508814271887561,
+    "p6_last_mse": 0.5051003206465404,
+    "p6_reset_mse": 0.5000343947503736,
+    "p6_osc_rms": 0.004960641547786687,
+    "p6_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p8_silent_mse": 0.5315957481709571,
+    "p8_last_mse": 0.5019860707781435,
+    "p8_reset_mse": 0.500038735906445,
+    "p8_osc_rms": 0.005107472198406752,
+    "p8_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p15_silent_mse": 0.5780575628574147,
+    "p15_last_mse": 0.5053714564191131,
+    "p15_reset_mse": 0.5004614630993419,
+    "p15_osc_rms": 0.009302236843142596,
+    "p15_freqs": [
+      null,
+      null,
+      null
+    ],
+    "p20_silent_mse": 0.49662352476773486,
+    "p20_last_mse": 0.5061983997879846,
+    "p20_reset_mse": 0.5011060781916518,
+    "p20_osc_rms": 0.007014821236517224,
+    "p20_freqs": [
+      null,
+      null,
+      null
+    ],
+    "train_state_updates": 360000,
+    "core_change": 3.4972705119202505,
+    "spectral_radius": 1.3123457027772771
+  },
+  {
+    "split": "dyn_interval_validation",
+    "rho": 0.5,
+    "mode": "reservoir",
+    "n": 5,
+    "p5_silent_mse": 0.49941137533854335,
+    "p5_last_mse": 0.5000001969806566,
+    "p5_reset_mse": 0.5000001971623502,
+    "p5_osc_rms": 2.692037715592574e-16,
+    "p5_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p10_silent_mse": 0.48186922591879,
+    "p10_last_mse": 0.5000001971623502,
+    "p10_reset_mse": 0.5000001971623502,
+    "p10_osc_rms": 4.802192432892572e-16,
+    "p10_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p6_silent_mse": 0.4928335642924514,
+    "p6_last_mse": 0.5000001971638499,
+    "p6_reset_mse": 0.5000001971623502,
+    "p6_osc_rms": 3.141603079416011e-16,
+    "p6_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p8_silent_mse": 0.4839365334770525,
+    "p8_last_mse": 0.5000001971623285,
+    "p8_reset_mse": 0.5000001971623502,
+    "p8_osc_rms": 4.0064618959631e-16,
+    "p8_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p15_silent_mse": 0.4905124401372502,
+    "p15_last_mse": 0.5000001971623502,
+    "p15_reset_mse": 0.5000001971623502,
+    "p15_osc_rms": 6.422305255585491e-16,
+    "p15_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p20_silent_mse": 0.4991432100084456,
+    "p20_last_mse": 0.5000001971623502,
+    "p20_reset_mse": 0.5000001971623502,
+    "p20_osc_rms": 7.554133064553094e-16,
+    "p20_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "train_state_updates": 600000,
+    "core_change": 0.0,
+    "spectral_radius": 0.5000000000000009
+  },
+  {
+    "split": "dyn_interval_validation",
+    "rho": 0.5,
+    "mode": "bptt",
+    "n": 5,
+    "p5_silent_mse": 0.2552112229753133,
+    "p5_last_mse": 0.8356503617140131,
+    "p5_reset_mse": 0.5028456943936108,
+    "p5_osc_rms": 0.5631104236342955,
+    "p5_freqs": [
+      0.105,
+      0.1,
+      0.1,
+      0.1,
+      0.105
+    ],
+    "p10_silent_mse": 0.07887864691721162,
+    "p10_last_mse": 0.6301498634811231,
+    "p10_reset_mse": 0.5397816688570571,
+    "p10_osc_rms": 0.5625871684153003,
+    "p10_freqs": [
+      0.105,
+      0.1,
+      0.1,
+      0.1,
+      0.105
+    ],
+    "p6_silent_mse": 0.8884929168010085,
+    "p6_last_mse": 1.0272739998079041,
+    "p6_reset_mse": 0.51605668215381,
+    "p6_osc_rms": 0.5626036767242584,
+    "p6_freqs": [
+      0.105,
+      0.1,
+      0.1,
+      0.1,
+      0.105
+    ],
+    "p8_silent_mse": 1.0105699435230526,
+    "p8_last_mse": 0.9648110422504376,
+    "p8_reset_mse": 0.5306738698559375,
+    "p8_osc_rms": 0.5628879056238325,
+    "p8_freqs": [
+      0.105,
+      0.1,
+      0.1,
+      0.1,
+      0.105
+    ],
+    "p15_silent_mse": 0.819579666688764,
+    "p15_last_mse": 0.6603286769194778,
+    "p15_reset_mse": 0.6012297555744512,
+    "p15_osc_rms": 0.5626517865666016,
+    "p15_freqs": [
+      0.105,
+      0.1,
+      0.1,
+      0.1,
+      0.105
+    ],
+    "p20_silent_mse": 0.8325187836438509,
+    "p20_last_mse": 0.8507164541816181,
+    "p20_reset_mse": 0.6519899642601796,
+    "p20_osc_rms": 0.5628414433026172,
+    "p20_freqs": [
+      0.105,
+      0.1,
+      0.1,
+      0.1,
+      0.105
+    ],
+    "train_state_updates": 600000,
+    "core_change": 3.0449965210609,
+    "spectral_radius": 1.8744912020991524
+  },
+  {
+    "split": "dyn_interval_validation",
+    "rho": 0.5,
+    "mode": "eligibility",
+    "n": 5,
+    "p5_silent_mse": 0.49712982282082196,
+    "p5_last_mse": 0.5002707822588943,
+    "p5_reset_mse": 0.5000339347398152,
+    "p5_osc_rms": 0.000718533128703208,
+    "p5_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p10_silent_mse": 0.4870607411852669,
+    "p10_last_mse": 0.5013742997446935,
+    "p10_reset_mse": 0.5000370652598922,
+    "p10_osc_rms": 0.0018368661720422803,
+    "p10_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p6_silent_mse": 0.4950165687528191,
+    "p6_last_mse": 0.5005101680217431,
+    "p6_reset_mse": 0.5000339253664341,
+    "p6_osc_rms": 0.0006397410410618596,
+    "p6_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p8_silent_mse": 0.49015058389203653,
+    "p8_last_mse": 0.5012280008771708,
+    "p8_reset_mse": 0.5000352343848269,
+    "p8_osc_rms": 0.0006402846846388746,
+    "p8_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p15_silent_mse": 0.49754433235883627,
+    "p15_last_mse": 0.5017203317712243,
+    "p15_reset_mse": 0.5000464367477839,
+    "p15_osc_rms": 0.0012813381816140382,
+    "p15_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p20_silent_mse": 0.5084746377445741,
+    "p20_last_mse": 0.5016877888652796,
+    "p20_reset_mse": 0.5000836435433795,
+    "p20_osc_rms": 0.00029115465641686554,
+    "p20_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "train_state_updates": 600000,
+    "core_change": 1.8678516015246664,
+    "spectral_radius": 0.92018771859056
+  },
+  {
+    "split": "dyn_interval_validation",
+    "rho": 0.95,
+    "mode": "reservoir",
+    "n": 5,
+    "p5_silent_mse": 0.49789286482545325,
+    "p5_last_mse": 0.4998309873527946,
+    "p5_reset_mse": 0.5000015544112453,
+    "p5_osc_rms": 0.00015074266748731527,
+    "p5_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p10_silent_mse": 0.47415007219495553,
+    "p10_last_mse": 0.5000476460197893,
+    "p10_reset_mse": 0.5000015544112453,
+    "p10_osc_rms": 0.0003863418563232546,
+    "p10_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p6_silent_mse": 0.49117804495618234,
+    "p6_last_mse": 0.5000814733090196,
+    "p6_reset_mse": 0.5000015544112453,
+    "p6_osc_rms": 0.000193952864805466,
+    "p6_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p8_silent_mse": 0.4811626769418904,
+    "p8_last_mse": 0.5000041342855767,
+    "p8_reset_mse": 0.5000015544112453,
+    "p8_osc_rms": 0.00029217651867361263,
+    "p8_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p15_silent_mse": 0.4988312664044888,
+    "p15_last_mse": 0.5000360310082068,
+    "p15_reset_mse": 0.5000015544112453,
+    "p15_osc_rms": 0.0005559116689237461,
+    "p15_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "p20_silent_mse": 0.5096089919336769,
+    "p20_last_mse": 0.5000119525181229,
+    "p20_reset_mse": 0.5000015544112453,
+    "p20_osc_rms": 0.0006756270629801476,
+    "p20_freqs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "train_state_updates": 600000,
+    "core_change": 0.0,
+    "spectral_radius": 0.9500000000000014
+  },
+  {
+    "split": "dyn_interval_validation",
+    "rho": 0.95,
+    "mode": "bptt",
+    "n": 5,
+    "p5_silent_mse": 0.014913546568576144,
+    "p5_last_mse": 0.29546222987078313,
+    "p5_reset_mse": 0.5047500462579231,
+    "p5_osc_rms": 0.6322094361437356,
+    "p5_freqs": [
+      0.1,
+      0.1,
+      0.1,
+      0.2,
+      0.1
+    ],
+    "p10_silent_mse": 0.021408574351381795,
+    "p10_last_mse": 0.15781646905214247,
+    "p10_reset_mse": 0.6144034284300244,
+    "p10_osc_rms": 0.6439207313504499,
+    "p10_freqs": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "p6_silent_mse": 1.1463889688207534,
+    "p6_last_mse": 0.9608758862770224,
+    "p6_reset_mse": 0.5120731870088201,
+    "p6_osc_rms": 0.6317777685360415,
+    "p6_freqs": [
+      0.1,
+      0.1,
+      0.1,
+      0.2,
+      0.1
+    ],
+    "p8_silent_mse": 1.04326883457613,
+    "p8_last_mse": 1.633628616016988,
+    "p8_reset_mse": 0.5475922117450683,
+    "p8_osc_rms": 0.6438306039827233,
+    "p8_freqs": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "p15_silent_mse": 0.9033739884285286,
+    "p15_last_mse": 0.9984424500770785,
+    "p15_reset_mse": 0.7062280386661762,
+    "p15_osc_rms": 0.6438441296942837,
+    "p15_freqs": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "p20_silent_mse": 0.8849171299896466,
+    "p20_last_mse": 0.919855391510372,
+    "p20_reset_mse": 0.7544114506757765,
+    "p20_osc_rms": 0.643755194156365,
+    "p20_freqs": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "train_state_updates": 600000,
+    "core_change": 3.0381506282513486,
+    "spectral_radius": 2.394585244921911
+  },
+  {
+    "split": "dyn_interval_validation",
+    "rho": 0.95,
+    "mode": "eligibility",
+    "n": 5,
+    "p5_silent_mse": 0.5079353792639955,
+    "p5_last_mse": 0.5527718039207686,
+    "p5_reset_mse": 0.5020372579356558,
+    "p5_osc_rms": 0.1808851247323628,
+    "p5_freqs": [
+      0.09,
+      null,
+      0.055,
+      null,
+      0.1
+    ],
+    "p10_silent_mse": 0.30091839992105923,
+    "p10_last_mse": 0.5156345917516026,
+    "p10_reset_mse": 0.5037921652679387,
+    "p10_osc_rms": 0.18170131124619407,
+    "p10_freqs": [
+      0.09,
+      null,
+      0.055,
+      null,
+      0.1
+    ],
+    "p6_silent_mse": 0.5797858601010488,
+    "p6_last_mse": 0.5128934126548967,
+    "p6_reset_mse": 0.502522348673027,
+    "p6_osc_rms": 0.18153525906875426,
+    "p6_freqs": [
+      0.09,
+      null,
+      0.055,
+      null,
+      0.1
+    ],
+    "p8_silent_mse": 0.6169566271375425,
+    "p8_last_mse": 0.6466962381990325,
+    "p8_reset_mse": 0.5025366734381767,
+    "p8_osc_rms": 0.18160302678333928,
+    "p8_freqs": [
+      0.09,
+      null,
+      0.055,
+      null,
+      0.1
+    ],
+    "p15_silent_mse": 0.6450642245831226,
+    "p15_last_mse": 0.6248411670810158,
+    "p15_reset_mse": 0.5079777415351717,
+    "p15_osc_rms": 0.18306921614969612,
+    "p15_freqs": [
+      0.09,
+      null,
+      0.055,
+      null,
+      0.1
+    ],
+    "p20_silent_mse": 0.5642522751715477,
+    "p20_last_mse": 0.5381837365066228,
+    "p20_reset_mse": 0.518598484891539,
+    "p20_osc_rms": 0.1823216797906302,
+    "p20_freqs": [
+      0.09,
+      null,
+      0.055,
+      null,
+      0.1
+    ],
+    "train_state_updates": 600000,
+    "core_change": 3.6374460474914883,
+    "spectral_radius": 1.3082847406071356
+  }
+]

@@ -1,0 +1,6 @@
+﻿Memory benchmark v1
+Run: python memory_lab.py --selftest
+Run: python memory_lab.py --choices 3000 --seed 0 --out new_memory_run
+Run: python memory_report.py (aggregates existing pilot, validation, weak-init runs)
+The task forces a decision after a randomly delayed cue (1,3,6 ticks). Hidden state persists across trials except stateless control. The actor updates after each choice from squared physiological deviation, with a scalar baseline and BPTT over the known cue-to-choice window. Fixed-core and stateless controls train only their output heads. Orthogonal recurrent initialization gains .9 and .5 were used; this is a new controlled task, not the original foraging environment.
+30 completed runs, 90000 choices; results in memory_pilot, memory_validation, memory_weak_init and memory_report. Pilot seed 0 is included in the six-seed descriptive aggregate. Three additional paired seeds tested gain .5. No claim of statistical superiority to the visible-cue control, general causality, autonomous memory allocation, or continual learning. Zero-state intervention is on a paired read-only probe, not the live policy. Forced waits and known trial boundaries deliberately isolate memory; future tests should remove those scaffolds and include reversal/retention.
