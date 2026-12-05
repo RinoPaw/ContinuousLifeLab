@@ -36,6 +36,7 @@ class OptionsAgent(Agent):
         self.stats = Counter()
         self.edges = {}
         self.templates = []
+        self.reward_samples = defaultdict(lambda: [0,0.])
         self._last_inv = None
 
     def observe(self, o, reset=False):
@@ -62,11 +63,14 @@ class OptionsAgent(Agent):
                 continue
             held,ntile = f.outcomes.most_common(1)[0][0]
             count = f.outcomes[(held,ntile)]
-            if f.mean > 0 and f.n >= 2:
-                self.positive[inv].append((tile,float(f.mean)))
-            # Only recurrent, sufficiently reliable observed state transitions.
-            if f.n >= 2 and count/f.n >= .75 and (held != inv or ntile != tile or f.mean >= 15):
-                self.edges[key] = (held,ntile,float(f.mean),count/f.n)
+            n,r = self.reward_samples[key]
+            estimated = r/n if n else f.mean
+            if estimated > 0 and f.n >= 2:
+                self.positive[inv].append((tile,float(estimated)))
+            # Clipped body rewards are censored for endpoint discovery.
+            # Retain the original effect mean for both arms' flat simulation.
+            if f.n >= 2 and count/f.n >= .75 and (held != inv or ntile != tile or estimated >= 15):
+                self.edges[key] = (held,ntile,float(estimated),count/f.n)
         self.phi_cache = {}
 
     def phi(self, pos, inv):
@@ -81,9 +85,10 @@ class OptionsAgent(Agent):
                 if cells:
                     d = min(distance(pos,q) for q in cells)
                     best = max(best, r/(1+d))
-            # Weak frontier potential for exploration, using only known map.
-            # Unknown off-screen locations are not treated as known resources.
-            self.phi_cache[key] = .35*best
+            # Weak frontier term using only unmapped cells.
+            unknown = self.tiles.get(-1, ())
+            frontier = 1./(1+min(distance(pos,q) for q in unknown)) if unknown else 0.
+            self.phi_cache[key] = .35*best + .2*frontier
         return self.phi_cache[key]
 
     def transition(self, node, a, initial_energy, h):
@@ -246,6 +251,10 @@ class OptionsAgent(Agent):
         old_lock=self.lock
         key=self.key(a,int(self.map[self.dest(self.pos,a)]),o[2])
         expected=self.edges.get(key)
+        if a>=4 and 0 < new[1] < 100:
+            samples=self.reward_samples[key]
+            samples[0]+=1
+            samples[1]+=reward
         u=super().learn(a,o,new,reward)
         if old_lock and a>=4:
             # The selected interaction must match the planned input and outcome.
