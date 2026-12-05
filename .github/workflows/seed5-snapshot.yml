@@ -1,0 +1,22 @@
+name: Seed 5 causal snapshot
+on:
+  pull_request:
+    paths:
+      - 'embodied/seed5_snapshot.py'
+      - '.github/workflows/seed5-snapshot.yml'
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: python embodied/seed5_snapshot.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seed5-map-and-evidence
+          path: snapshot/
