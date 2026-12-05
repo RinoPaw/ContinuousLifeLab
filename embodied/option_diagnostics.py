@@ -45,8 +45,9 @@ class DiagnosticAgent(OptionsAgent):
             n,total=self.reward_samples[key]
             # Require uncensored samples for high-reward endpoint confirmation.
             mean=total/n if n>=self.reward_obs else min(f.mean,14.999)
-            if f.n>=2 and mean>0:
-                self.positive[inv].append((tile,float(mean)))
+            map_mean=total/n if n else f.mean
+            if f.n>=2 and map_mean>0:
+                self.positive[inv].append((tile,float(map_mean)))
             if f.n>=self.state_obs and consistency>=.75 and (held!=inv or ntile!=tile or mean>=15):
                 self.edges[key]=(held,ntile,float(mean),consistency)
         self.fields={}
@@ -70,6 +71,10 @@ class DiagnosticAgent(OptionsAgent):
         targets=set(self.tiles.get(tile,()))
         targets.update(q for q,x in edits.items() if x==tile)
         targets={q for q in targets if edits.get(q,int(self.map[q]))==tile}
+        if not self.risk:
+            dist={(i,j):min(distance((i,j),q) for q in targets) for i in range(N) for j in range(N)} if targets else {}
+            self.fields[cache_key]=dist
+            return dist
         dist={}
         heap=[]
         for q in targets:
@@ -228,6 +233,7 @@ def run(seed,cell,percent,steps,state_obs,reward_obs):
             new=w.reset_body()
             b.observe(new,True)
         o=new
+    b.now=steps+1
     b.prepare()
     graph=b.first_graph
     # prepare after the final action can first detect a graph at the final
@@ -252,7 +258,7 @@ def run(seed,cell,percent,steps,state_obs,reward_obs):
                 first_selected=b.first_selected,first_completed=b.first_completed,
                 phases=phases,cycle_summaries=summaries,cycles=cycles,
                 interrupted_cycles=interrupted,censored_final_cycle=previous_cooked is not None,
-                stats=dict(b.stats))
+                stats=dict(b.stats),graph_audit=[dict(key=list(k),observations=f.n,modal=list(f.outcomes.most_common(1)[0][0]),\n                consistency=f.outcomes.most_common(1)[0][1]/f.n,clipped_mean=f.mean,\n                uncensored_count=b.reward_samples[k][0],uncensored_mean=(b.reward_samples[k][1]/b.reward_samples[k][0] if b.reward_samples[k][0] else None),\n                in_graph=k in b.edges) for k,f in b.model.items() if k[0]>=4 and f.outcomes])
 
 
 def selftest():
@@ -301,7 +307,7 @@ def main():
                         tmp.write_text(json.dumps(q,indent=2,allow_nan=False))
                         tmp.replace(path)
                     rows.append(q)
-                    print(json.dumps({k:v for k,v in q.items() if k!='cycles'}),flush=True)
+                    print(json.dumps({k:v for k,v in q.items() if k not in ('cycles','graph_audit')}),flush=True)
     (out/'runs.json').write_text(json.dumps(rows,indent=2,allow_nan=False))
 
 
