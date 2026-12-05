@@ -1,0 +1,53 @@
+name: Fourth-round continuous life
+on:
+  pull_request:
+    paths:
+      - 'embodied/homeostatic_discovery.py'
+      - '.github/workflows/homeostatic-discovery.yml'
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: python embodied/homeostatic_discovery.py --levels 0 --seeds 4,6 --masks 0 --steps 2400 --fast-baseline --trace --out audit
+      - run: |
+          python - <<'PY'
+          import json,glob,collections
+          for p in sorted(glob.glob('audit/*.json')):
+              q=json.load(open(p))
+              tr=q['trace']
+              material=q['material_id']
+              runs=[r for r in q['held_runs'] if r['inv']==material]
+              print(json.dumps(dict(seed=q['seed'],material=material,material_runs=runs,death_ticks=q['death_ticks'],final_death_contexts=[dict(t=t,events=dict(collections.Counter(r['event'] for r in tr if t-100<r['t']<=t)),actions=dict(collections.Counter(r['kind'] for r in tr if t-100<r['t']<=t)),inventory=dict(collections.Counter(r['inv'] for r in tr if t-100<r['t']<=t)),graph_ticks=sum(r['graph'] for r in tr if t-100<r['t']<=t)) for t in q['death_ticks'] if t>1800])))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: failure-traces
+          path: audit/
+  factorial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0, 10, 25]
+        mask: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: python embodied/homeostatic_discovery.py --levels ${{ matrix.level }} --masks ${{ matrix.mask }} --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: life-${{ matrix.level }}-${{ matrix.mask }}
+          path: results/
