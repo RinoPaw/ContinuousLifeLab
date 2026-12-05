@@ -39,9 +39,11 @@ class LifeAgent(DiagnosticAgent):
             self.last_duration = None
 
     def prepare(self):
+        prior_graph=self.first_graph
         super().prepare()
         if not self.mask & ADAPT:
             return
+        self.first_graph=prior_graph
         self.edges={}
         for k,f in self.model.items():
             a,tile,inv=k
@@ -107,7 +109,9 @@ class LifeAgent(DiagnosticAgent):
             if len(chain)<2 or chain[-1][2]==0:
                 continue
             # Evaluate full chain for net value, but commit only to storage.
-            sim=self.choice(o,chain)
+            # Estimate value with headroom; actual prefix feasibility still uses real energy.
+            value_state=(o[0],min(o[1],65.),*o[2:])
+            sim=self.choice(value_state,chain)
             if sim is None:
                 continue
             node,rate=sim
@@ -121,6 +125,23 @@ class LifeAgent(DiagnosticAgent):
             key=(rate,-len(node[5]))
             if best is None or key>best[0]:
                 best=(key,prefix,prep[0][5],len(node[5]))
+        return best
+
+    def candidates(self,o):
+        if not self.mask & ADAPT:
+            return super().candidates(o)
+        best=None
+        chains=self.chains(o[2])
+        self.stats['candidate_ticks']+=bool(chains)
+        for chain in chains:
+            sim=self.choice(o,chain)
+            if sim is None:
+                continue
+            node,rate=sim
+            if best is None or rate>best[0]:
+                best=(rate,chain,node[5])
+        if best is not None and self.first_feasible is None:
+            self.first_feasible=self.now
         return best
 
     def safe_action(self,o,allow_explore):
@@ -138,7 +159,7 @@ class LifeAgent(DiagnosticAgent):
                     continue
             cost=self.cost(tile) if a<4 else max(1.,-f.mean)
             novelty=1/math.sqrt(1+self.visits[dst]) if a<4 else 0.
-            choices.append((cost,-novelty if allow_explore else 0.,a))
+            choices.append((cost,-novelty if allow_explore else int(a<4),a))
         return min(choices)[2] if choices else int(np.argmin([self.cost(int(self.map[self.dest(self.pos,a)])) for a in range(4)]))
 
     def probe(self,o):
