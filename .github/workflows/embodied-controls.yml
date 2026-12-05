@@ -1,6 +1,7 @@
 name: Embodied experiment controls
 on:
   pull_request:
+    branches: [main]
     paths:
       - 'embodied/**'
       - '.github/workflows/embodied-controls.yml'
