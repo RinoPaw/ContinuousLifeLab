@@ -78,4 +78,18 @@ for name,data in (("summary",agg),("paired",rows)):
     keys=list(dict.fromkeys(k for row in data for k in row))
     with (OUT/(name+".csv")).open("w",newline="") as f:
         w=csv.DictWriter(f,fieldnames=keys);w.writeheader();w.writerows(data)
+curves=[]
+for world in ("polarity","momentum"):
+    for mode in MODES:
+        rr=[]
+        for row in rows:
+            if (row["world"],row["mode"])==(world,mode):
+                path=Path("continual_rewire")/f"{world}_{mode}_s{row['seed']}.json"
+                rr.append(json.loads(path.read_text()))
+        if not rr:continue
+        for t in range(0,TOTAL+1,INTERVAL):
+            curves.append(dict(world=world,mode=mode,tick=t,n=len(rr),
+                A=float(np.mean([r["checkpoints"][str(t)]["A"]["roll8"] for r in rr])),
+                B=float(np.mean([r["checkpoints"][str(t)]["B"]["roll8"] for r in rr]))))
+(OUT/"curves.json").write_text(json.dumps(curves,indent=2,allow_nan=False))
 print("COMPLETED",len(rows),"MISSING",missing,"FAILED",failed,flush=True)
