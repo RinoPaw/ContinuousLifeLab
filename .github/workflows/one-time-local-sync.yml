@@ -1,0 +1,39 @@
+name: One-time verified Git bundle
+on:
+  push:
+    branches: [maintenance/local-sync-20261205]
+permissions:
+  contents: read
+jobs:
+  bundle:
+    if: github.event.repository.private == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build exact private repository bundle
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin             refs/heads/archive/embodied-round8:refs/heads/archive/embodied-round8             refs/heads/research/continuous-life-restart:refs/heads/research/continuous-life-restart
+          test "$(git rev-parse refs/heads/archive/embodied-round8)" = 441043e7ed71271509127ff8791080770be99454
+          test "$(git rev-parse refs/heads/research/continuous-life-restart)" = cec75925339e120025007383ccad53dffab87cbf
+          git bundle create /tmp/cll-sync.bundle refs/heads/archive/embodied-round8 refs/heads/research/continuous-life-restart ^861f6871eebe6c818008583dcb1aa347d22cf36b
+          git bundle verify /tmp/cll-sync.bundle
+          python3 - <<'PY'
+          import pathlib,hashlib,base64
+          b=pathlib.Path('/tmp/cll-sync.bundle').read_bytes()
+          assert len(b)<1048576, 'bundle too large for private log relay'
+          print('CLL_BUNDLE_META',len(b),hashlib.sha256(b).hexdigest(),flush=True)
+          s=base64.b64encode(b).decode('ascii')
+          for i in range(0,len(s),3072):
+              print('CLL_BUNDLE_CHUNK',i//3072,s[i:i+3072],flush=True)
+          print('CLL_BUNDLE_END',flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cll-verified-sync-bundle
+          path: /tmp/cll-sync.bundle
+          retention-days: 1
