@@ -1,0 +1,46 @@
+name: Fifth-round safe evidential life
+on:
+  pull_request:
+    paths:
+      - 'embodied/evidential_model.py'
+      - 'embodied/safe_evidential_agent.py'
+      - 'embodied/safe_evidential_experiment.py'
+      - '.github/workflows/safe-evidential-life.yml'
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: python embodied/safe_evidential_experiment.py --audit --out audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fourth-round-failure-reproduction
+          path: audit/
+  formal:
+    needs: audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0, 10]
+        arm: [baseline, risk, reach, full]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: python embodied/safe_evidential_experiment.py --levels ${{ matrix.level }} --arms ${{ matrix.arm }} --out results --trace
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fifth-${{ matrix.level }}-${{ matrix.arm }}
+          path: results/
