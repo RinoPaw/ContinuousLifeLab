@@ -1,0 +1,15 @@
+world,mode,params,n,roll8,high_ratio,bilinear_r2,wins_roll8_vs_base
+polarity,base,224,5,.432778,6.748000,.079540,0
+polarity,cold,224,5,.466826,8.181016,-.003177,0
+polarity,anneal,224,5,.441453,6.756133,.005812,0
+polarity,thin,160,5,.466096,7.531843,-.001802,0
+polarity,null,224,5,.466790,7.566111,-.002042,0
+polarity,belief_fast,224,5,.448805,6.926468,.003151,0
+polarity,belief_slow,224,5,.485257,7.853899,.001113,0
+momentum,base,224,5,.375812,17.718671,.017788,0
+momentum,cold,224,5,.377181,19.322439,.003741,2
+momentum,anneal,224,5,.342479,16.272231,.013559,5
+momentum,thin,160,5,.402102,19.541280,.082974,1
+momentum,null,224,5,.401985,19.133585,.030506,1
+momentum,belief_fast,224,5,.368651,18.044348,.039930,3
+momentum,belief_slow,224,5,.422101,43.843382,.010022,1
