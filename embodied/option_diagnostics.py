@@ -258,7 +258,10 @@ def run(seed,cell,percent,steps,state_obs,reward_obs):
                 first_selected=b.first_selected,first_completed=b.first_completed,
                 phases=phases,cycle_summaries=summaries,cycles=cycles,
                 interrupted_cycles=interrupted,censored_final_cycle=previous_cooked is not None,
-                stats=dict(b.stats),graph_audit=[dict(key=list(k),observations=f.n,modal=list(f.outcomes.most_common(1)[0][0]),\n                consistency=f.outcomes.most_common(1)[0][1]/f.n,clipped_mean=f.mean,\n                uncensored_count=b.reward_samples[k][0],uncensored_mean=(b.reward_samples[k][1]/b.reward_samples[k][0] if b.reward_samples[k][0] else None),\n                in_graph=k in b.edges) for k,f in b.model.items() if k[0]>=4 and f.outcomes])
+                stats=dict(b.stats),graph_audit=[dict(key=list(k),observations=f.n,modal=list(f.outcomes.most_common(1)[0][0]),
+                consistency=f.outcomes.most_common(1)[0][1]/f.n,clipped_mean=f.mean,
+                uncensored_count=b.reward_samples[k][0],uncensored_mean=(b.reward_samples[k][1]/b.reward_samples[k][0] if b.reward_samples[k][0] else None),
+                in_graph=k in b.edges) for k,f in b.model.items() if k[0]>=4 and f.outcomes])
 
 
 def selftest():
