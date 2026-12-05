@@ -30,6 +30,7 @@ class LifeAgent(DiagnosticAgent):
         self.last_duration = None
         self.durations = []
         self.skill_health = defaultdict(lambda: [0,0])
+        self.active_chain=None
 
     def observe(self,o,reset=False):
         super().observe(o,reset)
@@ -94,6 +95,9 @@ class LifeAgent(DiagnosticAgent):
         if sim is None:
             return None
         node,rate=sim
+        if self.mask & ADAPT:
+            n,ok=self.skill_health[chain]
+            rate-=.5*(n-ok)/(n+1)
         return node,rate
 
     def production(self,o):
@@ -207,6 +211,7 @@ class LifeAgent(DiagnosticAgent):
         if self.first_selected is None:
             self.first_selected=self.now
         self.last_duration=self.now
+        self.active_chain=chain
         return path[0]
 
     def action(self,o):
@@ -280,12 +285,15 @@ class LifeAgent(DiagnosticAgent):
         if a>=4 and 0<new[1]<100:
             self.samples[key].append(float(reward))
         before=self.stats['option_completed']
+        abort_before=self.stats['abort_transition']
         old=self.lock
         result=super().learn(a,o,new,reward)
         if old and a>=4:
-            health=self.skill_health[old]
+            health=self.skill_health[self.active_chain or old]
             health[0]+=1
-            health[1]+=int(self.stats['abort_transition']==0 or self.lock!=None or self.stats['option_completed']>before)
+            health[1]+=int(self.stats['abort_transition']==abort_before)
+            if self.stats['abort_transition']>abort_before:
+                self.recovery_since=self.now
         if self.stats['option_completed']>before:
             if self.last_duration is not None:
                 self.durations.append(self.now-self.last_duration+1)
@@ -358,7 +366,7 @@ def run(seed,mask,percent,steps,trace=False,fast_baseline=False):
                 stats=dict(b.stats),death_ticks=deaths,material_id=int(w.ids['material']),
                 max_material_hold=max((x['end']-x['start']+1 for x in held_runs if x['inv']==w.ids['material']),default=0),
                 mean_option_duration=float(np.mean(b.durations)) if b.durations else None,
-                recovery_ticks=b.recoveries)
+                recovery_ticks=b.recoveries,skill_health=[dict(chain=[list(k) for k in chain],attempted=n,successful=ok) for chain,(n,ok) in b.skill_health.items()])
     if trace:
         result['trace']=tr
         result['held_runs']=held_runs
