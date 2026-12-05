@@ -1,0 +1,61 @@
+name: Sixth-round productive capital
+on:
+  pull_request:
+    paths:
+      - 'embodied/productive_capital.py'
+      - 'embodied/productive_capital_experiment.py'
+      - '.github/workflows/productive-capital.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: python embodied/productive_capital_experiment.py --selftest
+  paired:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0, 10]
+        arm: [baseline, capital, risk, risk_capital, full, full_repair, integrated]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: python embodied/productive_capital_experiment.py --levels ${{ matrix.level }} --arms ${{ matrix.arm }} --seeds 3,4,5,6,7 --out results --trace
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: paired-${{ matrix.level }}-${{ matrix.arm }}
+          path: results/
+  holdout:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0, 10]
+        arm: [baseline, risk_capital, integrated]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: python embodied/productive_capital_experiment.py --levels ${{ matrix.level }} --arms ${{ matrix.arm }} --seeds 8,9,10,11,12 --out results --trace
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: holdout-${{ matrix.level }}-${{ matrix.arm }}
+          path: results/
