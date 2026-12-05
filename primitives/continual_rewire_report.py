@@ -13,6 +13,20 @@ def odd_probe(w,C,seed,rule,gap=11):
     for k in range(gap):
         a=np.repeat(r.integers(0,2,n//2),2);s,h=trans(s,h,a,"polarity",rule);z=correct(predict(w,z,a),s,np.full(n,k%2==1 or k==gap-1),C,"local")
     p=predict(w,z,np.full(n,2))@C.T;v=(p*np.stack((-s[:,1],s[:,0]),-1)).sum(1);return float(np.mean(np.where(v>=0,1,-1)==h))
+def contextual_probe(w,C,seed,rule):
+    n=512;r=rng(seed,889);theta=r.uniform(-np.pi,np.pi,n);s=np.stack((np.cos(theta),np.sin(theta)),axis=1);h=r.choice([-1.,1.],n)
+    z=s@C
+    # Three consecutive visible moves interleaved with hold and flip
+    # identify both the polarity and the rule from action/position history.
+    for a in (2,0,2,1,2):
+        aa=np.full(n,a);s,h=trans(s,h,aa,"polarity",rule);z=correct(predict(w,z,aa),s,np.ones(n,bool),C,"local")
+    for k in range(11):
+        a=r.integers(0,2,n);s,h=trans(s,h,a,"polarity",rule);z=correct(predict(w,z,a),s,np.full(n,k%2==1 or k==10),C,"local")
+    p=predict(w,z,np.full(n,2))@C.T;v=(p*np.stack((-s[:,1],s[:,0]),-1)).sum(1)
+    acc=float(np.mean(np.where(v>=0,1,-1)==h))
+    for k in range(8):
+        a=r.integers(3,size=n);s,h=trans(s,h,a,"polarity",rule);z=predict(w,z,a)
+    return acc,float(np.mean((z@C.T-s)**2))
 def time_to(q,key,start,end,threshold):
     ticks=list(range(start,end+1,INTERVAL))
     # Sustained threshold at two consecutive checkpoints.
@@ -44,6 +58,8 @@ for world in ("polarity","momentum"):
                 with np.load(path.with_suffix(".npz")) as f:
                     w=[f["W"],f["U"]];C=f["C"]
                     rr["final_odd_A"]=odd_probe(w,C,seed,0);rr["final_odd_B"]=odd_probe(w,C,seed,1)
+                    for rule,name in ((0,"A"),(1,"B")):
+                        acc,mse=contextual_probe(w,C,seed,rule);rr["context_acc_"+name]=acc;rr["context_roll8_"+name]=mse
             rows.append(rr)
 agg=[]
 for world in ("polarity","momentum"):
@@ -51,7 +67,7 @@ for world in ("polarity","momentum"):
         rr=[r for r in rows if r["world"]==world and r["mode"]==mode];eligible=[r for r in rr if r["eligible"]]
         if not rr:continue
         q=dict(world=world,mode=mode,n=len(rr),eligible=len(eligible))
-        for k in ("A_end","B_start","B_end","A_retained","A_recovery","B_retained","forgetting","overlap_B","overlap_final","online_B","online_A2","unique_drops_B","unique_drops_A2","final_odd_A","final_odd_B"):
+        for k in ("A_end","B_start","B_end","A_retained","A_recovery","B_retained","forgetting","overlap_B","overlap_final","online_B","online_A2","unique_drops_B","unique_drops_A2","final_odd_A","final_odd_B","context_acc_A","context_acc_B","context_roll8_A","context_roll8_B"):
             if k in rr[0]:q[k]=float(np.mean([r[k] for r in rr]))
         for k in ("adapt_threshold","relearn_threshold","savings","relearn_own","own_savings"):
             src=rr if k=="adapt_threshold" else eligible;v=[r[k] for r in src if r[k] is not None]
