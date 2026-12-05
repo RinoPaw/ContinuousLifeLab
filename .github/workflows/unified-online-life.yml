@@ -1,0 +1,48 @@
+name: Seventh-round unified online life
+on:
+  pull_request:
+    paths:
+      - 'embodied/unified_posterior.py'
+      - 'embodied/unified_online_agent.py'
+      - 'embodied/unified_online_experiment.py'
+      - '.github/workflows/unified-online-life.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: OPENBLAS_NUM_THREADS=1 python embodied/unified_online_experiment.py --selftest
+  matrix:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        split: [development, holdout]
+        arm: [U0, U1, U2, U3, U4, U5, U6, U7, capital, risk_capital]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - name: Execute frozen parameters
+        env:
+          SPLIT: ${{ matrix.split }}
+          ARM: ${{ matrix.arm }}
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          if [ "$SPLIT" = development ]; then SEEDS=3,4,5,6,7; else SEEDS=13,14,15,16,17; fi
+          python embodied/unified_online_experiment.py --arms "$ARM" --seeds "$SEEDS" --out results --trace
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: unified-${{ matrix.split }}-${{ matrix.arm }}
+          path: results/
