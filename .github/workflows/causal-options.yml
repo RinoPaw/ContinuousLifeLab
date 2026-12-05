@@ -1,0 +1,68 @@
+name: Causal options and schema transfer
+on:
+  pull_request:
+    paths:
+      - 'embodied/causal_options.py'
+      - 'embodied/schema_transfer.py'
+      - '.github/workflows/causal-options.yml'
+  workflow_dispatch:
+jobs:
+  options:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [25, 10, 0]
+        mode: [flat_planner, flat_H8, skill_uncommitted, skill_committed]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: python embodied/causal_options.py --levels ${{ matrix.level }} --modes ${{ matrix.mode }} --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: options-${{ matrix.level }}-${{ matrix.mode }}
+          path: results/
+  memory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [100, 25, 10, 0]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: python embodied/causal_options.py --levels ${{ matrix.level }} --memory-ablation --steps 1200 --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: potential-memory-${{ matrix.level }}
+          path: results/
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [25, 10, 0]
+        seed: [3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - run: python embodied/schema_transfer.py --levels ${{ matrix.level }} --seeds ${{ matrix.seed }} --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: transfer-${{ matrix.level }}-${{ matrix.seed }}
+          path: results/
