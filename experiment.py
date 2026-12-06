@@ -201,13 +201,28 @@ def main():
     ap.add_argument('--profile',choices=['original','calibrated'],default='original')
     a=ap.parse_args()
     if a.selftest:selftest();return
-    assert a.steps>=10 and a.seeds>=1
-    root=Path(a.out);root.mkdir(parents=True,exist_ok=False);rows=[]
+    methods={'bp4':('bp',4),'bp10':('bp',10),'np':('np',10),'bp_noise':('bp_noise',10),'random':('random',10),'frozen':('frozen',10),'head':('head',10)}
+    tags=a.methods.split(',')
+    invalid=[tag for tag in tags if tag not in methods]
+    if invalid:ap.error(f"unknown --methods value(s): {', '.join(map(repr,invalid))}; choose from {', '.join(methods)}")
+    if len(tags)!=len(set(tags)):ap.error('--methods must not contain duplicates')
+    if a.steps<10:ap.error('--steps must be at least 10')
+    if a.seeds<1:ap.error('--seeds must be at least 1')
+    epsilons=[]
+    if any(tag!='random' for tag in tags):
+        try:epsilons=[float(v) for v in a.eps.split(',')]
+        except ValueError:ap.error('--eps must be a comma-separated list of numbers in [0, 1]')
+        if any(not 0<=eps<=1 for eps in epsilons):ap.error('--eps values must be in [0, 1]')
+        if len(epsilons)!=len(set(epsilons)):ap.error('--eps must not contain duplicates')
+    root=Path(a.out)
+    try:root.mkdir(parents=True,exist_ok=False)
+    except FileExistsError:ap.error(f'output path already exists: {root}; choose a new --out path')
+    rows=[]
     phys={} if a.profile=='original' else dict(nutri=.075,safe=.01,toxin=-.0475,decay=.0075,cost=.001)
     for seed in range(a.seed_start,a.seed_start+a.seeds):
-        for tag in a.methods.split(','):
-            method,w={'bp4':('bp',4),'bp10':('bp',10),'np':('np',10),'bp_noise':('bp_noise',10),'random':('random',10),'frozen':('frozen',10),'head':('head',10)}[tag]
-            for eps in ([1.] if tag=='random' else [float(v) for v in a.eps.split(',')]):
+        for tag in tags:
+            method,w=methods[tag]
+            for eps in ([1.] if tag=='random' else epsilons):
                 rows.append(run(C(steps=a.steps,switch=int(a.steps*.4),seed=seed,method=method,window=w,eps=eps,lr=0. if tag=='head' else a.lr,actor=a.actor,critic=a.critic,**phys),root))
                 save(root/'summary.csv',rows)
     try:
