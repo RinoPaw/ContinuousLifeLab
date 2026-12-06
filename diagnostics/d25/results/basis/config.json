@@ -1,0 +1,96 @@
+{
+  "stage": "basis",
+  "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311
+  ],
+  "prior_covariance": 100,
+  "update_norm_cap": 0.2,
+  "gate_max": 0.995,
+  "elapsed_seconds": 48.75110198603943,
+  "numpy": "2.3.5",
+  "cases": [
+    [
+      "modulated_decay",
+      true,
+      3,
+      "white",
+      [
+        12000
+      ]
+    ],
+    [
+      "modulated_decay",
+      true,
+      4,
+      "white",
+      [
+        12000
+      ]
+    ],
+    [
+      "modulated_decay",
+      false,
+      3,
+      "white",
+      [
+        12000
+      ]
+    ],
+    [
+      "modulated_decay",
+      false,
+      4,
+      "white",
+      [
+        12000
+      ]
+    ],
+    [
+      "gated_hold",
+      true,
+      3,
+      "white",
+      [
+        12000
+      ]
+    ],
+    [
+      "gated_hold",
+      true,
+      4,
+      "white",
+      [
+        12000
+      ]
+    ],
+    [
+      "gated_hold",
+      false,
+      3,
+      "white",
+      [
+        12000
+      ]
+    ],
+    [
+      "gated_hold",
+      false,
+      4,
+      "white",
+      [
+        12000
+      ]
+    ]
+  ]
+}
