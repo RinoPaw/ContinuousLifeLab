@@ -1,0 +1,30 @@
+{
+  "regime": "gated_hold",
+  "seeds": [
+    700,
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710,
+    711
+  ],
+  "alphas": [
+    0.1,
+    0.325,
+    0.5,
+    0.9
+  ],
+  "passive_train": 1600,
+  "passive_validation": 800,
+  "active_train": 768,
+  "active_validation": 192,
+  "tests": 800,
+  "elapsed_seconds": 17.67923673102632,
+  "numpy": "2.3.5"
+}
