@@ -1,0 +1,33 @@
+{
+  "regime": "gated_hold",
+  "seeds": [
+    600,
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611
+  ],
+  "policies": [
+    "random",
+    "fixed",
+    "separation",
+    "mix25",
+    "coverage",
+    "marginal"
+  ],
+  "modes": [
+    "frozen",
+    "refit"
+  ],
+  "blocks": 40,
+  "horizon": 24,
+  "elapsed_seconds": 37.05162192997523,
+  "numpy": "2.3.5"
+}
