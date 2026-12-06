@@ -1,0 +1,37 @@
+{
+  "regime": "gated_hold",
+  "seeds": [
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511
+  ],
+  "train": 1600,
+  "validation": 800,
+  "test": 800,
+  "probe_horizon": 24,
+  "probe_blocks": 40,
+  "families": [
+    "static",
+    "constant",
+    "parallel",
+    "lpv",
+    "hybrid"
+  ],
+  "policies": [
+    "random",
+    "fixed",
+    "separation",
+    "posterior"
+  ],
+  "elapsed_seconds": 17.379214760148898,
+  "numpy": "2.3.5"
+}
