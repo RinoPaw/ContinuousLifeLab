@@ -1,0 +1,23 @@
+{
+  "regime": "gated_hold",
+  "seeds": [
+    900,
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907,
+    908,
+    909,
+    910,
+    911
+  ],
+  "pilot_candidates": 4,
+  "pilot_repeats": 3,
+  "estimation_repeats": 12,
+  "groups": 64,
+  "steps": 101376,
+  "elapsed_seconds": 18.24198281695135
+}

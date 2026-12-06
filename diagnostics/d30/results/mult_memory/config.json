@@ -1,0 +1,24 @@
+{
+  "regime": "mult_memory",
+  "seeds": [
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811
+  ],
+  "history_length": 32,
+  "groups": 64,
+  "repeats": 12,
+  "noise_sd": 0.03,
+  "steps_per_trajectory": 50688,
+  "elapsed_seconds": 14.036272384924814,
+  "numpy": "2.3.5"
+}
