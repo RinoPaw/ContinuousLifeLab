@@ -1,0 +1,47 @@
+{
+  "regime": "modulated_decay",
+  "seeds": [
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411
+  ],
+  "steps": 6000,
+  "horizon": 10,
+  "forms": [
+    [
+      true,
+      2
+    ],
+    [
+      false,
+      2
+    ],
+    [
+      true,
+      3
+    ],
+    [
+      false,
+      3
+    ]
+  ],
+  "policies": [
+    "random",
+    "fixed",
+    "dopt1",
+    "disagree1",
+    "disagree10",
+    "gate10"
+  ],
+  "elapsed_seconds": 77.87549178581685,
+  "numpy": "2.3.5"
+}
