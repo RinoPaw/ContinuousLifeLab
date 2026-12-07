@@ -1,0 +1,26 @@
+{
+  "regime": "modulated_decay",
+  "seeds": [
+    1100,
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110,
+    1111
+  ],
+  "policies": [
+    "uniform",
+    "select"
+  ],
+  "candidates": 43,
+  "audit_contexts": 24,
+  "cutoff": 36.4150285018,
+  "elapsed_seconds": 46.7798358250875,
+  "numpy": "2.3.5"
+}
