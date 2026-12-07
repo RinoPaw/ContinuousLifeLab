@@ -1,0 +1,11 @@
+# Next exploratory direction
+
+The goal is open-ended development of an individual, with learning and metacognition as possible observations, not an internal optimization objective. Batch 02 is a fixed-chemistry reference, not Yuan's architecture. Stop expanding the same parameter grid unless a new question warrants it.
+
+Priority 1: constructive/reflexive chemistry. Explore existing Stringmol (https://stringmol.york.ac.uk/) and graph-based reflexive chemistry (https://pubmed.ncbi.nlm.nih.gov/16733079/). Molecules can be both reactive objects and determinants of their reactions. Try compact constructive rules whose products may participate in changing subsequent reactions; compare with fixed rule repertoire and with destroyed structural specificity. Use unseeded and seeded initial conditions when practicable. Do not require reproduction, survival, target tasks or explicit learning modules. Avoid selecting the world solely by learning score.
+
+Priority 2: reflexive network dynamics. Allow local state and relation changes under shared update laws, including relations that affect other relations. Compare dynamic effective interaction, fixed topology and topology rewiring; avoid assuming dedicated slow memory or a controller.
+
+Priority 3: spatial continuous media. Explore coupling between local concentration, transport and effective reaction mechanisms, including persistent or transient structures. Reuse mature baselines rather than re-proving phase ordering. Consider spatializing promising constructive chemistry, but do not force unification.
+
+Observe novelty, persistence, interaction specificity, causal effects of removing structures, and changes in effective dynamics; retain unexpected outcomes and failures. These are diagnostic, not internal rewards. Use PC CPU multiprocessing and GPU only for suitable batched numerical kernels, Tencent as a supplement. Batch hundreds when cheap; pivot if results remain qualitatively unchanged. Keep compact runnable code, raw data and notes. No requirement for paper-style preregistration or fixed stage gates. Do not claim self-learning from a designed feedback or from simple historical dependence. Preserve all prior work and do not modify main without a separate integration decision.
