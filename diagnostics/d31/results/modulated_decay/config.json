@@ -1,0 +1,31 @@
+{
+  "regime": "modulated_decay",
+  "seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011
+  ],
+  "policies": [
+    "uniform",
+    "select",
+    "allocate"
+  ],
+  "contexts": 48,
+  "candidates": 4,
+  "pilot_repeats": 3,
+  "avg_confirmation_repeats": 12,
+  "history_energy": 3.2,
+  "probe_magnitude": 0.6,
+  "noise_sd": 0.03,
+  "elapsed_seconds": 20.29093392402865,
+  "numpy": "2.3.5"
+}
