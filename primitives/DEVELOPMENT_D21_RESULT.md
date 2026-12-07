@@ -1,0 +1,17 @@
+﻿# D21 — action-conditioned multi-step hypothesis tests: pilot result
+Source ce614744de3811c125eaf3f2016cd6c0d76d44a8. Seeds538..549, parity/blind, five arms,120 completed paths,363163 actual alive ticks. Matrix5.765s, foreground Windows Terminal confirmed. Data D:/Projects/ContinuousLifeLab-round9/results-d21-ce61474. Terminal SHA256 d3d064320b0548803e802b98e632ffa9e0166c1eeaddfd62e2923ce15037f120. All120 NPZ hashes, stock/resource/timer recurrence, action legality, opening metrics and alias observations verified; independently replayed direct suffix-based candidate filtering until singleton for all72 structured paths, checked true candidate retention, final IDs/progress, identification steps and logged action score maxima. After singleton, final progress checked against stored environment state, not independent code replay. Information gain scores and policy tie RNG not independently recomputed.
+
+| world | arm | survive/12 | mean life | net before spill | mean openings | first opening (failure4800) | final candidates (two sites) | identified sites | mean identification steps (failure4800) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| parity | history2 | 3 | 1367.5 | 11.428038 | 62.333333 | 1237.666667 | n/a | n/a | n/a |
+| parity | goal | 10 | 4017.833 | 42.248743 | 203.666667 | 829.083333 | 10.916667 | 1.666667 | 827.333333 |
+| parity | info1 | 12 | 4800 | 51.148685 | 244.166667 | 28.166667 | 2 | 2 | 23.333333 |
+| parity | info5 | 12 | 4800 | 51.148996 | 244.166667 | 27.75 | 2 | 2 | 23.375 |
+| parity | oracle | 12 | 4800 | 50.915558 | 243.833333 | 30.166667 | n/a | n/a | n/a |
+| blind | history2 | 0 | 154.417 | -1.606602 | 1.416667 | 2031.916667 | n/a | n/a | n/a |
+| blind | goal | 5 | 2095.833 | 20.306830 | 104 | 1628.75 | 187.083333 | 1.083333 | 2229.291667 |
+| blind | info1 | 4 | 1698.833 | 15.631530 | 82.583333 | 2022 | 227.916667 | .833333 | 2817.708333 |
+| blind | info5 | 4 | 1729.167 | 16.601454 | 84.083333 | 1241.25 | 161.416667 | .916667 | 2619 |
+| blind | oracle | 12 | 4800 | 50.915558 | 243.833333 | 30.166667 | n/a | n/a | n/a |
+
+Info5 vs info1 life W/T/L parity0/12/0,blind6/2/4; net wins1/12,4/12. Info5 vs goal life W/T/L parity2/10/0,blind4/5/3, net wins8/12,5/12. Info5 vs history2 life W/T/L parity9/3/0,blind8/1/3. All parity info arms identify both site words, independently validated; blind identification incomplete, failure-time imputation mixes identification and survival. Oracle duplicated across alias worlds and same exogenous seeds. Goal policy computes expected remaining distance for each hypothesis, not Bayes-optimal joint planning. Info5 replans first action, entropy divided by test length plus immediate goal preference; it does not commit to full tests, nor optimize expected lifetime. Structured family is strongly matched to the environment and supplied exactly (word length bounds, prefix automaton rule, observation mapping, reset and success semantics); result is parameter/hypothesis identification under strong structural prior, not autonomous discovery of latent dynamics or emergence of grammar. No noisy observations, unmodeled regimes, resource charges for computation or storage. High-level controller supplied. Next examine how structured priors can be learned or revised, using approximate action-conditioned prediction in an environment outside the exact suffix family, rather than optimize this matched-family matrix. No remote push or new literature verification.

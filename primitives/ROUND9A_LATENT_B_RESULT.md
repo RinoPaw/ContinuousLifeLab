@@ -1,0 +1,15 @@
+# 9A-LATENT-B — exploratory coupled-control result
+
+Source d6862ebe1efac1525ac060d1fb2cecf8904d04e4. Fresh seeds 120–139, five arms, 8000 training + 1000 independent frozen evaluation actions per arm; 100/100 runs, 900000 transitions, zero execution failures, matrix 5.162 s. Foreground Windows Terminal confirmed, combined stdout/stderr terminal.log SHA256 56daac659dd5fc2b50a10d27dbe25fa88390926c55a893ba3def7e9f54fabd49. Results D:/Projects/ContinuousLifeLab-round9/results-9a-latent-b-d6862eb. All 100 trace hashes, dynamics, observation equations, losses, terminal parameter archive and frozen actor/structure parameters verified. Both RWIV arms matched batch WIV at terminal training time on every trajectory. No post-result retuning.
+
+| arm | eval MSE | eval loss | mean action RMS | prediction MSE | joint /20 | a MAE | b MRE | train Gram fraction |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| RWIV+RNN | .032291 | .018315 | .292158 | .014644 | 16 | .069809 | .059584 | .727814 |
+| RWIV reactive | .041103 | .022447 | .272414 | .021516 | 16 | .068532 | .059548 | .769614 |
+| RLS reactive | .038404 | .021185 | .279126 | .014000 | 0 | .283969 | .267326 | .739843 |
+| random effort | 1.267301 | .635820 | .292158 | 1.270548 | NA | NA | NA | NA |
+| zero | 1.495335 | .747668 | 0 | 1.498369 | NA | NA | NA | NA |
+
+Feedforward reduces state MSE 21.44% vs matched RWIV reactive and 15.92% vs original RLS reactive; 19/20 paired wins against RWIV reactive. Mean physical regulation loss also declines despite higher action RMS. No saturation during frozen evaluation in any arm; both RWIV arms and RLS have correct b sign 20/20. Five of six exploratory targets met; joint precision 16/20 below 18/20. Feedforward failures s121,122,124,135 all miss a tolerance; s122 a=1.17858. Neither RWIV arm has rank failure. The Gram statistic is pooled average of within-seed fractions, not a passed PE guarantee. Lower state MSE need not imply lower sensory prediction MSE (RLS .014000 vs RNN .014644).
+
+Interpretation: separate raw filtered IV structure estimation and residual-only recurrent prediction can support useful actual closed-loop control on fresh static trajectories. Learned RNN and extra actor feature/gain form a combined intervention; no claim that the RNN alone caused all benefits, that residual is pure disturbance, or that the fixed rho is universally optimal. The homoskedastic variance proxy is not calibrated covariance for colored noise; no safety or stability theorem. RLS comparison also changes actor damping; 8000 training actions rather than original 4000. Structural accuracy remains weaker than shadow RWIV on previous different seed sets; this is not a matched causal estimate of the effect of closed-loop takeover. Prior gates remain unchanged. Broad exploration: do not spend multiple rounds merely tuning this joint count. Candidate next direction is dynamic environments and genuinely endogenous regulation, retaining this scalar benchmark as a useful control. No switch/adaptive forgetting test was performed. Reused archived literature as specified in design; no new paper needed. Local commits not pushed.
