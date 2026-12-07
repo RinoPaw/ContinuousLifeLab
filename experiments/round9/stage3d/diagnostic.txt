@@ -1,0 +1,8 @@
+0 credit_low mean accuracy 0.9981319444444444 final correct 8 full chosen 0.0
+0 credit_adaptive mean accuracy 1.0 final correct 8 full chosen 0.9163582383653323
+40 credit_low mean accuracy 0.9680784066081314 final correct 8 full chosen 0.0
+40 credit_adaptive mean accuracy 0.9485628621328847 final correct 8 full chosen 0.9006554972575289
+100 credit_low mean accuracy 0.9215449796292475 final correct 8 full chosen 0.0
+100 credit_adaptive mean accuracy 0.8896144765573213 final correct 8 full chosen 0.8728766267487198
+180 credit_low mean accuracy 0.41859606950067474 final correct 5 full chosen 0.0
+180 credit_adaptive mean accuracy 0.7618404822396754 final correct 8 full chosen 0.6708859036976993
