@@ -1,0 +1,10 @@
+{
+  "candidate": [
+    60,
+    40,
+    "cosine"
+  ],
+  "worst": 0.0003428980749978532,
+  "source_sha256": "abed8c75861f7f7ac717dfed4dcbad046355adf373b84c998ce666a8cb6f408f",
+  "positive": 97
+}
