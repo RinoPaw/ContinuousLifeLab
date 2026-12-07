@@ -1,0 +1,31 @@
+{
+  "regime": "mult",
+  "seeds": [
+    1200,
+    1201,
+    1202,
+    1203,
+    1204,
+    1205,
+    1206,
+    1207,
+    1208,
+    1209,
+    1210,
+    1211
+  ],
+  "policies": [
+    "small",
+    "rich",
+    "grow",
+    "grow_prune",
+    "blind"
+  ],
+  "steps": 6144,
+  "block": 128,
+  "window": 768,
+  "cap": 16,
+  "penalty": 2e-05,
+  "proposals": 8,
+  "numpy": "2.3.5"
+}
