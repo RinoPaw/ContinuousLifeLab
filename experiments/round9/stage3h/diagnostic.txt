@@ -1,0 +1,10 @@
+recurrence 2 first 1000 ticks
+mapping mean delivered net, acquisition net, wrong-option exposure, minimum reserve [2.26919881e-03 8.96812083e-04 1.55166667e-01 1.73167430e+00]
+pooled mean delivered net, acquisition net, wrong-option exposure, minimum reserve [2.61706333e-03 9.50818322e-04 0.00000000e+00 1.86580503e+00]
+reset mean delivered net, acquisition net, wrong-option exposure, minimum reserve [1.80890200e-03 4.52671015e-04 8.00000000e-01 1.53319924e+00]
+bank mean delivered net, acquisition net, wrong-option exposure, minimum reserve [1.98993838e-03 6.19573390e-04 4.75166667e-01 1.53319924e+00]
+recurrence 3 first 1000 ticks
+mapping mean delivered net, acquisition net, wrong-option exposure, minimum reserve [0.00452046 0.00588509 0.15516667 1.0637909 ]
+pooled mean delivered net, acquisition net, wrong-option exposure, minimum reserve [0.00274211 0.00441654 1.         0.94724902]
+reset mean delivered net, acquisition net, wrong-option exposure, minimum reserve [0.00440503 0.00582263 0.3285     1.11188799]
+bank mean delivered net, acquisition net, wrong-option exposure, minimum reserve [0.00461626 0.00615821 0.07516667 1.4289991 ]
