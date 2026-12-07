@@ -11,3 +11,6 @@ Papers/*.pdf
 !**/*report*/**/*.png
 !**/summary.csv
 !**/summary.json
+
+# Active experiment outputs (not source archives)
+/runs/

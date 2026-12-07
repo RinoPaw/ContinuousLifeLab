@@ -1,19 +1,35 @@
 # ContinuousLifeLab
 
-Minimal continuous-life credit assignment baseline, using Python 3 and NumPy. Matplotlib is optional. No external replay, episode reset, or GPU dependency.
+**One research programme: continuous embodied self-regulation and developmental learning.**
 
-## Commands (PowerShell)
-    python experiment.py --selftest
-    python experiment.py --steps 2000 --seeds 3 --eps .1 --out smoke2
-    python experiment.py --steps 30000 --seeds 10 --eps .1,0 --out formal
+The active question is whether a single, continuously acting organism can maintain internal viability, learn the delayed consequences of its actions, and develop useful memory and structure under finite resources. A predictor that never acts on its world is a diagnostic, not evidence of life.
 
-Output directories must be new. Default methods: bp4,bp10,np,random,frozen. Add bp_noise for a noise-matched BP control. Options: --seed-start, --lr, --actor, --critic, --methods, --eps. Each run saves config.json, steps.csv, probes.csv, weights.npz, summary.json. The root contains summary.csv and probes.png.
+## Start here
 
-## Implementation
-12 observations, 32 tanh hidden units, 3 actions. Two independently sampled item slots. Shared environment and parameter initialization across methods, independent action/noise RNG streams. Both actor updates use TD errors, eligibility traces with gamma*lambda decay and group norm clipping. BP uses analytical truncated differentiation through a recomputed window with detached historical boundary. NP uses Gaussian preactivation scores. A detached clean-state linear critic is shared. Forced waiting does not contribute new action or perturbation scores. Old traces continue decaying. Physiology is clamped during the ten-tick exhaustion period; effects due during the period are discarded and recovery does not improve that tick's reward. Probes use a copied hidden state, 24 legal warm-up inputs, swapped slots, and three H values.
+- [Research map](RESEARCH_MAP.md): 9A -> 9B -> 9C -> 9D; next gate is closed-loop integration.
+- [Integration protocol](experiments/round9/README.md): controls, metrics and information boundaries.
+- [Evidence ledger](docs/research/EVIDENCE.md): claims, limitations and provenance.
+- [Archive index](archive/README.md): exact original history, recovered snapshot and the separate cloud diagnostics.
 
-## Limitations and next steps
-This is a deliberately approximate online actor-critic benchmark, not an exact reproduction of Miconi 2017 or an unbiased estimator comparison. Recomputed history can differ from real online trajectory. TD bootstrap, noisy state, and trace reuse introduce approximation. Compare noise-matched BP separately. Cue preference is not proof of causal belief. Counter_clean excludes simultaneous delayed effects only, not all confounding history. The finite probe warm-up does not guarantee total history erasure. Learning rates are uncalibrated. Independent validation-seed tuning, formal statistical criteria, peak memory measurement, and checkpoint/resume remain unimplemented. Current smoke uses seeds 0-2, epsilon=.1, 2000 steps each, with five groups. Its outcomes do not establish algorithm superiority. Select disjoint formal seeds after validation.
+## Run the recovered reference
 
-## Self-test
-Delay queue, exhaustion accounting, paired random initialization/world, finite differences for truncated BP, Monte Carlo check of Gaussian score, non-mutating probe.
+Python 3 and NumPy; from repository root:
+
+    python -m continuous_life --seed 270 --tau 300 --out runs/reference-smoke
+    python -m unittest discover -s tests -v
+
+The runner executes the recovered fixed20 9B reference without modifying its learning rule. It saves trace, parameters, provenance and an independently checked energy ledger. Output directories must be new. This is a replay/smoke test, not a fresh confirmation.
+
+## Layout
+
+| Path | Role |
+|---|---|
+| continuous_life/ | Active integration interface |
+| experiments/round9/ | Preregistered closed-loop work |
+| tests/ | Reference and accounting tests |
+| primitives/ | Frozen historical experiments and reports; read-only reference |
+| embodied/ | Frozen external transfer benchmark; no tuning |
+| archive/ | Historical source index and legacy baselines |
+| docs/research/ | Evidence, research rules and migration provenance |
+
+Do not continue finite-field development, standalone scalar tuning, or discrete embodied tuning as active lines. Reuse their mechanisms only against measured failures in the continuous loop. No claim of integrated autonomous development has yet been established.
