@@ -1,0 +1,13 @@
+# Batch 03: sequence chemistry exploration
+PC, 12 workers, 480 configurations (including seeds and controls), 24,000,000 attempted steps. Wall time reported by runners 1.57 + 2.12 + 2.79 + 2.32 = 8.80 seconds, excluding orchestration and transfers.
+- rewrite.py: 96 x 50k, fixed four-symbol rule objects rewrite other objects. Mean 34.25 novel sequences relative to initial population; similar shuffled controls. 256 possible strings, most initially present. Saturation is built in.
+- variable.py: 144 x 30k, variable-length rewrite, join and split. Thousands of newly seen rule objects, hundreds used as catalysts; matched and shuffled controls broadly similar. Nonconservative rewrite copies/deletes symbols; molecule count reaches cap 768 and max length 32 in most cases. No evidence of sustained functional accumulation.
+- conserved.py: 144 x 50k, three-object suffix exchange with join/split, exact conservation of letter inventory checked. At motif length one, around 22k-31k novel sequences relative to initial pool depending on space. Final repeated long sequence count zero in all actual groups; shuffled groups broadly similar. Retention snapshot metric is not a lineage or functional measure.
+- template.py: 96 x 80k, spontaneous assembly/splitting plus template matching, initial monomers only, exact conservation checked. Template reactions occur, but all actual groups have zero mean retained repeated length>=4 species between last two snapshots. No consistent advantage over shuffled or no-template controls; no evidence for persistent long-sequence organizations.
+All experiments are toy models with bounded sequence sizes and externally specified rules. None implements full Stringmol or tests actual higher-order function. Counts of distinct rule sequences do not measure cognitive progress. Shuffling is a useful rough null, not a fully rate-matched control. No new positive breakthrough over Batch02. Pivot to richer constructive/reflexive substrates and use known implementations where possible: Stringmol https://github.com/franticspider/stringmol ; Combinatory Chemistry https://arxiv.org/abs/2103.08245 ; graph rewrites https://arxiv.org/abs/2003.14332 . Avoid further unmotivated search of these four rule families.
+Raw files on PC ~/yuan-foundations/batch03/:
+- conserved.json 144 rows sha256 07a337949117205d052a49a9b7082ea3a06af25e1ac1d13791600c618db04a10
+- rewrite.json 96 rows sha256 2cd4205ec7bd3eb1a9d9ac392b3b8220871872d1ef5778de2f78e93a7da3ec72
+- template.json 96 rows sha256 adbf305234bc5b8035d9d4df50e776db2249e5fe99848f0e30a921cf1f61e037
+- variable.json 144 rows sha256 ac87cfdb48cc2c598952a74d9e985463e3442c4ba319943111cd6eadf12f5960
+Raw data retained on PC; source and compact report uploaded. No new F-stage gate.
