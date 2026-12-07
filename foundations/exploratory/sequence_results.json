@@ -1,0 +1,2991 @@
+[
+  {
+    "seed": 0,
+    "mode": "baseline",
+    "trace": [
+      {
+        "t": 0,
+        "molecules": 1024,
+        "types": 4,
+        "mean_length": 1,
+        "max_length": 1,
+        "entropy": 2,
+        "top": [
+          [
+            "G",
+            256
+          ],
+          [
+            "T",
+            256
+          ],
+          [
+            "C",
+            256
+          ],
+          [
+            "A",
+            256
+          ]
+        ],
+        "events": {},
+        "catalysts": 0
+      },
+      {
+        "t": 20000,
+        "molecules": 584,
+        "types": 96,
+        "mean_length": 1.7534246575342465,
+        "max_length": 9,
+        "entropy": 4.628588143156312,
+        "top": [
+          [
+            "A",
+            99
+          ],
+          [
+            "C",
+            79
+          ],
+          [
+            "G",
+            78
+          ],
+          [
+            "T",
+            75
+          ],
+          [
+            "CG",
+            15
+          ]
+        ],
+        "events": {
+          "join": 492,
+          "split": 52
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 40000,
+        "molecules": 287,
+        "types": 157,
+        "mean_length": 3.56794425087108,
+        "max_length": 23,
+        "entropy": 6.197765556543272,
+        "top": [
+          [
+            "A",
+            31
+          ],
+          [
+            "T",
+            27
+          ],
+          [
+            "G",
+            24
+          ],
+          [
+            "C",
+            24
+          ],
+          [
+            "AG",
+            4
+          ]
+        ],
+        "events": {
+          "join": 925,
+          "split": 188
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 60000,
+        "molecules": 89,
+        "types": 83,
+        "mean_length": 11.50561797752809,
+        "max_length": 24,
+        "entropy": 6.300344212152501,
+        "top": [
+          [
+            "A",
+            5
+          ],
+          [
+            "GT",
+            2
+          ],
+          [
+            "G",
+            2
+          ],
+          [
+            "ATTTATCGGCGCGCATCCCATAG",
+            1
+          ],
+          [
+            "GTACCTGGCAAACGAAGCAAGTG",
+            1
+          ]
+        ],
+        "events": {
+          "join": 1319,
+          "split": 384
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 80000,
+        "molecules": 83,
+        "types": 76,
+        "mean_length": 12.337349397590362,
+        "max_length": 24,
+        "entropy": 6.153780058134873,
+        "top": [
+          [
+            "T",
+            5
+          ],
+          [
+            "GA",
+            3
+          ],
+          [
+            "AC",
+            2
+          ],
+          [
+            "CAAACGAAGCAAGGGCACTATT",
+            1
+          ],
+          [
+            "AGGCCGATGCGG",
+            1
+          ]
+        ],
+        "events": {
+          "join": 1546,
+          "split": 605
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 100000,
+        "molecules": 85,
+        "types": 78,
+        "mean_length": 12.047058823529412,
+        "max_length": 24,
+        "entropy": 6.226922994910326,
+        "top": [
+          [
+            "G",
+            3
+          ],
+          [
+            "T",
+            3
+          ],
+          [
+            "CA",
+            2
+          ],
+          [
+            "CC",
+            2
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "events": {
+          "join": 1763,
+          "split": 824
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 120000,
+        "molecules": 86,
+        "types": 82,
+        "mean_length": 11.906976744186046,
+        "max_length": 24,
+        "entropy": 6.32446373723508,
+        "top": [
+          [
+            "A",
+            3
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "AA",
+            2
+          ],
+          [
+            "CATCTA",
+            1
+          ],
+          [
+            "GTATCAGTAACGTGCCTCA",
+            1
+          ]
+        ],
+        "events": {
+          "join": 1986,
+          "split": 1048
+        },
+        "catalysts": 0
+      }
+    ],
+    "final_pool": {
+      "CATCTA": 1,
+      "GTATCAGTAACGTGCCTCA": 1,
+      "GCATTGACAGACTTAGGTGATG": 1,
+      "TCATGGTTTT": 1,
+      "T": 1,
+      "CCGTTTGGGG": 1,
+      "C": 2,
+      "AGCATTTTTGCAAGGACAGGCCA": 1,
+      "CCGG": 1,
+      "TAGGGCAAACAGCACGACGAT": 1,
+      "TGGTTCAGAACTCGCCACATGA": 1,
+      "TACGTC": 1,
+      "GCACTTGCGCGCGCCAGCATT": 1,
+      "CCTTCAC": 1,
+      "AC": 1,
+      "A": 3,
+      "GTCTTTCACAACCG": 1,
+      "CGGGTTGA": 1,
+      "CAA": 1,
+      "GTGCAGCAAT": 1,
+      "ATGACG": 1,
+      "CATTTCA": 1,
+      "AA": 2,
+      "CAGCCGTATTT": 1,
+      "AGCTGATTAGAGG": 1,
+      "GCCAGCTAGACTG": 1,
+      "TGCGAAAGAGGTCCCCGAAGGGCA": 1,
+      "AGATTAA": 1,
+      "ATACCG": 1,
+      "GGAATCCCATCTGGCCGAACCTGC": 1,
+      "TTT": 1,
+      "CTTGACGCTCTCCAGTTGTT": 1,
+      "GGTGTTCGGGGTATCCAACAGCAG": 1,
+      "CACCGGATATATCGTAA": 1,
+      "AT": 1,
+      "GGGAA": 1,
+      "AGTCGTTTAGGCGGAGCG": 1,
+      "CACCCGATTTCACGCCGTAGAAC": 1,
+      "ACTTGTTCGCCCAATCCGGGTCTG": 1,
+      "GTTTCGTTATGAGGACCAGGCTG": 1,
+      "CGAGAGTTA": 1,
+      "G": 1,
+      "ACCACTATTCGGGGTTGGCTAT": 1,
+      "GGCTAGATGCCAGG": 1,
+      "GCGCCCGGGACGA": 1,
+      "CAGGATGTGCCATCTCCAGGCC": 1,
+      "ATGATCCAATAGTTAGTCGGT": 1,
+      "TCCAAGCTGTCG": 1,
+      "TTGGAAA": 1,
+      "TGTCT": 1,
+      "TGATGTACCG": 1,
+      "CAAATAGTTACCTGCATTAT": 1,
+      "TTTGCGCA": 1,
+      "ACCTCTTACCTCAT": 1,
+      "TGACTC": 1,
+      "GCGTCAAT": 1,
+      "CGCCCCGAAACTAT": 1,
+      "TTTTG": 1,
+      "TTCGACCCATGTC": 1,
+      "CGTAGTGGGTATAAT": 1,
+      "ATCGTATTTCGG": 1,
+      "ACCGCAAACCTCGTAGACTCGGA": 1,
+      "CCCCTGAAGCTGCCATCACGTAAT": 1,
+      "TACATTATTCAACG": 1,
+      "AATGGTCGAAGGCTCATG": 1,
+      "CAATCGACTGTGGT": 1,
+      "CTATCGATCAGCGGTTAACACGGT": 1,
+      "ACA": 1,
+      "CTCCGGCTTTATGAC": 1,
+      "GCGCAAAACTGCGACCA": 1,
+      "TTAGATAGGAA": 1,
+      "GGCCTAGCATCTATAGATCCTA": 1,
+      "ATCTTGCGCCGTTAATGACAAGT": 1,
+      "TT": 1,
+      "GATCG": 1,
+      "AGCCGAGACTTGCC": 1,
+      "GTGGTGAAATAGCACTC": 1,
+      "GAGATCTC": 1,
+      "AAGAGGGTCTATGA": 1,
+      "CTAGGAAC": 1,
+      "ATAGTT": 1,
+      "TAC": 1
+    }
+  },
+  {
+    "seed": 0,
+    "mode": "matched",
+    "trace": [
+      {
+        "t": 0,
+        "molecules": 1024,
+        "types": 4,
+        "mean_length": 1,
+        "max_length": 1,
+        "entropy": 2,
+        "top": [
+          [
+            "G",
+            256
+          ],
+          [
+            "T",
+            256
+          ],
+          [
+            "C",
+            256
+          ],
+          [
+            "A",
+            256
+          ]
+        ],
+        "events": {},
+        "catalysts": 0
+      },
+      {
+        "t": 20000,
+        "molecules": 451,
+        "types": 134,
+        "mean_length": 2.270509977827051,
+        "max_length": 15,
+        "entropy": 5.446540055063597,
+        "top": [
+          [
+            "T",
+            56
+          ],
+          [
+            "G",
+            54
+          ],
+          [
+            "A",
+            51
+          ],
+          [
+            "C",
+            42
+          ],
+          [
+            "GC",
+            12
+          ]
+        ],
+        "events": {
+          "join": 683,
+          "split": 110,
+          "catalyzed": 259
+        },
+        "catalysts": 107
+      },
+      {
+        "t": 40000,
+        "molecules": 75,
+        "types": 74,
+        "mean_length": 13.653333333333334,
+        "max_length": 24,
+        "entropy": 6.202152023829214,
+        "top": [
+          [
+            "T",
+            2
+          ],
+          [
+            "ACGCGCGCCTGGATTGTGCA",
+            1
+          ],
+          [
+            "AATCGATTGGCATTATAGACA",
+            1
+          ],
+          [
+            "AGGACTACCGTGTTAGGAG",
+            1
+          ],
+          [
+            "TCATTTCAGGACAAAG",
+            1
+          ]
+        ],
+        "events": {
+          "join": 2656,
+          "split": 1707,
+          "catalyzed": 3489
+        },
+        "catalysts": 1585
+      },
+      {
+        "t": 60000,
+        "molecules": 84,
+        "types": 80,
+        "mean_length": 12.19047619047619,
+        "max_length": 24,
+        "entropy": 6.2791058155843915,
+        "top": [
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            3
+          ],
+          [
+            "CATCACCACA",
+            1
+          ],
+          [
+            "CT",
+            1
+          ],
+          [
+            "CAGC",
+            1
+          ]
+        ],
+        "events": {
+          "join": 4767,
+          "split": 3827,
+          "catalyzed": 7497
+        },
+        "catalysts": 3427
+      },
+      {
+        "t": 80000,
+        "molecules": 81,
+        "types": 77,
+        "mean_length": 12.641975308641975,
+        "max_length": 24,
+        "entropy": 6.2317649719937185,
+        "top": [
+          [
+            "G",
+            3
+          ],
+          [
+            "A",
+            2
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "GCCAACGC",
+            1
+          ],
+          [
+            "TGATGGT",
+            1
+          ]
+        ],
+        "events": {
+          "join": 6891,
+          "split": 5948,
+          "catalyzed": 11489
+        },
+        "catalysts": 5201
+      },
+      {
+        "t": 100000,
+        "molecules": 84,
+        "types": 82,
+        "mean_length": 12.19047619047619,
+        "max_length": 24,
+        "entropy": 6.344698375159712,
+        "top": [
+          [
+            "A",
+            2
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "CTTGCCCGGG",
+            1
+          ],
+          [
+            "AGGTA",
+            1
+          ],
+          [
+            "CGTACTGGTCTGACTTACGGC",
+            1
+          ]
+        ],
+        "events": {
+          "join": 9011,
+          "split": 8071,
+          "catalyzed": 15483
+        },
+        "catalysts": 6968
+      },
+      {
+        "t": 120000,
+        "molecules": 106,
+        "types": 94,
+        "mean_length": 9.660377358490566,
+        "max_length": 24,
+        "entropy": 6.449526350748794,
+        "top": [
+          [
+            "A",
+            4
+          ],
+          [
+            "C",
+            4
+          ],
+          [
+            "G",
+            3
+          ],
+          [
+            "AG",
+            3
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "events": {
+          "join": 11103,
+          "split": 10185,
+          "catalyzed": 19464
+        },
+        "catalysts": 8712
+      }
+    ],
+    "final_pool": {
+      "GTATC": 1,
+      "GAC": 1,
+      "CTATCAGGGG": 1,
+      "T": 2,
+      "TG": 2,
+      "TCCATCGAA": 1,
+      "ACTTGGTCCT": 1,
+      "GTGGAATGTGGCGAC": 1,
+      "CCTGCGTCGCTACAAAAGTAACTC": 1,
+      "ACTT": 1,
+      "TATGCTATATT": 1,
+      "GTCCTATTTCAAACGT": 1,
+      "CTTCC": 1,
+      "CCTCACAAACCGGC": 1,
+      "GCTTGAGCCTCTCCTTCTGCGA": 1,
+      "TCACAC": 1,
+      "TATGTGAT": 1,
+      "G": 3,
+      "AG": 3,
+      "TAACGGGCTGGCGTCAGGACGG": 1,
+      "TTTTGCCGG": 1,
+      "AACAGTCTAAAGGACGTCGCTCCT": 1,
+      "CCAGGTAGGATCCGGGCGTTCTTA": 1,
+      "A": 4,
+      "TCATGTCTGTGGCAT": 1,
+      "TAGCATATAT": 1,
+      "AAAAGCCTTTTCCAG": 1,
+      "TGGAGTTG": 1,
+      "GA": 1,
+      "CGCT": 1,
+      "GGAGGGTACAGTTTCG": 1,
+      "TA": 1,
+      "C": 4,
+      "AGCCAGAGCACTGGGCGCGAAT": 1,
+      "GAACTTCGAAAACCTTAAG": 1,
+      "CGAGG": 1,
+      "TTTTTCCTCTTTCGA": 1,
+      "GTAGCTTTG": 1,
+      "ATGGTCCGGCA": 1,
+      "GTTTG": 1,
+      "TGAG": 1,
+      "CCAG": 1,
+      "ACC": 1,
+      "TCCGTGT": 1,
+      "TGTTAGCG": 1,
+      "CTAGCCAGTGCTCTCGACCGCACC": 1,
+      "CA": 1,
+      "CGCTGATTCACCCGCAACTCCG": 1,
+      "CTAGGCTTAAATT": 1,
+      "TGAAACC": 1,
+      "CAGCGTTTACCTATTCCGG": 1,
+      "CGCAAATCGGTTAGGAGGAGAT": 1,
+      "CTTAGAGATGCTAGAGTT": 1,
+      "CGGT": 1,
+      "CTGCTTACATACAGCAGAGCGTC": 1,
+      "TCCTCGATTAAC": 1,
+      "AGTAAAGGGTGGGGACGACG": 1,
+      "CTATAGTATTATGTTAACGTGCC": 1,
+      "CGATCAGGCCTATCCCCTC": 1,
+      "TATAAAGATTGGGTAGTCCAAACA": 1,
+      "CTAGCT": 1,
+      "CATA": 1,
+      "CATCACACTATCAATGTTTGACAT": 1,
+      "TGACAGATAAACAACGAA": 1,
+      "GAATGAATCGAC": 1,
+      "GGCCGTGT": 1,
+      "CTTA": 1,
+      "CGGAGGCATTGCATTGTGATGG": 1,
+      "CGAAC": 1,
+      "CACAAAGAGAGGACATCCTC": 1,
+      "CGTTACAC": 1,
+      "AAAC": 1,
+      "GTCATCCCGGCATACT": 1,
+      "AA": 1,
+      "TCTATAC": 1,
+      "CTCCAATTCTACCAGTCAG": 1,
+      "AGGG": 1,
+      "AAG": 1,
+      "GGTTCC": 1,
+      "CGCTCA": 1,
+      "CAT": 1,
+      "CACTTACACCT": 1,
+      "TCGGAGGGCGAC": 1,
+      "GGA": 1,
+      "TCGAAG": 1,
+      "AATAAGG": 1,
+      "CTGGGGTTGGTATTGG": 1,
+      "TACTCA": 1,
+      "TGTATTGC": 1,
+      "AGACCAAGTCGAACCAGCCGAAGG": 1,
+      "AAGGCCATTCCTGAC": 1,
+      "TGGG": 1,
+      "TGGTGCATG": 1,
+      "CT": 1
+    }
+  },
+  {
+    "seed": 0,
+    "mode": "scrambled",
+    "trace": [
+      {
+        "t": 0,
+        "molecules": 1024,
+        "types": 4,
+        "mean_length": 1,
+        "max_length": 1,
+        "entropy": 2,
+        "top": [
+          [
+            "G",
+            256
+          ],
+          [
+            "T",
+            256
+          ],
+          [
+            "C",
+            256
+          ],
+          [
+            "A",
+            256
+          ]
+        ],
+        "events": {},
+        "catalysts": 0
+      },
+      {
+        "t": 20000,
+        "molecules": 474,
+        "types": 137,
+        "mean_length": 2.160337552742616,
+        "max_length": 16,
+        "entropy": 5.2703706924428815,
+        "top": [
+          [
+            "A",
+            69
+          ],
+          [
+            "C",
+            58
+          ],
+          [
+            "T",
+            55
+          ],
+          [
+            "G",
+            53
+          ],
+          [
+            "AT",
+            11
+          ]
+        ],
+        "events": {
+          "join": 650,
+          "split": 100,
+          "catalyzed": 225
+        },
+        "catalysts": 123
+      },
+      {
+        "t": 40000,
+        "molecules": 71,
+        "types": 71,
+        "mean_length": 14.422535211267606,
+        "max_length": 24,
+        "entropy": 6.149747119504683,
+        "top": [
+          [
+            "CACTGGGGCTGGTAGTTA",
+            1
+          ],
+          [
+            "TTGAAAATACTCTCC",
+            1
+          ],
+          [
+            "TCTGGTGGGTGCA",
+            1
+          ],
+          [
+            "ATTCGATCCTATCCTAAGTCGCA",
+            1
+          ],
+          [
+            "TTTCCATT",
+            1
+          ]
+        ],
+        "events": {
+          "join": 2591,
+          "split": 1638,
+          "catalyzed": 3366
+        },
+        "catalysts": 3083
+      },
+      {
+        "t": 60000,
+        "molecules": 79,
+        "types": 76,
+        "mean_length": 12.962025316455696,
+        "max_length": 24,
+        "entropy": 6.218275843086427,
+        "top": [
+          [
+            "G",
+            3
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "CCTT",
+            1
+          ],
+          [
+            "CA",
+            1
+          ],
+          [
+            "AGAGTCAGAAAGATCCTATCTAGG",
+            1
+          ]
+        ],
+        "events": {
+          "join": 4722,
+          "split": 3777,
+          "catalyzed": 7377
+        },
+        "catalysts": 6955
+      },
+      {
+        "t": 80000,
+        "molecules": 78,
+        "types": 77,
+        "mean_length": 13.128205128205128,
+        "max_length": 24,
+        "entropy": 6.259761193221223,
+        "top": [
+          [
+            "AT",
+            2
+          ],
+          [
+            "GAATAACGGATACTCG",
+            1
+          ],
+          [
+            "GGGCTTTGAT",
+            1
+          ],
+          [
+            "ACCCGAGATAT",
+            1
+          ],
+          [
+            "GATGAAC",
+            1
+          ]
+        ],
+        "events": {
+          "join": 6833,
+          "split": 5887,
+          "catalyzed": 11391
+        },
+        "catalysts": 10834
+      },
+      {
+        "t": 100000,
+        "molecules": 82,
+        "types": 79,
+        "mean_length": 12.487804878048781,
+        "max_length": 24,
+        "entropy": 6.284381272910767,
+        "top": [
+          [
+            "G",
+            2
+          ],
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "CATAATGCTGG",
+            1
+          ],
+          [
+            "GGAGCGGAGGATCATCATTTTAAA",
+            1
+          ]
+        ],
+        "events": {
+          "join": 8992,
+          "split": 8050,
+          "catalyzed": 15471
+        },
+        "catalysts": 14760
+      },
+      {
+        "t": 120000,
+        "molecules": 85,
+        "types": 80,
+        "mean_length": 12.047058823529412,
+        "max_length": 24,
+        "entropy": 6.268214465549466,
+        "top": [
+          [
+            "A",
+            4
+          ],
+          [
+            "AT",
+            2
+          ],
+          [
+            "CGA",
+            2
+          ],
+          [
+            "ACTCAAAGAATCAGGAGGGTGT",
+            1
+          ],
+          [
+            "TCATT",
+            1
+          ]
+        ],
+        "events": {
+          "join": 11171,
+          "split": 10232,
+          "catalyzed": 19575
+        },
+        "catalysts": 18687
+      }
+    ],
+    "final_pool": {
+      "A": 4,
+      "ACTCAAAGAATCAGGAGGGTGT": 1,
+      "TCATT": 1,
+      "GGTGCTCGCAAAATTTCGTA": 1,
+      "GGCACTAGGTATATCTT": 1,
+      "GACC": 1,
+      "TTGGA": 1,
+      "GGAAGTCGGTACCATAA": 1,
+      "AGTAATTTGCTCA": 1,
+      "GATGGGCCAGGGGGCTCCTACGGT": 1,
+      "AACCTAAACACGCCCGGGCTAGC": 1,
+      "C": 1,
+      "G": 1,
+      "CGTAGGTCTGGTT": 1,
+      "ACGTCCTAACACGTCCTATTCCG": 1,
+      "TGAGCTTTCTTCGAGTGC": 1,
+      "ACTTTTGGGTCTTCCACCTGA": 1,
+      "TTATCTTGT": 1,
+      "AT": 2,
+      "AGCCACGCCCTGGCGAACC": 1,
+      "TCCATGCAATTGTG": 1,
+      "TGTTACTAATGTACCATGTCCATT": 1,
+      "CCATTCAGGATCCCTGGATACTC": 1,
+      "TATTGAGTTT": 1,
+      "CCTTTTAGAACAATTGCTGTCTAA": 1,
+      "ACCG": 1,
+      "CTGAGCCCACAGTAACCGGATCA": 1,
+      "TCACTATTGAAA": 1,
+      "TAACATGCCG": 1,
+      "ACCCATAGAAACTCTCTATT": 1,
+      "TTGGG": 1,
+      "CGA": 2,
+      "CAGTTTCGCTGGGCCTTGATTTAA": 1,
+      "GACTGAGGTGAGCTGTCCTGCTG": 1,
+      "TGTTTG": 1,
+      "ATAGACCGGGTTGAGCACCAC": 1,
+      "TGCCT": 1,
+      "AAACAGAGCTCGAAGGTT": 1,
+      "CAGGAATAA": 1,
+      "TACTAAAGTTGCCGC": 1,
+      "TACG": 1,
+      "ACT": 1,
+      "CCGCTGTTTAGG": 1,
+      "GCCGAACGTGACG": 1,
+      "ACGA": 1,
+      "ACGAAGTACATCAC": 1,
+      "TCGACTA": 1,
+      "ACCCATAA": 1,
+      "CATTCTAGATCTGGAGGATGA": 1,
+      "AGTAGAGCGA": 1,
+      "ATTTG": 1,
+      "TGGGAGCTATTGGCAGTTGCACTG": 1,
+      "CTTGACAA": 1,
+      "TATGCCGGATGC": 1,
+      "CG": 1,
+      "AAAACCTT": 1,
+      "TTCTT": 1,
+      "CGTCGGCCCGAGCTCATGTC": 1,
+      "AAAAGAGCG": 1,
+      "CCCGTGAGTAGAGAAC": 1,
+      "ATTAATCGACCGA": 1,
+      "GATTCATCCCAGCTCC": 1,
+      "CTGACGACACGCCTTCTGGAGC": 1,
+      "GATACAGACACGCA": 1,
+      "TTCCTC": 1,
+      "AAGATTGGATATAAGGTGCATGGT": 1,
+      "TCTTCCAA": 1,
+      "AAGCGCGTAGAGAACC": 1,
+      "CACAGATGAGACTTCCGACG": 1,
+      "GCGGCGGACTTAAGAT": 1,
+      "GACGCCCTCAGT": 1,
+      "T": 1,
+      "GAGGGTGCAGGT": 1,
+      "ACGGGCTTTAGTAGTACTCACG": 1,
+      "GGTCTT": 1,
+      "CTA": 1,
+      "CGAGATGCGCG": 1,
+      "ACCGTCGGCCATCGCA": 1,
+      "CTGGCCTCCT": 1,
+      "GGGAAGGCGCTT": 1
+    }
+  },
+  {
+    "seed": 1,
+    "mode": "baseline",
+    "trace": [
+      {
+        "t": 0,
+        "molecules": 1024,
+        "types": 4,
+        "mean_length": 1,
+        "max_length": 1,
+        "entropy": 2,
+        "top": [
+          [
+            "C",
+            256
+          ],
+          [
+            "G",
+            256
+          ],
+          [
+            "T",
+            256
+          ],
+          [
+            "A",
+            256
+          ]
+        ],
+        "events": {},
+        "catalysts": 0
+      },
+      {
+        "t": 20000,
+        "molecules": 650,
+        "types": 95,
+        "mean_length": 1.5753846153846154,
+        "max_length": 7,
+        "entropy": 4.2472789635856305,
+        "top": [
+          [
+            "C",
+            111
+          ],
+          [
+            "T",
+            111
+          ],
+          [
+            "G",
+            103
+          ],
+          [
+            "A",
+            102
+          ],
+          [
+            "GA",
+            13
+          ]
+        ],
+        "events": {
+          "join": 425,
+          "split": 51
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 40000,
+        "molecules": 323,
+        "types": 152,
+        "mean_length": 3.170278637770898,
+        "max_length": 17,
+        "entropy": 6.051928465415112,
+        "top": [
+          [
+            "A",
+            37
+          ],
+          [
+            "G",
+            29
+          ],
+          [
+            "C",
+            28
+          ],
+          [
+            "T",
+            26
+          ],
+          [
+            "GC",
+            7
+          ]
+        ],
+        "events": {
+          "join": 871,
+          "split": 170
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 60000,
+        "molecules": 92,
+        "types": 84,
+        "mean_length": 11.130434782608695,
+        "max_length": 24,
+        "entropy": 6.240953260404839,
+        "top": [
+          [
+            "G",
+            8
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "GATATCCCGGCGAT",
+            1
+          ],
+          [
+            "AT",
+            1
+          ],
+          [
+            "GTATAGTATCAACT",
+            1
+          ]
+        ],
+        "events": {
+          "join": 1279,
+          "split": 347
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 80000,
+        "molecules": 86,
+        "types": 80,
+        "mean_length": 11.906976744186046,
+        "max_length": 24,
+        "entropy": 6.2546962953746155,
+        "top": [
+          [
+            "G",
+            4
+          ],
+          [
+            "C",
+            3
+          ],
+          [
+            "A",
+            2
+          ],
+          [
+            "GT",
+            1
+          ],
+          [
+            "ATAGATATA",
+            1
+          ]
+        ],
+        "events": {
+          "join": 1521,
+          "split": 583
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 100000,
+        "molecules": 87,
+        "types": 74,
+        "mean_length": 11.770114942528735,
+        "max_length": 24,
+        "entropy": 5.991666197816084,
+        "top": [
+          [
+            "G",
+            7
+          ],
+          [
+            "T",
+            5
+          ],
+          [
+            "A",
+            4
+          ],
+          [
+            "CTCACTTGCTGCAGC",
+            1
+          ],
+          [
+            "TATGAGAACCA",
+            1
+          ]
+        ],
+        "events": {
+          "join": 1752,
+          "split": 815
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 120000,
+        "molecules": 99,
+        "types": 89,
+        "mean_length": 10.343434343434344,
+        "max_length": 24,
+        "entropy": 6.350471362762066,
+        "top": [
+          [
+            "C",
+            5
+          ],
+          [
+            "A",
+            4
+          ],
+          [
+            "T",
+            4
+          ],
+          [
+            "TGGG",
+            1
+          ],
+          [
+            "TATGAA",
+            1
+          ]
+        ],
+        "events": {
+          "join": 1979,
+          "split": 1054
+        },
+        "catalysts": 0
+      }
+    ],
+    "final_pool": {
+      "TGGG": 1,
+      "TATGAA": 1,
+      "ATAACCCATCTTCAACGCTAAC": 1,
+      "CCCCTATTGCTCCTGAGCTGA": 1,
+      "CAAGCTCATCGCCGGCTTCTG": 1,
+      "CCACGTTCATAAAGGATGGCA": 1,
+      "CGTCTGGTACA": 1,
+      "CGC": 1,
+      "GTAGTCTAC": 1,
+      "A": 4,
+      "T": 4,
+      "TGAAGTAAATCGCC": 1,
+      "CGACTCGGTCG": 1,
+      "CTGCTAGTGTAGTTCAACCAAT": 1,
+      "GTGAATCCGACTTACTGC": 1,
+      "TGAGAGCGGGGAGCTTT": 1,
+      "CCGCCCCTTAATGCTCCGCTCTGG": 1,
+      "CCGAGGGT": 1,
+      "GATAA": 1,
+      "CTGT": 1,
+      "ACATCACTTGCT": 1,
+      "GACGCTGCGGTGCTCTCTAG": 1,
+      "AGGCG": 1,
+      "GGTAACCGAT": 1,
+      "GCATCTGGTC": 1,
+      "CA": 1,
+      "TCTCCCCTACCTGATAATGTAGT": 1,
+      "GTATCCAATATGTATGAGAACCA": 1,
+      "GATAAT": 1,
+      "TATTTCTGCTAACTGGT": 1,
+      "CTCCGTAAACGGGGAGTGAAT": 1,
+      "TTATGCATAAT": 1,
+      "ACGCA": 1,
+      "CTAAGTT": 1,
+      "AATTA": 1,
+      "AAGTGACGG": 1,
+      "ATCGATAATGAGGGAGTGA": 1,
+      "GTATCGAGTAT": 1,
+      "GAGGACTTGTACACTTCTC": 1,
+      "GTTGTGGCA": 1,
+      "CTCGTAGAAATTTTATGCTTCC": 1,
+      "CAAAGCGGTTGGG": 1,
+      "GCTGGGC": 1,
+      "CATCTCTTGAAGCC": 1,
+      "CCATGCGCGACGATAAG": 1,
+      "GAAC": 1,
+      "ATACGGGCACTCTGCGGAAAGGTT": 1,
+      "AAAGCAATCG": 1,
+      "TAAACAGCA": 1,
+      "TC": 1,
+      "ATGCAATACTG": 1,
+      "TTTGCCCTGTT": 1,
+      "CTC": 1,
+      "TTAGATGTT": 1,
+      "CCG": 1,
+      "CCGGGATACCGGCAAGCCACA": 1,
+      "CAAACCCTTGA": 1,
+      "GGATTAATTT": 1,
+      "GCC": 1,
+      "GAATTCCAG": 1,
+      "CTTAGGCAT": 1,
+      "AGTGAATAC": 1,
+      "AAAGTGCACTATCTACATCTTGTC": 1,
+      "ACACTTGCCGAGAAGCTGTGT": 1,
+      "GTGACAGCAAACTGCAA": 1,
+      "C": 5,
+      "GACGGAAGTTCCTTTACA": 1,
+      "GT": 1,
+      "GCGTCGGTGCGTACAGCAGAT": 1,
+      "CCCGCACCATAGGCATCGCCAGCA": 1,
+      "AACTG": 1,
+      "GGAGTAATGTCCG": 1,
+      "TCCGGCGG": 1,
+      "ACCGGGTTGTA": 1,
+      "TTTGCCATTC": 1,
+      "CCGCGCCTTGAATACGAGTG": 1,
+      "TACAAAGCT": 1,
+      "GGGCCTGG": 1,
+      "AGGTCCGACGGTTAGTCAGAT": 1,
+      "CT": 1,
+      "GAACTTACATGG": 1,
+      "GCCCTTTGGGTCTGGCGACA": 1,
+      "CCGA": 1,
+      "GC": 1,
+      "CAACTCTGGTAT": 1,
+      "AAA": 1,
+      "TA": 1,
+      "GCAGA": 1,
+      "G": 1
+    }
+  },
+  {
+    "seed": 1,
+    "mode": "matched",
+    "trace": [
+      {
+        "t": 0,
+        "molecules": 1024,
+        "types": 4,
+        "mean_length": 1,
+        "max_length": 1,
+        "entropy": 2,
+        "top": [
+          [
+            "C",
+            256
+          ],
+          [
+            "G",
+            256
+          ],
+          [
+            "T",
+            256
+          ],
+          [
+            "A",
+            256
+          ]
+        ],
+        "events": {},
+        "catalysts": 0
+      },
+      {
+        "t": 20000,
+        "molecules": 452,
+        "types": 139,
+        "mean_length": 2.265486725663717,
+        "max_length": 10,
+        "entropy": 5.416478665888166,
+        "top": [
+          [
+            "C",
+            61
+          ],
+          [
+            "A",
+            52
+          ],
+          [
+            "T",
+            51
+          ],
+          [
+            "G",
+            47
+          ],
+          [
+            "AC",
+            11
+          ]
+        ],
+        "events": {
+          "join": 680,
+          "split": 108,
+          "catalyzed": 297
+        },
+        "catalysts": 124
+      },
+      {
+        "t": 40000,
+        "molecules": 85,
+        "types": 75,
+        "mean_length": 12.047058823529412,
+        "max_length": 24,
+        "entropy": 6.100394906649579,
+        "top": [
+          [
+            "A",
+            6
+          ],
+          [
+            "C",
+            3
+          ],
+          [
+            "G",
+            2
+          ],
+          [
+            "GC",
+            2
+          ],
+          [
+            "GG",
+            2
+          ]
+        ],
+        "events": {
+          "join": 2619,
+          "split": 1680,
+          "catalyzed": 3481
+        },
+        "catalysts": 1560
+      },
+      {
+        "t": 60000,
+        "molecules": 78,
+        "types": 73,
+        "mean_length": 13.128205128205128,
+        "max_length": 24,
+        "entropy": 6.131556065016095,
+        "top": [
+          [
+            "T",
+            4
+          ],
+          [
+            "A",
+            2
+          ],
+          [
+            "GC",
+            2
+          ],
+          [
+            "TTCAAAGA",
+            1
+          ],
+          [
+            "CAC",
+            1
+          ]
+        ],
+        "events": {
+          "join": 4757,
+          "split": 3811,
+          "catalyzed": 7511
+        },
+        "catalysts": 3380
+      },
+      {
+        "t": 80000,
+        "molecules": 93,
+        "types": 81,
+        "mean_length": 11.010752688172044,
+        "max_length": 24,
+        "entropy": 6.199270203856022,
+        "top": [
+          [
+            "G",
+            5
+          ],
+          [
+            "A",
+            4
+          ],
+          [
+            "C",
+            4
+          ],
+          [
+            "AG",
+            2
+          ],
+          [
+            "T",
+            2
+          ]
+        ],
+        "events": {
+          "join": 6828,
+          "split": 5897,
+          "catalyzed": 11438
+        },
+        "catalysts": 5153
+      },
+      {
+        "t": 100000,
+        "molecules": 81,
+        "types": 78,
+        "mean_length": 12.641975308641975,
+        "max_length": 24,
+        "entropy": 6.265775928810551,
+        "top": [
+          [
+            "A",
+            2
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "GT",
+            2
+          ],
+          [
+            "CACCCTG",
+            1
+          ],
+          [
+            "TTC",
+            1
+          ]
+        ],
+        "events": {
+          "join": 8897,
+          "split": 7954,
+          "catalyzed": 15336
+        },
+        "catalysts": 6895
+      },
+      {
+        "t": 120000,
+        "molecules": 87,
+        "types": 80,
+        "mean_length": 11.770114942528735,
+        "max_length": 24,
+        "entropy": 6.23604694412459,
+        "top": [
+          [
+            "C",
+            4
+          ],
+          [
+            "A",
+            4
+          ],
+          [
+            "T",
+            2
+          ],
+          [
+            "CTTCGGATGGGATCAGATGCC",
+            1
+          ],
+          [
+            "ATGAAGTCGAAGACCGTTCAG",
+            1
+          ]
+        ],
+        "events": {
+          "join": 10992,
+          "split": 10055,
+          "catalyzed": 19298
+        },
+        "catalysts": 8651
+      }
+    ],
+    "final_pool": {
+      "CTTCGGATGGGATCAGATGCC": 1,
+      "ATGAAGTCGAAGACCGTTCAG": 1,
+      "TACCCACTAGAACTGGGGGGTGTC": 1,
+      "GC": 1,
+      "CACTACCGTGGTG": 1,
+      "TTGTGGTGCAGA": 1,
+      "TCATCAACAAGCTCAGAAT": 1,
+      "TGTAGCCTGCAGC": 1,
+      "TTTTCTGTGATGGACCGGG": 1,
+      "C": 4,
+      "CCCATCGAACAGC": 1,
+      "CAGACAAAAAA": 1,
+      "CACGG": 1,
+      "GAAAAATGTCGAGCT": 1,
+      "GGCGCGGTAAGGGT": 1,
+      "ATTACTGTA": 1,
+      "CCTGACCGCAGAAGCGTGCGGC": 1,
+      "CCGGTAAGCCCCGTAT": 1,
+      "TATGTCTTGCCCTGACGGGA": 1,
+      "TGATTGTGCATA": 1,
+      "GTTCGACCGTACTGTTATAGAAGA": 1,
+      "GCACGCTAACGTTGTACTTAACA": 1,
+      "TAAGACTTTGCAATACCTAT": 1,
+      "AACTAAAGCGTAC": 1,
+      "TGAATCCCTAT": 1,
+      "CCT": 1,
+      "GGCTTTAGTTGCCAGTTGC": 1,
+      "GGTGGAGCGTATTCT": 1,
+      "T": 2,
+      "TTCGCGAATTGGGTGTTTCCCCAG": 1,
+      "AC": 1,
+      "A": 4,
+      "CAACTTCTCAATGGCGAGCA": 1,
+      "TCCAAGCGTTCCCT": 1,
+      "TGGAAATAATGACGGCTTAATG": 1,
+      "TT": 1,
+      "TATGTGTTCGGCCTTA": 1,
+      "AAAGTGAACCGTGT": 1,
+      "TGT": 1,
+      "CCA": 1,
+      "TGTTA": 1,
+      "CTAGGCAGCTCAGAA": 1,
+      "TGGATACGTGATGCGACAGCG": 1,
+      "TATTTCGAGCGTTCCCTGCGA": 1,
+      "ACTCAAGCTCTGCT": 1,
+      "CTCTCCAAATATTAGA": 1,
+      "GGGGTGA": 1,
+      "CCTTCTCTCGTAGCGTCA": 1,
+      "ACTCTC": 1,
+      "CCCCCTTTAGTAGAGT": 1,
+      "TAGTGG": 1,
+      "CCTCCAACACA": 1,
+      "GCAAAG": 1,
+      "GCAATGGTTCCCT": 1,
+      "CTGTATATA": 1,
+      "CTAGGGCAAACG": 1,
+      "AGTATCTGTTGAACAAGGCTT": 1,
+      "CGATGGGTTGTCT": 1,
+      "AGGAGCGTTCCATCGCCCCTTG": 1,
+      "CCCAGT": 1,
+      "AGATGGACATACGCGCATTGAA": 1,
+      "CGAAAACGAATGTTGAGAGTCC": 1,
+      "CGGCTAATGATCCATCC": 1,
+      "GAGCTGTA": 1,
+      "AGTGTG": 1,
+      "CTCAGTGGGGT": 1,
+      "GATATACCGTCGATGAGTTAAGGA": 1,
+      "GCTCTTGCCT": 1,
+      "TTCAGCCCTGCGAAT": 1,
+      "TA": 1,
+      "AAA": 1,
+      "CATTTACGTTCCAAA": 1,
+      "GCCT": 1,
+      "CCGTAG": 1,
+      "CCTAGCCAGCCAAA": 1,
+      "CTGAGGG": 1,
+      "GAGCGCGGACAACACAAGC": 1,
+      "CTCGT": 1,
+      "CAGCCTCTAAACA": 1,
+      "CTTC": 1
+    }
+  },
+  {
+    "seed": 1,
+    "mode": "scrambled",
+    "trace": [
+      {
+        "t": 0,
+        "molecules": 1024,
+        "types": 4,
+        "mean_length": 1,
+        "max_length": 1,
+        "entropy": 2,
+        "top": [
+          [
+            "C",
+            256
+          ],
+          [
+            "G",
+            256
+          ],
+          [
+            "T",
+            256
+          ],
+          [
+            "A",
+            256
+          ]
+        ],
+        "events": {},
+        "catalysts": 0
+      },
+      {
+        "t": 20000,
+        "molecules": 484,
+        "types": 137,
+        "mean_length": 2.115702479338843,
+        "max_length": 12,
+        "entropy": 5.2166264164106835,
+        "top": [
+          [
+            "A",
+            70
+          ],
+          [
+            "T",
+            64
+          ],
+          [
+            "G",
+            60
+          ],
+          [
+            "C",
+            55
+          ],
+          [
+            "GC",
+            10
+          ]
+        ],
+        "events": {
+          "join": 645,
+          "catalyzed": 253,
+          "split": 105
+        },
+        "catalysts": 132
+      },
+      {
+        "t": 40000,
+        "molecules": 90,
+        "types": 83,
+        "mean_length": 11.377777777777778,
+        "max_length": 24,
+        "entropy": 6.297300040726042,
+        "top": [
+          [
+            "A",
+            4
+          ],
+          [
+            "G",
+            3
+          ],
+          [
+            "C",
+            3
+          ],
+          [
+            "TCGGTTATC",
+            1
+          ],
+          [
+            "GATGATTTGAGCCTGTCGCGTAA",
+            1
+          ]
+        ],
+        "events": {
+          "join": 2575,
+          "catalyzed": 3368,
+          "split": 1641
+        },
+        "catalysts": 3043
+      },
+      {
+        "t": 60000,
+        "molecules": 79,
+        "types": 78,
+        "mean_length": 12.962025316455696,
+        "max_length": 24,
+        "entropy": 6.2784642924809,
+        "top": [
+          [
+            "G",
+            2
+          ],
+          [
+            "CTAGCGAAGCAGCAGGTCCAC",
+            1
+          ],
+          [
+            "AGTGCAGTCTGGTCAATAGAACG",
+            1
+          ],
+          [
+            "GTGACTCTCACTGC",
+            1
+          ],
+          [
+            "CGAGGGGTCCACCAACCCCAG",
+            1
+          ]
+        ],
+        "events": {
+          "join": 4679,
+          "catalyzed": 7325,
+          "split": 3734
+        },
+        "catalysts": 6896
+      },
+      {
+        "t": 80000,
+        "molecules": 73,
+        "types": 71,
+        "mean_length": 14.027397260273972,
+        "max_length": 24,
+        "entropy": 6.135030038332072,
+        "top": [
+          [
+            "C",
+            2
+          ],
+          [
+            "G",
+            2
+          ],
+          [
+            "TTAACACGCCGACGAAA",
+            1
+          ],
+          [
+            "CTCCTGC",
+            1
+          ],
+          [
+            "GACATTCACTG",
+            1
+          ]
+        ],
+        "events": {
+          "join": 6823,
+          "catalyzed": 11361,
+          "split": 5872
+        },
+        "catalysts": 10810
+      },
+      {
+        "t": 100000,
+        "molecules": 79,
+        "types": 78,
+        "mean_length": 12.962025316455696,
+        "max_length": 24,
+        "entropy": 6.2784642924809,
+        "top": [
+          [
+            "C",
+            2
+          ],
+          [
+            "TTCTCGCAGAGTCCCGGATG",
+            1
+          ],
+          [
+            "GCCAAACAAGCTCAGA",
+            1
+          ],
+          [
+            "AGTT",
+            1
+          ],
+          [
+            "GGTAAGTAGAAAAGGTAGTGT",
+            1
+          ]
+        ],
+        "events": {
+          "join": 8938,
+          "catalyzed": 15352,
+          "split": 7993
+        },
+        "catalysts": 14649
+      },
+      {
+        "t": 120000,
+        "molecules": 83,
+        "types": 75,
+        "mean_length": 12.337349397590362,
+        "max_length": 24,
+        "entropy": 6.149076931320859,
+        "top": [
+          [
+            "G",
+            4
+          ],
+          [
+            "C",
+            3
+          ],
+          [
+            "T",
+            2
+          ],
+          [
+            "GTC",
+            2
+          ],
+          [
+            "A",
+            2
+          ]
+        ],
+        "events": {
+          "join": 11011,
+          "catalyzed": 19285,
+          "split": 10070
+        },
+        "catalysts": 18408
+      }
+    ],
+    "final_pool": {
+      "T": 2,
+      "TCCCGGAAATCTCGTGCAACCT": 1,
+      "GATATCTCAG": 1,
+      "CGCGCCGCA": 1,
+      "CGGAGTTGTCCTGGCCTGGTGTCA": 1,
+      "TCAAGTGAGTA": 1,
+      "GGCTAGCGATTAGAGAAAATCC": 1,
+      "AATTGGGTGTTGGGGTTAC": 1,
+      "ACCCTTTAGGCCC": 1,
+      "AGTACCAAGCATTGAGTCTTGTGG": 1,
+      "CGTCCAGAGGCACCAGC": 1,
+      "TTACGAGAT": 1,
+      "GT": 1,
+      "G": 4,
+      "CGACAGCGGGATATACCTAGGA": 1,
+      "TGTGT": 1,
+      "CGGCGCCTCTGC": 1,
+      "TAAGGTAAAAT": 1,
+      "GCAACTTGA": 1,
+      "CCGCAAAGACG": 1,
+      "GTC": 2,
+      "ACCA": 1,
+      "ATATAGGATG": 1,
+      "CAAGCCTCCTGAAGT": 1,
+      "CGATTACAGAGGAGCTGCCC": 1,
+      "TCAAAGCTCTGAAGATGCTAAC": 1,
+      "GTT": 1,
+      "GATGA": 1,
+      "TACA": 1,
+      "CCAC": 1,
+      "ATG": 1,
+      "ATACTCATT": 1,
+      "TTGACAAATAACGGTTAGCCAGGT": 1,
+      "AAC": 1,
+      "GTAATATTCCTGCGAGA": 1,
+      "TGCGGCCCATGCCTTAGGC": 1,
+      "GACT": 1,
+      "TCGTCACTATGCTGT": 1,
+      "GC": 1,
+      "GTGGAGAGGTATCTCCGATACT": 1,
+      "TATCAAAAGCTCTCCGCAGAAT": 1,
+      "CATTGACGATTCAACGGGCCGTCA": 1,
+      "CGAGATTCGCACGAAGGGGCGT": 1,
+      "A": 2,
+      "CTATA": 1,
+      "CCTATGACCG": 1,
+      "CATGATCAAGGGTGCGAATGTA": 1,
+      "TTCCTTTGGCCCT": 1,
+      "C": 3,
+      "TTTCTAGCAATCTCGACGCTA": 1,
+      "CGCATCCTCCCTAGGT": 1,
+      "TATCGGGACTCAATGGATCAATT": 1,
+      "TGC": 1,
+      "ATTAGTTTCCAGGACCACAG": 1,
+      "CCGGCATATT": 1,
+      "GGGTTATCCTTGTGCCAACG": 1,
+      "TTCTAACCATGTGGAATCATAATT": 1,
+      "TTGGTCTCCTACA": 1,
+      "ACGTAGCTGTATATCGGTCAGCAT": 1,
+      "GGGCGCCGTGCCGGCGGCA": 1,
+      "CCTTTAAATAGGTTTCTTG": 1,
+      "CCTGGTCTTGAAAGCACTCTA": 1,
+      "AACTCCTCACCGTCGGGATTTATC": 1,
+      "GGTCGAAAGTGTACGCCCTAATTT": 1,
+      "AAACCACATCCGGGAGGAAGCA": 1,
+      "GGGCTCCTGAT": 1,
+      "GCAAGCTGGGCTATTCAAGT": 1,
+      "AGGCTCCAACTCTACGCTCGAG": 1,
+      "TTGAAGTCCT": 1,
+      "TAGA": 1,
+      "TAAAGTTAGTA": 1,
+      "CAACGATAA": 1,
+      "ACGACCTGG": 1,
+      "GGGGATAGCTGAT": 1,
+      "CGACCGTTTTCCAGACAATC": 1
+    }
+  },
+  {
+    "seed": 2,
+    "mode": "baseline",
+    "trace": [
+      {
+        "t": 0,
+        "molecules": 1024,
+        "types": 4,
+        "mean_length": 1,
+        "max_length": 1,
+        "entropy": 2,
+        "top": [
+          [
+            "T",
+            256
+          ],
+          [
+            "G",
+            256
+          ],
+          [
+            "A",
+            256
+          ],
+          [
+            "C",
+            256
+          ]
+        ],
+        "events": {},
+        "catalysts": 0
+      },
+      {
+        "t": 20000,
+        "molecules": 624,
+        "types": 99,
+        "mean_length": 1.641025641025641,
+        "max_length": 10,
+        "entropy": 4.379613365359648,
+        "top": [
+          [
+            "T",
+            111
+          ],
+          [
+            "A",
+            101
+          ],
+          [
+            "C",
+            92
+          ],
+          [
+            "G",
+            91
+          ],
+          [
+            "GT",
+            12
+          ]
+        ],
+        "events": {
+          "join": 451,
+          "split": 51
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 40000,
+        "molecules": 291,
+        "types": 157,
+        "mean_length": 3.5189003436426116,
+        "max_length": 21,
+        "entropy": 6.405236694832061,
+        "top": [
+          [
+            "G",
+            25
+          ],
+          [
+            "C",
+            22
+          ],
+          [
+            "T",
+            21
+          ],
+          [
+            "A",
+            20
+          ],
+          [
+            "AA",
+            5
+          ]
+        ],
+        "events": {
+          "join": 898,
+          "split": 165
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 60000,
+        "molecules": 85,
+        "types": 81,
+        "mean_length": 12.047058823529412,
+        "max_length": 24,
+        "entropy": 6.291743877314173,
+        "top": [
+          [
+            "A",
+            4
+          ],
+          [
+            "T",
+            2
+          ],
+          [
+            "TTGATCCGCGTAAAGA",
+            1
+          ],
+          [
+            "GC",
+            1
+          ],
+          [
+            "ACACGCGTCCGCGCACTATCCAGT",
+            1
+          ]
+        ],
+        "events": {
+          "join": 1288,
+          "split": 349
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 80000,
+        "molecules": 88,
+        "types": 85,
+        "mean_length": 11.636363636363637,
+        "max_length": 24,
+        "entropy": 6.3685225277282065,
+        "top": [
+          [
+            "G",
+            4
+          ],
+          [
+            "TTGTGATGCAACGTGAGTCCT",
+            1
+          ],
+          [
+            "CCCATACACC",
+            1
+          ],
+          [
+            "TGGAC",
+            1
+          ],
+          [
+            "GTAGCCAGTCTACCAGGTATCCC",
+            1
+          ]
+        ],
+        "events": {
+          "join": 1486,
+          "split": 550
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 100000,
+        "molecules": 92,
+        "types": 84,
+        "mean_length": 11.130434782608695,
+        "max_length": 24,
+        "entropy": 6.2711784674823,
+        "top": [
+          [
+            "A",
+            5
+          ],
+          [
+            "G",
+            5
+          ],
+          [
+            "GCA",
+            1
+          ],
+          [
+            "TGCCACTGGTCCGCTCTTGA",
+            1
+          ],
+          [
+            "TGTATA",
+            1
+          ]
+        ],
+        "events": {
+          "join": 1704,
+          "split": 772
+        },
+        "catalysts": 0
+      },
+      {
+        "t": 120000,
+        "molecules": 76,
+        "types": 73,
+        "mean_length": 13.473684210526315,
+        "max_length": 24,
+        "entropy": 6.159047414730908,
+        "top": [
+          [
+            "A",
+            3
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "GGTC",
+            1
+          ],
+          [
+            "GGGAAAACGAAGCGATCCTGGTG",
+            1
+          ],
+          [
+            "TGCCACTGGTCCGCTCTTGA",
+            1
+          ]
+        ],
+        "events": {
+          "join": 1945,
+          "split": 997
+        },
+        "catalysts": 0
+      }
+    ],
+    "final_pool": {
+      "GGTC": 1,
+      "GGGAAAACGAAGCGATCCTGGTG": 1,
+      "TGCCACTGGTCCGCTCTTGA": 1,
+      "T": 1,
+      "CAGCACCTCTT": 1,
+      "ATCTGTCGACTTTCAAGTAACCAT": 1,
+      "A": 3,
+      "ACG": 1,
+      "TCGAGGAACAAAAGTCACTCGAGG": 1,
+      "GTAGGCCGGAGACATTGAATTGT": 1,
+      "GCCGCGA": 1,
+      "GCTGCTGAAACACAGGATGCTG": 1,
+      "ACATTACTAAGAGTGTCTGACT": 1,
+      "ATCATCTCTCCAT": 1,
+      "GGCCAAACGGTCACCGAAC": 1,
+      "GGA": 1,
+      "CGTTGATGACTC": 1,
+      "TATCGGAAGACGA": 1,
+      "CCACGA": 1,
+      "CACCCAGTCGTGGTTCACT": 1,
+      "AGTCAAGTAGTGGGGCTGG": 1,
+      "CAAAGTGTGGATTTATGTGAT": 1,
+      "TTGGCAAGGCTAAAGCTCGAGGAC": 1,
+      "GACCCTGTCGTGTGTCAT": 1,
+      "TCTTGTGATCAGA": 1,
+      "TAGGTAGG": 1,
+      "C": 2,
+      "TGACAAGAGCGTGTAACTTT": 1,
+      "AGCTGCGGCTAGATTTGAT": 1,
+      "TCTGCACTA": 1,
+      "CCA": 1,
+      "AAATAAAAGGC": 1,
+      "GA": 1,
+      "GCAATCGCCGCTCCATGCCAATGG": 1,
+      "AAATATCGGT": 1,
+      "GATTGTCAAACTACCAGGAGGTC": 1,
+      "TTGC": 1,
+      "AT": 1,
+      "TCGCCACGATT": 1,
+      "CTATCCTCAGATGATTACCTT": 1,
+      "CGGTACGACATGGCA": 1,
+      "GACGCACTGTACTGTCTGAGTCA": 1,
+      "GTTCAGCAATATTCACG": 1,
+      "AGCCTTCTGATTCACCTGCG": 1,
+      "AGATGAACTGCGTCAAGGCT": 1,
+      "GTGGATTACCCTTGGTTATA": 1,
+      "AAGGTTGAAG": 1,
+      "CCCCTGGTCTGACATTCCCAAAGC": 1,
+      "AAT": 1,
+      "CATATGAGTAGTCCCTTCATG": 1,
+      "TAAATTATGTACAC": 1,
+      "TG": 1,
+      "CTGGTGTCATCCGCCTGA": 1,
+      "CAGTTTAATAGGCATACGAGTTTG": 1,
+      "AGGTCTGGAACTA": 1,
+      "TAATCCCAGTGTATATTCTG": 1,
+      "TGGCCGTCACGCACTGTAACCCTA": 1,
+      "CTCCTAG": 1,
+      "AAACAGGGGCAGACTGGC": 1,
+      "GGTCTCCATGCAGGCTTATGTTC": 1,
+      "GATAGGCCGATCTGGGAC": 1,
+      "AGAT": 1,
+      "TAACTGCCCACCATTACTCG": 1,
+      "ACT": 1,
+      "GC": 1,
+      "TTGCGCCCATGAGCGAGTGGCGCG": 1,
+      "GACTTGTCCGGTTAAGCGT": 1,
+      "CCT": 1,
+      "TGTC": 1,
+      "AACGCGTCCGCGCACTATCCA": 1,
+      "CACCCGCTTC": 1,
+      "TCA": 1,
+      "ATATGACCTAAATGAGTCCGG": 1
+    }
+  },
+  {
+    "seed": 2,
+    "mode": "matched",
+    "trace": [
+      {
+        "t": 0,
+        "molecules": 1024,
+        "types": 4,
+        "mean_length": 1,
+        "max_length": 1,
+        "entropy": 2,
+        "top": [
+          [
+            "T",
+            256
+          ],
+          [
+            "G",
+            256
+          ],
+          [
+            "A",
+            256
+          ],
+          [
+            "C",
+            256
+          ]
+        ],
+        "events": {},
+        "catalysts": 0
+      },
+      {
+        "t": 20000,
+        "molecules": 499,
+        "types": 130,
+        "mean_length": 2.0521042084168335,
+        "max_length": 12,
+        "entropy": 5.055896413619075,
+        "top": [
+          [
+            "G",
+            71
+          ],
+          [
+            "T",
+            66
+          ],
+          [
+            "C",
+            64
+          ],
+          [
+            "A",
+            61
+          ],
+          [
+            "AC",
+            13
+          ]
+        ],
+        "events": {
+          "join": 621,
+          "split": 96,
+          "catalyzed": 230
+        },
+        "catalysts": 103
+      },
+      {
+        "t": 40000,
+        "molecules": 88,
+        "types": 83,
+        "mean_length": 11.636363636363637,
+        "max_length": 24,
+        "entropy": 6.328638720860854,
+        "top": [
+          [
+            "A",
+            3
+          ],
+          [
+            "G",
+            3
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "CGCTAGTCCAATGAGTATT",
+            1
+          ],
+          [
+            "GACAGGTAGACCTGTCGGGAC",
+            1
+          ]
+        ],
+        "events": {
+          "join": 2511,
+          "split": 1575,
+          "catalyzed": 3263
+        },
+        "catalysts": 1442
+      },
+      {
+        "t": 60000,
+        "molecules": 84,
+        "types": 78,
+        "mean_length": 12.19047619047619,
+        "max_length": 24,
+        "entropy": 6.24047352394348,
+        "top": [
+          [
+            "G",
+            3
+          ],
+          [
+            "A",
+            2
+          ],
+          [
+            "T",
+            2
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "GAA",
+            2
+          ]
+        ],
+        "events": {
+          "join": 4667,
+          "split": 3727,
+          "catalyzed": 7364
+        },
+        "catalysts": 3273
+      },
+      {
+        "t": 80000,
+        "molecules": 86,
+        "types": 83,
+        "mean_length": 11.906976744186046,
+        "max_length": 24,
+        "entropy": 6.356497312841633,
+        "top": [
+          [
+            "TG",
+            2
+          ],
+          [
+            "T",
+            2
+          ],
+          [
+            "G",
+            2
+          ],
+          [
+            "TCA",
+            1
+          ],
+          [
+            "CTAATAAAAGGACACCGCGGAC",
+            1
+          ]
+        ],
+        "events": {
+          "join": 6812,
+          "split": 5874,
+          "catalyzed": 11403
+        },
+        "catalysts": 5060
+      },
+      {
+        "t": 100000,
+        "molecules": 86,
+        "types": 83,
+        "mean_length": 11.906976744186046,
+        "max_length": 24,
+        "entropy": 6.347719551188568,
+        "top": [
+          [
+            "G",
+            3
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "GGGTTCCTCTCGTC",
+            1
+          ],
+          [
+            "GACGGCTTGCTCCATCGCGG",
+            1
+          ],
+          [
+            "TCGTACGTTGGATCCGTTCGCTT",
+            1
+          ]
+        ],
+        "events": {
+          "join": 8918,
+          "split": 7980,
+          "catalyzed": 15401
+        },
+        "catalysts": 6860
+      },
+      {
+        "t": 120000,
+        "molecules": 93,
+        "types": 88,
+        "mean_length": 11.010752688172044,
+        "max_length": 24,
+        "entropy": 6.423514859471864,
+        "top": [
+          [
+            "G",
+            3
+          ],
+          [
+            "T",
+            2
+          ],
+          [
+            "GTA",
+            2
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "CGGTCGCAGGCGATTTTAAGCATG",
+            1
+          ]
+        ],
+        "events": {
+          "join": 11006,
+          "split": 10075,
+          "catalyzed": 19329
+        },
+        "catalysts": 8587
+      }
+    ],
+    "final_pool": {
+      "CGGTCGCAGGCGATTTTAAGCATG": 1,
+      "AGAAGG": 1,
+      "AAAAAACGATGGAATTCTCC": 1,
+      "GG": 1,
+      "TGTTGACTTG": 1,
+      "TC": 1,
+      "CGA": 1,
+      "AATTTAAGACGCCGCCCATTGCT": 1,
+      "ACTGGGGTGAGTCTACGCCCCGC": 1,
+      "G": 3,
+      "AAGTTACCCGTGCACGGCGA": 1,
+      "ATAGGCTGTCCAGGCTAGTT": 1,
+      "GACA": 1,
+      "CTG": 1,
+      "ATCGAGATTGTTATGTC": 1,
+      "CGACTTTT": 1,
+      "TGGC": 1,
+      "AAGAAGTGTGATATGCG": 1,
+      "TGCCAGGATCC": 1,
+      "CCAGC": 1,
+      "AATATACCTGCCCATGGCCG": 1,
+      "CATAACTG": 1,
+      "GCCTAATCAC": 1,
+      "GTAGCGTTCCGCTAGGGGTTTGGC": 1,
+      "T": 2,
+      "TGGTACAAATCTTCAT": 1,
+      "TAA": 1,
+      "AAAT": 1,
+      "TGTGTAGATTGGTG": 1,
+      "GCCACCATGTAGAAGTGTCAATG": 1,
+      "AC": 1,
+      "AAAC": 1,
+      "CACTCT": 1,
+      "TCGTTAGTTCGTCAGTACTG": 1,
+      "TTCCAAGCACCTCCG": 1,
+      "AACCAGTCCTGA": 1,
+      "TTACTTCAAAGGGAGTTCGTG": 1,
+      "GTA": 2,
+      "ATACA": 1,
+      "AGTCCCGCCTGGTAC": 1,
+      "GTAGGGCATT": 1,
+      "GCACTGCTAC": 1,
+      "GGTCCTGAGAAACAATTA": 1,
+      "GCCG": 1,
+      "AACG": 1,
+      "TAAGGCGCAGACT": 1,
+      "GGTGAATCCCCCCTGTCAAGCCA": 1,
+      "TTTAATCTAACA": 1,
+      "CGACGTTGTTGTCAGCCACCTCGT": 1,
+      "GGTCTCATCTGAAATAG": 1,
+      "GGTGTGCTTCTA": 1,
+      "GACCAGCAAAAGGAGT": 1,
+      "ACAATGTGCATTCCGGCATGC": 1,
+      "GTTCAAGATGGT": 1,
+      "CTCCGA": 1,
+      "ACA": 1,
+      "ACATACTATCGCTT": 1,
+      "ATATACCGACC": 1,
+      "C": 2,
+      "TTCA": 1,
+      "AACCAC": 1,
+      "TG": 1,
+      "CCTCCGACA": 1,
+      "CCTTAGGGAACACGCGCGGCCAC": 1,
+      "ACGAGCAAGCAT": 1,
+      "GGAGTGGTCTCTGCGATGGAATGC": 1,
+      "CACCCTGCGGTGAGAGCATTGAA": 1,
+      "CATCCCTT": 1,
+      "TT": 1,
+      "CGATCTACGCTCTCACCTTGGT": 1,
+      "CACCAGGGGGAAATC": 1,
+      "CACGCGAAACCGGCA": 1,
+      "GGGGGTGGGCTTATTTGA": 1,
+      "ACATGTG": 1,
+      "CTTACG": 1,
+      "CGTTCTAGCTTAAAATTCG": 1,
+      "TGCATGGGCATTTATACTATG": 1,
+      "TACGTTGACTCGCTGGACGCTTCA": 1,
+      "GGCA": 1,
+      "CTCAGTGTTA": 1,
+      "CTAAA": 1,
+      "TGCAC": 1,
+      "AACTCCATGG": 1,
+      "AAGTGCACGTTGCAGGTAATT": 1,
+      "TAAAGC": 1,
+      "TA": 1,
+      "AT": 1,
+      "GGTATCGTATGC": 1
+    }
+  },
+  {
+    "seed": 2,
+    "mode": "scrambled",
+    "trace": [
+      {
+        "t": 0,
+        "molecules": 1024,
+        "types": 4,
+        "mean_length": 1,
+        "max_length": 1,
+        "entropy": 2,
+        "top": [
+          [
+            "T",
+            256
+          ],
+          [
+            "G",
+            256
+          ],
+          [
+            "A",
+            256
+          ],
+          [
+            "C",
+            256
+          ]
+        ],
+        "events": {},
+        "catalysts": 0
+      },
+      {
+        "t": 20000,
+        "molecules": 487,
+        "types": 125,
+        "mean_length": 2.102669404517454,
+        "max_length": 12,
+        "entropy": 5.126019187549676,
+        "top": [
+          [
+            "G",
+            70
+          ],
+          [
+            "T",
+            64
+          ],
+          [
+            "A",
+            63
+          ],
+          [
+            "C",
+            53
+          ],
+          [
+            "AT",
+            15
+          ]
+        ],
+        "events": {
+          "join": 641,
+          "split": 104,
+          "catalyzed": 265
+        },
+        "catalysts": 153
+      },
+      {
+        "t": 40000,
+        "molecules": 93,
+        "types": 83,
+        "mean_length": 11.010752688172044,
+        "max_length": 24,
+        "entropy": 6.2863655314916125,
+        "top": [
+          [
+            "A",
+            4
+          ],
+          [
+            "T",
+            3
+          ],
+          [
+            "G",
+            3
+          ],
+          [
+            "C",
+            2
+          ],
+          [
+            "GA",
+            2
+          ]
+        ],
+        "events": {
+          "join": 2584,
+          "split": 1653,
+          "catalyzed": 3423
+        },
+        "catalysts": 3103
+      },
+      {
+        "t": 60000,
+        "molecules": 79,
+        "types": 72,
+        "mean_length": 12.962025316455696,
+        "max_length": 24,
+        "entropy": 6.082138026603344,
+        "top": [
+          [
+            "T",
+            4
+          ],
+          [
+            "G",
+            3
+          ],
+          [
+            "C",
+            3
+          ],
+          [
+            "CTGGACTATTAAGCAAGGTTTA",
+            1
+          ],
+          [
+            "AGGGGCGGTGGTCGTCGC",
+            1
+          ]
+        ],
+        "events": {
+          "join": 4652,
+          "split": 3707,
+          "catalyzed": 7284
+        },
+        "catalysts": 6820
+      },
+      {
+        "t": 80000,
+        "molecules": 84,
+        "types": 75,
+        "mean_length": 12.19047619047619,
+        "max_length": 24,
+        "entropy": 6.102263518295423,
+        "top": [
+          [
+            "C",
+            5
+          ],
+          [
+            "G",
+            4
+          ],
+          [
+            "A",
+            3
+          ],
+          [
+            "TCTCACTATTCTGGATCTTTCGT",
+            1
+          ],
+          [
+            "GCGTCCGTCCGATACTACGGC",
+            1
+          ]
+        ],
+        "events": {
+          "join": 6755,
+          "split": 5815,
+          "catalyzed": 11272
+        },
+        "catalysts": 10686
+      },
+      {
+        "t": 100000,
+        "molecules": 73,
+        "types": 72,
+        "mean_length": 14.027397260273972,
+        "max_length": 24,
+        "entropy": 6.162427298606045,
+        "top": [
+          [
+            "A",
+            2
+          ],
+          [
+            "AAACTCTCAGCGCGTCACGAGT",
+            1
+          ],
+          [
+            "CGAAGGGGTCCGAGCGCGG",
+            1
+          ],
+          [
+            "GATATGCTTATTCCC",
+            1
+          ],
+          [
+            "GGCTTCCCCTGATTTTCAGCGGT",
+            1
+          ]
+        ],
+        "events": {
+          "join": 8885,
+          "split": 7934,
+          "catalyzed": 15296
+        },
+        "catalysts": 14564
+      },
+      {
+        "t": 120000,
+        "molecules": 80,
+        "types": 78,
+        "mean_length": 12.8,
+        "max_length": 24,
+        "entropy": 6.26249200111032,
+        "top": [
+          [
+            "G",
+            3
+          ],
+          [
+            "ACCAAATCGACTTCC",
+            1
+          ],
+          [
+            "ACGCAAGAGAGCGAAGGCCGA",
+            1
+          ],
+          [
+            "GGACGGTTATGCACATCTC",
+            1
+          ],
+          [
+            "GTGGTTCGTCATACGTAGA",
+            1
+          ]
+        ],
+        "events": {
+          "join": 11054,
+          "split": 10110,
+          "catalyzed": 19387
+        },
+        "catalysts": 18492
+      }
+    ],
+    "final_pool": {
+      "ACCAAATCGACTTCC": 1,
+      "ACGCAAGAGAGCGAAGGCCGA": 1,
+      "GGACGGTTATGCACATCTC": 1,
+      "GTGGTTCGTCATACGTAGA": 1,
+      "CTA": 1,
+      "CCGTTTTCACAGAAAAGATTT": 1,
+      "CCATCATGGCCTCGCCGCCACC": 1,
+      "TCTGATC": 1,
+      "AGAGGCCGCTTGGTCGGC": 1,
+      "ACAGCCTAT": 1,
+      "ATGTTACCCACTGGGCC": 1,
+      "CCTGGCACTCCAAACGGACTA": 1,
+      "ATT": 1,
+      "GTCGGTACCAATTAGTAACG": 1,
+      "TCGCGGCGTTATGTCTCGG": 1,
+      "TA": 1,
+      "GTATTC": 1,
+      "GGCAACCGTTATCATGGCATA": 1,
+      "CCGAGCATAATCAGGGAGTT": 1,
+      "TCGATGACTGCCTTTGCCAATGGC": 1,
+      "GTTCGGTAGGCAATA": 1,
+      "CTTAGAGCT": 1,
+      "TGGATGTAACTGA": 1,
+      "CGACCTACTCCGATG": 1,
+      "ATTCATGCAACCGCC": 1,
+      "T": 1,
+      "ACATTTATCGATT": 1,
+      "ATGATACGGTATAAGTGCATA": 1,
+      "TAC": 1,
+      "TACTAGAATGGAATACTAGGATTC": 1,
+      "AGTAGTGGGGA": 1,
+      "ACATCACATA": 1,
+      "AC": 1,
+      "CGCACGCGCT": 1,
+      "CCCTTTAGACAGCACTCATTAA": 1,
+      "G": 3,
+      "AGGGCGGCCTCAACCACCATGCCG": 1,
+      "AGGGCTT": 1,
+      "AAAGT": 1,
+      "CGTGTTCTTTGGGAAGCGATAG": 1,
+      "CAAAATCG": 1,
+      "AGAG": 1,
+      "AGATTCGTAATTCAACGTCGG": 1,
+      "ACGGACCCGTCC": 1,
+      "CGCT": 1,
+      "CGTGCTTCAAAGA": 1,
+      "TGT": 1,
+      "GACCATTATGTAGAT": 1,
+      "GTTT": 1,
+      "CTATATAGTAAGGCGG": 1,
+      "ACA": 1,
+      "TTTTGAAGGG": 1,
+      "TGTCCGGTGT": 1,
+      "ACCTTAGTTCAGAAGAACGCT": 1,
+      "TGAGTGCCTAGCCGATGTCG": 1,
+      "ACGGAGAGTGGACTTCTAGTATCT": 1,
+      "GA": 1,
+      "ACCATTACGACCT": 1,
+      "TCTCTTTACAAGGTACCATT": 1,
+      "CGATT": 1,
+      "GGCTCGATTTGGGGTTATCGACAT": 1,
+      "CT": 1,
+      "CAGCCACAAATGATCAAGGATAAG": 1,
+      "CAAGACGGT": 1,
+      "GGGCCGCCAAGTCGTCCTGA": 1,
+      "TTGGTGGTGTCCTAGCCCTGCTC": 1,
+      "AGA": 1,
+      "GT": 1,
+      "CTCTAGCCACCGCGGAAGAGGCTA": 1,
+      "CACACCAGTG": 1,
+      "GCCCCG": 1,
+      "CCA": 1,
+      "TTTATTCAACCTCGCGGGCTC": 1,
+      "CCTCAATCCGCGAATTAGGTGG": 1,
+      "CGTACTATGT": 1,
+      "TTGTGGCCTCACATCAGGGTGGA": 1,
+      "AG": 1,
+      "CCTAATTAAGTATTTA": 1
+    }
+  }
+]
