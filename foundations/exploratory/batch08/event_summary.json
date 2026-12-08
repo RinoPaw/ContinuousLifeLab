@@ -1,0 +1,84 @@
+{
+  "events": 3001,
+  "windows": [
+    {
+      "t": 0,
+      "successful_noncopy": 266,
+      "unique": 265,
+      "repeated": 2,
+      "products": 252,
+      "cyclic_groups": [
+        5,
+        2,
+        2
+      ],
+      "retained_exact_groups": 0
+    },
+    {
+      "t": 500,
+      "successful_noncopy": 258,
+      "unique": 258,
+      "repeated": 0,
+      "products": 217,
+      "cyclic_groups": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "retained_exact_groups": 0
+    },
+    {
+      "t": 1000,
+      "successful_noncopy": 245,
+      "unique": 239,
+      "repeated": 11,
+      "products": 149,
+      "cyclic_groups": [
+        24
+      ],
+      "retained_exact_groups": 0
+    },
+    {
+      "t": 1500,
+      "successful_noncopy": 238,
+      "unique": 217,
+      "repeated": 34,
+      "products": 125,
+      "cyclic_groups": [
+        37,
+        2,
+        2,
+        2,
+        2
+      ],
+      "retained_exact_groups": 0
+    },
+    {
+      "t": 2000,
+      "successful_noncopy": 248,
+      "unique": 229,
+      "repeated": 35,
+      "products": 104,
+      "cyclic_groups": [
+        42
+      ],
+      "retained_exact_groups": 0
+    },
+    {
+      "t": 2500,
+      "successful_noncopy": 212,
+      "unique": 181,
+      "repeated": 50,
+      "products": 96,
+      "cyclic_groups": [
+        36,
+        2,
+        2
+      ],
+      "retained_exact_groups": 0
+    }
+  ]
+}
