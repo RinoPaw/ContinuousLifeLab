@@ -1,0 +1,56 @@
+{
+  "target": "cace470608d9688ccaeffc0f",
+  "support": "e34b4ee250d8865e35acf563",
+  "control": "95b951aa0d954fa1497e3748",
+  "donor": "5f9df0ed577711e772c10abf",
+  "rows": [
+    {
+      "seed": 8101,
+      "mode": "support",
+      "first": 239,
+      "births": 12
+    },
+    {
+      "seed": 8101,
+      "mode": "control",
+      "first": 132,
+      "births": 7
+    },
+    {
+      "seed": 8102,
+      "mode": "support",
+      "first": 821,
+      "births": 2
+    },
+    {
+      "seed": 8102,
+      "mode": "control",
+      "first": 253,
+      "births": 6
+    },
+    {
+      "seed": 8103,
+      "mode": "support",
+      "first": 548,
+      "births": 3
+    },
+    {
+      "seed": 8103,
+      "mode": "control",
+      "first": 111,
+      "births": 8
+    },
+    {
+      "seed": 8104,
+      "mode": "support",
+      "first": 582,
+      "births": 1
+    },
+    {
+      "seed": 8104,
+      "mode": "control",
+      "first": 247,
+      "births": 1
+    }
+  ]
+}
