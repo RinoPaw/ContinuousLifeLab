@@ -1,0 +1,395 @@
+[
+  {
+    "path": "111_222_9201_A",
+    "bridge": 0,
+    "lineage": 0,
+    "lineage_final": 0,
+    "recoveries": []
+  },
+  {
+    "path": "111_222_9201_B",
+    "bridge": 0,
+    "lineage": 0,
+    "lineage_final": 0,
+    "recoveries": []
+  },
+  {
+    "path": "111_222_9201_mix",
+    "bridge": 47,
+    "lineage": 127,
+    "lineage_final": 59,
+    "recoveries": [
+      {
+        "t": 326,
+        "a": "a178253caf5f844e908dfcb1",
+        "b": "3edd0968db824dcf5838bf29",
+        "product": "af6eb4451cd5d8c18089c0a0",
+        "direct": true,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 662,
+        "a": "5b673f61fce788267cbb2116",
+        "b": "98eeffbf930f440f7177092e",
+        "product": "5f9df0ed577711e772c10abf",
+        "direct": false,
+        "parent": "A",
+        "core": false
+      }
+    ]
+  },
+  {
+    "path": "111_222_9202_A",
+    "bridge": 0,
+    "lineage": 0,
+    "lineage_final": 0,
+    "recoveries": []
+  },
+  {
+    "path": "111_222_9202_B",
+    "bridge": 1,
+    "lineage": 3,
+    "lineage_final": 2,
+    "recoveries": []
+  },
+  {
+    "path": "111_222_9202_mix",
+    "bridge": 42,
+    "lineage": 155,
+    "lineage_final": 68,
+    "recoveries": [
+      {
+        "t": 439,
+        "a": "234a84346193a8c5845a8505",
+        "b": "917b603ae7c65728e109add5",
+        "product": "243f56e6c1d89b34a578ad0f",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 441,
+        "a": "f4a0ec02bd28a26e9a06577e",
+        "b": "4e1d9c14904e9c34df2bb7bd",
+        "product": "4c6978974c8f6df7627e603b",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 506,
+        "a": "f744b35ac9c05ac597cdb6a8",
+        "b": "9f9285d1db8ed353550be2d1",
+        "product": "c6f59679d392eae0be53eab5",
+        "direct": true,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 842,
+        "a": "9caa6c2a40a2f9b321374336",
+        "b": "ba5150f549d883465e114cc5",
+        "product": "807ac98963340cc58edff852",
+        "direct": true,
+        "parent": "B",
+        "core": true
+      },
+      {
+        "t": 885,
+        "a": "6c9d14e0053b96adaff73f4f",
+        "b": "4d67130e44eba7a05b5d3d76",
+        "product": "a0831ee4ee900241e3822b13",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 910,
+        "a": "b875e5ee283381c5ba5b20a5",
+        "b": "adeba0e96c8a5121a20d65cc",
+        "product": "11a11a237d5d038ea782b978",
+        "direct": false,
+        "parent": "A",
+        "core": true
+      },
+      {
+        "t": 921,
+        "a": "7a315791c65e1140af9286fe",
+        "b": "1cda164c5a3704ac611a83f8",
+        "product": "c2bd72eda298093ea2d354de",
+        "direct": true,
+        "parent": "A",
+        "core": false
+      }
+    ]
+  },
+  {
+    "path": "111_222_9203_A",
+    "bridge": 0,
+    "lineage": 0,
+    "lineage_final": 0,
+    "recoveries": []
+  },
+  {
+    "path": "111_222_9203_B",
+    "bridge": 0,
+    "lineage": 0,
+    "lineage_final": 0,
+    "recoveries": []
+  },
+  {
+    "path": "111_222_9203_mix",
+    "bridge": 44,
+    "lineage": 163,
+    "lineage_final": 75,
+    "recoveries": [
+      {
+        "t": 542,
+        "a": "1555ba9d72f0823cc0e92e80",
+        "b": "a322720d86e3387ca0639d41",
+        "product": "faee786561470537357dad66",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 757,
+        "a": "e68c575f3df68e000800b3dc",
+        "b": "e0883af1cae629f2f42148a7",
+        "product": "aaf81290076ce3f97a90b239",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 816,
+        "a": "5bcb1a77eb6f624431511e20",
+        "b": "1aaaf54b8b808b14ce7a1bdd",
+        "product": "47f689b37e4bd902739d5ed1",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 922,
+        "a": "00f8ccfb2039163bc5a8e330",
+        "b": "9f9285d1db8ed353550be2d1",
+        "product": "c6f59679d392eae0be53eab5",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      }
+    ]
+  },
+  {
+    "path": "333_444_9201_A",
+    "bridge": 0,
+    "lineage": 0,
+    "lineage_final": 0,
+    "recoveries": []
+  },
+  {
+    "path": "333_444_9201_B",
+    "bridge": 0,
+    "lineage": 0,
+    "lineage_final": 0,
+    "recoveries": []
+  },
+  {
+    "path": "333_444_9201_mix",
+    "bridge": 41,
+    "lineage": 107,
+    "lineage_final": 49,
+    "recoveries": [
+      {
+        "t": 970,
+        "a": "87fc47801c99b98cfdb98b6b",
+        "b": "f47a24d75f07ded1bb466a03",
+        "product": "b4efa7301dfd6ebc227cd672",
+        "direct": false,
+        "parent": "B",
+        "core": true
+      }
+    ]
+  },
+  {
+    "path": "333_444_9202_A",
+    "bridge": 0,
+    "lineage": 0,
+    "lineage_final": 0,
+    "recoveries": []
+  },
+  {
+    "path": "333_444_9202_B",
+    "bridge": 1,
+    "lineage": 1,
+    "lineage_final": 1,
+    "recoveries": []
+  },
+  {
+    "path": "333_444_9202_mix",
+    "bridge": 61,
+    "lineage": 209,
+    "lineage_final": 105,
+    "recoveries": [
+      {
+        "t": 366,
+        "a": "4b4ecce4fd9c5c87dab61ff6",
+        "b": "bc45c5ac9cb767ac17035842",
+        "product": "64d22c2ffc18fa935bc7be62",
+        "direct": true,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 410,
+        "a": "d77177531fb2c2e205af6ff9",
+        "b": "e47310fe7740badf33eae1ea",
+        "product": "a8d32d722091552e6c2a8c68",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 488,
+        "a": "dd3be748ae844fd7ce427503",
+        "b": "dc1f8e3143a8f884bcc09e1b",
+        "product": "8861626b3cdf4a10eaaa9d7d",
+        "direct": false,
+        "parent": "A",
+        "core": false
+      },
+      {
+        "t": 544,
+        "a": "aad9a869017e904e393fca69",
+        "b": "3b82d34922be98459cfa9ae7",
+        "product": "cdfc2dfe77101f7584635826",
+        "direct": true,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 632,
+        "a": "b0b673f2cea8f172a5d3203a",
+        "b": "72d8a9a3219bb222207c0236",
+        "product": "ab28f9e2da9133478eb8a5da",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 645,
+        "a": "6802a201d8b05cf07c1dd4c2",
+        "b": "b8e802cc798d66efd057c659",
+        "product": "6079fa9f0c1f5b27c83cae6b",
+        "direct": true,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 647,
+        "a": "ae16f3c9d02bac339df72c0e",
+        "b": "d63dfeeb34fd3b803682fab2",
+        "product": "fe4a0adb2187cc1f697b85b3",
+        "direct": true,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 777,
+        "a": "6596676ae0531a647b4f74c7",
+        "b": "576382777db316bf53269fb8",
+        "product": "cf6ee642fba9df4d57191589",
+        "direct": true,
+        "parent": "A",
+        "core": false
+      },
+      {
+        "t": 785,
+        "a": "61850b598148fe354cac832d",
+        "b": "91158fc79f4091122ed5a369",
+        "product": "ec0cd26c321ec6acaf484cd2",
+        "direct": true,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 909,
+        "a": "61850b598148fe354cac832d",
+        "b": "264e64ae8f8d3d93245430a8",
+        "product": "ec0cd26c321ec6acaf484cd2",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 979,
+        "a": "b9c324906816b7b61d97a1a0",
+        "b": "80f17ada6336e3e3b4c16354",
+        "product": "15d5aafbe3de06efbf1143fe",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      }
+    ]
+  },
+  {
+    "path": "333_444_9203_A",
+    "bridge": 0,
+    "lineage": 0,
+    "lineage_final": 0,
+    "recoveries": []
+  },
+  {
+    "path": "333_444_9203_B",
+    "bridge": 0,
+    "lineage": 0,
+    "lineage_final": 0,
+    "recoveries": []
+  },
+  {
+    "path": "333_444_9203_mix",
+    "bridge": 54,
+    "lineage": 198,
+    "lineage_final": 90,
+    "recoveries": [
+      {
+        "t": 549,
+        "a": "f81a281bd20641de1adb6139",
+        "b": "11ea772ed172cdb0fac90b24",
+        "product": "ac45b7299aeeadd42bd03bcb",
+        "direct": false,
+        "parent": "A",
+        "core": true
+      },
+      {
+        "t": 768,
+        "a": "a6a6d9b17e62d674188fc39c",
+        "b": "ec2453b3ea6a1c3d3452558f",
+        "product": "fe4a0adb2187cc1f697b85b3",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 814,
+        "a": "788bfe5777971e4b3f2ca111",
+        "b": "405064530e85be096a18d754",
+        "product": "5222e598e97e6231252b416a",
+        "direct": false,
+        "parent": "B",
+        "core": false
+      },
+      {
+        "t": 884,
+        "a": "77179c5597ec2588739cf7df",
+        "b": "83bf2ce10be64008673394b2",
+        "product": "f18d50f738c8409ff34f7e00",
+        "direct": false,
+        "parent": "A",
+        "core": true
+      }
+    ]
+  }
+]
