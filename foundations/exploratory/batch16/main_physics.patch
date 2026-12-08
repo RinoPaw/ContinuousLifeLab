@@ -1,0 +1,89 @@
+--- main_particles.c	2026-12-08 18:30:11.099033224 +0800
++++ main_physics.c	2026-12-08 18:44:19.060674684 +0800
+@@ -6,6 +6,7 @@
+ 
+ #include <stdio.h>
+ #include <stdlib.h>
++#include <math.h>
+ #include <string.h>
+ #include "utilities.h"
+ #include "avlaccess.h"
+@@ -159,7 +160,7 @@
+   fprintf (S->logfp, "\nsimulation terminated: %s\n\n", time_stamp ());
+   print_parameters(S->logfp, S, L->parms);
+   fprintf (S->logfp, "\nlambda reducer status\n\n");
+-  lambda_status (S->logfp);
++  if(!getenv("YUAN_INERT")) lambda_status (S->logfp);
+   fclose (S->logfp);
+   
+   if (S->type_check)
+@@ -295,6 +296,15 @@
+ static REC particles[NP];
+ static double px[NP],py[NP];
+ static int count=0;
++static double charge[NP];
++static double trait(char *s) {
++  int bind=0, app=0;
++  for(;*s;s++) {if(*s==92)bind++;if(*s=='(')app++;}
++  return (bind-app)/(double)(bind+app+1);
++}
++static double signed_delta(double d) {
++ if(d>SIDE/2)d-=SIDE;if(d<-SIDE/2)d+=SIDE;return d;
++}
+ static double wrap(double x) {while(x<0)x+=SIDE;while(x>=SIDE)x-=SIDE;return x;}
+ static double dist2(int a,int b) {
+  double dx=px[a]-px[b],dy=py[a]-py[b];
+@@ -326,6 +336,7 @@
+   }
+   fclose(f);
+  }
++ {int i;for(i=0;i<NP;i++)charge[i]=trait(particles[i].object);}
+ }
+ PRIVATE void particles_dump(char *name) {
+  FILE *f=fopen(name,"w");int i;
+@@ -334,12 +345,29 @@
+  fclose(f);
+ }
+ PRIVATE void L1collide(simulation *S,interpreter *L) {
+- int i,a,b,v,n=0,neighbors[NP];double dx,dy;
++ int i,j,a,b,v,n=0,neighbors[NP];double dx,dy,x,y,d2,f,fx,fy,env;
++ char *force=getenv("YUAN_FORCE");
++ char *field=getenv("YUAN_FIELD");
+  char *mode=getenv("YUAN_PARTICLE_MODE");
+  react *r;
+  for(i=0;i<4;i++) {
+   v=(int)(urn()*NP);dx=urn()-.5;dy=urn()-.5;
+-  px[v]=wrap(px[v]+dx);py[v]=wrap(py[v]+dy);
++  fx=fy=0;
++  if(force && strcmp(force,"none")) {
++    for(j=0;j<NP;j++)if(j!=v) {
++      x=signed_delta(px[j]-px[v]);y=signed_delta(py[j]-py[v]);d2=x*x+y*y;
++      if(d2<.64) f=-.18*(1-d2/.64);
++      else if(d2<R2) f=.035*(1-d2/R2)*(strcmp(force,"material")==0 ? -charge[v]*charge[j] : .15);
++      else f=0;
++      fx+=f*x;fy+=f*y;
++    }
++  }
++  env=field?atof(field):0;
++  if(getenv("YUAN_WASH") && S->bangs>=atoi(getenv("YUAN_WASH")))env=0;
++  fx+=env*charge[v]*sin(6.283185307179586*px[v]/SIDE);
++  if(fx>.5)fx=.5;if(fx<-.5)fx=-.5;
++  if(fy>.5)fy=.5;if(fy<-.5)fy=-.5;
++  px[v]=wrap(px[v]+dx+fx);py[v]=wrap(py[v]+dy+fy);
+  }
+  a=(int)(urn()*NP);
+  for(i=0;i<NP;i++)if(i!=a && dist2(a,i)<=R2)neighbors[n++]=i;
+@@ -349,11 +377,11 @@
+  } else b=neighbors[(int)(urn()*n)];
+  v=neighbors[(int)(urn()*n)];
+  dx=urn()-.5;dy=urn()-.5;
+- r=Reaction(&particles[a],&particles[b],S,L,0);
++ r=getenv("YUAN_INERT") ? NULL : Reaction(&particles[a],&particles[b],S,L,0);
+  fprintf(stdout,"EVENT: %d %d %d %d %d\n",S->bangs,a,b,v,r!=NULL);
+  if(r) {
+   fprintf(stdout,"OP1: %s\nOP2: %s\nDEL: %s\nADD: %s\n",particles[a].object,particles[b].object,particles[v].object,r->product[0]);
+-  free(particles[v].object);particles[v].object=r->product[0];
++  free(particles[v].object);particles[v].object=r->product[0];charge[v]=trait(particles[v].object);
+   if(!mode || strcmp(mode,"fixedbirth")) {
+    px[v]=wrap(px[a]+dx);py[v]=wrap(py[a]+dy);
+   }
