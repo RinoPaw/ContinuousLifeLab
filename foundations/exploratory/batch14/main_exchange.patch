@@ -1,0 +1,39 @@
+--- main_reciprocal.c	2026-12-08 18:22:14.568913484 +0800
++++ main_exchange.c	2026-12-08 18:23:46.461200325 +0800
+@@ -314,18 +314,25 @@
+   fprintf(stdout,"OP1: %s\nOP2: %s\n",A->object,B->object);
+   if(reaction) fprintf(stdout,"P1: %s\n",reaction->product[0]);
+   if(reverse) fprintf(stdout,"P2: %s\n",reverse->product[0]);
+-  /* All modes deposit at most one object; reverse is tested, not deposited.
+-     Both conditions have identical opportunity sampling and reduction budget. */
+-  if(reaction) {
+-    if(!cross || !kind || !strcmp(kind,"unilateral") ||
+-        (!strcmp(kind,"reciprocal") && distinct) ||
+-        (!strcmp(kind,"random") && urn()<.55)) {
+-      fprintf(stdout,"INSERT: %d\n",zone);
+-      add_to_system(zone,reaction->product[0],S,0);
+-    } else free(reaction->product[0]);
+-    free(reaction);
++  /* Only mutual distinct cross-products are deposited in pairs.
++     Exchange routes each product to the other operand's zone. */
++  if(cross && distinct) {
++    int swap=kind && !strcmp(kind,"exchange");
++    fprintf(stdout,"INSERT1: %d\n",swap?other:zone);
++    add_to_system(swap?other:zone,reaction->product[0],S,0);
++    fprintf(stdout,"INSERT2: %d\n",swap?zone:other);
++    add_to_system(swap?zone:other,reverse->product[0],S,0);
++    free(reaction); free(reverse);
++  } else {
++    if(reaction) {
++      if(!cross) {
++        fprintf(stdout,"INSERT1: %d\n",zone);
++        add_to_system(zone,reaction->product[0],S,0);
++      } else free(reaction->product[0]);
++      free(reaction);
++    }
++    if(reverse) {free(reverse->product[0]);free(reverse);}
+   }
+-  if(reverse) {free(reverse->product[0]);free(reverse);}
+ 
+ }
+ 
