@@ -1,0 +1,69 @@
+--- main_spatial.c	2026-12-08 16:13:42.114370825 +0800
++++ main_material.c	2026-12-08 18:09:10.163665270 +0800
+@@ -284,10 +284,27 @@
+ /* this one simply defines the mass action kinetics */
+ /* simplified version for one L1 only */
+ 
++
++/* Contact is a function of the actual common material, not a stored link. */
++static AVL_TREE * comparison_tree;
++static int overlap_count;
++static void match_material(void *unused, REC *node) {
++  int found;
++  REC *other=AVL(FIND,comparison_tree,node->object,&found);
++  if(other) overlap_count += node->instances < other->instances ? node->instances : other->instances;
++}
++static int common_material(simulation *S,int a,int b) {
++  comparison_tree=S->Org[b]->Objects; overlap_count=0;
++  traverse_AVL(S->Org[a]->Objects,match_material);
++  return overlap_count;
++}
++
+ PRIVATE void
+ L1collide (simulation * S, interpreter * L)
+ {
+-  int i, zone, other; double contact;
++  int i,j,k,zone,other, counts[6];
++  double w[6], link[4][4], mean=0,draw,total;
++  char *mode=getenv("YUAN_MATERIAL_MODE");
+   char *p;
+   REC *A;
+   REC *B;
+@@ -295,11 +312,35 @@
+ 
+ /*- choose two objects at random --------------------------*/
+ 
+-  zone=choose_system(S); contact=atof(getenv("YUAN_CONTACT") ? getenv("YUAN_CONTACT") : "0.1"); A=choose_from_system(zone,S);
++  if(S->systems!=4) exit(2);
++  k=0;
++  for(i=0;i<4;i++) for(j=i+1;j<4;j++) {
++    counts[k]=common_material(S,i,j);
++    w[k]=.2+3.0*counts[k]/(counts[k]+4.0);
++    mean+=w[k++]/6.0;
++  }
++  k=0;
++  for(i=0;i<4;i++) {
++    link[i][i]=2.0;
++    for(j=i+1;j<4;j++) {
++      link[i][j]=link[j][i]=mode && !strcmp(mode,"uniform") ? mean :
++          mode && !strcmp(mode,"reverse") ? w[5-k] : w[k];
++      k++;
++    }
++  }
++  if(S->bangs%100==0) {
++    fprintf(stdout,"MATERIAL: %d",S->bangs);
++    for(k=0;k<6;k++) fprintf(stdout," %d",counts[k]);
++    fprintf(stdout,"\n");
++  }
++  zone=choose_system(S); A=choose_from_system(zone,S);
+ 
+   do				/* avoid physical self-collision */
+     {
+-      other=urn()<contact ? choose_system(S) : zone; B=choose_from_system(other,S);
++      total=0; for(j=0;j<4;j++) total+=link[zone][j];
++      draw=urn()*total;
++      for(other=0;other<3;other++) {draw-=link[zone][other]; if(draw<0) break;}
++      B=choose_from_system(other,S);
+     }
+   while (zone == other && strcmp (A->object, B->object) == 0 && A->instances == 1);
+ 
