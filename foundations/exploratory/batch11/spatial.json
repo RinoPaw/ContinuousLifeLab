@@ -1,0 +1,368 @@
+[
+  {
+    "seed": 12001,
+    "contact": 0.0,
+    "cross": 0,
+    "success": 953,
+    "cross_success": 0,
+    "trace": [
+      {
+        "t": 0,
+        "types": [
+          69,
+          103
+        ],
+        "shared": 0,
+        "parent_retention": [
+          128,
+          128
+        ],
+        "novel": 0
+      },
+      {
+        "t": 500,
+        "types": [
+          62,
+          103
+        ],
+        "shared": 0,
+        "parent_retention": [
+          89,
+          52
+        ],
+        "novel": 95
+      },
+      {
+        "t": 1000,
+        "types": [
+          51,
+          97
+        ],
+        "shared": 0,
+        "parent_retention": [
+          66,
+          33
+        ],
+        "novel": 119
+      },
+      {
+        "t": 1500,
+        "types": [
+          46,
+          104
+        ],
+        "shared": 0,
+        "parent_retention": [
+          62,
+          21
+        ],
+        "novel": 132
+      }
+    ]
+  },
+  {
+    "seed": 12001,
+    "contact": 0.1,
+    "cross": 74,
+    "success": 954,
+    "cross_success": 57,
+    "trace": [
+      {
+        "t": 0,
+        "types": [
+          69,
+          103
+        ],
+        "shared": 0,
+        "parent_retention": [
+          128,
+          128
+        ],
+        "novel": 0
+      },
+      {
+        "t": 500,
+        "types": [
+          62,
+          105
+        ],
+        "shared": 1,
+        "parent_retention": [
+          93,
+          43
+        ],
+        "novel": 101
+      },
+      {
+        "t": 1000,
+        "types": [
+          69,
+          104
+        ],
+        "shared": 0,
+        "parent_retention": [
+          77,
+          19
+        ],
+        "novel": 132
+      },
+      {
+        "t": 1500,
+        "types": [
+          76,
+          85
+        ],
+        "shared": 0,
+        "parent_retention": [
+          50,
+          7
+        ],
+        "novel": 141
+      }
+    ]
+  },
+  {
+    "seed": 12001,
+    "contact": 1.0,
+    "cross": 750,
+    "success": 875,
+    "cross_success": 433,
+    "trace": [
+      {
+        "t": 0,
+        "types": [
+          69,
+          103
+        ],
+        "shared": 0,
+        "parent_retention": [
+          128,
+          128
+        ],
+        "novel": 0
+      },
+      {
+        "t": 500,
+        "types": [
+          79,
+          94
+        ],
+        "shared": 5,
+        "parent_retention": [
+          81,
+          59
+        ],
+        "novel": 97
+      },
+      {
+        "t": 1000,
+        "types": [
+          75,
+          100
+        ],
+        "shared": 6,
+        "parent_retention": [
+          61,
+          34
+        ],
+        "novel": 133
+      },
+      {
+        "t": 1500,
+        "types": [
+          83,
+          102
+        ],
+        "shared": 9,
+        "parent_retention": [
+          40,
+          19
+        ],
+        "novel": 159
+      }
+    ]
+  },
+  {
+    "seed": 12002,
+    "contact": 0.0,
+    "cross": 0,
+    "success": 1010,
+    "cross_success": 0,
+    "trace": [
+      {
+        "t": 0,
+        "types": [
+          71,
+          106
+        ],
+        "shared": 0,
+        "parent_retention": [
+          128,
+          128
+        ],
+        "novel": 0
+      },
+      {
+        "t": 500,
+        "types": [
+          60,
+          104
+        ],
+        "shared": 0,
+        "parent_retention": [
+          105,
+          47
+        ],
+        "novel": 88
+      },
+      {
+        "t": 1000,
+        "types": [
+          62,
+          99
+        ],
+        "shared": 0,
+        "parent_retention": [
+          82,
+          22
+        ],
+        "novel": 122
+      },
+      {
+        "t": 1500,
+        "types": [
+          52,
+          88
+        ],
+        "shared": 0,
+        "parent_retention": [
+          86,
+          22
+        ],
+        "novel": 112
+      }
+    ]
+  },
+  {
+    "seed": 12002,
+    "contact": 0.1,
+    "cross": 62,
+    "success": 1039,
+    "cross_success": 40,
+    "trace": [
+      {
+        "t": 0,
+        "types": [
+          71,
+          106
+        ],
+        "shared": 0,
+        "parent_retention": [
+          128,
+          128
+        ],
+        "novel": 0
+      },
+      {
+        "t": 500,
+        "types": [
+          74,
+          107
+        ],
+        "shared": 1,
+        "parent_retention": [
+          95,
+          56
+        ],
+        "novel": 95
+      },
+      {
+        "t": 1000,
+        "types": [
+          62,
+          111
+        ],
+        "shared": 0,
+        "parent_retention": [
+          85,
+          15
+        ],
+        "novel": 140
+      },
+      {
+        "t": 1500,
+        "types": [
+          51,
+          98
+        ],
+        "shared": 0,
+        "parent_retention": [
+          92,
+          10
+        ],
+        "novel": 128
+      }
+    ]
+  },
+  {
+    "seed": 12002,
+    "contact": 1.0,
+    "cross": 772,
+    "success": 999,
+    "cross_success": 513,
+    "trace": [
+      {
+        "t": 0,
+        "types": [
+          71,
+          106
+        ],
+        "shared": 0,
+        "parent_retention": [
+          128,
+          128
+        ],
+        "novel": 0
+      },
+      {
+        "t": 500,
+        "types": [
+          70,
+          99
+        ],
+        "shared": 4,
+        "parent_retention": [
+          84,
+          57
+        ],
+        "novel": 95
+      },
+      {
+        "t": 1000,
+        "types": [
+          73,
+          96
+        ],
+        "shared": 7,
+        "parent_retention": [
+          51,
+          30
+        ],
+        "novel": 127
+      },
+      {
+        "t": 1500,
+        "types": [
+          97,
+          91
+        ],
+        "shared": 7,
+        "parent_retention": [
+          26,
+          27
+        ],
+        "novel": 161
+      }
+    ]
+  }
+]
