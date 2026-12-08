@@ -1,0 +1,42 @@
+--- main_trace.c	2026-12-08 13:14:02.741828446 +0800
++++ main_spatial.c	2026-12-08 16:13:42.114370825 +0800
+@@ -287,7 +287,7 @@
+ PRIVATE void
+ L1collide (simulation * S, interpreter * L)
+ {
+-  int i;
++  int i, zone, other; double contact;
+   char *p;
+   REC *A;
+   REC *B;
+@@ -295,17 +295,17 @@
+ 
+ /*- choose two objects at random --------------------------*/
+ 
+-  A = choose_from_system (0, S);
++  zone=choose_system(S); contact=atof(getenv("YUAN_CONTACT") ? getenv("YUAN_CONTACT") : "0.1"); A=choose_from_system(zone,S);
+ 
+   do				/* avoid physical self-collision */
+     {
+-      B = choose_from_system (0, S);
++      other=urn()<contact ? choose_system(S) : zone; B=choose_from_system(other,S);
+     }
+-  while (strcmp (A->object, B->object) == 0 && A->instances == 1);
++  while (zone == other && strcmp (A->object, B->object) == 0 && A->instances == 1);
+ 
+   /* - make them react --------------------------------------- */
+ 
+-  reaction = Reaction (A, B, S, L, Peep->show);
++  fprintf(stdout,"PATCH: %d %d\n",zone,other); reaction = Reaction (A, B, S, L, Peep->show);
+ 
+   /* - add the products to the reactor ----------------------- */
+   
+@@ -313,7 +313,7 @@
+     {
+       i = -1;
+       while (p = reaction->product[++i]) 
+-	add_to_system (0, p, S, (S->type_check && S->type_save));
++	add_to_system (zone, p, S, (S->type_check && S->type_save));
+       free (reaction);
+     }
+ }
