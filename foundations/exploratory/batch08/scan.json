@@ -1,0 +1,610 @@
+[
+  {
+    "seed": 111,
+    "copy": 0,
+    "trace": [
+      {
+        "t": 0,
+        "types": 256,
+        "retained": 0,
+        "repeated": 0,
+        "max_share": 0.00390625,
+        "mean_length": 328.04296875,
+        "max_length": 3365,
+        "entropy": 8.0
+      },
+      {
+        "t": 500,
+        "types": 245,
+        "retained": 86,
+        "repeated": 18,
+        "max_share": 0.015625,
+        "mean_length": 771.1328125,
+        "max_length": 3987,
+        "entropy": 7.900352441389348
+      },
+      {
+        "t": 1000,
+        "types": 216,
+        "retained": 90,
+        "repeated": 56,
+        "max_share": 0.0234375,
+        "mean_length": 1137.09375,
+        "max_length": 3939,
+        "entropy": 7.568735828148797
+      },
+      {
+        "t": 1500,
+        "types": 173,
+        "retained": 92,
+        "repeated": 102,
+        "max_share": 0.078125,
+        "mean_length": 1200.70703125,
+        "max_length": 3981,
+        "entropy": 6.849145655822043
+      },
+      {
+        "t": 2000,
+        "types": 148,
+        "retained": 82,
+        "repeated": 127,
+        "max_share": 0.109375,
+        "mean_length": 1317.48046875,
+        "max_length": 3987,
+        "entropy": 6.333041884765175
+      },
+      {
+        "t": 2500,
+        "types": 119,
+        "retained": 72,
+        "repeated": 162,
+        "max_share": 0.140625,
+        "mean_length": 1397.54296875,
+        "max_length": 4000,
+        "entropy": 5.803242509968813
+      },
+      {
+        "t": 3000,
+        "types": 115,
+        "retained": 70,
+        "repeated": 168,
+        "max_share": 0.1640625,
+        "mean_length": 1359.9921875,
+        "max_length": 3992,
+        "entropy": 5.763654595007783
+      }
+    ]
+  },
+  {
+    "seed": 111,
+    "copy": 1,
+    "trace": [
+      {
+        "t": 0,
+        "types": 256,
+        "retained": 0,
+        "repeated": 0,
+        "max_share": 0.00390625,
+        "mean_length": 328.04296875,
+        "max_length": 3365,
+        "entropy": 8.0
+      },
+      {
+        "t": 500,
+        "types": 245,
+        "retained": 81,
+        "repeated": 19,
+        "max_share": 0.01171875,
+        "mean_length": 818.54296875,
+        "max_length": 3987,
+        "entropy": 7.905216162084022
+      },
+      {
+        "t": 1000,
+        "types": 221,
+        "retained": 98,
+        "repeated": 51,
+        "max_share": 0.0234375,
+        "mean_length": 1128.23046875,
+        "max_length": 3831,
+        "entropy": 7.64647072865618
+      },
+      {
+        "t": 1500,
+        "types": 188,
+        "retained": 100,
+        "repeated": 89,
+        "max_share": 0.06640625,
+        "mean_length": 1394.27734375,
+        "max_length": 3915,
+        "entropy": 7.133240248847017
+      },
+      {
+        "t": 2000,
+        "types": 160,
+        "retained": 88,
+        "repeated": 120,
+        "max_share": 0.109375,
+        "mean_length": 1470.8125,
+        "max_length": 3995,
+        "entropy": 6.652282190919668
+      },
+      {
+        "t": 2500,
+        "types": 135,
+        "retained": 88,
+        "repeated": 150,
+        "max_share": 0.14453125,
+        "mean_length": 1469.96484375,
+        "max_length": 3925,
+        "entropy": 6.231612866353293
+      },
+      {
+        "t": 3000,
+        "types": 109,
+        "retained": 64,
+        "repeated": 177,
+        "max_share": 0.14453125,
+        "mean_length": 1323.33203125,
+        "max_length": 3896,
+        "entropy": 5.680930855051496
+      }
+    ]
+  },
+  {
+    "seed": 222,
+    "copy": 0,
+    "trace": [
+      {
+        "t": 0,
+        "types": 256,
+        "retained": 0,
+        "repeated": 0,
+        "max_share": 0.00390625,
+        "mean_length": 328.40234375,
+        "max_length": 2779,
+        "entropy": 8.0
+      },
+      {
+        "t": 500,
+        "types": 255,
+        "retained": 106,
+        "repeated": 2,
+        "max_share": 0.0078125,
+        "mean_length": 782.0703125,
+        "max_length": 3922,
+        "entropy": 7.9921875
+      },
+      {
+        "t": 1000,
+        "types": 242,
+        "retained": 128,
+        "repeated": 20,
+        "max_share": 0.01953125,
+        "mean_length": 1050.70703125,
+        "max_length": 3958,
+        "entropy": 7.857951062591405
+      },
+      {
+        "t": 1500,
+        "types": 229,
+        "retained": 120,
+        "repeated": 41,
+        "max_share": 0.015625,
+        "mean_length": 1311.17578125,
+        "max_length": 3958,
+        "entropy": 7.74306860347337
+      },
+      {
+        "t": 2000,
+        "types": 215,
+        "retained": 105,
+        "repeated": 57,
+        "max_share": 0.03125,
+        "mean_length": 1249.953125,
+        "max_length": 3922,
+        "entropy": 7.545225060986054
+      },
+      {
+        "t": 2500,
+        "types": 193,
+        "retained": 76,
+        "repeated": 84,
+        "max_share": 0.05078125,
+        "mean_length": 1036.7109375,
+        "max_length": 3972,
+        "entropy": 7.2048851836256915
+      },
+      {
+        "t": 3000,
+        "types": 190,
+        "retained": 55,
+        "repeated": 92,
+        "max_share": 0.0546875,
+        "mean_length": 990.75390625,
+        "max_length": 3735,
+        "entropy": 7.201085606333959
+      }
+    ]
+  },
+  {
+    "seed": 222,
+    "copy": 1,
+    "trace": [
+      {
+        "t": 0,
+        "types": 256,
+        "retained": 0,
+        "repeated": 0,
+        "max_share": 0.00390625,
+        "mean_length": 328.40234375,
+        "max_length": 2779,
+        "entropy": 8.0
+      },
+      {
+        "t": 500,
+        "types": 255,
+        "retained": 106,
+        "repeated": 2,
+        "max_share": 0.0078125,
+        "mean_length": 782.0703125,
+        "max_length": 3922,
+        "entropy": 7.9921875
+      },
+      {
+        "t": 1000,
+        "types": 240,
+        "retained": 131,
+        "repeated": 26,
+        "max_share": 0.01953125,
+        "mean_length": 1031.83984375,
+        "max_length": 3998,
+        "entropy": 7.852053503980753
+      },
+      {
+        "t": 1500,
+        "types": 222,
+        "retained": 115,
+        "repeated": 54,
+        "max_share": 0.01953125,
+        "mean_length": 1286.796875,
+        "max_length": 3990,
+        "entropy": 7.684008386759449
+      },
+      {
+        "t": 2000,
+        "types": 216,
+        "retained": 111,
+        "repeated": 63,
+        "max_share": 0.0234375,
+        "mean_length": 1486.7265625,
+        "max_length": 3919,
+        "entropy": 7.623813427641413
+      },
+      {
+        "t": 2500,
+        "types": 184,
+        "retained": 98,
+        "repeated": 103,
+        "max_share": 0.04296875,
+        "mean_length": 1327.09765625,
+        "max_length": 3961,
+        "entropy": 7.222244833298159
+      },
+      {
+        "t": 3000,
+        "types": 182,
+        "retained": 75,
+        "repeated": 109,
+        "max_share": 0.0390625,
+        "mean_length": 1063.79296875,
+        "max_length": 3853,
+        "entropy": 7.2137719007922465
+      }
+    ]
+  },
+  {
+    "seed": 333,
+    "copy": 0,
+    "trace": [
+      {
+        "t": 0,
+        "types": 256,
+        "retained": 0,
+        "repeated": 0,
+        "max_share": 0.00390625,
+        "mean_length": 360.1171875,
+        "max_length": 3064,
+        "entropy": 8.0
+      },
+      {
+        "t": 500,
+        "types": 250,
+        "retained": 110,
+        "repeated": 9,
+        "max_share": 0.015625,
+        "mean_length": 752.57421875,
+        "max_length": 3809,
+        "entropy": 7.942363720694674
+      },
+      {
+        "t": 1000,
+        "types": 244,
+        "retained": 121,
+        "repeated": 17,
+        "max_share": 0.03125,
+        "mean_length": 1028.953125,
+        "max_length": 3971,
+        "entropy": 7.864238720694674
+      },
+      {
+        "t": 1500,
+        "types": 209,
+        "retained": 104,
+        "repeated": 61,
+        "max_share": 0.0546875,
+        "mean_length": 1135.95703125,
+        "max_length": 3988,
+        "entropy": 7.419038488627467
+      },
+      {
+        "t": 2000,
+        "types": 183,
+        "retained": 86,
+        "repeated": 96,
+        "max_share": 0.0625,
+        "mean_length": 1061.5703125,
+        "max_length": 3938,
+        "entropy": 7.095793258564171
+      },
+      {
+        "t": 2500,
+        "types": 168,
+        "retained": 72,
+        "repeated": 119,
+        "max_share": 0.046875,
+        "mean_length": 882.13671875,
+        "max_length": 3938,
+        "entropy": 6.983464148620951
+      },
+      {
+        "t": 3000,
+        "types": 151,
+        "retained": 65,
+        "repeated": 129,
+        "max_share": 0.0703125,
+        "mean_length": 861.06640625,
+        "max_length": 3924,
+        "entropy": 6.5275342537960555
+      }
+    ]
+  },
+  {
+    "seed": 333,
+    "copy": 1,
+    "trace": [
+      {
+        "t": 0,
+        "types": 256,
+        "retained": 0,
+        "repeated": 0,
+        "max_share": 0.00390625,
+        "mean_length": 360.1171875,
+        "max_length": 3064,
+        "entropy": 8.0
+      },
+      {
+        "t": 500,
+        "types": 242,
+        "retained": 103,
+        "repeated": 20,
+        "max_share": 0.03125,
+        "mean_length": 679.74609375,
+        "max_length": 3972,
+        "entropy": 7.845664941389348
+      },
+      {
+        "t": 1000,
+        "types": 208,
+        "retained": 110,
+        "repeated": 56,
+        "max_share": 0.0625,
+        "mean_length": 837.6640625,
+        "max_length": 3979,
+        "entropy": 7.295451062591405
+      },
+      {
+        "t": 1500,
+        "types": 162,
+        "retained": 80,
+        "repeated": 108,
+        "max_share": 0.1484375,
+        "mean_length": 871.7265625,
+        "max_length": 3979,
+        "entropy": 6.360894561508035
+      },
+      {
+        "t": 2000,
+        "types": 172,
+        "retained": 69,
+        "repeated": 104,
+        "max_share": 0.09375,
+        "mean_length": 1102.46875,
+        "max_length": 3979,
+        "entropy": 6.753851964827488
+      },
+      {
+        "t": 2500,
+        "types": 173,
+        "retained": 74,
+        "repeated": 113,
+        "max_share": 0.11328125,
+        "mean_length": 1125.0234375,
+        "max_length": 3978,
+        "entropy": 6.814974573730684
+      },
+      {
+        "t": 3000,
+        "types": 159,
+        "retained": 69,
+        "repeated": 126,
+        "max_share": 0.08984375,
+        "mean_length": 1005.87890625,
+        "max_length": 3968,
+        "entropy": 6.704665671279793
+      }
+    ]
+  },
+  {
+    "seed": 444,
+    "copy": 0,
+    "trace": [
+      {
+        "t": 0,
+        "types": 256,
+        "retained": 0,
+        "repeated": 0,
+        "max_share": 0.00390625,
+        "mean_length": 301.125,
+        "max_length": 2567,
+        "entropy": 8.0
+      },
+      {
+        "t": 500,
+        "types": 250,
+        "retained": 102,
+        "repeated": 10,
+        "max_share": 0.01171875,
+        "mean_length": 665.80078125,
+        "max_length": 3560,
+        "entropy": 7.947227441389348
+      },
+      {
+        "t": 1000,
+        "types": 245,
+        "retained": 101,
+        "repeated": 19,
+        "max_share": 0.01171875,
+        "mean_length": 1044.53515625,
+        "max_length": 3949,
+        "entropy": 7.905216162084022
+      },
+      {
+        "t": 1500,
+        "types": 231,
+        "retained": 116,
+        "repeated": 40,
+        "max_share": 0.0234375,
+        "mean_length": 1254.8359375,
+        "max_length": 3949,
+        "entropy": 7.760218445370101
+      },
+      {
+        "t": 2000,
+        "types": 217,
+        "retained": 119,
+        "repeated": 63,
+        "max_share": 0.0234375,
+        "mean_length": 1497.19140625,
+        "max_length": 3921,
+        "entropy": 7.631625927641413
+      },
+      {
+        "t": 2500,
+        "types": 182,
+        "retained": 110,
+        "repeated": 99,
+        "max_share": 0.04296875,
+        "mean_length": 1780.17578125,
+        "max_length": 3974,
+        "entropy": 7.163574716076855
+      },
+      {
+        "t": 3000,
+        "types": 161,
+        "retained": 83,
+        "repeated": 128,
+        "max_share": 0.05859375,
+        "mean_length": 1623.10546875,
+        "max_length": 3981,
+        "entropy": 6.8497624017605325
+      }
+    ]
+  },
+  {
+    "seed": 444,
+    "copy": 1,
+    "trace": [
+      {
+        "t": 0,
+        "types": 256,
+        "retained": 0,
+        "repeated": 0,
+        "max_share": 0.00390625,
+        "mean_length": 301.125,
+        "max_length": 2567,
+        "entropy": 8.0
+      },
+      {
+        "t": 500,
+        "types": 248,
+        "retained": 91,
+        "repeated": 13,
+        "max_share": 0.015625,
+        "mean_length": 758.54296875,
+        "max_length": 3986,
+        "entropy": 7.926738720694674
+      },
+      {
+        "t": 1000,
+        "types": 234,
+        "retained": 94,
+        "repeated": 31,
+        "max_share": 0.0234375,
+        "mean_length": 1157.640625,
+        "max_length": 3996,
+        "entropy": 7.765082166064775
+      },
+      {
+        "t": 1500,
+        "types": 211,
+        "retained": 102,
+        "repeated": 64,
+        "max_share": 0.03125,
+        "mean_length": 1303.46484375,
+        "max_length": 3928,
+        "entropy": 7.511969933712705
+      },
+      {
+        "t": 2000,
+        "types": 181,
+        "retained": 91,
+        "repeated": 100,
+        "max_share": 0.04296875,
+        "mean_length": 1526.0234375,
+        "max_length": 3949,
+        "entropy": 7.113750936771529
+      },
+      {
+        "t": 2500,
+        "types": 153,
+        "retained": 85,
+        "repeated": 132,
+        "max_share": 0.0703125,
+        "mean_length": 1324.21484375,
+        "max_length": 3930,
+        "entropy": 6.58865729764046
+      },
+      {
+        "t": 3000,
+        "types": 135,
+        "retained": 64,
+        "repeated": 148,
+        "max_share": 0.1484375,
+        "mean_length": 1046.87109375,
+        "max_length": 3981,
+        "entropy": 6.083345586030448
+      }
+    ]
+  }
+]
