@@ -1,0 +1,15 @@
+from pathlib import Path
+p=Path('/mnt/c/Users/rino/yuan-foundations/batch26')
+s=(p/'assembly.cpp').read_text(encoding='utf-8-sig')
+s=s.replace('vector<array<int,2>> in,out;', 'vector<array<int,3>> in; vector<array<int,2>> out;')
+s=s.replace('vector<int> g,x;', 'vector<int> g,h,x;')
+s=s.replace('in(N,{-1,-1}),out(N,{-1,-1}),g(N),x(N)', 'in(N,{-1,-1,-1}),out(N,{-1,-1}),g(N),h(N),x(N)')
+s=s.replace('g[i]=r()%4;x[i]=r()%2;', 'g[i]=r()%4;h[i]=(g[i]+1+r()%3)%4;x[i]=r()%2;')
+s=s.replace('x[i]=gate(g[i],a,b);','x[i]=gate(get(i,2,t)?h[i]:g[i],a,b);')
+s=s.replace('int p=rnd(2),u=', 'int p=rnd(3),u=')
+s=s.replace('out[u][q]>=0||in[i][1-p]==u','out[u][q]>=0||find(in[i].begin(),in[i].end(),u)!=in[i].end()')
+s=s.replace('assert(in[i][0]<0||in[i][0]!=in[i][1]);','for(int p=0;p<3;p++)for(int q=p+1;q<3;q++)assert(in[i][p]<0||in[i][p]!=in[i][q]);')
+s=s.replace('assert(in[b][0]==i||in[b][1]==i);','assert(find(in[b].begin(),in[b].end(),i)!=in[b].end());')
+s=s.replace('<<g[i]<<" "<<x[i]<<" "<<in[i][0]<<" "<<in[i][1]', '<<g[i]+4*h[i]<<" "<<x[i]<<" "<<in[i][0]<<" "<<in[i][1]<<" "<<in[i][2]')
+assert 'rnd(3)' in s and 'get(i,2,t)?h[i]' in s
+(p/'control_assembly.cpp').write_text(s)
