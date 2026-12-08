@@ -1,0 +1,64 @@
+--- main_spatial.c	2026-12-08 16:13:42.114370825 +0800
++++ main_adaptive.c	2026-12-08 16:21:40.272789509 +0800
+@@ -287,7 +287,9 @@
+ PRIVATE void
+ L1collide (simulation * S, interpreter * L)
+ {
+-  int i, zone, other; double contact;
++  int i, zone, other, j, mode, success; double draw, total, fake, target;
++  static double link[4][4]; static int initialized=0;
++  char *kind=getenv("YUAN_LINK_MODE");
+   char *p;
+   REC *A;
+   REC *B;
+@@ -295,11 +297,28 @@
+ 
+ /*- choose two objects at random --------------------------*/
+ 
+-  zone=choose_system(S); contact=atof(getenv("YUAN_CONTACT") ? getenv("YUAN_CONTACT") : "0.1"); A=choose_from_system(zone,S);
++  mode = kind && strcmp(kind,"adaptive")==0 ? 1 : kind && strcmp(kind,"random")==0 ? 2 : 0;
++  if(S->systems!=4) exit(2);
++  if(!initialized) {
++    for(i=0;i<4;i++) for(j=0;j<4;j++) link[i][j]= i==j ? 2.0 : 0.62;
++    if(getenv("YUAN_WEIGHTS")) {
++      double v[6]; int k=0;
++      if(sscanf(getenv("YUAN_WEIGHTS"),"%lf,%lf,%lf,%lf,%lf,%lf",v,v+1,v+2,v+3,v+4,v+5)!=6) exit(3);
++      for(i=0;i<4;i++) for(j=i+1;j<4;j++) {
++        if(v[k]<.05 || v[k]>1) exit(4);
++        link[i][j]=link[j][i]=v[k++];
++      }
++    }
++    initialized=1;
++  }
++  zone=choose_system(S); A=choose_from_system(zone,S);
+ 
+   do				/* avoid physical self-collision */
+     {
+-      other=urn()<contact ? choose_system(S) : zone; B=choose_from_system(other,S);
++      total=0; for(j=0;j<4;j++) total+=link[zone][j];
++      draw=urn()*total;
++      for(other=0;other<3;other++) {draw-=link[zone][other]; if(draw<0) break;}
++      B=choose_from_system(other,S);
+     }
+   while (zone == other && strcmp (A->object, B->object) == 0 && A->instances == 1);
+ 
+@@ -307,6 +326,19 @@
+ 
+   fprintf(stdout,"PATCH: %d %d\n",zone,other); reaction = Reaction (A, B, S, L, Peep->show);
+ 
++  success=(reaction!=NULL);
++  fake=urn();
++  if(zone!=other && mode) {
++    target=.05+.95*(mode==1 ? success : fake<.6);
++    link[zone][other]+=.08*(target-link[zone][other]);
++    link[other][zone]=link[zone][other];
++  }
++  if(S->bangs%250==0) {
++    fprintf(stdout,"LINK: %d",S->bangs);
++    for(i=0;i<4;i++) for(j=i+1;j<4;j++) fprintf(stdout," %.9f",link[i][j]);
++    fprintf(stdout,"\n");
++  }
++
+   /* - add the products to the reactor ----------------------- */
+   
+   if (reaction)
