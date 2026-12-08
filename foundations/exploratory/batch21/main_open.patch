@@ -1,0 +1,41 @@
+--- main_turnover.c	2026-12-08 19:34:55.547235505 +0800
++++ main_open.c	2026-12-08 19:41:20.585354560 +0800
+@@ -300,6 +300,18 @@
+ static REC residue[NP];
+ static double rx[NP],ry[NP];
+ static int rc=0;
++static char *feedterms[64];static int feedcount=0;
++static void load_feed(void) {
++ char buf[BUFSIZE];FILE *f;
++ if(!getenv("YUAN_FEED_FILE"))return;
++ f=fopen(getenv("YUAN_FEED_FILE"),"r");if(!f)exit(11);
++ while(fgets(buf,sizeof(buf),f)){
++   char *end=strchr(buf,10);if(end)*end=0;
++   if(!*buf || feedcount>=64)exit(12);
++   feedterms[feedcount++]=strdup(buf);
++ }
++ fclose(f);
++}
+ static double dist_res(int a,int b) {
+  double dx=px[a]-rx[b],dy=py[a]-ry[b];
+  if(dx>SIDE/2)dx-=SIDE;if(dx<-SIDE/2)dx+=SIDE;
+@@ -346,6 +358,7 @@
+   fclose(f);
+  }
+  {int i;for(i=0;i<NP;i++)charge[i]=trait(particles[i].object);}
++ load_feed();
+  if(getenv("YUAN_RESIDUE_STATE")) {
+   FILE *f=fopen(getenv("YUAN_RESIDUE_STATE"),"r");
+   int k,n;double x,y;char buf[BUFSIZE];
+@@ -399,6 +412,11 @@
+   rslot=(int)(urn()*NP);dx=urn()-.5;dy=urn()-.5;
+   if(rslot<rc) {rx[rslot]=wrap(rx[rslot]+dx);ry[rslot]=wrap(ry[rslot]+dy);}
+  }
++ if(feedcount && rc==NP && S->bangs%atoi(getenv("YUAN_FEED_PERIOD"))==0) {
++   int q=(int)(urn()*NP), m=(int)(urn()*feedcount);
++   free(residue[q].object);residue[q].object=strdup(feedterms[m]);
++   fprintf(stdout,"FEED: %d %d %s\n",S->bangs,q,residue[q].object);
++ }
+  a=(int)(urn()*NP);
+  for(i=0;i<NP;i++)if(i!=a && dist2(a,i)<=R2)neighbors[n++]=i;
+  if(!n){fprintf(stdout,"MISS: %d\n",S->bangs);return;}
