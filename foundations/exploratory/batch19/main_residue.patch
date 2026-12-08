@@ -1,0 +1,91 @@
+--- main_physics.c	2026-12-08 19:13:25.090606272 +0800
++++ main_residue.c	2026-12-08 19:15:13.446569704 +0800
+@@ -297,6 +297,15 @@
+ static double px[NP],py[NP];
+ static int count=0;
+ static double charge[NP];
++static REC residue[NP];
++static double rx[NP],ry[NP];
++static int rc=0;
++static double dist_res(int a,int b) {
++ double dx=px[a]-rx[b],dy=py[a]-ry[b];
++ if(dx>SIDE/2)dx-=SIDE;if(dx<-SIDE/2)dx+=SIDE;
++ if(dy>SIDE/2)dy-=SIDE;if(dy<-SIDE/2)dy+=SIDE;
++ return dx*dx+dy*dy;
++}
+ static double trait(char *s) {
+   int bind=0, app=0;
+   for(;*s;s++) {if(*s==92)bind++;if(*s=='(')app++;}
+@@ -337,16 +346,31 @@
+   fclose(f);
+  }
+  {int i;for(i=0;i<NP;i++)charge[i]=trait(particles[i].object);}
++ if(getenv("YUAN_RESIDUE_STATE")) {
++  FILE *f=fopen(getenv("YUAN_RESIDUE_STATE"),"r");
++  int k,n;double x,y;char buf[BUFSIZE];
++  if(!f)exit(9);
++  while((n=fscanf(f,"%d %lf %lf %9999s",&k,&x,&y,buf))!=EOF) {
++   if(n!=4 || rc>=NP || k!=rc || x<0 || x>=SIDE || y<0 || y>=SIDE)exit(10);
++   residue[rc]=particles[0];residue[rc].object=strdup(buf);rx[rc]=x;ry[rc]=y;rc++;
++  }
++  fclose(f);
++ }
+ }
+ PRIVATE void particles_dump(char *name) {
+  FILE *f=fopen(name,"w");int i;
+  if(!f)exit(5);
+  for(i=0;i<NP;i++)fprintf(f,"%d %.17g %.17g %s\n",i,px[i],py[i],particles[i].object);
+  fclose(f);
++ {char filename[512];snprintf(filename,sizeof(filename),"%s.residue",name);
++ f=fopen(filename,"w");if(!f)exit(8);
++ for(i=0;i<rc;i++)fprintf(f,"%d %.17g %.17g %s\n",i,rx[i],ry[i],residue[i].object);
++ fclose(f);}
+ }
+ PRIVATE void L1collide(simulation *S,interpreter *L) {
+- int i,j,a,b,v,n=0,neighbors[NP];double dx,dy,x,y,d2,f,fx,fy,env;
++ int i,j,a,b,v,n=0,neighbors[NP], nr=0,near_res[NP], isres=0,rslot; REC *operand;double dx,dy,x,y,d2,f,fx,fy,env;
+  char *force=getenv("YUAN_FORCE");
++ char *environment=getenv("YUAN_RESIDUE");
+  char *field=getenv("YUAN_FIELD");
+  char *mode=getenv("YUAN_PARTICLE_MODE");
+  react *r;
+@@ -369,19 +393,35 @@
+   if(fy>.5)fy=.5;if(fy<-.5)fy=-.5;
+   px[v]=wrap(px[v]+dx+fx);py[v]=wrap(py[v]+dy+fy);
+  }
++ for(i=0;i<4;i++) {
++  rslot=(int)(urn()*NP);dx=urn()-.5;dy=urn()-.5;
++  if(rslot<rc) {rx[rslot]=wrap(rx[rslot]+dx);ry[rslot]=wrap(ry[rslot]+dy);}
++ }
+  a=(int)(urn()*NP);
+  for(i=0;i<NP;i++)if(i!=a && dist2(a,i)<=R2)neighbors[n++]=i;
+  if(!n){fprintf(stdout,"MISS: %d\n",S->bangs);return;}
+  if(mode && !strcmp(mode,"global")) {
+   b=(int)(urn()*(NP-1));if(b>=a)b++;
+  } else b=neighbors[(int)(urn()*n)];
++ for(i=0;i<rc;i++) if(dist_res(a,i)<=R2)near_res[nr++]=i;
++ if(urn()<.35 && rc && environment && strcmp(environment,"closed")) {
++  if(!strcmp(environment,"global")){b=(int)(urn()*rc);isres=1;}
++  else if(nr){b=near_res[(int)(urn()*nr)];isres=1;}
++ }
++ operand=isres?&residue[b]:&particles[b];
+  v=neighbors[(int)(urn()*n)];
+  dx=urn()-.5;dy=urn()-.5;
+- r=getenv("YUAN_INERT") ? NULL : Reaction(&particles[a],&particles[b],S,L,0);
+- fprintf(stdout,"EVENT: %d %d %d %d %d\n",S->bangs,a,b,v,r!=NULL);
++ r=getenv("YUAN_INERT") ? NULL : Reaction(&particles[a],operand,S,L,0);
++ fprintf(stdout,"EVENT: %d %d %d %d %d %d\n",S->bangs,a,b,v,r!=NULL,isres);
+  if(r) {
+-  fprintf(stdout,"OP1: %s\nOP2: %s\nDEL: %s\nADD: %s\n",particles[a].object,particles[b].object,particles[v].object,r->product[0]);
+-  free(particles[v].object);particles[v].object=r->product[0];charge[v]=trait(particles[v].object);
++  fprintf(stdout,"OP1: %s\nOP2: %s\nDEL: %s\nADD: %s\n",particles[a].object,operand->object,particles[v].object,r->product[0]);
++  rslot=(int)(urn()*NP);
++  if(rc<NP)rslot=rc++;
++  else free(residue[rslot].object);
++  residue[rslot]=particles[v];
++  rx[rslot]=px[v];ry[rslot]=py[v];
++  fprintf(stdout,"RES: %d %s\n",rslot,residue[rslot].object);
++  particles[v].object=r->product[0];charge[v]=trait(particles[v].object);
+   if(!mode || strcmp(mode,"fixedbirth")) {
+    px[v]=wrap(px[a]+dx);py[v]=wrap(py[a]+dy);
+   }
