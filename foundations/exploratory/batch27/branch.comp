@@ -1,0 +1,48 @@
+#version 450
+layout(local_size_x=64) in;
+layout(set=0,binding=0,std430) buffer State {uint d[];};
+layout(push_constant) uniform Config {uint W;uint steps;uint mode;uint ar;uint cr;uint clamp;} c;
+const uint N=64u,H=8u,EMPTY=64u;
+uint w;
+uint at(uint k){return k*c.W+w;}
+uint get(uint k){return d[at(k)];}
+void put(uint k,uint v){d[at(k)]=v;}
+uint base(uint i){return H+9u*i;}
+uint rnd(inout uint r){r^=r<<13;r^=r>>17;r^=r<<5;return r;}
+uint bit(uint i){return get(base(i))&1u;}
+uint inputBit(uint i,uint p,uint t){uint a=get(base(i)+1u+p);return a==EMPTY?((i/8u+p+t/1024u)&1u):bit(a);}
+uint logic(uint k,uint a,uint b){return k==0u?a^b:k==1u?1u-(a&b):k==2u?a&b:a|b;}
+const int dx[12]=int[12](-2,-1,-1,-1,0,0,0,0,1,1,1,2);
+const int dy[12]=int[12](0,-1,0,1,-2,-1,1,2,-1,0,1,0);
+void main(){
+ w=gl_GlobalInvocationID.x;if(w>=c.W)return;
+ uint r=get(0),t=get(1),joins=get(2),cuts=get(3),flips=get(4),ja=get(5),ca=get(6);
+ for(uint k=0;k<c.steps;k++,t++){
+  uint i=rnd(r)%N,ib=base(i),g=get(ib),a=inputBit(i,0,t),b=inputBit(i,1,t),s=inputBit(i,2,t);
+  uint v=logic((g>>(s==0u?1u:3u))&3u,a,b);
+  uint tag=get(7),dst=tag&63u,port=(tag>>6u)&3u,src0=(tag>>8u)&63u,birth=tag>>14u;
+  if(tag!=0u && i==dst && port==2u && get(ib+3u)==src0 && get(ib+8u)==birth){
+   put(584u,get(584u)+1u);
+   if(c.clamp!=0u){uint ns=c.clamp-1u;uint alt=logic((g>>(ns==0u?1u:3u))&3u,a,b);put(585u,get(585u)+uint(alt!=v));v=alt;s=ns;}
+  }
+  flips+=uint((g&1u)!=v);put(ib,(g&~1u)|v);
+  if(rnd(r)%10000u>=4000u)continue;
+  uint p=rnd(r)%3u,off=rnd(r)%12u,q=rnd(r)%2u,coin=rnd(r)%10000u;
+  uint u=uint((int(i/8u)+dx[off]+8)%8*8+(int(i%8u)+dy[off]+8)%8),ub=base(u);
+  uint src=get(ib+1u+p);
+  if(src==EMPTY){
+   if(get(ub+4u+q)!=EMPTY||get(ib+1u)==u||get(ib+2u)==u||get(ib+3u)==u)continue;
+   ja++;uint factor=c.mode==1u?(bit(u)==1u?9u:1u):c.mode==2u?(bit(u)!=v?9u:1u):5u;
+   if(c.mode>=3u){uint z=s^uint(c.mode==4u);factor=z==1u?8u:2u;}
+   if(coin<min(10000u,c.ar*factor/5u)){put(ib+1u+p,u);put(ub+4u+q,i);put(ib+6u+p,t+1u);joins++;}
+  }else{
+   ca++;uint factor=c.mode==1u?(bit(src)==1u?1u:9u):c.mode==2u?(bit(src)==v?1u:9u):5u;
+   if(c.mode>=3u){uint z=s^uint(c.mode==4u);factor=z==1u?2u:8u;}
+   if(coin<min(10000u,c.cr*factor/5u)){
+    uint sb=base(src),op=get(sb+4u)==i?4u:5u;
+    put(sb+op,EMPTY);put(ib+1u+p,EMPTY);put(ib+6u+p,0u);cuts++;
+   }
+  }
+ }
+ put(0,r);put(1,t);put(2,joins);put(3,cuts);put(4,flips);put(5,ja);put(6,ca);
+}
