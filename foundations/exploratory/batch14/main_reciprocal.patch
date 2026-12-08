@@ -1,0 +1,59 @@
+--- main_spatial.c	2026-12-08 16:13:42.114370825 +0800
++++ main_reciprocal.c	2026-12-08 18:22:14.568913484 +0800
+@@ -287,11 +287,12 @@
+ PRIVATE void
+ L1collide (simulation * S, interpreter * L)
+ {
+-  int i, zone, other; double contact;
++  int i, zone, other, mutual, distinct, cross; double contact;
+   char *p;
+   REC *A;
+   REC *B;
+-  react *reaction;
++  react *reaction, *reverse;
++  char *kind=getenv("YUAN_RECIPROCAL");
+ 
+ /*- choose two objects at random --------------------------*/
+ 
+@@ -303,19 +304,29 @@
+     }
+   while (zone == other && strcmp (A->object, B->object) == 0 && A->instances == 1);
+ 
+-  /* - make them react --------------------------------------- */
++  /* Compute both products before either population is changed. */
++  cross=(zone!=other);
++  reaction=Reaction(A,B,S,L,0);
++  reverse=cross ? Reaction(B,A,S,L,0) : NULL;
++  mutual=(reaction!=NULL && reverse!=NULL);
++  distinct=mutual && strcmp(reaction->product[0],reverse->product[0])!=0;
++  fprintf(stdout,"EVENT: %d %d %d %d %d %d %d\n",S->bangs,zone,other,reaction!=NULL,reverse!=NULL,mutual,distinct);
++  fprintf(stdout,"OP1: %s\nOP2: %s\n",A->object,B->object);
++  if(reaction) fprintf(stdout,"P1: %s\n",reaction->product[0]);
++  if(reverse) fprintf(stdout,"P2: %s\n",reverse->product[0]);
++  /* All modes deposit at most one object; reverse is tested, not deposited.
++     Both conditions have identical opportunity sampling and reduction budget. */
++  if(reaction) {
++    if(!cross || !kind || !strcmp(kind,"unilateral") ||
++        (!strcmp(kind,"reciprocal") && distinct) ||
++        (!strcmp(kind,"random") && urn()<.55)) {
++      fprintf(stdout,"INSERT: %d\n",zone);
++      add_to_system(zone,reaction->product[0],S,0);
++    } else free(reaction->product[0]);
++    free(reaction);
++  }
++  if(reverse) {free(reverse->product[0]);free(reverse);}
+ 
+-  fprintf(stdout,"PATCH: %d %d\n",zone,other); reaction = Reaction (A, B, S, L, Peep->show);
+-
+-  /* - add the products to the reactor ----------------------- */
+-  
+-  if (reaction)
+-    {
+-      i = -1;
+-      while (p = reaction->product[++i]) 
+-	add_to_system (zone, p, S, (S->type_check && S->type_save));
+-      free (reaction);
+-    }
+ }
+ 
+ /*----------------------------------------------------------------------*/
