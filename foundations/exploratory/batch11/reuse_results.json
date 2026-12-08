@@ -1,0 +1,322 @@
+[
+  {
+    "case": 0,
+    "seed": 11001,
+    "mode": "drop",
+    "first": null,
+    "births": 0,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "a178253caf5f844e908dfcb1"
+  },
+  {
+    "case": 0,
+    "seed": 11001,
+    "mode": "control",
+    "first": null,
+    "births": 0,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "a178253caf5f844e908dfcb1"
+  },
+  {
+    "case": 0,
+    "seed": 11002,
+    "mode": "drop",
+    "first": null,
+    "births": 0,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "a178253caf5f844e908dfcb1"
+  },
+  {
+    "case": 0,
+    "seed": 11002,
+    "mode": "control",
+    "first": null,
+    "births": 0,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "a178253caf5f844e908dfcb1"
+  },
+  {
+    "case": 0,
+    "seed": 11003,
+    "mode": "drop",
+    "first": null,
+    "births": 0,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "a178253caf5f844e908dfcb1"
+  },
+  {
+    "case": 0,
+    "seed": 11003,
+    "mode": "control",
+    "first": null,
+    "births": 0,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "a178253caf5f844e908dfcb1"
+  },
+  {
+    "case": 0,
+    "seed": 11004,
+    "mode": "drop",
+    "first": 531,
+    "births": 1,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "a178253caf5f844e908dfcb1"
+  },
+  {
+    "case": 0,
+    "seed": 11004,
+    "mode": "control",
+    "first": null,
+    "births": 0,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "a178253caf5f844e908dfcb1"
+  },
+  {
+    "case": 1,
+    "seed": 11001,
+    "mode": "drop",
+    "first": 133,
+    "births": 28,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "adeba0e96c8a5121a20d65cc"
+  },
+  {
+    "case": 1,
+    "seed": 11001,
+    "mode": "control",
+    "first": 41,
+    "births": 65,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "adeba0e96c8a5121a20d65cc"
+  },
+  {
+    "case": 1,
+    "seed": 11002,
+    "mode": "drop",
+    "first": 70,
+    "births": 61,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "adeba0e96c8a5121a20d65cc"
+  },
+  {
+    "case": 1,
+    "seed": 11002,
+    "mode": "control",
+    "first": 72,
+    "births": 68,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "adeba0e96c8a5121a20d65cc"
+  },
+  {
+    "case": 1,
+    "seed": 11003,
+    "mode": "drop",
+    "first": 2,
+    "births": 63,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "adeba0e96c8a5121a20d65cc"
+  },
+  {
+    "case": 1,
+    "seed": 11003,
+    "mode": "control",
+    "first": 42,
+    "births": 60,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "adeba0e96c8a5121a20d65cc"
+  },
+  {
+    "case": 1,
+    "seed": 11004,
+    "mode": "drop",
+    "first": 27,
+    "births": 58,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "adeba0e96c8a5121a20d65cc"
+  },
+  {
+    "case": 1,
+    "seed": 11004,
+    "mode": "control",
+    "first": 33,
+    "births": 71,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "adeba0e96c8a5121a20d65cc"
+  },
+  {
+    "case": 2,
+    "seed": 11001,
+    "mode": "drop",
+    "first": 250,
+    "births": 18,
+    "via_support": 0,
+    "support_regenerated": 80,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 2,
+    "seed": 11001,
+    "mode": "control",
+    "first": 49,
+    "births": 12,
+    "via_support": 0,
+    "support_regenerated": 72,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 2,
+    "seed": 11002,
+    "mode": "drop",
+    "first": 220,
+    "births": 17,
+    "via_support": 0,
+    "support_regenerated": 23,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 2,
+    "seed": 11002,
+    "mode": "control",
+    "first": 90,
+    "births": 6,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 2,
+    "seed": 11003,
+    "mode": "drop",
+    "first": 150,
+    "births": 18,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 2,
+    "seed": 11003,
+    "mode": "control",
+    "first": 115,
+    "births": 16,
+    "via_support": 1,
+    "support_regenerated": 83,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 2,
+    "seed": 11004,
+    "mode": "drop",
+    "first": 6,
+    "births": 15,
+    "via_support": 0,
+    "support_regenerated": 3,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 2,
+    "seed": 11004,
+    "mode": "control",
+    "first": 226,
+    "births": 18,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 3,
+    "seed": 11001,
+    "mode": "drop",
+    "first": null,
+    "births": 0,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 3,
+    "seed": 11001,
+    "mode": "control",
+    "first": 545,
+    "births": 3,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 3,
+    "seed": 11002,
+    "mode": "drop",
+    "first": 116,
+    "births": 4,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 3,
+    "seed": 11002,
+    "mode": "control",
+    "first": null,
+    "births": 0,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 3,
+    "seed": 11003,
+    "mode": "drop",
+    "first": 41,
+    "births": 7,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 3,
+    "seed": 11003,
+    "mode": "control",
+    "first": null,
+    "births": 0,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 3,
+    "seed": 11004,
+    "mode": "drop",
+    "first": 121,
+    "births": 2,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  },
+  {
+    "case": 3,
+    "seed": 11004,
+    "mode": "control",
+    "first": 4,
+    "births": 2,
+    "via_support": 0,
+    "support_regenerated": null,
+    "donor": "9e2d195b64fdc7bda93c87ef"
+  }
+]
