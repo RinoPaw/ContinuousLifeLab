@@ -1,0 +1,35 @@
+--- reactor_trace.c	2026-12-08 13:19:35.716792826 +0800
++++ reactor_spatial.c	2026-12-08 16:13:25.255079586 +0800
+@@ -20,7 +20,7 @@
+ PUBLIC REC *choose_from_system (int sys, simulation * S);
+ PUBLIC int choose_system (simulation * S);
+ 
+-PRIVATE void flow (simulation * S);
++PRIVATE void flow (simulation * S, int id);
+ PRIVATE void choose_object (void *params, REC * node);
+ PRIVATE void remove_from_system (int id, char *object, simulation * S);
+ PRIVATE int identifier (char *item, AVL_TREE *database);
+@@ -85,7 +85,7 @@
+     }
+   else
+     {
+-      flow (S);
++      flow (S,id);
+       node = add_to_system (id, object, S, type);
+     }
+   return (node);
+@@ -94,12 +94,12 @@
+ /*----------------------------------------------------------------------*/
+ 
+ PRIVATE void
+-flow (simulation * S)
++flow (simulation * S, int id)
+ {
+   int o;
+   REC *n;
+ 
+-  o = choose_system (S);
++  o = id;
+   n = choose_from_system (o, S);
+   remove_from_system (o, n->object, S);
+   return;
