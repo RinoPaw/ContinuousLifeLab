@@ -1,0 +1,38 @@
+[
+  {
+    "t": 0,
+    "size": 5,
+    "overlap": null,
+    "jaccard": null
+  },
+  {
+    "t": 500,
+    "size": 3,
+    "overlap": 0,
+    "jaccard": 0.0
+  },
+  {
+    "t": 1000,
+    "size": 24,
+    "overlap": 2,
+    "jaccard": 0.08
+  },
+  {
+    "t": 1500,
+    "size": 37,
+    "overlap": 10,
+    "jaccard": 0.19607843137254902
+  },
+  {
+    "t": 2000,
+    "size": 42,
+    "overlap": 16,
+    "jaccard": 0.25396825396825395
+  },
+  {
+    "t": 2500,
+    "size": 36,
+    "overlap": 21,
+    "jaccard": 0.3684210526315789
+  }
+]
