@@ -1,0 +1,144 @@
+--- main_trace.c	2026-12-08 13:14:02.741828446 +0800
++++ main_particles.c	2026-12-08 18:30:11.099033224 +0800
+@@ -24,6 +24,8 @@
+ 		    interpreter **L, parmsRandExpr ** RandEx_par);
+ PRIVATE void collide (simulation * S, interpreter * L);
+ PRIVATE void L1collide (simulation * S, interpreter * L);
++PRIVATE void particles_init(simulation *S);
++PRIVATE void particles_dump(char *name);
+ 
+ /*=======================================================================*/
+ 
+@@ -80,6 +82,7 @@
+   if (S->type_check)
+     initialize_type_synthesis (TYPER, TYPER_PORT); /* we are client */
+   get_expressions (S, RandEx_par, L);
++  particles_init(S);
+ 
+   Peep = (access *) space (sizeof (access));
+   Peep->ctrl = 1; Peep->show = 1;
+@@ -107,7 +110,7 @@
+ 	{
+ 	  strcpy (name, S->name);
+ 	  strcat (name, int_to_char (dump, num));
+-	  print_reactor (name, S);
++	  particles_dump(name);
+ 	  dump++;
+ 	}
+ 
+@@ -284,44 +287,76 @@
+ /* this one simply defines the mass action kinetics */
+ /* simplified version for one L1 only */
+ 
+-PRIVATE void
+-L1collide (simulation * S, interpreter * L)
+-{
+-  int i;
+-  char *p;
+-  REC *A;
+-  REC *B;
+-  react *reaction;
+-
+-/*- choose two objects at random --------------------------*/
+ 
+-  A = choose_from_system (0, S);
+-
+-  do				/* avoid physical self-collision */
+-    {
+-      B = choose_from_system (0, S);
+-    }
+-  while (strcmp (A->object, B->object) == 0 && A->instances == 1);
+-
+-  /* - make them react --------------------------------------- */
+-
+-  reaction = Reaction (A, B, S, L, Peep->show);
+-
+-  /* - add the products to the reactor ----------------------- */
+-  
+-  if (reaction)
+-    {
+-      i = -1;
+-      while (p = reaction->product[++i]) 
+-	add_to_system (0, p, S, (S->type_check && S->type_save));
+-      free (reaction);
+-    }
++/* Independent particle transport; original lambda reaction engine retained. */
++#define NP 256
++#define SIDE 16.0
++#define R2 5.76
++static REC particles[NP];
++static double px[NP],py[NP];
++static int count=0;
++static double wrap(double x) {while(x<0)x+=SIDE;while(x>=SIDE)x-=SIDE;return x;}
++static double dist2(int a,int b) {
++ double dx=px[a]-px[b],dy=py[a]-py[b];
++ if(dx>SIDE/2)dx-=SIDE;if(dx<-SIDE/2)dx+=SIDE;
++ if(dy>SIDE/2)dy-=SIDE;if(dy<-SIDE/2)dy+=SIDE;
++ return dx*dx+dy*dy;
++}
++static void expand_particle(void *unused,REC *r) {
++ int k;
++ for(k=0;k<r->instances;k++) {
++  if(count>=NP)exit(4);
++  particles[count]=*r;
++  particles[count].object=strdup(r->object);
++  particles[count].type=NULL;particles[count].instances=1;
++  px[count]=SIDE*urn();py[count]=SIDE*urn();count++;
++ }
++}
++PRIVATE void particles_init(simulation *S) {
++ if(S->systems!=1 || S->type_check)exit(2);
++ traverse_AVL(S->Org[0]->Objects,expand_particle);
++ if(count!=NP)exit(3);
++ if(getenv("YUAN_PARTICLE_STATE")) {
++  FILE *f=fopen(getenv("YUAN_PARTICLE_STATE"),"r");
++  int i,k; double x,y; char buf[BUFSIZE];
++  if(!f)exit(6);
++  for(i=0;i<NP;i++) {
++   if(fscanf(f,"%d %lf %lf %9999s",&k,&x,&y,buf)!=4 || k!=i || x<0 || x>=SIDE || y<0 || y>=SIDE)exit(7);
++   free(particles[i].object);particles[i].object=strdup(buf);px[i]=x;py[i]=y;
++  }
++  fclose(f);
++ }
++}
++PRIVATE void particles_dump(char *name) {
++ FILE *f=fopen(name,"w");int i;
++ if(!f)exit(5);
++ for(i=0;i<NP;i++)fprintf(f,"%d %.17g %.17g %s\n",i,px[i],py[i],particles[i].object);
++ fclose(f);
++}
++PRIVATE void L1collide(simulation *S,interpreter *L) {
++ int i,a,b,v,n=0,neighbors[NP];double dx,dy;
++ char *mode=getenv("YUAN_PARTICLE_MODE");
++ react *r;
++ for(i=0;i<4;i++) {
++  v=(int)(urn()*NP);dx=urn()-.5;dy=urn()-.5;
++  px[v]=wrap(px[v]+dx);py[v]=wrap(py[v]+dy);
++ }
++ a=(int)(urn()*NP);
++ for(i=0;i<NP;i++)if(i!=a && dist2(a,i)<=R2)neighbors[n++]=i;
++ if(!n){fprintf(stdout,"MISS: %d\n",S->bangs);return;}
++ if(mode && !strcmp(mode,"global")) {
++  b=(int)(urn()*(NP-1));if(b>=a)b++;
++ } else b=neighbors[(int)(urn()*n)];
++ v=neighbors[(int)(urn()*n)];
++ dx=urn()-.5;dy=urn()-.5;
++ r=Reaction(&particles[a],&particles[b],S,L,0);
++ fprintf(stdout,"EVENT: %d %d %d %d %d\n",S->bangs,a,b,v,r!=NULL);
++ if(r) {
++  fprintf(stdout,"OP1: %s\nOP2: %s\nDEL: %s\nADD: %s\n",particles[a].object,particles[b].object,particles[v].object,r->product[0]);
++  free(particles[v].object);particles[v].object=r->product[0];
++  if(!mode || strcmp(mode,"fixedbirth")) {
++   px[v]=wrap(px[a]+dx);py[v]=wrap(py[a]+dy);
++  }
++  free(r);
++ }
+ }
+-
+-/*----------------------------------------------------------------------*/
+-
+-
+-
+-
+-
+-
