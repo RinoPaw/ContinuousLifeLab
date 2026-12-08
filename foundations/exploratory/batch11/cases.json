@@ -1,0 +1,82 @@
+[
+  {
+    "path": "111_222_9202_mix",
+    "event": {
+      "t": 910,
+      "a": "b875e5ee283381c5ba5b20a5",
+      "b": "adeba0e96c8a5121a20d65cc",
+      "product": "11a11a237d5d038ea782b978",
+      "direct": false,
+      "parent": "A",
+      "core": true
+    },
+    "support": "b875e5ee283381c5ba5b20a5",
+    "partner": "adeba0e96c8a5121a20d65cc",
+    "target": "11a11a237d5d038ea782b978",
+    "control": "17821aae450360dd5db45c68",
+    "distance": 9,
+    "pair_mass": 5,
+    "copies": 1,
+    "target_copies": 1
+  },
+  {
+    "path": "111_222_9203_mix",
+    "event": {
+      "t": 922,
+      "a": "00f8ccfb2039163bc5a8e330",
+      "b": "9f9285d1db8ed353550be2d1",
+      "product": "c6f59679d392eae0be53eab5",
+      "direct": false,
+      "parent": "B",
+      "core": false
+    },
+    "support": "00f8ccfb2039163bc5a8e330",
+    "partner": "9f9285d1db8ed353550be2d1",
+    "target": "c6f59679d392eae0be53eab5",
+    "control": "7cfccda4e81eacdc749579cf",
+    "distance": 4,
+    "pair_mass": 3,
+    "copies": 1,
+    "target_copies": 2
+  },
+  {
+    "path": "333_444_9203_mix",
+    "event": {
+      "t": 884,
+      "a": "77179c5597ec2588739cf7df",
+      "b": "83bf2ce10be64008673394b2",
+      "product": "f18d50f738c8409ff34f7e00",
+      "direct": false,
+      "parent": "A",
+      "core": true
+    },
+    "support": "77179c5597ec2588739cf7df",
+    "partner": "83bf2ce10be64008673394b2",
+    "target": "f18d50f738c8409ff34f7e00",
+    "control": "581e65df6dcc31fceb2b0392",
+    "distance": 5,
+    "pair_mass": 6,
+    "copies": 3,
+    "target_copies": 1
+  },
+  {
+    "path": "333_444_9201_mix",
+    "event": {
+      "t": 970,
+      "a": "87fc47801c99b98cfdb98b6b",
+      "b": "f47a24d75f07ded1bb466a03",
+      "product": "b4efa7301dfd6ebc227cd672",
+      "direct": false,
+      "parent": "B",
+      "core": true
+    },
+    "support": "f47a24d75f07ded1bb466a03",
+    "partner": "87fc47801c99b98cfdb98b6b",
+    "target": "b4efa7301dfd6ebc227cd672",
+    "control": "9d877c817ee88449ac3a39ff",
+    "distance": 15,
+    "pair_mass": 1,
+    "copies": 1,
+    "target_copies": 1
+  }
+]
