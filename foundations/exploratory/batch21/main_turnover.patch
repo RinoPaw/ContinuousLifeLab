@@ -1,0 +1,44 @@
+--- main_residue.c	2026-12-08 19:15:13.446569704 +0800
++++ main_turnover.c	2026-12-08 19:34:55.547235505 +0800
+@@ -370,6 +370,8 @@
+ PRIVATE void L1collide(simulation *S,interpreter *L) {
+  int i,j,a,b,v,n=0,neighbors[NP], nr=0,near_res[NP], isres=0,rslot; REC *operand;double dx,dy,x,y,d2,f,fx,fy,env;
+  char *force=getenv("YUAN_FORCE");
++ char *turn=getenv("YUAN_TURNOVER");
++ int k,nearest;double score,best;
+  char *environment=getenv("YUAN_RESIDUE");
+  char *field=getenv("YUAN_FIELD");
+  char *mode=getenv("YUAN_PARTICLE_MODE");
+@@ -410,7 +412,20 @@
+  }
+  operand=isres?&residue[b]:&particles[b];
+  v=neighbors[(int)(urn()*n)];
++ if(turn && !strcmp(turn,"operand")) v=a;
++ else if(turn && !strcmp(turn,"argument") && !isres) v=b;
++ else if(turn && !strcmp(turn,"nearest")) {
++  nearest=v;best=dist2(a,v);
++  for(k=0;k<n;k++){score=dist2(a,neighbors[k]);if(score<best){best=score;nearest=neighbors[k];}}
++  v=nearest;
++ }
+  dx=urn()-.5;dy=urn()-.5;
++ if(turn && !strcmp(turn,"exchange") && nr && urn()<.20) {
++   char *tmp; int q=near_res[(int)(urn()*nr)];
++   fprintf(stdout,"SWAP: %d %d %d\n",S->bangs,v,q);
++   tmp=particles[v].object;particles[v].object=residue[q].object;residue[q].object=tmp;
++   charge[v]=trait(particles[v].object);return;
++ }
+  r=getenv("YUAN_INERT") ? NULL : Reaction(&particles[a],operand,S,L,0);
+  fprintf(stdout,"EVENT: %d %d %d %d %d %d\n",S->bangs,a,b,v,r!=NULL,isres);
+  if(r) {
+@@ -426,5 +441,11 @@
+    px[v]=wrap(px[a]+dx);py[v]=wrap(py[a]+dy);
+   }
+   free(r);
++  if(turn && !strcmp(turn,"return") && rc==NP && urn()<.20) {
++   char *tmp;int q=(int)(urn()*NP);
++   fprintf(stdout,"SWAP: %d %d %d\n",S->bangs,v,q);
++   tmp=particles[v].object;particles[v].object=residue[q].object;residue[q].object=tmp;
++   charge[v]=trait(particles[v].object);
++  }
+  }
+ }
