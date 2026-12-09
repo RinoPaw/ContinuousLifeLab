@@ -15,6 +15,12 @@
 | Transfer | Unseen worlds and frozen embodied benchmark | Future preregistered test; reserve seeds 23–27 |
 | Material substrate | Independent constructive chemistry and functional dependence | Batch30–48 notes archived separately; no demonstrated autonomous organizational closure or open-ended evolution |
 
+## R0 current programme — individual formation and development
+
+The initial research priority is the formation and development of an individual, while R0 leaves organizational scale open. Evidence gates: A0 historical audit; A1 functional organization formation; A2 constraint production and maintenance; A3 endogenous repair; A4 individuality and continuity; B semantic closure; C open-ended rewriting; D endogenous recoverable exploration. Later phases retain and retest earlier capabilities in a causally continuous substrate.
+
+**Current draft:** [R0-A1 protocol](experiments/r0/A1_PROTOCOL_DRAFT.md). Spatial artificial chemistry is a provisional candidate, based on Batch46–48 evidence. The original Muse A0 report is still pending direct verification in this repository. The draft proposes observation and intervention methods and numerical gates for review; model and protocol lock precede scored experiments.
+
 ## Next
 
 Review historical experimental evidence against R0, including material substrate, logical cells and embodied learning. Identify candidate substrates, their assumptions, demonstrated causal mechanisms and remaining gaps. Propose a unified construction route and its experimental admission answers for project-owner review before major model changes.
