@@ -1,0 +1,74 @@
+[
+  {
+    "seed": 160,
+    "initial": 2265,
+    "activation": 2631,
+    "transport": 8868,
+    "relaxation": 1145,
+    "assembly": 1374,
+    "final": 2377
+  },
+  {
+    "seed": 161,
+    "initial": 2460,
+    "activation": 2870,
+    "transport": 10430,
+    "relaxation": 1267,
+    "assembly": 1305,
+    "final": 2758
+  },
+  {
+    "seed": 162,
+    "initial": 2378,
+    "activation": 2859,
+    "transport": 9991,
+    "relaxation": 1292,
+    "assembly": 1250,
+    "final": 2695
+  },
+  {
+    "seed": 163,
+    "initial": 2477,
+    "activation": 3107,
+    "transport": 10799,
+    "relaxation": 1377,
+    "assembly": 1310,
+    "final": 2897
+  },
+  {
+    "seed": 164,
+    "initial": 2337,
+    "activation": 2787,
+    "transport": 9916,
+    "relaxation": 1230,
+    "assembly": 1227,
+    "final": 2667
+  },
+  {
+    "seed": 165,
+    "initial": 2535,
+    "activation": 3036,
+    "transport": 10925,
+    "relaxation": 1417,
+    "assembly": 1281,
+    "final": 2873
+  },
+  {
+    "seed": 166,
+    "initial": 2379,
+    "activation": 2922,
+    "transport": 10056,
+    "relaxation": 1273,
+    "assembly": 1345,
+    "final": 2683
+  },
+  {
+    "seed": 167,
+    "initial": 2286,
+    "activation": 2788,
+    "transport": 9513,
+    "relaxation": 1154,
+    "assembly": 1321,
+    "final": 2599
+  }
+]
