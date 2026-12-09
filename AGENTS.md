@@ -1,0 +1,19 @@
+# Yuan research guide for AI agents
+
+## Start here
+
+Read [foundations/R0_CHARTER.md](foundations/R0_CHARTER.md) before planning, implementing, running, or interpreting research experiments. R0 is the authoritative research charter. Its three criteria are self-maintenance, self-reference and open-ended rewriting, integrated within a causally continuous system. The system may be an individual, a population or an emergent multi-level organization.
+
+Use [RESEARCH_MAP.md](RESEARCH_MAP.md) for current evidence and research priorities, and [the archive index](docs/research/ARCHIVE_INDEX_20261209.md) to locate previous work.
+
+## Research workflow
+
+1. Read the charter and relevant historical evidence.
+2. State the four experiment-admission answers from R0 in the protocol. Define controls, causal tests, observation scale and lineage identity.
+3. Explain major model changes and obtain the project owner's approval. Within the approved design, execute independent experiments in parallel and resolve routine implementation errors.
+4. Preserve the protocol, source, parameters, seeds, raw outcomes, audits and negative results. Distinguish exploratory findings from independent confirmations.
+5. Explain how each result advances the unified research programme, update the research map when warranted, and record proposed charter changes separately for approval.
+
+The charter governs research decisions and observation. Internal system dynamics follow the declared substrate laws; emergent capabilities are investigated through causal evidence. Treat historical experimental objectives and controller designs as evidence or diagnostics under R0.
+
+Keep the authoritative charter in one place. Other agent entry points link to it.
