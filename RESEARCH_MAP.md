@@ -19,7 +19,7 @@
 
 The initial research priority is the formation and development of an individual, while R0 leaves organizational scale open. Evidence gates: A0 historical audit; A1 functional organization formation; A2 constraint production and maintenance; A3 endogenous repair; A4 individuality and continuity; B semantic closure; C open-ended rewriting; D endogenous recoverable exploration. Later phases retain and retest earlier capabilities in a causally continuous substrate.
 
-**Current draft:** [R0-A1 protocol](experiments/r0/A1_PROTOCOL_DRAFT.md). Spatial artificial chemistry is a provisional candidate, based on Batch46–48 evidence. The original Muse A0 report is still pending direct verification in this repository. The draft proposes observation and intervention methods and numerical gates for review; model and protocol lock precede scored experiments.
+**Current draft:** [R0-A1 protocol](experiments/r0/A1_PROTOCOL_DRAFT.md). Spatial artificial chemistry is a provisional candidate, based on Batch46–48 evidence. Muse's four A0 research notes have been read on Tencent Cloud; their findings agree with the provisional Batch48/49 recommendation. The protocol records source checksums and distinguishes log-based evidence from independent raw-data verification. A1 now includes a read-only COT and reaction-network preflight. The draft proposes observation and intervention methods and numerical gates for review; model and protocol lock precede scored experiments.
 
 ## Next
 
