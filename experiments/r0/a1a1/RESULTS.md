@@ -1,5 +1,7 @@
 # R0-A1a-1 — Historical local organization observer calibration
 
+> Attribution-dependent (LIFO; FIFO pending). Historical contribution-graph findings are conditional on the recorded attribution convention. The [R1 protocol](../A1_PROTOCOL_DRAFT.md) supersedes the earlier nomination method for future experiments; original results and thresholds remain historical evidence.
+
 2026-12-09. Development-only historical analysis. R0 and A1 draft remain authoritative. No fresh confirmation seeds, physical model change, or A1 promotion.
 
 ## Identity and passive flux observer
