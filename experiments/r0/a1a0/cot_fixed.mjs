@@ -10,7 +10,7 @@ function chemistry(k) {
   let r=BigInt(4060001+k), mask=(1n<<64n)-1n;
   const next=()=>{r^=r>>12n;r^=(r<<25n)&mask;r^=r>>27n;return (r*2685821657736338717n)&mask};
   const a=Array.from({length:16},()=>Number(next()%4n)),b=Array.from({length:16},(_,i)=>i),c=b.slice();
-  for(const z of [b,c])for(let i=15;i>0;i--){const j=Number(next()%BigInt(i+1));[z[i],z[j]]=[z[j],z[i]]}
+  for(let i=15;i>0;i--)for(const z of [b,c]){const j=Number(next()%BigInt(i+1));[z[i],z[j]]=[z[j],z[i]]}
   return {a,b,c};
 }
 function enumerate(k){
