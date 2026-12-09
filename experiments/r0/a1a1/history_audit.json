@@ -1,0 +1,114 @@
+[
+  {
+    "seed": 160,
+    "events": 8305,
+    "births": 3881,
+    "deaths": 3814,
+    "actor_edges": 3881,
+    "partner_edges": 2730,
+    "checkpoints": [
+      610,
+      572,
+      656,
+      677
+    ]
+  },
+  {
+    "seed": 161,
+    "events": 8164,
+    "births": 3780,
+    "deaths": 3766,
+    "actor_edges": 3780,
+    "partner_edges": 2680,
+    "checkpoints": [
+      618,
+      562,
+      662,
+      632
+    ]
+  },
+  {
+    "seed": 162,
+    "events": 7808,
+    "births": 3590,
+    "deaths": 3597,
+    "actor_edges": 3590,
+    "partner_edges": 2429,
+    "checkpoints": [
+      621,
+      565,
+      595,
+      614
+    ]
+  },
+  {
+    "seed": 163,
+    "events": 8194,
+    "births": 3780,
+    "deaths": 3784,
+    "actor_edges": 3780,
+    "partner_edges": 2629,
+    "checkpoints": [
+      630,
+      574,
+      655,
+      626
+    ]
+  },
+  {
+    "seed": 164,
+    "events": 7415,
+    "births": 3393,
+    "deaths": 3397,
+    "actor_edges": 3393,
+    "partner_edges": 2362,
+    "checkpoints": [
+      625,
+      552,
+      584,
+      621
+    ]
+  },
+  {
+    "seed": 165,
+    "events": 8115,
+    "births": 3760,
+    "deaths": 3728,
+    "actor_edges": 3760,
+    "partner_edges": 2617,
+    "checkpoints": [
+      627,
+      545,
+      664,
+      659
+    ]
+  },
+  {
+    "seed": 166,
+    "events": 8039,
+    "births": 3743,
+    "deaths": 3680,
+    "actor_edges": 3743,
+    "partner_edges": 2623,
+    "checkpoints": [
+      616,
+      571,
+      649,
+      679
+    ]
+  },
+  {
+    "seed": 167,
+    "events": 7934,
+    "births": 3660,
+    "deaths": 3639,
+    "actor_edges": 3660,
+    "partner_edges": 2506,
+    "checkpoints": [
+      635,
+      575,
+      632,
+      656
+    ]
+  }
+]
