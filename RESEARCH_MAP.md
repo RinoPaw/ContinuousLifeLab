@@ -21,9 +21,9 @@ The initial research priority is the formation and development of an individual,
 
 **Current draft:** [R0-A1 protocol](experiments/r0/A1_PROTOCOL_DRAFT.md). Spatial artificial chemistry is a provisional candidate, based on Batch46–48 evidence. Muse's four A0 research notes have been read on Tencent Cloud; their findings agree with the provisional Batch48/49 recommendation. The protocol records source checksums and distinguishes log-based evidence from independent raw-data verification. A1 now includes a read-only COT and reaction-network preflight. The draft proposes observation and intervention methods and numerical gates for review; model and protocol lock precede scored experiments.
 
-## Next
+## Next — A1 revision R1
 
-Review historical experimental evidence against R0, including material substrate, logical cells and embodied learning. Identify candidate substrates, their assumptions, demonstrated causal mechanisms and remaining gaps. Propose a unified construction route and its experimental admission answers for project-owner review before major model changes.
+A1a-0 completed conditional COT preflight; A1a-1 completed exact historical replay and local diagnostics. [A1a-1 diagnostic results](experiments/r0/a1a1/DIAGNOSTICS_20261209.md) are attribution-dependent (LIFO; FIFO pending). Primary hypothesis is dependency condensation, not fixed-window reciprocal counts. Follow the [revised A1 protocol](experiments/r0/A1_PROTOCOL_DRAFT.md): validate causal substitution before merging functional categories, calibrate and freeze the directed dependency-concentration observer in a bounded development round, then use independent matched internal/external/random disruption tests. A1a generates hypotheses; A1b tests them. No new formal seeds consumed. If adequate tests reject condensation, prepare a separate admission proposal for general local physical interactions (phase separation, reversible adhesion or anchoring); obtain project-owner approval before changing laws. No preformed membrane or boundary.
 
 Preserve the earlier results and protocols, including the 9D dual-demand pilots and their unresolved coordination question. The complete original local research history and early material batches remain partially unsynchronized; consult the archive index. Follow R0 for new experiment admission, evidence standards and charter review.
 
