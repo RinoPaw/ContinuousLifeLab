@@ -1,5 +1,7 @@
 # A1a-1 diagnostic extension — 2026-12-09
 
+> Attribution-dependent (LIFO; FIFO pending). Historical contribution-graph findings are conditional on the recorded attribution convention. The [R1 protocol](../A1_PROTOCOL_DRAFT.md) supersedes the earlier nomination method for future experiments; original results and thresholds remain historical evidence.
+
 Status: exploratory offline calibration on the same eight historical Batch49 mode2 worlds, seeds160–167. No new simulation, model change, confirmation seed or A1 promotion. Preserve the existing protocol and numerical threshold until a prospectively specified observer is validated.
 
 ## Corrections to proposed topology analysis
