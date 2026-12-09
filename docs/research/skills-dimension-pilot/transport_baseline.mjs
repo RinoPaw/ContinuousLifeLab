@@ -1,0 +1,10 @@
+function calibration(){
+ const geometries=[{name:"square",d:2,degree:4,dirs:[[1,0],[-1,0],[0,1],[0,-1]]},{name:"triangular",d:2,degree:6,dirs:[[1,0],[-1,0],[0,1],[0,-1],[1,1],[-1,-1]]},{name:"cubic",d:3,degree:6,dirs:[[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]]}];
+ function spectral(g,L,q){const cos=Array.from({length:L},(_,i)=>Math.cos(2*Math.PI*i/L));let sum=0;for(let x=0;x<L;x++)for(let y=0;y<L;y++)for(let z=0;z<(g.d===3?L:1);z++){let lam=g.name==="square"?(cos[x]+cos[y])/2:g.name==="triangular"?(cos[x]+cos[y]+cos[(x+y)%L])/3:(cos[x]+cos[y]+cos[z])/3;sum+=1/(1-q*lam)}const G=sum/L**g.d;return {G,returnProbability:1-1/G}}
+ function direct(g,L,q){const N=L**g.d;const nb=Array.from({length:N},(_,i)=>g.dirs.map(d=>{let x=i%L,y=Math.floor(i/L)%L,z=Math.floor(i/(L*L));return (x+d[0]+L)%L+L*((y+d[1]+L)%L)+(g.d===3?L*L*((z+d[2]+L)%L):0)}));let a=new Float64Array(N);a[0]=1;let ret=0;for(let t=1;t<=1000;t++){let b=new Float64Array(N);for(let i=0;i<N;i++)if(a[i])for(const j of nb[i])b[j]+=a[i]*q/g.degree;ret+=b[0];b[0]=0;a=b;}return ret}
+ const tests=geometries.map(g=>{const a=spectral(g,8,.9).returnProbability,b=direct(g,8,.9);return {geometry:g.name,spectral:a,absorbingDP:b,absError:Math.abs(a-b),pass:Math.abs(a-b)<1e-10}});
+ if(tests.some(t=>!t.pass))throw Error("independent recurrence failed");
+ const rows=[];for(const size of [4096,262144])for(const g of geometries){const L=Math.round(size**(1/g.d));if(L**g.d!==size)throw Error("size mismatch");for(const norm of ["fixed_total","fixed_per_edge"])for(const lifetime of [16,128,512,4096]){const jumpRate=norm==="fixed_total"?1:g.degree/4,q=jumpRate/(jumpRate+1/lifetime);rows.push({geometry:g.name,degree:g.degree,L,sites:size,normalization:norm,lifetime,jumpRate,q,...spectral(g,L,q)})}}
+ return {tests,rows,definition:"Continuous-time simple nearest-neighbor walk with independent exponential killing. Probability of first positive-step return before death, including survival to first jump. No chemistry, no crowding, no native seeds."}
+}
+console.log(JSON.stringify(calibration(),null,2));
