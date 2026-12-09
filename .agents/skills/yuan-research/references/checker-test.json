@@ -1,0 +1,33 @@
+{
+  "execution": "JS tool isolate, same pure validator and fixtures as archived CLI; CLI filesystem path not executed",
+  "tests": [
+    {
+      "name": "valid",
+      "pass": true
+    },
+    {
+      "name": "missing source",
+      "pass": true
+    },
+    {
+      "name": "metadata overclaim",
+      "pass": true
+    },
+    {
+      "name": "unknown query",
+      "pass": true
+    },
+    {
+      "name": "missing rival",
+      "pass": true
+    },
+    {
+      "name": "missing approval",
+      "pass": true
+    },
+    {
+      "name": "unfrozen seeds",
+      "pass": true
+    }
+  ]
+}
