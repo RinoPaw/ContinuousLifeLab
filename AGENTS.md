@@ -21,3 +21,7 @@ If an approved experiment cannot be executed in the current agent's environment,
 The charter governs research decisions and observation. Internal system dynamics follow the declared substrate laws; emergent capabilities are investigated through causal evidence. Treat historical experimental objectives and controller designs as evidence or diagnostics under R0.
 
 Keep the authoritative charter in one place. Other agent entry points link to it.
+
+## Research skills
+
+For literature search, cross-field ideation, hypothesis design and evidence audits, load [yuan-research](.agents/skills/yuan-research/SKILL.md). Use its evidence ledger and preserve competing explanations. See the [first exploratory dimension study](docs/research/skills-dimension-pilot/REPORT.md) for an example. This skill supplements R0; no physical change or formal validation is authorized by the skill itself.
