@@ -1,0 +1,1146 @@
+[
+  {
+    "seed": 160,
+    "module": 2,
+    "held64_internal": 0,
+    "held64_external": 0,
+    "held64_matched": 0,
+    "arms": {
+      "0": [
+        {
+          "t": 32,
+          "initial_survival": 0.7936507936507936,
+          "occupancy": 57,
+          "initial_roles_present": 0.9285714285714286,
+          "initial_roles_by_new": 0.35714285714285715,
+          "local_births": 10
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.6507936507936508,
+          "occupancy": 61,
+          "initial_roles_present": 0.9285714285714286,
+          "initial_roles_by_new": 0.42857142857142855,
+          "local_births": 15
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.4603174603174603,
+          "occupancy": 55,
+          "initial_roles_present": 0.7857142857142857,
+          "initial_roles_by_new": 0.5,
+          "local_births": 11
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.3333333333333333,
+          "occupancy": 57,
+          "initial_roles_present": 0.6428571428571429,
+          "initial_roles_by_new": 0.6428571428571429,
+          "local_births": 15
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.19047619047619047,
+          "occupancy": 52,
+          "initial_roles_present": 0.5714285714285714,
+          "initial_roles_by_new": 0.5714285714285714,
+          "local_births": 15
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.14285714285714285,
+          "occupancy": 48,
+          "initial_roles_present": 0.5,
+          "initial_roles_by_new": 0.5,
+          "local_births": 10
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.1111111111111111,
+          "occupancy": 57,
+          "initial_roles_present": 0.5714285714285714,
+          "initial_roles_by_new": 0.5714285714285714,
+          "local_births": 20
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.09523809523809523,
+          "occupancy": 57,
+          "initial_roles_present": 0.5714285714285714,
+          "initial_roles_by_new": 0.5714285714285714,
+          "local_births": 9
+        }
+      ],
+      "4": [
+        {
+          "t": 32,
+          "initial_survival": 0.7936507936507936,
+          "occupancy": 63,
+          "initial_roles_present": 0.9285714285714286,
+          "initial_roles_by_new": 0.35714285714285715,
+          "local_births": 18
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.6507936507936508,
+          "occupancy": 70,
+          "initial_roles_present": 0.9285714285714286,
+          "initial_roles_by_new": 0.5,
+          "local_births": 18
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.4603174603174603,
+          "occupancy": 64,
+          "initial_roles_present": 0.9285714285714286,
+          "initial_roles_by_new": 0.6428571428571429,
+          "local_births": 13
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.3333333333333333,
+          "occupancy": 64,
+          "initial_roles_present": 0.6428571428571429,
+          "initial_roles_by_new": 0.5714285714285714,
+          "local_births": 17
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.19047619047619047,
+          "occupancy": 57,
+          "initial_roles_present": 0.6428571428571429,
+          "initial_roles_by_new": 0.5714285714285714,
+          "local_births": 17
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.14285714285714285,
+          "occupancy": 60,
+          "initial_roles_present": 0.7142857142857143,
+          "initial_roles_by_new": 0.6428571428571429,
+          "local_births": 17
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.1111111111111111,
+          "occupancy": 63,
+          "initial_roles_present": 0.6428571428571429,
+          "initial_roles_by_new": 0.6428571428571429,
+          "local_births": 16
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.09523809523809523,
+          "occupancy": 66,
+          "initial_roles_present": 0.7142857142857143,
+          "initial_roles_by_new": 0.7142857142857143,
+          "local_births": 13
+        }
+      ]
+    },
+    "initial_occupancy": 63,
+    "initial_roles": 14
+  },
+  {
+    "seed": 161,
+    "module": 1,
+    "held64_internal": 0,
+    "held64_external": 1,
+    "held64_matched": 0,
+    "arms": {
+      "0": [
+        {
+          "t": 32,
+          "initial_survival": 0.6779661016949152,
+          "occupancy": 62,
+          "initial_roles_present": 0.6818181818181818,
+          "initial_roles_by_new": 0.4090909090909091,
+          "local_births": 22
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.5254237288135594,
+          "occupancy": 63,
+          "initial_roles_present": 0.6363636363636364,
+          "initial_roles_by_new": 0.5,
+          "local_births": 18
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.4745762711864407,
+          "occupancy": 67,
+          "initial_roles_present": 0.7727272727272727,
+          "initial_roles_by_new": 0.6363636363636364,
+          "local_births": 14
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.3050847457627119,
+          "occupancy": 62,
+          "initial_roles_present": 0.7727272727272727,
+          "initial_roles_by_new": 0.6363636363636364,
+          "local_births": 14
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.22033898305084745,
+          "occupancy": 59,
+          "initial_roles_present": 0.6818181818181818,
+          "initial_roles_by_new": 0.5909090909090909,
+          "local_births": 14
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.1864406779661017,
+          "occupancy": 61,
+          "initial_roles_present": 0.6818181818181818,
+          "initial_roles_by_new": 0.6363636363636364,
+          "local_births": 15
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.1694915254237288,
+          "occupancy": 60,
+          "initial_roles_present": 0.6818181818181818,
+          "initial_roles_by_new": 0.6363636363636364,
+          "local_births": 10
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.0847457627118644,
+          "occupancy": 53,
+          "initial_roles_present": 0.6818181818181818,
+          "initial_roles_by_new": 0.6818181818181818,
+          "local_births": 17
+        }
+      ],
+      "4": [
+        {
+          "t": 32,
+          "initial_survival": 0.6779661016949152,
+          "occupancy": 60,
+          "initial_roles_present": 0.6818181818181818,
+          "initial_roles_by_new": 0.36363636363636365,
+          "local_births": 20
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.5254237288135594,
+          "occupancy": 59,
+          "initial_roles_present": 0.5,
+          "initial_roles_by_new": 0.36363636363636365,
+          "local_births": 18
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.4745762711864407,
+          "occupancy": 71,
+          "initial_roles_present": 0.5454545454545454,
+          "initial_roles_by_new": 0.4090909090909091,
+          "local_births": 20
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.3050847457627119,
+          "occupancy": 64,
+          "initial_roles_present": 0.5454545454545454,
+          "initial_roles_by_new": 0.4090909090909091,
+          "local_births": 12
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.22033898305084745,
+          "occupancy": 63,
+          "initial_roles_present": 0.5909090909090909,
+          "initial_roles_by_new": 0.5,
+          "local_births": 18
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.1864406779661017,
+          "occupancy": 68,
+          "initial_roles_present": 0.5909090909090909,
+          "initial_roles_by_new": 0.5,
+          "local_births": 15
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.1694915254237288,
+          "occupancy": 68,
+          "initial_roles_present": 0.5909090909090909,
+          "initial_roles_by_new": 0.45454545454545453,
+          "local_births": 13
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.0847457627118644,
+          "occupancy": 57,
+          "initial_roles_present": 0.5,
+          "initial_roles_by_new": 0.45454545454545453,
+          "local_births": 14
+        }
+      ]
+    },
+    "initial_occupancy": 59,
+    "initial_roles": 22
+  },
+  {
+    "seed": 162,
+    "module": 5,
+    "held64_internal": 0,
+    "held64_external": 0,
+    "held64_matched": 0,
+    "arms": {
+      "0": [
+        {
+          "t": 32,
+          "initial_survival": 0.696969696969697,
+          "occupancy": 34,
+          "initial_roles_present": 0.9,
+          "initial_roles_by_new": 0.2,
+          "local_births": 12
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.48484848484848486,
+          "occupancy": 35,
+          "initial_roles_present": 0.7,
+          "initial_roles_by_new": 0.3,
+          "local_births": 12
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.42424242424242425,
+          "occupancy": 40,
+          "initial_roles_present": 0.6,
+          "initial_roles_by_new": 0.4,
+          "local_births": 12
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.36363636363636365,
+          "occupancy": 40,
+          "initial_roles_present": 0.6,
+          "initial_roles_by_new": 0.4,
+          "local_births": 8
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.21212121212121213,
+          "occupancy": 36,
+          "initial_roles_present": 0.5,
+          "initial_roles_by_new": 0.4,
+          "local_births": 11
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.15151515151515152,
+          "occupancy": 39,
+          "initial_roles_present": 0.5,
+          "initial_roles_by_new": 0.4,
+          "local_births": 10
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.12121212121212122,
+          "occupancy": 39,
+          "initial_roles_present": 0.5,
+          "initial_roles_by_new": 0.4,
+          "local_births": 11
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.12121212121212122,
+          "occupancy": 46,
+          "initial_roles_present": 0.6,
+          "initial_roles_by_new": 0.5,
+          "local_births": 16
+        }
+      ],
+      "4": [
+        {
+          "t": 32,
+          "initial_survival": 0.696969696969697,
+          "occupancy": 40,
+          "initial_roles_present": 0.9,
+          "initial_roles_by_new": 0.3,
+          "local_births": 18
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.48484848484848486,
+          "occupancy": 40,
+          "initial_roles_present": 0.8,
+          "initial_roles_by_new": 0.7,
+          "local_births": 11
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.42424242424242425,
+          "occupancy": 48,
+          "initial_roles_present": 0.6,
+          "initial_roles_by_new": 0.6,
+          "local_births": 14
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.36363636363636365,
+          "occupancy": 50,
+          "initial_roles_present": 0.6,
+          "initial_roles_by_new": 0.6,
+          "local_births": 10
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.21212121212121213,
+          "occupancy": 51,
+          "initial_roles_present": 0.6,
+          "initial_roles_by_new": 0.5,
+          "local_births": 16
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.15151515151515152,
+          "occupancy": 54,
+          "initial_roles_present": 0.6,
+          "initial_roles_by_new": 0.5,
+          "local_births": 13
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.12121212121212122,
+          "occupancy": 52,
+          "initial_roles_present": 0.6,
+          "initial_roles_by_new": 0.5,
+          "local_births": 11
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.12121212121212122,
+          "occupancy": 54,
+          "initial_roles_present": 0.7,
+          "initial_roles_by_new": 0.6,
+          "local_births": 11
+        }
+      ]
+    },
+    "initial_occupancy": 33,
+    "initial_roles": 10
+  },
+  {
+    "seed": 163,
+    "module": 2,
+    "held64_internal": 3,
+    "held64_external": 1,
+    "held64_matched": 0,
+    "arms": {
+      "0": [
+        {
+          "t": 32,
+          "initial_survival": 0.6909090909090909,
+          "occupancy": 55,
+          "initial_roles_present": 0.8095238095238095,
+          "initial_roles_by_new": 0.2857142857142857,
+          "local_births": 19
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.4909090909090909,
+          "occupancy": 52,
+          "initial_roles_present": 0.7619047619047619,
+          "initial_roles_by_new": 0.42857142857142855,
+          "local_births": 13
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.36363636363636365,
+          "occupancy": 50,
+          "initial_roles_present": 0.7619047619047619,
+          "initial_roles_by_new": 0.42857142857142855,
+          "local_births": 10
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.3090909090909091,
+          "occupancy": 53,
+          "initial_roles_present": 0.7142857142857143,
+          "initial_roles_by_new": 0.47619047619047616,
+          "local_births": 17
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.2909090909090909,
+          "occupancy": 57,
+          "initial_roles_present": 0.7142857142857143,
+          "initial_roles_by_new": 0.5238095238095238,
+          "local_births": 14
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.2,
+          "occupancy": 60,
+          "initial_roles_present": 0.7142857142857143,
+          "initial_roles_by_new": 0.6190476190476191,
+          "local_births": 18
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.16363636363636364,
+          "occupancy": 53,
+          "initial_roles_present": 0.6666666666666666,
+          "initial_roles_by_new": 0.6190476190476191,
+          "local_births": 5
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.16363636363636364,
+          "occupancy": 51,
+          "initial_roles_present": 0.6190476190476191,
+          "initial_roles_by_new": 0.5238095238095238,
+          "local_births": 10
+        }
+      ],
+      "4": [
+        {
+          "t": 32,
+          "initial_survival": 0.6909090909090909,
+          "occupancy": 58,
+          "initial_roles_present": 0.8571428571428571,
+          "initial_roles_by_new": 0.38095238095238093,
+          "local_births": 23
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.4909090909090909,
+          "occupancy": 59,
+          "initial_roles_present": 0.7619047619047619,
+          "initial_roles_by_new": 0.47619047619047616,
+          "local_births": 18
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.36363636363636365,
+          "occupancy": 59,
+          "initial_roles_present": 0.8095238095238095,
+          "initial_roles_by_new": 0.5714285714285714,
+          "local_births": 12
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.3090909090909091,
+          "occupancy": 57,
+          "initial_roles_present": 0.8095238095238095,
+          "initial_roles_by_new": 0.5714285714285714,
+          "local_births": 13
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.2909090909090909,
+          "occupancy": 63,
+          "initial_roles_present": 0.7619047619047619,
+          "initial_roles_by_new": 0.47619047619047616,
+          "local_births": 19
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.2,
+          "occupancy": 58,
+          "initial_roles_present": 0.5714285714285714,
+          "initial_roles_by_new": 0.38095238095238093,
+          "local_births": 10
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.16363636363636364,
+          "occupancy": 57,
+          "initial_roles_present": 0.5714285714285714,
+          "initial_roles_by_new": 0.38095238095238093,
+          "local_births": 11
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.16363636363636364,
+          "occupancy": 57,
+          "initial_roles_present": 0.5714285714285714,
+          "initial_roles_by_new": 0.38095238095238093,
+          "local_births": 14
+        }
+      ]
+    },
+    "initial_occupancy": 55,
+    "initial_roles": 21
+  },
+  {
+    "seed": 164,
+    "module": 1,
+    "held64_internal": 0,
+    "held64_external": 1,
+    "held64_matched": 0,
+    "arms": {
+      "0": [
+        {
+          "t": 32,
+          "initial_survival": 0.7567567567567568,
+          "occupancy": 30,
+          "initial_roles_present": 0.875,
+          "initial_roles_by_new": 0.125,
+          "local_births": 2
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.6486486486486487,
+          "occupancy": 32,
+          "initial_roles_present": 0.8125,
+          "initial_roles_by_new": 0.3125,
+          "local_births": 9
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.5405405405405406,
+          "occupancy": 38,
+          "initial_roles_present": 0.6875,
+          "initial_roles_by_new": 0.375,
+          "local_births": 13
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.43243243243243246,
+          "occupancy": 41,
+          "initial_roles_present": 0.6875,
+          "initial_roles_by_new": 0.375,
+          "local_births": 9
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.2702702702702703,
+          "occupancy": 42,
+          "initial_roles_present": 0.4375,
+          "initial_roles_by_new": 0.375,
+          "local_births": 13
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.16216216216216217,
+          "occupancy": 39,
+          "initial_roles_present": 0.4375,
+          "initial_roles_by_new": 0.375,
+          "local_births": 9
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.16216216216216217,
+          "occupancy": 42,
+          "initial_roles_present": 0.4375,
+          "initial_roles_by_new": 0.375,
+          "local_births": 10
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.10810810810810811,
+          "occupancy": 41,
+          "initial_roles_present": 0.5,
+          "initial_roles_by_new": 0.5,
+          "local_births": 14
+        }
+      ],
+      "4": [
+        {
+          "t": 32,
+          "initial_survival": 0.7567567567567568,
+          "occupancy": 33,
+          "initial_roles_present": 0.875,
+          "initial_roles_by_new": 0.1875,
+          "local_births": 5
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.6486486486486487,
+          "occupancy": 37,
+          "initial_roles_present": 0.875,
+          "initial_roles_by_new": 0.25,
+          "local_births": 11
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.5405405405405406,
+          "occupancy": 44,
+          "initial_roles_present": 0.6875,
+          "initial_roles_by_new": 0.375,
+          "local_births": 14
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.43243243243243246,
+          "occupancy": 46,
+          "initial_roles_present": 0.625,
+          "initial_roles_by_new": 0.375,
+          "local_births": 9
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.2702702702702703,
+          "occupancy": 52,
+          "initial_roles_present": 0.625,
+          "initial_roles_by_new": 0.5625,
+          "local_births": 19
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.16216216216216217,
+          "occupancy": 54,
+          "initial_roles_present": 0.5625,
+          "initial_roles_by_new": 0.5,
+          "local_births": 16
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.16216216216216217,
+          "occupancy": 53,
+          "initial_roles_present": 0.5625,
+          "initial_roles_by_new": 0.5,
+          "local_births": 8
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.10810810810810811,
+          "occupancy": 49,
+          "initial_roles_present": 0.5625,
+          "initial_roles_by_new": 0.5,
+          "local_births": 12
+        }
+      ]
+    },
+    "initial_occupancy": 37,
+    "initial_roles": 16
+  },
+  {
+    "seed": 165,
+    "module": 12,
+    "held64_internal": 2,
+    "held64_external": 1,
+    "held64_matched": 0,
+    "arms": {
+      "0": [
+        {
+          "t": 32,
+          "initial_survival": 0.68,
+          "occupancy": 24,
+          "initial_roles_present": 1,
+          "initial_roles_by_new": 0.4,
+          "local_births": 7
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.52,
+          "occupancy": 22,
+          "initial_roles_present": 1,
+          "initial_roles_by_new": 0.5,
+          "local_births": 4
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.36,
+          "occupancy": 25,
+          "initial_roles_present": 0.9,
+          "initial_roles_by_new": 0.6,
+          "local_births": 9
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.24,
+          "occupancy": 22,
+          "initial_roles_present": 0.8,
+          "initial_roles_by_new": 0.6,
+          "local_births": 3
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.12,
+          "occupancy": 20,
+          "initial_roles_present": 0.6,
+          "initial_roles_by_new": 0.5,
+          "local_births": 8
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.08,
+          "occupancy": 24,
+          "initial_roles_present": 0.6,
+          "initial_roles_by_new": 0.6,
+          "local_births": 8
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.08,
+          "occupancy": 23,
+          "initial_roles_present": 0.7,
+          "initial_roles_by_new": 0.7,
+          "local_births": 8
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.08,
+          "occupancy": 22,
+          "initial_roles_present": 0.7,
+          "initial_roles_by_new": 0.7,
+          "local_births": 5
+        }
+      ],
+      "4": [
+        {
+          "t": 32,
+          "initial_survival": 0.68,
+          "occupancy": 25,
+          "initial_roles_present": 1,
+          "initial_roles_by_new": 0.3,
+          "local_births": 8
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.52,
+          "occupancy": 27,
+          "initial_roles_present": 1,
+          "initial_roles_by_new": 0.5,
+          "local_births": 10
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.36,
+          "occupancy": 29,
+          "initial_roles_present": 0.9,
+          "initial_roles_by_new": 0.6,
+          "local_births": 11
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.24,
+          "occupancy": 30,
+          "initial_roles_present": 0.6,
+          "initial_roles_by_new": 0.4,
+          "local_births": 11
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.12,
+          "occupancy": 30,
+          "initial_roles_present": 0.5,
+          "initial_roles_by_new": 0.4,
+          "local_births": 11
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.08,
+          "occupancy": 37,
+          "initial_roles_present": 0.4,
+          "initial_roles_by_new": 0.4,
+          "local_births": 10
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.08,
+          "occupancy": 35,
+          "initial_roles_present": 0.4,
+          "initial_roles_by_new": 0.4,
+          "local_births": 10
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.08,
+          "occupancy": 39,
+          "initial_roles_present": 0.5,
+          "initial_roles_by_new": 0.5,
+          "local_births": 13
+        }
+      ]
+    },
+    "initial_occupancy": 25,
+    "initial_roles": 10
+  },
+  {
+    "seed": 166,
+    "module": 1,
+    "held64_internal": 0,
+    "held64_external": 0,
+    "held64_matched": 0,
+    "arms": {
+      "0": [
+        {
+          "t": 32,
+          "initial_survival": 0.8571428571428571,
+          "occupancy": 58,
+          "initial_roles_present": 0.9523809523809523,
+          "initial_roles_by_new": 0.23809523809523808,
+          "local_births": 17
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.6938775510204082,
+          "occupancy": 58,
+          "initial_roles_present": 0.9047619047619048,
+          "initial_roles_by_new": 0.2857142857142857,
+          "local_births": 10
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.4897959183673469,
+          "occupancy": 58,
+          "initial_roles_present": 0.8095238095238095,
+          "initial_roles_by_new": 0.47619047619047616,
+          "local_births": 15
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.40816326530612246,
+          "occupancy": 60,
+          "initial_roles_present": 0.8095238095238095,
+          "initial_roles_by_new": 0.47619047619047616,
+          "local_births": 15
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.32653061224489793,
+          "occupancy": 57,
+          "initial_roles_present": 0.6666666666666666,
+          "initial_roles_by_new": 0.5238095238095238,
+          "local_births": 16
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.22448979591836735,
+          "occupancy": 50,
+          "initial_roles_present": 0.6666666666666666,
+          "initial_roles_by_new": 0.5238095238095238,
+          "local_births": 12
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.1836734693877551,
+          "occupancy": 55,
+          "initial_roles_present": 0.6190476190476191,
+          "initial_roles_by_new": 0.5238095238095238,
+          "local_births": 12
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.16326530612244897,
+          "occupancy": 48,
+          "initial_roles_present": 0.6190476190476191,
+          "initial_roles_by_new": 0.5238095238095238,
+          "local_births": 12
+        }
+      ],
+      "4": [
+        {
+          "t": 32,
+          "initial_survival": 0.8571428571428571,
+          "occupancy": 62,
+          "initial_roles_present": 0.9523809523809523,
+          "initial_roles_by_new": 0.23809523809523808,
+          "local_births": 21
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.6938775510204082,
+          "occupancy": 67,
+          "initial_roles_present": 0.9047619047619048,
+          "initial_roles_by_new": 0.3333333333333333,
+          "local_births": 17
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.4897959183673469,
+          "occupancy": 66,
+          "initial_roles_present": 0.7619047619047619,
+          "initial_roles_by_new": 0.42857142857142855,
+          "local_births": 15
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.40816326530612246,
+          "occupancy": 65,
+          "initial_roles_present": 0.7619047619047619,
+          "initial_roles_by_new": 0.42857142857142855,
+          "local_births": 12
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.32653061224489793,
+          "occupancy": 59,
+          "initial_roles_present": 0.6190476190476191,
+          "initial_roles_by_new": 0.47619047619047616,
+          "local_births": 14
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.22448979591836735,
+          "occupancy": 56,
+          "initial_roles_present": 0.5714285714285714,
+          "initial_roles_by_new": 0.38095238095238093,
+          "local_births": 14
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.1836734693877551,
+          "occupancy": 60,
+          "initial_roles_present": 0.5238095238095238,
+          "initial_roles_by_new": 0.42857142857142855,
+          "local_births": 18
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.16326530612244897,
+          "occupancy": 56,
+          "initial_roles_present": 0.5714285714285714,
+          "initial_roles_by_new": 0.47619047619047616,
+          "local_births": 16
+        }
+      ]
+    },
+    "initial_occupancy": 49,
+    "initial_roles": 21
+  },
+  {
+    "seed": 167,
+    "module": 0,
+    "held64_internal": 0,
+    "held64_external": 0,
+    "held64_matched": 0,
+    "arms": {
+      "0": [
+        {
+          "t": 32,
+          "initial_survival": 0.8333333333333334,
+          "occupancy": 38,
+          "initial_roles_present": 0.84375,
+          "initial_roles_by_new": 0.03125,
+          "local_births": 3
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.6904761904761905,
+          "occupancy": 42,
+          "initial_roles_present": 0.75,
+          "initial_roles_by_new": 0.09375,
+          "local_births": 11
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.5476190476190477,
+          "occupancy": 44,
+          "initial_roles_present": 0.65625,
+          "initial_roles_by_new": 0.09375,
+          "local_births": 13
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.40476190476190477,
+          "occupancy": 38,
+          "initial_roles_present": 0.53125,
+          "initial_roles_by_new": 0.125,
+          "local_births": 8
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.35714285714285715,
+          "occupancy": 38,
+          "initial_roles_present": 0.5,
+          "initial_roles_by_new": 0.21875,
+          "local_births": 8
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.30952380952380953,
+          "occupancy": 37,
+          "initial_roles_present": 0.40625,
+          "initial_roles_by_new": 0.125,
+          "local_births": 10
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.23809523809523808,
+          "occupancy": 38,
+          "initial_roles_present": 0.34375,
+          "initial_roles_by_new": 0.125,
+          "local_births": 11
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.14285714285714285,
+          "occupancy": 37,
+          "initial_roles_present": 0.28125,
+          "initial_roles_by_new": 0.125,
+          "local_births": 9
+        }
+      ],
+      "4": [
+        {
+          "t": 32,
+          "initial_survival": 0.8333333333333334,
+          "occupancy": 41,
+          "initial_roles_present": 0.84375,
+          "initial_roles_by_new": 0.03125,
+          "local_births": 7
+        },
+        {
+          "t": 64,
+          "initial_survival": 0.6904761904761905,
+          "occupancy": 36,
+          "initial_roles_present": 0.75,
+          "initial_roles_by_new": 0.0625,
+          "local_births": 6
+        },
+        {
+          "t": 96,
+          "initial_survival": 0.5476190476190477,
+          "occupancy": 38,
+          "initial_roles_present": 0.6875,
+          "initial_roles_by_new": 0.09375,
+          "local_births": 11
+        },
+        {
+          "t": 128,
+          "initial_survival": 0.40476190476190477,
+          "occupancy": 37,
+          "initial_roles_present": 0.59375,
+          "initial_roles_by_new": 0.15625,
+          "local_births": 13
+        },
+        {
+          "t": 160,
+          "initial_survival": 0.35714285714285715,
+          "occupancy": 41,
+          "initial_roles_present": 0.5,
+          "initial_roles_by_new": 0.1875,
+          "local_births": 15
+        },
+        {
+          "t": 192,
+          "initial_survival": 0.30952380952380953,
+          "occupancy": 43,
+          "initial_roles_present": 0.4375,
+          "initial_roles_by_new": 0.1875,
+          "local_births": 14
+        },
+        {
+          "t": 224,
+          "initial_survival": 0.23809523809523808,
+          "occupancy": 42,
+          "initial_roles_present": 0.375,
+          "initial_roles_by_new": 0.15625,
+          "local_births": 11
+        },
+        {
+          "t": 256,
+          "initial_survival": 0.14285714285714285,
+          "occupancy": 44,
+          "initial_roles_present": 0.28125,
+          "initial_roles_by_new": 0.15625,
+          "local_births": 14
+        }
+      ]
+    },
+    "initial_occupancy": 42,
+    "initial_roles": 32
+  }
+]
