@@ -51,7 +51,7 @@ Local foundations directory inspection found Batch01–08 and 18–27. Batch09�
 | 06 | observer/sweep, ablation and results |
 | 07 | field, long-field and candidate data; regression scripts |
 | 08 | continuation script and result |
-| 09–17 | not located in inspected directories |
+| 09–17 | not located in inspected directories; see the published GitHub records below |
 | 18 | spatial chemistry, screen, validation, fluid and candidate metrics |
 | 19–22 | residue, extension/lineage, turnover, binding and conservative assay scripts; other local artifacts not fully classified |
 | 23–26 | energy/reversibility, rules/templates, graph and assembly/controls scripts; outcomes not reanalyzed |
@@ -63,8 +63,24 @@ Local foundations directory inspection found Batch01–08 and 18–27. Batch09�
 
 Selected early observations (not promotion gates): Batch01 extended summary contains 26 grouped conditions; matched and shuffled rates are very similar in several displayed conditions. Batch08 continuation records near-conserved mass/tag totals over the observed horizon and exact-checkpoint distance zero, with nonzero perturbation and homogenization distances. Batch18 candidate metrics include native/shuffle/mixed assay comparisons, but selected examples do not establish broad generalization. Batch27 includes causal intervention readouts and GPU calibration records; raw update counts, control survival and structural differences are not evidence of a continuous embodied life.
 
+### Batch09–17: published records
+
+The existing foundations branch contains a README and a results JSON for each of these nine batches. Links are pinned to the verified commit. The earlier local directory gap still applies: this inventory does not verify the location or completeness of raw outputs, or independently reproduce the results.
+
+| Batch | Summary | Published results artifact |
+|---|---|---|
+| 09 | [README](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch09/README.md) | [turnover.json](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch09/turnover.json) |
+| 10 | [README](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch10/README.md) | [feedback.json](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch10/feedback.json) |
+| 11 | [README](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch11/README.md) | [reuse_results.json](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch11/reuse_results.json) |
+| 12 | [README](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch12/README.md) | [probe_results.json](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch12/probe_results.json) |
+| 13 | [README](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch13/README.md) | [material_results.json](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch13/material_results.json) |
+| 14 | [README](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch14/README.md) | [exchange_results.json](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch14/exchange_results.json) |
+| 15 | [README](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch15/README.md) | [continuity.json](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch15/continuity.json) |
+| 16 | [README](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch16/README.md) | [results.json](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch16/results.json) |
+| 17 | [README](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch17/README.md) | [history_results.json](https://github.com/RinoPaw/yuan/blob/1da500a914be9aeac8d2e5261d21d244bdc7b18e/foundations/exploratory/batch17/history_results.json) |
+
 ## Next work
 
 Resolve the 9D1 floor effect by establishing a discriminative feasible pressure environment before promoting adaptive coordination. The new pressure experiment was not executed. On the material substrate line, resolve causal multistep functional dependence and substitution controls without equating repertoire growth to organizational closure.
 
-Outstanding archive work: locate Batch09–17, reconstruct historical run identities and overlap, reanalyze early raw outputs, sync the original Tencent commit history and sources, and optionally preserve large trajectory artifacts in a separately managed data archive. No raw PDF corpus, unrelated device data or executable binaries were published.
+Outstanding archive work: locate and verify the original raw outputs for Batch09–17, reconstruct historical run identities and overlap, reanalyze early raw outputs, sync the original Tencent commit history and sources, and optionally preserve large trajectory artifacts in a separately managed data archive. No raw PDF corpus, unrelated device data or executable binaries were published.
