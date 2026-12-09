@@ -1,0 +1,24 @@
+# Minimal condensation proposal — reversible local substrate association
+
+2026-12-09. Proposal only; no implementation or physics modification authorized. R0 authoritative. [Patch-dose results](a1b_pilot/PATCH_DOSE_RESULTS.md). The current native inventory is large and increasing, so short inhibition may be buffered by activated stock. Negative differential vulnerability is not evidence that a new physics is necessary. Distinguish stock buffering from weak selective coupling before choosing a law.
+
+## Prior diagnostic (unchanged physics)
+
+Propose historical-only local activation suppression at a prospectively declared extended duration and dose, with matched sham, followed by recovery. Track per-tile free/activated stock, imports/exports, relaxations, assembly, role renewal, and realized blocked opportunities. Include surrounding annulus and whole-world inventory to identify replenishment from neighbors. Test whether loss of assembly and role renewal follows depletion of available activated stocks. If local reserve never depletes, report insufficient treatment exposure rather than infer absence of dependence. If reserve depletes yet function persists, investigate bypass and alternative substrate channels. Freeze this separate protocol before running. No formal seeds.
+
+## Candidate law (requires owner approval)
+
+Generic reversible association of activated monomers with co-located dimer surfaces. No fixed organism boundary, no group identity, no target reward. Dimer occupancy already immobile; this law changes local substrate residence and availability rather than adding artificial adhesion of immobile dimers.
+
+For each site and monomer species, partition activated stock into mobile V and associated B. Occupied sites have a finite generic association capacity shared across species. New local association/dissociation processes V -> B and B -> V with declared rates; only mobile V diffuses. Associated stock released to V on carrier decay. Both states remain subject to the same per-unit relaxation hazard; native assembly uses mobile V only, and all other native reaction rules stay unchanged. Exact scheduling must be specified, including preserving the native total site/species relaxation opportunity and selection proportional to available mobile/associated units. For a first abstract model, binding and release are energy-neutral state transitions; the existing activation-energy unit stays with either state. This is a coarse-grained kinetic assumption, not calibrated thermodynamics. No free energy supplied by binding. Audit free + activated mobile + activated associated + dimer composition mass and energy/heat. External drive proposal schedule and cap unchanged; actual accepted charge inflow may differ due to state feedback and must be measured rather than assumed equal.
+
+Pilot candidate capacity 1 or 2 units per occupied site, association/dissociation ratio 1 or 4 with one prospectively chosen overall kinetic scale; these are proposed exploratory values only. No production of membrane or designated boundary. Controls: original native law; abiotic site association capacity matched in number and spatial opportunity but independent of dimer occupancy; residence-time-matched global diffusion/kinetic control to separate mere slowing from organization-specific localization. Each control needs ledger and overlap checks. Changes to external energy inputs are not part of the proposed mechanism.
+
+## Four R0 admission questions
+
+1. Criterion: precursor to self-maintenance, endogenous concentration of local material-functional dependency.
+2. Evidence: under prospectively fixed independent measurements, association increases persistent excess internal dependency relative to spatial and chemical opportunity controls, preserves actual function through turnover, and produces selective functional dependence in a valid matched perturbation assay. Compare with abiotic retention; longer residence or higher occupancy alone does not pass. Require material/energy audits, report actual accepted input and tradeoffs.
+3. Negative: if valid tests find retention without selective dependence, reject this particular association hypothesis in the tested range. If retention reduces activity because it sequesters stock, report the tradeoff. Neither result excludes all local interactions.
+4. Integration: use same underlying reaction chemistry and continuous candidate history, track production and turnover of the dimer-associated constraints for A2; association itself is a supplied basal interaction, not emergent constraint closure.
+
+Before implementation, freeze scheduler, parameters, nulls, calibrated detection sensitivity, effect threshold, dose protocol and fresh seeds; obtain explicit owner approval. This is a single candidate mechanism, not a decision to add it. Continue independent observer review without circumventing tool restrictions.
