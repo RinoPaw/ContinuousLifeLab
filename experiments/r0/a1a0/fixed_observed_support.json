@@ -1,0 +1,453 @@
+{
+  "scope": "CSV checkpoint population support, high recharge native L32 at 512 sweeps; not fresh runs or local organization",
+  "rows": [
+    {
+      "batch": 46,
+      "chem": 0,
+      "seed": 152,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 0,
+      "seed": 153,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 0,
+      "seed": 154,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 0,
+      "seed": 155,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 1,
+      "seed": 152,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 1,
+      "seed": 153,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 1,
+      "seed": 154,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 1,
+      "seed": 155,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 2,
+      "seed": 152,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 2,
+      "seed": 153,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 2,
+      "seed": 154,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 2,
+      "seed": 155,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 3,
+      "seed": 152,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 3,
+      "seed": 153,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 3,
+      "seed": 154,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 3,
+      "seed": 155,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 4,
+      "seed": 152,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 4,
+      "seed": 153,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 4,
+      "seed": 154,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 4,
+      "seed": 155,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 5,
+      "seed": 152,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 5,
+      "seed": 153,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 5,
+      "seed": 154,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 5,
+      "seed": 155,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 6,
+      "seed": 152,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 6,
+      "seed": 153,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 6,
+      "seed": 154,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 6,
+      "seed": 155,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 7,
+      "seed": 152,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 7,
+      "seed": 153,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 7,
+      "seed": 154,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 46,
+      "chem": 7,
+      "seed": 155,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 8,
+      "seed": 156,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 8,
+      "seed": 157,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 8,
+      "seed": 158,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 8,
+      "seed": 159,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 9,
+      "seed": 156,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 9,
+      "seed": 157,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 9,
+      "seed": 158,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 9,
+      "seed": 159,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 10,
+      "seed": 156,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 10,
+      "seed": 157,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 10,
+      "seed": 158,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 10,
+      "seed": 159,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 11,
+      "seed": 156,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 11,
+      "seed": 157,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 11,
+      "seed": 158,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 11,
+      "seed": 159,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 12,
+      "seed": 156,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 12,
+      "seed": 157,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 12,
+      "seed": 158,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 12,
+      "seed": 159,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 13,
+      "seed": 156,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 13,
+      "seed": 157,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 13,
+      "seed": 158,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 13,
+      "seed": 159,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 14,
+      "seed": 156,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 14,
+      "seed": 157,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 14,
+      "seed": 158,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 14,
+      "seed": 159,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 15,
+      "seed": 156,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 15,
+      "seed": 157,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 15,
+      "seed": 158,
+      "mask": 65535,
+      "global_projection_org": true
+    },
+    {
+      "batch": 47,
+      "chem": 15,
+      "seed": 159,
+      "mask": 65535,
+      "global_projection_org": true
+    }
+  ]
+}
