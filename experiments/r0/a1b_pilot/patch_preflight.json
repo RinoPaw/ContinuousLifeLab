@@ -1,0 +1,84 @@
+[
+  {
+    "seed": 160,
+    "matched": 6,
+    "qualified": 2,
+    "pair": [
+      2,
+      9
+    ],
+    "renewal_gap": 0.26244343891402716,
+    "pre": [
+      131,
+      142
+    ],
+    "hold": [
+      39,
+      30
+    ],
+    "hold_tv": 0.07179487179487176
+  },
+  {
+    "seed": 161,
+    "matched": 8,
+    "qualified": 0
+  },
+  {
+    "seed": 162,
+    "matched": 2,
+    "qualified": 1,
+    "pair": [
+      5,
+      9
+    ],
+    "renewal_gap": 0.28260869565217395,
+    "pre": [
+      164,
+      162
+    ],
+    "hold": [
+      50,
+      43
+    ],
+    "hold_tv": 0.12046511627906976
+  },
+  {
+    "seed": 163,
+    "matched": 3,
+    "qualified": 2,
+    "pair": [
+      1,
+      9
+    ],
+    "renewal_gap": 0.2469635627530365,
+    "pre": [
+      163,
+      155
+    ],
+    "hold": [
+      58,
+      27
+    ],
+    "hold_tv": 0.30204342273307794
+  },
+  {
+    "seed": 164,
+    "matched": 0,
+    "qualified": 0
+  },
+  {
+    "seed": 165,
+    "matched": 1,
+    "qualified": 0
+  },
+  {
+    "seed": 166,
+    "matched": 4,
+    "qualified": 0
+  },
+  {
+    "seed": 167,
+    "matched": 1,
+    "qualified": 0
+  }
+]
