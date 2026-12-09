@@ -1,0 +1,2642 @@
+[
+  {
+    "seed": 261200,
+    "arm": "N",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 304,
+    "sham": [
+      45,
+      36,
+      14,
+      31,
+      2596
+    ],
+    "treated": [
+      28,
+      22,
+      0,
+      28,
+      2577
+    ],
+    "effects": [
+      {
+        "target_loss": 0.37777777777777777,
+        "active_loss": 0.38888888888888884,
+        "background_loss": 0.0016148566814695453,
+        "background_active_loss": -0.021869874248223065,
+        "specificity": 0.3761629210963082,
+        "active_specificity": 0.4107587631371119,
+        "background_median": 0.03125,
+        "background_eligible": 28,
+        "background_coverage": 0.3451756156641098,
+        "other_change": -3,
+        "direct_lost": 14
+      },
+      {
+        "target_loss": 0.275,
+        "active_loss": 0.34375,
+        "background_loss": -0.012395041983206623,
+        "background_active_loss": -0.012939958592132594,
+        "specificity": 0.28739504198320664,
+        "active_specificity": 0.3566899585921326,
+        "background_median": 0.0,
+        "background_eligible": 26,
+        "background_coverage": 0.29628148740503796,
+        "other_change": -5,
+        "direct_lost": 6
+      }
+    ],
+    "recovery": [
+      40,
+      29,
+      32,
+      21
+    ]
+  },
+  {
+    "seed": 261200,
+    "arm": "N",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 204,
+    "sham": [
+      74,
+      50,
+      7,
+      67,
+      2596
+    ],
+    "treated": [
+      60,
+      42,
+      0,
+      60,
+      2534
+    ],
+    "effects": [
+      {
+        "target_loss": 0.18918918918918914,
+        "active_loss": 0.16000000000000003,
+        "background_loss": 0.017763423496164665,
+        "background_active_loss": 0.012575177692728312,
+        "specificity": 0.17142576569302448,
+        "active_specificity": 0.14742482230727172,
+        "background_median": 0.011904761904761918,
+        "background_eligible": 28,
+        "background_coverage": 0.3451756156641098,
+        "other_change": -7,
+        "direct_lost": 7
+      },
+      {
+        "target_loss": 0.12903225806451613,
+        "active_loss": 0.022727272727272707,
+        "background_loss": 0.0019992003198719965,
+        "background_active_loss": 0.008799171842650111,
+        "specificity": 0.12703305774464413,
+        "active_specificity": 0.013928100884622596,
+        "background_median": 0.0,
+        "background_eligible": 26,
+        "background_coverage": 0.29628148740503796,
+        "other_change": -9,
+        "direct_lost": -1
+      }
+    ],
+    "recovery": [
+      62,
+      54,
+      44,
+      43
+    ]
+  },
+  {
+    "seed": 261200,
+    "arm": "P",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 497,
+    "sham": [
+      55,
+      41,
+      13,
+      42,
+      2331
+    ],
+    "treated": [
+      42,
+      36,
+      0,
+      42,
+      2144
+    ],
+    "effects": [
+      {
+        "target_loss": 0.23636363636363633,
+        "active_loss": 0.12195121951219512,
+        "background_loss": 0.08371665133394668,
+        "background_active_loss": 0.09458655562165375,
+        "specificity": 0.15264698502968965,
+        "active_specificity": 0.027364663890541374,
+        "background_median": 0.07692307692307687,
+        "background_eligible": 29,
+        "background_coverage": 0.5280588776448942,
+        "other_change": 0,
+        "direct_lost": 13
+      },
+      {
+        "target_loss": 0.13461538461538458,
+        "active_loss": 0.09756097560975607,
+        "background_loss": 0.017743403093721577,
+        "background_active_loss": -0.010029498525073732,
+        "specificity": 0.116871981521663,
+        "active_specificity": 0.1075904741348298,
+        "background_median": 0.17786561264822132,
+        "background_eligible": 34,
+        "background_coverage": 0.5095541401273885,
+        "other_change": -5,
+        "direct_lost": 2
+      }
+    ],
+    "recovery": [
+      52,
+      45,
+      41,
+      37
+    ]
+  },
+  {
+    "seed": 261200,
+    "arm": "P",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 220,
+    "sham": [
+      102,
+      83,
+      6,
+      96,
+      2331
+    ],
+    "treated": [
+      77,
+      62,
+      0,
+      77,
+      2247
+    ],
+    "effects": [
+      {
+        "target_loss": 0.2450980392156863,
+        "active_loss": 0.2530120481927711,
+        "background_loss": 0.027138914443422313,
+        "background_active_loss": 0.04402141582391439,
+        "specificity": 0.21795912477226398,
+        "active_specificity": 0.20899063236885673,
+        "background_median": 0.09999999999999998,
+        "background_eligible": 29,
+        "background_coverage": 0.5280588776448942,
+        "other_change": -19,
+        "direct_lost": 6
+      },
+      {
+        "target_loss": -0.09195402298850586,
+        "active_loss": -0.05970149253731338,
+        "background_loss": -0.018198362147406666,
+        "background_active_loss": -0.017109144542772903,
+        "specificity": -0.07375566084109919,
+        "active_specificity": -0.04259234799454048,
+        "background_median": 0.08883647798742139,
+        "background_eligible": 34,
+        "background_coverage": 0.5095541401273885,
+        "other_change": 4,
+        "direct_lost": -4
+      }
+    ],
+    "recovery": [
+      87,
+      95,
+      67,
+      71
+    ]
+  },
+  {
+    "seed": 261200,
+    "arm": "B",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 249,
+    "sham": [
+      33,
+      25,
+      8,
+      25,
+      2514
+    ],
+    "treated": [
+      30,
+      23,
+      0,
+      30,
+      2428
+    ],
+    "effects": [
+      {
+        "target_loss": 0.09090909090909094,
+        "active_loss": 0.07999999999999996,
+        "background_loss": 0.039751552795031064,
+        "background_active_loss": 0.03705692803437166,
+        "specificity": 0.051157538114059875,
+        "active_specificity": 0.0429430719656283,
+        "background_median": 0.07692307692307687,
+        "background_eligible": 35,
+        "background_coverage": 0.43975155279503103,
+        "other_change": 5,
+        "direct_lost": 8
+      },
+      {
+        "target_loss": -0.5789473684210527,
+        "active_loss": -1.0,
+        "background_loss": 0.01241489787745298,
+        "background_active_loss": 0.006795608991113422,
+        "specificity": -0.5913622662985056,
+        "active_specificity": -1.0067956089911134,
+        "background_median": 0.05228981544771022,
+        "background_eligible": 32,
+        "background_coverage": 0.36643972767320787,
+        "other_change": 11,
+        "direct_lost": 0
+      }
+    ],
+    "recovery": [
+      19,
+      30,
+      13,
+      26
+    ]
+  },
+  {
+    "seed": 261200,
+    "arm": "B",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 196,
+    "sham": [
+      66,
+      47,
+      5,
+      61,
+      2514
+    ],
+    "treated": [
+      80,
+      58,
+      0,
+      80,
+      2392
+    ],
+    "effects": [
+      {
+        "target_loss": -0.21212121212121215,
+        "active_loss": -0.23404255319148937,
+        "background_loss": 0.05548654244306417,
+        "background_active_loss": 0.06928034371643399,
+        "specificity": -0.2676077545642763,
+        "active_specificity": -0.30332289690792336,
+        "background_median": 0.0444444444444444,
+        "background_eligible": 35,
+        "background_coverage": 0.43975155279503103,
+        "other_change": 19,
+        "direct_lost": 5
+      },
+      {
+        "target_loss": -0.2962962962962963,
+        "active_loss": 0.021739130434782594,
+        "background_loss": 0.03844613536243491,
+        "background_active_loss": 0.03136434918975428,
+        "specificity": -0.3347424316587312,
+        "active_specificity": -0.009625218754971687,
+        "background_median": 0.04139344262295086,
+        "background_eligible": 32,
+        "background_coverage": 0.36643972767320787,
+        "other_change": 18,
+        "direct_lost": 2
+      }
+    ],
+    "recovery": [
+      54,
+      70,
+      46,
+      45
+    ]
+  },
+  {
+    "seed": 261201,
+    "arm": "N",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 212,
+    "sham": [
+      20,
+      14,
+      5,
+      15,
+      2523
+    ],
+    "treated": [
+      13,
+      12,
+      0,
+      13,
+      2467
+    ],
+    "effects": [
+      {
+        "target_loss": 0.35,
+        "active_loss": 0.1428571428571429,
+        "background_loss": 0.022829188748471285,
+        "background_active_loss": 0.015335801163405605,
+        "specificity": 0.3271708112515287,
+        "active_specificity": 0.1275213416937373,
+        "background_median": 0.08012820512820512,
+        "background_eligible": 32,
+        "background_coverage": 0.3958418263350999,
+        "other_change": -2,
+        "direct_lost": 5
+      },
+      {
+        "target_loss": 0.4347826086956522,
+        "active_loss": 0.4117647058823529,
+        "background_loss": 0.016129032258064502,
+        "background_active_loss": 0.0138740661686233,
+        "specificity": 0.4186535764375877,
+        "active_specificity": 0.3978906397137296,
+        "background_median": 0.06896551724137934,
+        "background_eligible": 29,
+        "background_coverage": 0.3444995864350703,
+        "other_change": -12,
+        "direct_lost": -2
+      }
+    ],
+    "recovery": [
+      23,
+      13,
+      17,
+      10
+    ]
+  },
+  {
+    "seed": 261201,
+    "arm": "N",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 130,
+    "sham": [
+      50,
+      40,
+      3,
+      47,
+      2523
+    ],
+    "treated": [
+      48,
+      37,
+      0,
+      48,
+      2493
+    ],
+    "effects": [
+      {
+        "target_loss": 0.040000000000000036,
+        "active_loss": 0.07499999999999996,
+        "background_loss": 0.012229922543823935,
+        "background_active_loss": 0.005817028027498727,
+        "specificity": 0.0277700774561761,
+        "active_specificity": 0.06918297197250123,
+        "background_median": 0.02941176470588236,
+        "background_eligible": 32,
+        "background_coverage": 0.3958418263350999,
+        "other_change": 1,
+        "direct_lost": 3
+      },
+      {
+        "target_loss": 0.0892857142857143,
+        "active_loss": 0.02777777777777779,
+        "background_loss": 0.0,
+        "background_active_loss": 0.005336179295624355,
+        "specificity": 0.0892857142857143,
+        "active_specificity": 0.022441598482153435,
+        "background_median": 0.046511627906976716,
+        "background_eligible": 29,
+        "background_coverage": 0.3444995864350703,
+        "other_change": -7,
+        "direct_lost": -2
+      }
+    ],
+    "recovery": [
+      56,
+      51,
+      36,
+      35
+    ]
+  },
+  {
+    "seed": 261201,
+    "arm": "P",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 316,
+    "sham": [
+      53,
+      41,
+      11,
+      42,
+      2283
+    ],
+    "treated": [
+      29,
+      23,
+      0,
+      29,
+      2221
+    ],
+    "effects": [
+      {
+        "target_loss": 0.4528301886792453,
+        "active_loss": 0.4390243902439024,
+        "background_loss": 0.02274837511606309,
+        "background_active_loss": 0.02137767220902609,
+        "specificity": 0.4300818135631822,
+        "active_specificity": 0.4176467180348763,
+        "background_median": 0.09166666666666667,
+        "background_eligible": 28,
+        "background_coverage": 0.5055710306406686,
+        "other_change": -13,
+        "direct_lost": 11
+      },
+      {
+        "target_loss": 0.0,
+        "active_loss": -0.11538461538461542,
+        "background_loss": 0.001827318410232981,
+        "background_active_loss": -0.020820939916716297,
+        "specificity": -0.001827318410232981,
+        "active_specificity": -0.09456367546789912,
+        "background_median": 0.0,
+        "background_eligible": 29,
+        "background_coverage": 0.4668798538145272,
+        "other_change": -5,
+        "direct_lost": -5
+      }
+    ],
+    "recovery": [
+      38,
+      38,
+      26,
+      29
+    ]
+  },
+  {
+    "seed": 261201,
+    "arm": "P",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 252,
+    "sham": [
+      76,
+      66,
+      4,
+      72,
+      2283
+    ],
+    "treated": [
+      77,
+      59,
+      0,
+      77,
+      2252
+    ],
+    "effects": [
+      {
+        "target_loss": -0.013157894736842035,
+        "active_loss": 0.10606060606060608,
+        "background_loss": 0.005571030640668551,
+        "background_active_loss": 0.03503562945368166,
+        "specificity": -0.018728925377510586,
+        "active_specificity": 0.07102497660692442,
+        "background_median": 0.07549857549857547,
+        "background_eligible": 28,
+        "background_coverage": 0.5055710306406686,
+        "other_change": 5,
+        "direct_lost": 4
+      },
+      {
+        "target_loss": 0.05970149253731338,
+        "active_loss": -0.04081632653061229,
+        "background_loss": -0.01827318410232981,
+        "background_active_loss": -0.013682331945270576,
+        "specificity": 0.07797467663964319,
+        "active_specificity": -0.027133994585341714,
+        "background_median": 0.08196721311475408,
+        "background_eligible": 29,
+        "background_coverage": 0.4668798538145272,
+        "other_change": -2,
+        "direct_lost": 2
+      }
+    ],
+    "recovery": [
+      67,
+      63,
+      49,
+      51
+    ]
+  },
+  {
+    "seed": 261201,
+    "arm": "B",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 288,
+    "sham": [
+      29,
+      24,
+      11,
+      18,
+      2512
+    ],
+    "treated": [
+      19,
+      14,
+      0,
+      19,
+      2373
+    ],
+    "effects": [
+      {
+        "target_loss": 0.3448275862068966,
+        "active_loss": 0.41666666666666663,
+        "background_loss": 0.0514191690662279,
+        "background_active_loss": 0.059505002632964765,
+        "specificity": 0.2934084171406687,
+        "active_specificity": 0.35716166403370186,
+        "background_median": 0.14864864864864868,
+        "background_eligible": 27,
+        "background_coverage": 0.31427396133278485,
+        "other_change": 1,
+        "direct_lost": 11
+      },
+      {
+        "target_loss": 0.22499999999999998,
+        "active_loss": 0.12,
+        "background_loss": 0.03307151715584955,
+        "background_active_loss": 0.039082855653986504,
+        "specificity": 0.19192848284415043,
+        "active_specificity": 0.08091714434601349,
+        "background_median": 0.09166666666666667,
+        "background_eligible": 22,
+        "background_coverage": 0.28110789582472095,
+        "other_change": -4,
+        "direct_lost": 5
+      }
+    ],
+    "recovery": [
+      40,
+      31,
+      25,
+      22
+    ]
+  },
+  {
+    "seed": 261201,
+    "arm": "B",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 160,
+    "sham": [
+      52,
+      37,
+      7,
+      45,
+      2512
+    ],
+    "treated": [
+      35,
+      26,
+      0,
+      35,
+      2415
+    ],
+    "effects": [
+      {
+        "target_loss": 0.32692307692307687,
+        "active_loss": 0.29729729729729726,
+        "background_loss": 0.027972027972028024,
+        "background_active_loss": 0.041074249605055346,
+        "specificity": 0.29895104895104885,
+        "active_specificity": 0.2562230476922419,
+        "background_median": 0.09090909090909094,
+        "background_eligible": 27,
+        "background_coverage": 0.31427396133278485,
+        "other_change": -10,
+        "direct_lost": 7
+      },
+      {
+        "target_loss": 0.13043478260869568,
+        "active_loss": 0.03448275862068961,
+        "background_loss": 0.009508061182306737,
+        "background_active_loss": 0.023970818134445016,
+        "specificity": 0.12092672142638894,
+        "active_specificity": 0.010511940486244598,
+        "background_median": 0.17708333333333331,
+        "background_eligible": 22,
+        "background_coverage": 0.28110789582472095,
+        "other_change": -6,
+        "direct_lost": 0
+      }
+    ],
+    "recovery": [
+      46,
+      40,
+      29,
+      28
+    ]
+  },
+  {
+    "seed": 261202,
+    "arm": "N",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 201,
+    "sham": [
+      28,
+      22,
+      8,
+      20,
+      2523
+    ],
+    "treated": [
+      20,
+      16,
+      0,
+      20,
+      2477
+    ],
+    "effects": [
+      {
+        "target_loss": 0.2857142857142857,
+        "active_loss": 0.2727272727272727,
+        "background_loss": 0.016734693877551,
+        "background_active_loss": 0.011235955056179803,
+        "specificity": 0.2689795918367347,
+        "active_specificity": 0.2614913176710929,
+        "background_median": 0.11764705882352944,
+        "background_eligible": 25,
+        "background_coverage": 0.3069387755102041,
+        "other_change": 0,
+        "direct_lost": 8
+      },
+      {
+        "target_loss": -0.09090909090909083,
+        "active_loss": -0.25,
+        "background_loss": -0.008220304151253632,
+        "background_active_loss": 0.007966011683483765,
+        "specificity": -0.0826887867578372,
+        "active_specificity": -0.25796601168348376,
+        "background_median": 0.06020066889632103,
+        "background_eligible": 26,
+        "background_coverage": 0.24702013974517056,
+        "other_change": -1,
+        "direct_lost": -2
+      }
+    ],
+    "recovery": [
+      11,
+      12,
+      8,
+      10
+    ]
+  },
+  {
+    "seed": 261202,
+    "arm": "N",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 130,
+    "sham": [
+      45,
+      36,
+      1,
+      44,
+      2523
+    ],
+    "treated": [
+      46,
+      36,
+      0,
+      46,
+      2469
+    ],
+    "effects": [
+      {
+        "target_loss": -0.022222222222222143,
+        "active_loss": 0.0,
+        "background_loss": 0.020408163265306145,
+        "background_active_loss": 0.014446227929374,
+        "specificity": -0.04263038548752829,
+        "active_specificity": -0.014446227929374,
+        "background_median": 0.08108108108108103,
+        "background_eligible": 25,
+        "background_coverage": 0.3069387755102041,
+        "other_change": 2,
+        "direct_lost": 1
+      },
+      {
+        "target_loss": -0.04878048780487809,
+        "active_loss": 0.0,
+        "background_loss": -0.013974517057131042,
+        "background_active_loss": -0.010621348911311834,
+        "specificity": -0.03480597074774705,
+        "active_specificity": 0.010621348911311834,
+        "background_median": 0.09999999999999998,
+        "background_eligible": 26,
+        "background_coverage": 0.24702013974517056,
+        "other_change": 0,
+        "direct_lost": -2
+      }
+    ],
+    "recovery": [
+      41,
+      43,
+      33,
+      33
+    ]
+  },
+  {
+    "seed": 261202,
+    "arm": "P",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 401,
+    "sham": [
+      42,
+      32,
+      14,
+      28,
+      2369
+    ],
+    "treated": [
+      32,
+      27,
+      0,
+      32,
+      2171
+    ],
+    "effects": [
+      {
+        "target_loss": 0.23809523809523814,
+        "active_loss": 0.15625,
+        "background_loss": 0.08314606741573038,
+        "background_active_loss": 0.07314148681055155,
+        "specificity": 0.15494917067950775,
+        "active_specificity": 0.08310851318944845,
+        "background_median": 0.16666666666666663,
+        "background_eligible": 27,
+        "background_coverage": 0.5465168539325843,
+        "other_change": 4,
+        "direct_lost": 14
+      },
+      {
+        "target_loss": -0.30434782608695654,
+        "active_loss": -0.3870967741935485,
+        "background_loss": -0.0032065964269354374,
+        "background_active_loss": -0.012352941176470678,
+        "specificity": -0.3011412296600211,
+        "active_specificity": -0.3747438330170778,
+        "background_median": 0.08333333333333337,
+        "background_eligible": 27,
+        "background_coverage": 0.4951901053595969,
+        "other_change": 13,
+        "direct_lost": -1
+      }
+    ],
+    "recovery": [
+      46,
+      60,
+      31,
+      43
+    ]
+  },
+  {
+    "seed": 261202,
+    "arm": "P",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 227,
+    "sham": [
+      102,
+      80,
+      12,
+      90,
+      2369
+    ],
+    "treated": [
+      81,
+      59,
+      0,
+      81,
+      2279
+    ],
+    "effects": [
+      {
+        "target_loss": 0.20588235294117652,
+        "active_loss": 0.26249999999999996,
+        "background_loss": 0.027865168539325857,
+        "background_active_loss": 0.02877697841726623,
+        "specificity": 0.17801718440185066,
+        "active_specificity": 0.23372302158273373,
+        "background_median": 0.1333333333333333,
+        "background_eligible": 27,
+        "background_coverage": 0.5465168539325843,
+        "other_change": -9,
+        "direct_lost": 12
+      },
+      {
+        "target_loss": 0.06666666666666665,
+        "active_loss": 0.08823529411764708,
+        "background_loss": 0.006871278057718699,
+        "background_active_loss": 0.0252941176470588,
+        "specificity": 0.05979538860894795,
+        "active_specificity": 0.06294117647058828,
+        "background_median": -0.05882352941176472,
+        "background_eligible": 27,
+        "background_coverage": 0.4951901053595969,
+        "other_change": -5,
+        "direct_lost": 1
+      }
+    ],
+    "recovery": [
+      90,
+      84,
+      68,
+      62
+    ]
+  },
+  {
+    "seed": 261202,
+    "arm": "B",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 230,
+    "sham": [
+      30,
+      22,
+      11,
+      19,
+      2474
+    ],
+    "treated": [
+      20,
+      16,
+      0,
+      20,
+      2435
+    ],
+    "effects": [
+      {
+        "target_loss": 0.33333333333333337,
+        "active_loss": 0.2727272727272727,
+        "background_loss": 0.011235955056179803,
+        "background_active_loss": 0.03377308707124016,
+        "specificity": 0.32209737827715357,
+        "active_specificity": 0.23895418565603255,
+        "background_median": 0.0,
+        "background_eligible": 31,
+        "background_coverage": 0.3595505617977528,
+        "other_change": 1,
+        "direct_lost": 11
+      },
+      {
+        "target_loss": 0.24137931034482762,
+        "active_loss": 0.37037037037037035,
+        "background_loss": 0.010029251984956078,
+        "background_active_loss": 0.01591511936339518,
+        "specificity": 0.23135005835987155,
+        "active_specificity": 0.35445525100697517,
+        "background_median": 0.06451612903225812,
+        "background_eligible": 29,
+        "background_coverage": 0.31675720852486416,
+        "other_change": -8,
+        "direct_lost": -1
+      }
+    ],
+    "recovery": [
+      29,
+      22,
+      27,
+      17
+    ]
+  },
+  {
+    "seed": 261202,
+    "arm": "B",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 116,
+    "sham": [
+      41,
+      26,
+      4,
+      37,
+      2474
+    ],
+    "treated": [
+      40,
+      23,
+      0,
+      40,
+      2406
+    ],
+    "effects": [
+      {
+        "target_loss": 0.024390243902439046,
+        "active_loss": 0.11538461538461542,
+        "background_loss": 0.02413649604660839,
+        "background_active_loss": 0.029551451187335043,
+        "specificity": 0.00025374785583065496,
+        "active_specificity": 0.08583316419728038,
+        "background_median": 0.08333333333333337,
+        "background_eligible": 31,
+        "background_coverage": 0.3595505617977528,
+        "other_change": 3,
+        "direct_lost": 4
+      },
+      {
+        "target_loss": 0.020000000000000018,
+        "active_loss": 0.0,
+        "background_loss": -0.029251984956121913,
+        "background_active_loss": -0.012732095490716189,
+        "specificity": 0.04925198495612193,
+        "active_specificity": 0.012732095490716189,
+        "background_median": 0.0,
+        "background_eligible": 29,
+        "background_coverage": 0.31675720852486416,
+        "other_change": 1,
+        "direct_lost": 2
+      }
+    ],
+    "recovery": [
+      50,
+      49,
+      39,
+      39
+    ]
+  },
+  {
+    "seed": 261203,
+    "arm": "N",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 158,
+    "sham": [
+      16,
+      13,
+      1,
+      15,
+      2451
+    ],
+    "treated": [
+      12,
+      9,
+      0,
+      12,
+      2431
+    ],
+    "effects": [
+      {
+        "target_loss": 0.25,
+        "active_loss": 0.3076923076923077,
+        "background_loss": 0.005018820577164407,
+        "background_active_loss": 0.007633587786259555,
+        "specificity": 0.2449811794228356,
+        "active_specificity": 0.30005871990604815,
+        "background_median": 0.050688360450563186,
+        "background_eligible": 22,
+        "background_coverage": 0.2810539523212045,
+        "other_change": -3,
+        "direct_lost": 1
+      },
+      {
+        "target_loss": -0.11764705882352944,
+        "active_loss": 0.0,
+        "background_loss": -0.016817063166529866,
+        "background_active_loss": -0.0047095761381474865,
+        "specificity": -0.10082999565699957,
+        "active_specificity": 0.0047095761381474865,
+        "background_median": 0.010582010582010581,
+        "background_eligible": 25,
+        "background_coverage": 0.26210008203445445,
+        "other_change": 2,
+        "direct_lost": 0
+      }
+    ],
+    "recovery": [
+      17,
+      19,
+      14,
+      14
+    ]
+  },
+  {
+    "seed": 261203,
+    "arm": "N",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 109,
+    "sham": [
+      44,
+      30,
+      3,
+      41,
+      2451
+    ],
+    "treated": [
+      40,
+      30,
+      0,
+      40,
+      2435
+    ],
+    "effects": [
+      {
+        "target_loss": 0.09090909090909094,
+        "active_loss": 0.0,
+        "background_loss": 0.00460058552906728,
+        "background_active_loss": 0.004362050163576936,
+        "specificity": 0.08630850538002366,
+        "active_specificity": -0.004362050163576936,
+        "background_median": 0.0,
+        "background_eligible": 22,
+        "background_coverage": 0.2810539523212045,
+        "other_change": -1,
+        "direct_lost": 3
+      },
+      {
+        "target_loss": -0.05555555555555558,
+        "active_loss": -0.07407407407407418,
+        "background_loss": -0.003691550451189407,
+        "background_active_loss": 0.008895866038723166,
+        "specificity": -0.05186400510436617,
+        "active_specificity": -0.08296994011279735,
+        "background_median": 0.03703703703703709,
+        "background_eligible": 25,
+        "background_coverage": 0.26210008203445445,
+        "other_change": 3,
+        "direct_lost": 1
+      }
+    ],
+    "recovery": [
+      36,
+      38,
+      27,
+      29
+    ]
+  },
+  {
+    "seed": 261203,
+    "arm": "P",
+    "A": 6214,
+    "B": 6252,
+    "skipped": 239,
+    "sham": [
+      364,
+      252,
+      21,
+      343,
+      2312
+    ],
+    "treated": [
+      367,
+      266,
+      0,
+      367,
+      2316
+    ],
+    "effects": [
+      {
+        "target_loss": -0.008241758241758212,
+        "active_loss": -0.05555555555555558,
+        "background_loss": -0.020299145299145227,
+        "background_active_loss": 0.0013642564802183177,
+        "specificity": 0.012057387057387015,
+        "active_specificity": -0.0569198120357739,
+        "background_median": -0.03125,
+        "background_eligible": 30,
+        "background_coverage": 0.5069444444444444,
+        "other_change": 24,
+        "direct_lost": 21
+      },
+      {
+        "target_loss": 0.006349206349206327,
+        "active_loss": 0.07964601769911506,
+        "background_loss": 0.010178117048346036,
+        "background_active_loss": -0.0052631578947368585,
+        "specificity": -0.0038289106991397093,
+        "active_specificity": 0.08490917559385192,
+        "background_median": 0.0029549372075843294,
+        "background_eligible": 30,
+        "background_coverage": 0.47022900763358777,
+        "other_change": -1,
+        "direct_lost": 1
+      }
+    ],
+    "recovery": [
+      315,
+      313,
+      226,
+      208
+    ]
+  },
+  {
+    "seed": 261203,
+    "arm": "P",
+    "A": 6252,
+    "B": 6214,
+    "skipped": 980,
+    "sham": [
+      76,
+      57,
+      7,
+      69,
+      2312
+    ],
+    "treated": [
+      52,
+      38,
+      0,
+      52,
+      2133
+    ],
+    "effects": [
+      {
+        "target_loss": 0.3157894736842105,
+        "active_loss": 0.33333333333333337,
+        "background_loss": -0.026709401709401615,
+        "background_active_loss": -0.05457025920873115,
+        "specificity": 0.3424988753936121,
+        "active_specificity": 0.3879035925420645,
+        "background_median": 0.1515151515151515,
+        "background_eligible": 30,
+        "background_coverage": 0.5069444444444444,
+        "other_change": -17,
+        "direct_lost": 7
+      },
+      {
+        "target_loss": 0.2471910112359551,
+        "active_loss": 0.180327868852459,
+        "background_loss": -0.014758269720101858,
+        "background_active_loss": -0.021052631578947434,
+        "specificity": 0.26194928095605696,
+        "active_specificity": 0.20138050043140643,
+        "background_median": 0.06971153846153844,
+        "background_eligible": 30,
+        "background_coverage": 0.47022900763358777,
+        "other_change": -10,
+        "direct_lost": 12
+      }
+    ],
+    "recovery": [
+      89,
+      67,
+      61,
+      50
+    ]
+  },
+  {
+    "seed": 261203,
+    "arm": "B",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 191,
+    "sham": [
+      24,
+      22,
+      8,
+      16,
+      2550
+    ],
+    "treated": [
+      26,
+      23,
+      0,
+      26,
+      2437
+    ],
+    "effects": [
+      {
+        "target_loss": -0.08333333333333326,
+        "active_loss": -0.045454545454545414,
+        "background_loss": 0.042276422764227606,
+        "background_active_loss": 0.04201680672268904,
+        "specificity": -0.12560975609756087,
+        "active_specificity": -0.08747135217723445,
+        "background_median": 0.1216216216216216,
+        "background_eligible": 31,
+        "background_coverage": 0.38943089430894307,
+        "other_change": 10,
+        "direct_lost": 8
+      },
+      {
+        "target_loss": 0.36585365853658536,
+        "active_loss": 0.4838709677419355,
+        "background_loss": -0.0012557555462535674,
+        "background_active_loss": -0.01189832341806385,
+        "specificity": 0.3671094140828389,
+        "active_specificity": 0.49576929115999935,
+        "background_median": -0.05555555555555558,
+        "background_eligible": 29,
+        "background_coverage": 0.32984512348262873,
+        "other_change": -8,
+        "direct_lost": 7
+      }
+    ],
+    "recovery": [
+      41,
+      26,
+      31,
+      16
+    ]
+  },
+  {
+    "seed": 261203,
+    "arm": "B",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 154,
+    "sham": [
+      66,
+      49,
+      5,
+      61,
+      2550
+    ],
+    "treated": [
+      45,
+      30,
+      0,
+      45,
+      2509
+    ],
+    "effects": [
+      {
+        "target_loss": 0.31818181818181823,
+        "active_loss": 0.3877551020408163,
+        "background_loss": 0.007723577235772328,
+        "background_active_loss": 0.0015756302521008347,
+        "specificity": 0.3104582409460459,
+        "active_specificity": 0.3861794717887155,
+        "background_median": -0.05555555555555558,
+        "background_eligible": 31,
+        "background_coverage": 0.38943089430894307,
+        "other_change": -16,
+        "direct_lost": 5
+      },
+      {
+        "target_loss": -0.15384615384615374,
+        "active_loss": -0.06060606060606055,
+        "background_loss": 0.020929259104227715,
+        "background_active_loss": 0.033531638723634405,
+        "specificity": -0.17477541295038146,
+        "active_specificity": -0.09413769932969496,
+        "background_median": -0.07692307692307687,
+        "background_eligible": 29,
+        "background_coverage": 0.32984512348262873,
+        "other_change": 5,
+        "direct_lost": -1
+      }
+    ],
+    "recovery": [
+      39,
+      45,
+      33,
+      35
+    ]
+  },
+  {
+    "seed": 261204,
+    "arm": "N",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 241,
+    "sham": [
+      41,
+      32,
+      4,
+      37,
+      2569
+    ],
+    "treated": [
+      29,
+      27,
+      0,
+      29,
+      2524
+    ],
+    "effects": [
+      {
+        "target_loss": 0.29268292682926833,
+        "active_loss": 0.15625,
+        "background_loss": 0.010212418300653558,
+        "background_active_loss": 0.010171306209850073,
+        "specificity": 0.28247050852861477,
+        "active_specificity": 0.14607869379014993,
+        "background_median": 0.06666666666666665,
+        "background_eligible": 27,
+        "background_coverage": 0.37540849673202614,
+        "other_change": -8,
+        "direct_lost": 4
+      },
+      {
+        "target_loss": -0.6521739130434783,
+        "active_loss": -0.9411764705882353,
+        "background_loss": -0.013755731554814465,
+        "background_active_loss": -0.024820739106453438,
+        "specificity": -0.6384181814886638,
+        "active_specificity": -0.9163557314817818,
+        "background_median": -0.026013513513513442,
+        "background_eligible": 28,
+        "background_coverage": 0.34514380992080035,
+        "other_change": 12,
+        "direct_lost": -3
+      }
+    ],
+    "recovery": [
+      23,
+      38,
+      17,
+      33
+    ]
+  },
+  {
+    "seed": 261204,
+    "arm": "N",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 164,
+    "sham": [
+      80,
+      59,
+      2,
+      78,
+      2569
+    ],
+    "treated": [
+      71,
+      54,
+      0,
+      71,
+      2546
+    ],
+    "effects": [
+      {
+        "target_loss": 0.11250000000000004,
+        "active_loss": 0.0847457627118644,
+        "background_loss": 0.0028594771241829964,
+        "background_active_loss": -0.0021413276231263545,
+        "specificity": 0.10964052287581705,
+        "active_specificity": 0.08688709033499076,
+        "background_median": 0.04761904761904767,
+        "background_eligible": 27,
+        "background_coverage": 0.37540849673202614,
+        "other_change": -7,
+        "direct_lost": 2
+      },
+      {
+        "target_loss": 0.13461538461538458,
+        "active_loss": 0.11904761904761907,
+        "background_loss": -0.0033347228011670893,
+        "background_active_loss": -0.013789299503585317,
+        "specificity": 0.13795010741655167,
+        "active_specificity": 0.13283691855120439,
+        "background_median": -0.043809523809523854,
+        "background_eligible": 28,
+        "background_coverage": 0.34514380992080035,
+        "other_change": -6,
+        "direct_lost": 1
+      }
+    ],
+    "recovery": [
+      52,
+      45,
+      42,
+      37
+    ]
+  },
+  {
+    "seed": 261204,
+    "arm": "P",
+    "A": 6214,
+    "B": 6252,
+    "skipped": 219,
+    "sham": [
+      352,
+      253,
+      14,
+      338,
+      2336
+    ],
+    "treated": [
+      378,
+      280,
+      0,
+      378,
+      2387
+    ],
+    "effects": [
+      {
+        "target_loss": -0.07386363636363646,
+        "active_loss": -0.10671936758893286,
+        "background_loss": -0.035808320168509766,
+        "background_active_loss": -0.028345418589321048,
+        "specificity": -0.0380553161951267,
+        "active_specificity": -0.07837394899961181,
+        "background_median": -0.016129032258064502,
+        "background_eligible": 27,
+        "background_coverage": 0.49815692469720907,
+        "other_change": 40,
+        "direct_lost": 14
+      },
+      {
+        "target_loss": -0.08945686900958472,
+        "active_loss": -0.10550458715596323,
+        "background_loss": -0.056703762586115536,
+        "background_active_loss": -0.06186953597848022,
+        "specificity": -0.03275310642346918,
+        "active_specificity": -0.04363505117748301,
+        "background_median": 0.0,
+        "background_eligible": 25,
+        "background_coverage": 0.43084260731319557,
+        "other_change": 34,
+        "direct_lost": 6
+      }
+    ],
+    "recovery": [
+      313,
+      341,
+      218,
+      241
+    ]
+  },
+  {
+    "seed": 261204,
+    "arm": "P",
+    "A": 6252,
+    "B": 6214,
+    "skipped": 1058,
+    "sham": [
+      85,
+      60,
+      10,
+      75,
+      2336
+    ],
+    "treated": [
+      84,
+      49,
+      0,
+      84,
+      2105
+    ],
+    "effects": [
+      {
+        "target_loss": 0.0117647058823529,
+        "active_loss": 0.18333333333333335,
+        "background_loss": 0.017904160084254883,
+        "background_active_loss": 0.03164139749505601,
+        "specificity": -0.006139454201901984,
+        "active_specificity": 0.15169193583827734,
+        "background_median": 0.0714285714285714,
+        "background_eligible": 27,
+        "background_coverage": 0.49815692469720907,
+        "other_change": 9,
+        "direct_lost": 10
+      },
+      {
+        "target_loss": -0.22857142857142865,
+        "active_loss": -0.29166666666666674,
+        "background_loss": -0.06942236354001063,
+        "background_active_loss": -0.08876933422999334,
+        "specificity": -0.159149065031418,
+        "active_specificity": -0.2028973324366734,
+        "background_median": -0.044117647058823595,
+        "background_eligible": 25,
+        "background_coverage": 0.43084260731319557,
+        "other_change": 20,
+        "direct_lost": 4
+      }
+    ],
+    "recovery": [
+      70,
+      86,
+      48,
+      62
+    ]
+  },
+  {
+    "seed": 261204,
+    "arm": "B",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 243,
+    "sham": [
+      43,
+      35,
+      9,
+      34,
+      2476
+    ],
+    "treated": [
+      34,
+      26,
+      0,
+      34,
+      2433
+    ],
+    "effects": [
+      {
+        "target_loss": 0.2093023255813954,
+        "active_loss": 0.2571428571428571,
+        "background_loss": 0.011330255979857373,
+        "background_active_loss": 0.004376367614879695,
+        "specificity": 0.19797206960153801,
+        "active_specificity": 0.2527664895279774,
+        "background_median": 0.011111111111111127,
+        "background_eligible": 30,
+        "background_coverage": 0.3701216953420059,
+        "other_change": 0,
+        "direct_lost": 9
+      },
+      {
+        "target_loss": 0.0,
+        "active_loss": -0.19999999999999996,
+        "background_loss": -0.03090128755364807,
+        "background_active_loss": -0.037506894649751876,
+        "specificity": 0.03090128755364807,
+        "active_specificity": -0.16249310535024808,
+        "background_median": 0.0,
+        "background_eligible": 26,
+        "background_coverage": 0.2957081545064378,
+        "other_change": 1,
+        "direct_lost": 1
+      }
+    ],
+    "recovery": [
+      29,
+      29,
+      20,
+      24
+    ]
+  },
+  {
+    "seed": 261204,
+    "arm": "B",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 152,
+    "sham": [
+      50,
+      36,
+      4,
+      46,
+      2476
+    ],
+    "treated": [
+      40,
+      28,
+      0,
+      40,
+      2448
+    ],
+    "effects": [
+      {
+        "target_loss": 0.19999999999999996,
+        "active_loss": 0.2222222222222222,
+        "background_loss": 0.005035669324381042,
+        "background_active_loss": -0.00875273522975939,
+        "specificity": 0.1949643306756189,
+        "active_specificity": 0.2309749574519816,
+        "background_median": 0.053342816500711265,
+        "background_eligible": 30,
+        "background_coverage": 0.3701216953420059,
+        "other_change": -6,
+        "direct_lost": 4
+      },
+      {
+        "target_loss": 0.0,
+        "active_loss": -0.1428571428571428,
+        "background_loss": -0.016309012875536544,
+        "background_active_loss": -0.016547159404302292,
+        "specificity": 0.016309012875536544,
+        "active_specificity": -0.1263099834528405,
+        "background_median": -0.09673659673659674,
+        "background_eligible": 26,
+        "background_coverage": 0.2957081545064378,
+        "other_change": -2,
+        "direct_lost": -2
+      }
+    ],
+    "recovery": [
+      27,
+      27,
+      21,
+      24
+    ]
+  },
+  {
+    "seed": 261205,
+    "arm": "N",
+    "A": 6214,
+    "B": 6252,
+    "skipped": 149,
+    "sham": [
+      177,
+      128,
+      5,
+      172,
+      2470
+    ],
+    "treated": [
+      181,
+      133,
+      0,
+      181,
+      2452
+    ],
+    "effects": [
+      {
+        "target_loss": -0.02259887005649719,
+        "active_loss": -0.0390625,
+        "background_loss": 0.00443066016836513,
+        "background_active_loss": -0.0011254924029262536,
+        "specificity": -0.02702953022486232,
+        "active_specificity": -0.037937007597073746,
+        "background_median": 0.0,
+        "background_eligible": 30,
+        "background_coverage": 0.2910943730615862,
+        "other_change": 9,
+        "direct_lost": 5
+      },
+      {
+        "target_loss": -0.032467532467532534,
+        "active_loss": 0.027272727272727226,
+        "background_loss": -0.02214502822405562,
+        "background_active_loss": -0.027636773829667227,
+        "specificity": -0.010322504243476915,
+        "active_specificity": 0.054909501102394453,
+        "background_median": -0.07499999999999996,
+        "background_eligible": 26,
+        "background_coverage": 0.21710811984368214,
+        "other_change": 6,
+        "direct_lost": 1
+      }
+    ],
+    "recovery": [
+      154,
+      159,
+      110,
+      107
+    ]
+  },
+  {
+    "seed": 261205,
+    "arm": "N",
+    "A": 6252,
+    "B": 6214,
+    "skipped": 631,
+    "sham": [
+      36,
+      28,
+      3,
+      33,
+      2470
+    ],
+    "treated": [
+      30,
+      25,
+      0,
+      30,
+      2412
+    ],
+    "effects": [
+      {
+        "target_loss": 0.16666666666666663,
+        "active_loss": 0.1071428571428571,
+        "background_loss": -0.020381036774479444,
+        "background_active_loss": -0.021384355655599263,
+        "specificity": 0.18704770344114607,
+        "active_specificity": 0.12852721279845636,
+        "background_median": -0.011627906976744207,
+        "background_eligible": 30,
+        "background_coverage": 0.2910943730615862,
+        "other_change": -3,
+        "direct_lost": 3
+      },
+      {
+        "target_loss": 0.07692307692307687,
+        "active_loss": 0.07999999999999996,
+        "background_loss": -0.016500217108119886,
+        "background_active_loss": -0.025380710659898442,
+        "specificity": 0.09342329403119676,
+        "active_specificity": 0.1053807106598984,
+        "background_median": -0.010869565217391353,
+        "background_eligible": 26,
+        "background_coverage": 0.21710811984368214,
+        "other_change": 0,
+        "direct_lost": 3
+      }
+    ],
+    "recovery": [
+      39,
+      36,
+      25,
+      23
+    ]
+  },
+  {
+    "seed": 261205,
+    "arm": "P",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 329,
+    "sham": [
+      49,
+      36,
+      9,
+      40,
+      2233
+    ],
+    "treated": [
+      36,
+      26,
+      0,
+      36,
+      2187
+    ],
+    "effects": [
+      {
+        "target_loss": 0.26530612244897955,
+        "active_loss": 0.2777777777777778,
+        "background_loss": 0.015529411764705903,
+        "background_active_loss": -0.00797546012269934,
+        "specificity": 0.24977671068427365,
+        "active_specificity": 0.28575323790047713,
+        "background_median": 0.07571428571428568,
+        "background_eligible": 26,
+        "background_coverage": 0.4527058823529412,
+        "other_change": -4,
+        "direct_lost": 9
+      },
+      {
+        "target_loss": 0.5348837209302326,
+        "active_loss": 0.5161290322580645,
+        "background_loss": 0.005111524163568748,
+        "background_active_loss": 0.021543985637342944,
+        "specificity": 0.5297721967666639,
+        "active_specificity": 0.49458504662072156,
+        "background_median": -0.03440951571792694,
+        "background_eligible": 26,
+        "background_coverage": 0.4158921933085502,
+        "other_change": -21,
+        "direct_lost": 2
+      }
+    ],
+    "recovery": [
+      43,
+      20,
+      31,
+      15
+    ]
+  },
+  {
+    "seed": 261205,
+    "arm": "P",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 207,
+    "sham": [
+      59,
+      43,
+      6,
+      53,
+      2233
+    ],
+    "treated": [
+      44,
+      32,
+      0,
+      44,
+      2150
+    ],
+    "effects": [
+      {
+        "target_loss": 0.2542372881355932,
+        "active_loss": 0.2558139534883721,
+        "background_loss": 0.03294117647058825,
+        "background_active_loss": 0.03742331288343559,
+        "specificity": 0.22129611166500496,
+        "active_specificity": 0.21839064060493651,
+        "background_median": 0.16013824884792627,
+        "background_eligible": 26,
+        "background_coverage": 0.4527058823529412,
+        "other_change": -9,
+        "direct_lost": 6
+      },
+      {
+        "target_loss": 0.2941176470588235,
+        "active_loss": 0.19148936170212771,
+        "background_loss": 0.0009293680297397522,
+        "background_active_loss": 0.00418910831837227,
+        "specificity": 0.29318827902908373,
+        "active_specificity": 0.18730025338375544,
+        "background_median": 0.054232804232804244,
+        "background_eligible": 26,
+        "background_coverage": 0.4158921933085502,
+        "other_change": -14,
+        "direct_lost": 6
+      }
+    ],
+    "recovery": [
+      68,
+      48,
+      47,
+      38
+    ]
+  },
+  {
+    "seed": 261205,
+    "arm": "B",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 159,
+    "sham": [
+      28,
+      21,
+      6,
+      22,
+      2490
+    ],
+    "treated": [
+      19,
+      13,
+      0,
+      19,
+      2421
+    ],
+    "effects": [
+      {
+        "target_loss": 0.3214285714285714,
+        "active_loss": 0.38095238095238093,
+        "background_loss": 0.024522028262676687,
+        "background_active_loss": 0.02621722846441943,
+        "specificity": 0.2969065431658947,
+        "active_specificity": 0.3547351524879615,
+        "background_median": 0.0727312201476335,
+        "background_eligible": 28,
+        "background_coverage": 0.30174563591022446,
+        "other_change": -3,
+        "direct_lost": 6
+      },
+      {
+        "target_loss": 0.0,
+        "active_loss": 0.0,
+        "background_loss": 0.02122347066167296,
+        "background_active_loss": 0.0245464247598719,
+        "specificity": -0.02122347066167296,
+        "active_specificity": -0.0245464247598719,
+        "background_median": 0.17894736842105263,
+        "background_eligible": 28,
+        "background_coverage": 0.28256346233874324,
+        "other_change": 3,
+        "direct_lost": 3
+      }
+    ],
+    "recovery": [
+      18,
+      18,
+      12,
+      12
+    ]
+  },
+  {
+    "seed": 261205,
+    "arm": "B",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 119,
+    "sham": [
+      56,
+      45,
+      2,
+      54,
+      2490
+    ],
+    "treated": [
+      50,
+      35,
+      0,
+      50,
+      2395
+    ],
+    "effects": [
+      {
+        "target_loss": 0.1071428571428571,
+        "active_loss": 0.2222222222222222,
+        "background_loss": 0.035328345802161265,
+        "background_active_loss": 0.042803638309256264,
+        "specificity": 0.07181451134069583,
+        "active_specificity": 0.17941858391296595,
+        "background_median": 0.0,
+        "background_eligible": 28,
+        "background_coverage": 0.30174563591022446,
+        "other_change": -4,
+        "direct_lost": 2
+      },
+      {
+        "target_loss": -0.23684210526315796,
+        "active_loss": -0.2142857142857142,
+        "background_loss": 0.016645859342488523,
+        "background_active_loss": 0.014941302027748127,
+        "specificity": -0.2534879646056465,
+        "active_specificity": -0.22922701631346232,
+        "background_median": -0.03282051282051279,
+        "background_eligible": 28,
+        "background_coverage": 0.28256346233874324,
+        "other_change": 8,
+        "direct_lost": -1
+      }
+    ],
+    "recovery": [
+      38,
+      47,
+      28,
+      34
+    ]
+  },
+  {
+    "seed": 261206,
+    "arm": "N",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 301,
+    "sham": [
+      36,
+      26,
+      8,
+      28,
+      2494
+    ],
+    "treated": [
+      21,
+      14,
+      0,
+      21,
+      2403
+    ],
+    "effects": [
+      {
+        "target_loss": 0.41666666666666663,
+        "active_loss": 0.46153846153846156,
+        "background_loss": 0.02849958088851634,
+        "background_active_loss": 0.027359017308765998,
+        "specificity": 0.3881670857781503,
+        "active_specificity": 0.43417944422969557,
+        "background_median": -0.017857142857142905,
+        "background_eligible": 30,
+        "background_coverage": 0.3943839061190277,
+        "other_change": -7,
+        "direct_lost": 8
+      },
+      {
+        "target_loss": 0.17142857142857137,
+        "active_loss": 0.1724137931034483,
+        "background_loss": 0.002995293110825803,
+        "background_active_loss": 0.004862236628849326,
+        "specificity": 0.16843327831774557,
+        "active_specificity": 0.16755155647459896,
+        "background_median": 0.09347826086956523,
+        "background_eligible": 28,
+        "background_coverage": 0.32648694908001713,
+        "other_change": -6,
+        "direct_lost": 0
+      }
+    ],
+    "recovery": [
+      35,
+      29,
+      29,
+      24
+    ]
+  },
+  {
+    "seed": 261206,
+    "arm": "N",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 180,
+    "sham": [
+      72,
+      56,
+      10,
+      62,
+      2494
+    ],
+    "treated": [
+      56,
+      44,
+      0,
+      56,
+      2427
+    ],
+    "effects": [
+      {
+        "target_loss": 0.2222222222222222,
+        "active_loss": 0.2142857142857143,
+        "background_loss": 0.021374685666387228,
+        "background_active_loss": 0.012283640424343933,
+        "specificity": 0.20084753655583498,
+        "active_specificity": 0.20200207386137037,
+        "background_median": 0.023809523809523836,
+        "background_eligible": 30,
+        "background_coverage": 0.3943839061190277,
+        "other_change": -6,
+        "direct_lost": 10
+      },
+      {
+        "target_loss": 0.1428571428571429,
+        "active_loss": 0.10869565217391308,
+        "background_loss": -0.007274283269148585,
+        "background_active_loss": 0.0027012425715828847,
+        "specificity": 0.1501314261262915,
+        "active_specificity": 0.1059944096023302,
+        "background_median": 0.0,
+        "background_eligible": 28,
+        "background_coverage": 0.32648694908001713,
+        "other_change": -6,
+        "direct_lost": 3
+      }
+    ],
+    "recovery": [
+      63,
+      54,
+      46,
+      41
+    ]
+  },
+  {
+    "seed": 261206,
+    "arm": "P",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 327,
+    "sham": [
+      57,
+      42,
+      19,
+      38,
+      2184
+    ],
+    "treated": [
+      30,
+      25,
+      0,
+      30,
+      2076
+    ],
+    "effects": [
+      {
+        "target_loss": 0.4736842105263158,
+        "active_loss": 0.40476190476190477,
+        "background_loss": 0.037800687285223344,
+        "background_active_loss": 0.0563556668753914,
+        "specificity": 0.4358835232410925,
+        "active_specificity": 0.34840623788651337,
+        "background_median": 0.015503875968992276,
+        "background_eligible": 24,
+        "background_coverage": 0.4899361806578301,
+        "other_change": -8,
+        "direct_lost": 19
+      },
+      {
+        "target_loss": 0.2941176470588235,
+        "active_loss": 0.2682926829268293,
+        "background_loss": -0.027303754266211566,
+        "background_active_loss": -0.03314571607254524,
+        "specificity": 0.32142140132503505,
+        "active_specificity": 0.3014383989993745,
+        "background_median": 0.0,
+        "background_eligible": 24,
+        "background_coverage": 0.4207703559239395,
+        "other_change": -9,
+        "direct_lost": 6
+      }
+    ],
+    "recovery": [
+      51,
+      36,
+      41,
+      30
+    ]
+  },
+  {
+    "seed": 261206,
+    "arm": "P",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 226,
+    "sham": [
+      90,
+      65,
+      6,
+      84,
+      2184
+    ],
+    "treated": [
+      65,
+      54,
+      0,
+      65,
+      2099
+    ],
+    "effects": [
+      {
+        "target_loss": 0.2777777777777778,
+        "active_loss": 0.16923076923076918,
+        "background_loss": 0.02307314678448702,
+        "background_active_loss": 0.04007514088916719,
+        "specificity": 0.25470463099329077,
+        "active_specificity": 0.129155628341602,
+        "background_median": 0.07631578947368423,
+        "background_eligible": 24,
+        "background_coverage": 0.4899361806578301,
+        "other_change": -19,
+        "direct_lost": 6
+      },
+      {
+        "target_loss": 0.10126582278481011,
+        "active_loss": 0.11475409836065575,
+        "background_loss": -0.021452949780594865,
+        "background_active_loss": -0.02313946216385232,
+        "specificity": 0.12271877256540498,
+        "active_specificity": 0.13789356052450807,
+        "background_median": -0.0357142857142857,
+        "background_eligible": 24,
+        "background_coverage": 0.4207703559239395,
+        "other_change": 1,
+        "direct_lost": 9
+      }
+    ],
+    "recovery": [
+      79,
+      71,
+      61,
+      54
+    ]
+  },
+  {
+    "seed": 261206,
+    "arm": "B",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 266,
+    "sham": [
+      33,
+      25,
+      4,
+      29,
+      2557
+    ],
+    "treated": [
+      22,
+      19,
+      0,
+      22,
+      2490
+    ],
+    "effects": [
+      {
+        "target_loss": 0.33333333333333337,
+        "active_loss": 0.24,
+        "background_loss": 0.024776604386677503,
+        "background_active_loss": 0.009942438513867113,
+        "specificity": 0.30855672894665587,
+        "active_specificity": 0.23005756148613288,
+        "background_median": -0.07692307692307687,
+        "background_eligible": 25,
+        "background_coverage": 0.34240454914703494,
+        "other_change": -7,
+        "direct_lost": 4
+      },
+      {
+        "target_loss": 0.0,
+        "active_loss": 0.0,
+        "background_loss": -0.03825136612021862,
+        "background_active_loss": -0.034445640473627526,
+        "specificity": 0.03825136612021862,
+        "active_specificity": 0.034445640473627526,
+        "background_median": -0.0892857142857143,
+        "background_eligible": 22,
+        "background_coverage": 0.28247162673392184,
+        "other_change": 0,
+        "direct_lost": 0
+      }
+    ],
+    "recovery": [
+      23,
+      23,
+      20,
+      20
+    ]
+  },
+  {
+    "seed": 261206,
+    "arm": "B",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 170,
+    "sham": [
+      62,
+      47,
+      5,
+      57,
+      2557
+    ],
+    "treated": [
+      51,
+      40,
+      0,
+      51,
+      2582
+    ],
+    "effects": [
+      {
+        "target_loss": 0.17741935483870963,
+        "active_loss": 0.14893617021276595,
+        "background_loss": -0.018683996750609166,
+        "background_active_loss": -0.023547880690737877,
+        "specificity": 0.1961033515893188,
+        "active_specificity": 0.17248405090350383,
+        "background_median": -0.07894736842105265,
+        "background_eligible": 25,
+        "background_coverage": 0.34240454914703494,
+        "other_change": -6,
+        "direct_lost": 5
+      },
+      {
+        "target_loss": -0.1200000000000001,
+        "active_loss": 0.052631578947368474,
+        "background_loss": -0.009247583018074712,
+        "background_active_loss": -0.0021528525296017342,
+        "specificity": -0.1107524169819254,
+        "active_specificity": 0.05478443147697021,
+        "background_median": 0.011764705882352955,
+        "background_eligible": 22,
+        "background_coverage": 0.28247162673392184,
+        "other_change": 8,
+        "direct_lost": 2
+      }
+    ],
+    "recovery": [
+      50,
+      56,
+      38,
+      36
+    ]
+  },
+  {
+    "seed": 261207,
+    "arm": "N",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 214,
+    "sham": [
+      15,
+      11,
+      3,
+      12,
+      2490
+    ],
+    "treated": [
+      13,
+      9,
+      0,
+      13,
+      2444
+    ],
+    "effects": [
+      {
+        "target_loss": 0.1333333333333333,
+        "active_loss": 0.18181818181818177,
+        "background_loss": 0.01836734693877551,
+        "background_active_loss": 0.016675351745700895,
+        "specificity": 0.1149659863945578,
+        "active_specificity": 0.16514283007248087,
+        "background_median": 0.0,
+        "background_eligible": 25,
+        "background_coverage": 0.2522448979591837,
+        "other_change": 1,
+        "direct_lost": 3
+      },
+      {
+        "target_loss": -0.5333333333333334,
+        "active_loss": -0.7,
+        "background_loss": 0.00040209087253717524,
+        "background_active_loss": -0.0072727272727273196,
+        "specificity": -0.5337354242058706,
+        "active_specificity": -0.6927272727272726,
+        "background_median": 0.0,
+        "background_eligible": 21,
+        "background_coverage": 0.20908725371934056,
+        "other_change": 4,
+        "direct_lost": -4
+      }
+    ],
+    "recovery": [
+      15,
+      23,
+      10,
+      17
+    ]
+  },
+  {
+    "seed": 261207,
+    "arm": "N",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 85,
+    "sham": [
+      25,
+      19,
+      0,
+      25,
+      2490
+    ],
+    "treated": [
+      30,
+      21,
+      0,
+      30,
+      2511
+    ],
+    "effects": [
+      {
+        "target_loss": -0.19999999999999996,
+        "active_loss": -0.10526315789473695,
+        "background_loss": -0.0053061224489796555,
+        "background_active_loss": -0.007816571130797367,
+        "specificity": -0.1946938775510203,
+        "active_specificity": -0.09744658676393958,
+        "background_median": 0.0,
+        "background_eligible": 25,
+        "background_coverage": 0.2522448979591837,
+        "other_change": 5,
+        "direct_lost": 0
+      },
+      {
+        "target_loss": -0.32258064516129026,
+        "active_loss": -0.375,
+        "background_loss": 0.00965018094089265,
+        "background_active_loss": 0.009350649350649332,
+        "specificity": -0.3322308261021829,
+        "active_specificity": -0.38435064935064933,
+        "background_median": 0.0,
+        "background_eligible": 21,
+        "background_coverage": 0.20908725371934056,
+        "other_change": 9,
+        "direct_lost": -1
+      }
+    ],
+    "recovery": [
+      31,
+      41,
+      24,
+      33
+    ]
+  },
+  {
+    "seed": 261207,
+    "arm": "P",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 451,
+    "sham": [
+      50,
+      38,
+      15,
+      35,
+      2444
+    ],
+    "treated": [
+      39,
+      30,
+      0,
+      39,
+      2306
+    ],
+    "effects": [
+      {
+        "target_loss": 0.21999999999999997,
+        "active_loss": 0.21052631578947367,
+        "background_loss": 0.05711775043936729,
+        "background_active_loss": 0.05149971703452183,
+        "specificity": 0.16288224956063269,
+        "active_specificity": 0.15902659875495184,
+        "background_median": 0.10810810810810811,
+        "background_eligible": 27,
+        "background_coverage": 0.5790861159929701,
+        "other_change": 4,
+        "direct_lost": 15
+      },
+      {
+        "target_loss": 0.039215686274509776,
+        "active_loss": 0.19565217391304346,
+        "background_loss": -0.042863657090743246,
+        "background_active_loss": -0.05439330543933063,
+        "specificity": 0.08207934336525302,
+        "active_specificity": 0.2500454793523741,
+        "background_median": 0.0,
+        "background_eligible": 29,
+        "background_coverage": 0.5690834473324213,
+        "other_change": 2,
+        "direct_lost": 4
+      }
+    ],
+    "recovery": [
+      51,
+      49,
+      46,
+      37
+    ]
+  },
+  {
+    "seed": 261207,
+    "arm": "P",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 223,
+    "sham": [
+      118,
+      90,
+      11,
+      107,
+      2444
+    ],
+    "treated": [
+      100,
+      66,
+      0,
+      100,
+      2388
+    ],
+    "effects": [
+      {
+        "target_loss": 0.15254237288135597,
+        "active_loss": 0.2666666666666667,
+        "background_loss": 0.01581722319859402,
+        "background_active_loss": 0.02093944538766268,
+        "specificity": 0.13672514968276195,
+        "active_specificity": 0.24572722127900404,
+        "background_median": 0.05555555555555558,
+        "background_eligible": 27,
+        "background_coverage": 0.5790861159929701,
+        "other_change": -7,
+        "direct_lost": 11
+      },
+      {
+        "target_loss": 0.047169811320754707,
+        "active_loss": -0.03797468354430378,
+        "background_loss": -0.025991792065663377,
+        "background_active_loss": -0.023909145248057317,
+        "specificity": 0.07316160338641808,
+        "active_specificity": -0.01406553829624646,
+        "background_median": 0.08433734939759041,
+        "background_eligible": 29,
+        "background_coverage": 0.5690834473324213,
+        "other_change": -6,
+        "direct_lost": -1
+      }
+    ],
+    "recovery": [
+      106,
+      101,
+      79,
+      82
+    ]
+  },
+  {
+    "seed": 261207,
+    "arm": "B",
+    "A": 3180,
+    "B": 6457,
+    "skipped": 240,
+    "sham": [
+      38,
+      30,
+      8,
+      30,
+      2480
+    ],
+    "treated": [
+      28,
+      23,
+      0,
+      28,
+      2430
+    ],
+    "effects": [
+      {
+        "target_loss": 0.26315789473684215,
+        "active_loss": 0.23333333333333328,
+        "background_loss": 0.012695725772323363,
+        "background_active_loss": 0.02587601078167112,
+        "specificity": 0.2504621689645188,
+        "active_specificity": 0.20745732255166216,
+        "background_median": -0.017857142857142905,
+        "background_eligible": 22,
+        "background_coverage": 0.32966567922132883,
+        "other_change": -2,
+        "direct_lost": 8
+      },
+      {
+        "target_loss": 0.42307692307692313,
+        "active_loss": 0.2941176470588235,
+        "background_loss": 0.000841042893187538,
+        "background_active_loss": -0.02043070127001667,
+        "specificity": 0.4222358801837356,
+        "active_specificity": 0.31454834832884015,
+        "background_median": -0.05263157894736836,
+        "background_eligible": 25,
+        "background_coverage": 0.32169890664423884,
+        "other_change": -13,
+        "direct_lost": -2
+      }
+    ],
+    "recovery": [
+      26,
+      15,
+      17,
+      12
+    ]
+  },
+  {
+    "seed": 261207,
+    "arm": "B",
+    "A": 6457,
+    "B": 3180,
+    "skipped": 134,
+    "sham": [
+      79,
+      60,
+      5,
+      74,
+      2480
+    ],
+    "treated": [
+      58,
+      47,
+      0,
+      58,
+      2374
+    ],
+    "effects": [
+      {
+        "target_loss": 0.26582278481012656,
+        "active_loss": 0.21666666666666667,
+        "background_loss": 0.03258569614896323,
+        "background_active_loss": 0.037735849056603765,
+        "specificity": 0.23323708866116333,
+        "active_specificity": 0.1789308176100629,
+        "background_median": -0.02753623188405807,
+        "background_eligible": 22,
+        "background_coverage": 0.32966567922132883,
+        "other_change": -16,
+        "direct_lost": 5
+      },
+      {
+        "target_loss": 0.12962962962962965,
+        "active_loss": -0.11428571428571432,
+        "background_loss": -0.02312867956265774,
+        "background_active_loss": -0.04748757592490338,
+        "specificity": 0.1527583091922874,
+        "active_specificity": -0.06679813836081094,
+        "background_median": 0.06666666666666665,
+        "background_eligible": 25,
+        "background_coverage": 0.32169890664423884,
+        "other_change": -3,
+        "direct_lost": 4
+      }
+    ],
+    "recovery": [
+      54,
+      47,
+      35,
+      39
+    ]
+  }
+]
