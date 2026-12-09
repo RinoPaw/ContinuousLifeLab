@@ -1,0 +1,13 @@
+# A1b-PatchDose development protocol, 2026-12-09
+
+Historical pilot, seeds160–167 only. R0 unchanged. No confirmation seeds or native physics changes. Quench is an explicit intervention.
+
+Admission: test whether patches with higher pre-treatment structural role renewal have different vulnerability to activation suppression. Positive evidence is differential dose response of role renewal, not proof of an individual or closure. Negative limits this contrast and its precision. Preserve sham and branch histories for A2.
+
+Selection: 16 fixed nonoverlapping 8x8 tiles; rank successful recipient activations during sweeps256–512 (tie tile ID); split eight low and eight high activity. Within each half rank by fraction of roles present at sweep256 represented by new IDs at sweep512 (tie tile ID); lower four / upper four are low/high renewal. Choose one tile per cell using seeded draw (numpy RNG seed 93100+world seed), per world. Structural role = ordered dimer species + activation channel + unordered assembly channels. At 512 freeze initial IDs and roles.
+
+Branches: each chosen tile at assigned doses .10/.25/.50, independent deterministic hash of seed and tick, nested across doses; native RNG untouched. One shared dose0 sham/world; 104 trajectories, 81,788,928 updates, <=24 workers. Only eligible activation targeting chosen tile suppressed during sweeps512–576; debit one charge, convert to heat, leave free monomer unchanged, no activated stock created. Record eligible and quenched counts. No assembly suppression. Recovery 576–768. Native prefix, sham and material/charge audits must match.
+
+Primary: at six 32-sweep recovery checkpoints 608,640,672,704,736,768, fraction of roles present at512 represented by at least one new dimer ID in tile. Mean = R. Loss L=R_sham-R_treated. Slope through zero beta=sum(p*L)/sum(p*p). Per world average high-minus-low renewal slope across two activity strata. Report 8 paired differences and descriptive mean, interval; no confirmatory inference. Nonlinearity descriptive. Report initial ID survival, total original role presence, new-ID role coverage, all time series; actual activation/assembly, energy, occupancy and loss per quench secondary. Ratio per actual quench is descriptive; retain zero quench. Roles encode capabilities, not demonstrated functional equivalence; checkpoint reappearance is not proof of continuity. No promotion even if positive.
+
+Stop on ledger or sham mismatch. Report finite exposure, regression to mean, spatial geometry, and selection limits. Equal slopes alone cannot establish missing physics. Chemical eligibility observer remains separate review. No use of other AI to bypass tool security.
