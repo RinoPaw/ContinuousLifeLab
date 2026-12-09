@@ -1,0 +1,138 @@
+[
+  {
+    "seed": 160,
+    "files_equal": 10,
+    "events": 41914,
+    "counts": [
+      9505,
+      25281,
+      3247,
+      3881
+    ],
+    "births": 3881,
+    "same_donor": 1321,
+    "same_species": 2009,
+    "fifo_distance": 1.623529572645964,
+    "fifo_lag": 149.73810360168127,
+    "event_sha256": "08f8b37936c2fd62ef626355e843c475a43d3c07fd4aa4fe3069ce9c6440699f"
+  },
+  {
+    "seed": 161,
+    "files_equal": 10,
+    "events": 44133,
+    "counts": [
+      9929,
+      27033,
+      3391,
+      3780
+    ],
+    "births": 3780,
+    "same_donor": 1354,
+    "same_species": 1988,
+    "fifo_distance": 1.6043722366871311,
+    "fifo_lag": 146.67512529968585,
+    "event_sha256": "5908f5ceb5946556e19fed9975d9fdae69565ccaef7ce38a85bf61679261b07a"
+  },
+  {
+    "seed": 162,
+    "files_equal": 10,
+    "events": 42787,
+    "counts": [
+      9628,
+      26226,
+      3343,
+      3590
+    ],
+    "births": 3590,
+    "same_donor": 1363,
+    "same_species": 1946,
+    "fifo_distance": 1.603790764024942,
+    "fifo_lag": 144.5765706606894,
+    "event_sha256": "9cd55812571413b155ebf7a4a28faa4584f7d53f6db2845c96d385766d757571"
+  },
+  {
+    "seed": 163,
+    "files_equal": 10,
+    "events": 45713,
+    "counts": [
+      10220,
+      28170,
+      3543,
+      3780
+    ],
+    "births": 3780,
+    "same_donor": 1320,
+    "same_species": 1921,
+    "fifo_distance": 1.6259644473506967,
+    "fifo_lag": 146.50372023809524,
+    "event_sha256": "70a8cdf7aeaf72268921d114642ee14ecffa542c3eb06412bba0be4d6be206bc"
+  },
+  {
+    "seed": 164,
+    "files_equal": 10,
+    "events": 42020,
+    "counts": [
+      9355,
+      25977,
+      3295,
+      3393
+    ],
+    "births": 3393,
+    "same_donor": 1233,
+    "same_species": 1781,
+    "fifo_distance": 1.6240892463360657,
+    "fifo_lag": 149.07392834281978,
+    "event_sha256": "f3c71ec1511248d3091814928231b71e5adb13c296c43590fcbd4ca2f1a99cd5"
+  },
+  {
+    "seed": 165,
+    "files_equal": 10,
+    "events": 45759,
+    "counts": [
+      10275,
+      28082,
+      3642,
+      3760
+    ],
+    "births": 3760,
+    "same_donor": 1382,
+    "same_species": 1968,
+    "fifo_distance": 1.555904071122177,
+    "fifo_lag": 141.86052272066158,
+    "event_sha256": "825f0d51a6557fcad6d3094ab7b51bd443d8fe3598833aa65cfeee385e685516"
+  },
+  {
+    "seed": 166,
+    "files_equal": 10,
+    "events": 43580,
+    "counts": [
+      9765,
+      26733,
+      3339,
+      3743
+    ],
+    "births": 3743,
+    "same_donor": 1312,
+    "same_species": 1947,
+    "fifo_distance": 1.6403887880897956,
+    "fifo_lag": 147.90728839667378,
+    "event_sha256": "1ab3ffd0050509c5d1a75f3dba76bbd1f15ab83a18c44db3ac8a0df71510cd7d"
+  },
+  {
+    "seed": 167,
+    "files_equal": 10,
+    "events": 42111,
+    "counts": [
+      9490,
+      25730,
+      3231,
+      3660
+    ],
+    "births": 3660,
+    "same_donor": 1338,
+    "same_species": 1933,
+    "fifo_distance": 1.610133689546712,
+    "fifo_lag": 149.72854043929303,
+    "event_sha256": "bbe9a1a5927e33b33eb044a8aab95a223724180aa7c273a815f101249db17dea"
+  }
+]
