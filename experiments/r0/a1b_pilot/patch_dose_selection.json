@@ -1,0 +1,258 @@
+[
+  {
+    "seed": 160,
+    "tile": 8,
+    "activity": 0,
+    "renewal": 0,
+    "count": 144,
+    "role_renewal": 0.23529411764705882
+  },
+  {
+    "seed": 160,
+    "tile": 10,
+    "activity": 0,
+    "renewal": 1,
+    "count": 138,
+    "role_renewal": 0.625
+  },
+  {
+    "seed": 160,
+    "tile": 4,
+    "activity": 1,
+    "renewal": 0,
+    "count": 193,
+    "role_renewal": 0.3333333333333333
+  },
+  {
+    "seed": 160,
+    "tile": 11,
+    "activity": 1,
+    "renewal": 1,
+    "count": 169,
+    "role_renewal": 0.375
+  },
+  {
+    "seed": 161,
+    "tile": 8,
+    "activity": 0,
+    "renewal": 0,
+    "count": 166,
+    "role_renewal": 0.4666666666666667
+  },
+  {
+    "seed": 161,
+    "tile": 9,
+    "activity": 0,
+    "renewal": 1,
+    "count": 150,
+    "role_renewal": 0.5
+  },
+  {
+    "seed": 161,
+    "tile": 7,
+    "activity": 1,
+    "renewal": 0,
+    "count": 185,
+    "role_renewal": 0.375
+  },
+  {
+    "seed": 161,
+    "tile": 11,
+    "activity": 1,
+    "renewal": 1,
+    "count": 253,
+    "role_renewal": 0.4444444444444444
+  },
+  {
+    "seed": 162,
+    "tile": 3,
+    "activity": 0,
+    "renewal": 0,
+    "count": 128,
+    "role_renewal": 0.3333333333333333
+  },
+  {
+    "seed": 162,
+    "tile": 1,
+    "activity": 0,
+    "renewal": 1,
+    "count": 147,
+    "role_renewal": 0.4
+  },
+  {
+    "seed": 162,
+    "tile": 4,
+    "activity": 1,
+    "renewal": 0,
+    "count": 173,
+    "role_renewal": 0.38461538461538464
+  },
+  {
+    "seed": 162,
+    "tile": 5,
+    "activity": 1,
+    "renewal": 1,
+    "count": 164,
+    "role_renewal": 0.5
+  },
+  {
+    "seed": 163,
+    "tile": 10,
+    "activity": 0,
+    "renewal": 0,
+    "count": 161,
+    "role_renewal": 0.47368421052631576
+  },
+  {
+    "seed": 163,
+    "tile": 2,
+    "activity": 0,
+    "renewal": 1,
+    "count": 138,
+    "role_renewal": 0.5333333333333333
+  },
+  {
+    "seed": 163,
+    "tile": 1,
+    "activity": 1,
+    "renewal": 0,
+    "count": 163,
+    "role_renewal": 0.3684210526315789
+  },
+  {
+    "seed": 163,
+    "tile": 4,
+    "activity": 1,
+    "renewal": 1,
+    "count": 194,
+    "role_renewal": 0.5
+  },
+  {
+    "seed": 164,
+    "tile": 0,
+    "activity": 0,
+    "renewal": 0,
+    "count": 109,
+    "role_renewal": 0.25
+  },
+  {
+    "seed": 164,
+    "tile": 1,
+    "activity": 0,
+    "renewal": 1,
+    "count": 144,
+    "role_renewal": 0.4
+  },
+  {
+    "seed": 164,
+    "tile": 14,
+    "activity": 1,
+    "renewal": 0,
+    "count": 214,
+    "role_renewal": 0.23529411764705882
+  },
+  {
+    "seed": 164,
+    "tile": 11,
+    "activity": 1,
+    "renewal": 1,
+    "count": 198,
+    "role_renewal": 0.36363636363636365
+  },
+  {
+    "seed": 165,
+    "tile": 8,
+    "activity": 0,
+    "renewal": 0,
+    "count": 175,
+    "role_renewal": 0.35294117647058826
+  },
+  {
+    "seed": 165,
+    "tile": 2,
+    "activity": 0,
+    "renewal": 1,
+    "count": 124,
+    "role_renewal": 0.47368421052631576
+  },
+  {
+    "seed": 165,
+    "tile": 5,
+    "activity": 1,
+    "renewal": 0,
+    "count": 210,
+    "role_renewal": 0.3333333333333333
+  },
+  {
+    "seed": 165,
+    "tile": 15,
+    "activity": 1,
+    "renewal": 1,
+    "count": 238,
+    "role_renewal": 0.47619047619047616
+  },
+  {
+    "seed": 166,
+    "tile": 2,
+    "activity": 0,
+    "renewal": 0,
+    "count": 140,
+    "role_renewal": 0.45
+  },
+  {
+    "seed": 166,
+    "tile": 4,
+    "activity": 0,
+    "renewal": 1,
+    "count": 141,
+    "role_renewal": 0.6153846153846154
+  },
+  {
+    "seed": 166,
+    "tile": 13,
+    "activity": 1,
+    "renewal": 0,
+    "count": 179,
+    "role_renewal": 0.3333333333333333
+  },
+  {
+    "seed": 166,
+    "tile": 9,
+    "activity": 1,
+    "renewal": 1,
+    "count": 156,
+    "role_renewal": 0.6
+  },
+  {
+    "seed": 167,
+    "tile": 10,
+    "activity": 0,
+    "renewal": 0,
+    "count": 127,
+    "role_renewal": 0.4375
+  },
+  {
+    "seed": 167,
+    "tile": 15,
+    "activity": 0,
+    "renewal": 1,
+    "count": 140,
+    "role_renewal": 0.5
+  },
+  {
+    "seed": 167,
+    "tile": 3,
+    "activity": 1,
+    "renewal": 0,
+    "count": 160,
+    "role_renewal": 0.35294117647058826
+  },
+  {
+    "seed": 167,
+    "tile": 9,
+    "activity": 1,
+    "renewal": 1,
+    "count": 164,
+    "role_renewal": 0.4375
+  }
+]
