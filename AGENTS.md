@@ -14,6 +14,10 @@ Use [RESEARCH_MAP.md](RESEARCH_MAP.md) for current evidence and research priorit
 4. Preserve the protocol, source, parameters, seeds, raw outcomes, audits and negative results. Distinguish exploratory findings from independent confirmations.
 5. Explain how each result advances the unified research programme, update the research map when warranted, and record proposed charter changes separately for approval.
 
+## Execution handoff
+
+If an approved experiment cannot be executed in the current agent's environment, continue the implementation work and commit a self-contained, versioned experiment package to GitHub before handoff. Include the R0 admission protocol, source and runner, dependencies and exact run commands, parameter/seed manifest, input and output paths, resource estimates, smoke tests, audit/acceptance criteria, and instructions for collecting results. Reuse existing code and document any required local data; keep secrets and private device credentials out of the repository. Clearly label implementation, compilation, execution, and validation status separately; identify the exact unresolved blocker and commit SHA. Another authorized AI or researcher should be able to pull the code and reproduce the experiment through its own permitted execution environment. Preserve all completed and negative results. Use Base64 for Reinor commands as requested by the project owner. Respect tool access and safety controls; independent execution is a handoff, not a means to evade restrictions. Major model changes still require owner approval, and reserved confirmation seeds remain untouched until the appropriate protocol is frozen.
+
 The charter governs research decisions and observation. Internal system dynamics follow the declared substrate laws; emergent capabilities are investigated through causal evidence. Treat historical experimental objectives and controller designs as evidence or diagnostics under R0.
 
 Keep the authoritative charter in one place. Other agent entry points link to it.
