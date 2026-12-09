@@ -1,0 +1,1410 @@
+[
+  {
+    "L": 32,
+    "seed": 261400,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.25862068965517243,
+        "active": 0.2006269592476489,
+        "unweighted": 0.27722772277227725,
+        "survival": 0.02037617554858934,
+        "denominator": 638,
+        "new_count": 581,
+        "common_N": 0.25862068965517243,
+        "common_N_active": 0.2006269592476489,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261400,
+    "arm": "NM",
+    "moves": 4168,
+    "moved_ids": 2929,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3600605143721634,
+        "active": 0.28290468986384265,
+        "unweighted": 0.3181818181818182,
+        "survival": 0.0226928895612708,
+        "denominator": 661,
+        "new_count": 608,
+        "common_N": 0.3166144200626959,
+        "common_N_active": 0.24921630094043887,
+        "reference_coverage": 0.6065830721003135
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261400,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.22748091603053436,
+        "active": 0.19389312977099238,
+        "unweighted": 0.23,
+        "survival": 0.0183206106870229,
+        "denominator": 655,
+        "new_count": 608,
+        "common_N": 0.21003134796238246,
+        "common_N_active": 0.16614420062695925,
+        "reference_coverage": 0.603448275862069
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261400,
+    "arm": "BM",
+    "moves": 4235,
+    "moved_ids": 2930,
+    "cargo_units": 4861,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.2336,
+        "active": 0.1968,
+        "unweighted": 0.25274725274725274,
+        "survival": 0.0176,
+        "denominator": 625,
+        "new_count": 619,
+        "common_N": 0.2084639498432602,
+        "common_N_active": 0.17711598746081506,
+        "reference_coverage": 0.5752351097178683
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261401,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.33884297520661155,
+        "active": 0.26776859504132233,
+        "unweighted": 0.3188854489164087,
+        "survival": 0.026446280991735537,
+        "denominator": 605,
+        "new_count": 609,
+        "common_N": 0.33884297520661155,
+        "common_N_active": 0.26776859504132233,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261401,
+    "arm": "NM",
+    "moves": 4321,
+    "moved_ids": 2932,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.20642201834862386,
+        "active": 0.16666666666666666,
+        "unweighted": 0.2323008849557522,
+        "survival": 0.021406727828746176,
+        "denominator": 654,
+        "new_count": 604,
+        "common_N": 0.16363636363636364,
+        "common_N_active": 0.1371900826446281,
+        "reference_coverage": 0.5272727272727272
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261401,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.42138364779874216,
+        "active": 0.33647798742138363,
+        "unweighted": 0.2916666666666667,
+        "survival": 0.0220125786163522,
+        "denominator": 636,
+        "new_count": 585,
+        "common_N": 0.4033057851239669,
+        "common_N_active": 0.3305785123966942,
+        "reference_coverage": 0.515702479338843
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261401,
+    "arm": "BM",
+    "moves": 4383,
+    "moved_ids": 2965,
+    "cargo_units": 4716,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3603053435114504,
+        "active": 0.2870229007633588,
+        "unweighted": 0.2895622895622896,
+        "survival": 0.030534351145038167,
+        "denominator": 655,
+        "new_count": 626,
+        "common_N": 0.3256198347107438,
+        "common_N_active": 0.2793388429752066,
+        "reference_coverage": 0.512396694214876
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261402,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.31635802469135804,
+        "active": 0.24228395061728394,
+        "unweighted": 0.25675675675675674,
+        "survival": 0.016975308641975308,
+        "denominator": 648,
+        "new_count": 632,
+        "common_N": 0.31635802469135804,
+        "common_N_active": 0.24228395061728394,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261402,
+    "arm": "NM",
+    "moves": 4290,
+    "moved_ids": 2968,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3688046647230321,
+        "active": 0.3119533527696793,
+        "unweighted": 0.33451957295373663,
+        "survival": 0.021865889212827987,
+        "denominator": 686,
+        "new_count": 649,
+        "common_N": 0.3549382716049383,
+        "common_N_active": 0.2978395061728395,
+        "reference_coverage": 0.470679012345679
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261402,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.35693215339233036,
+        "active": 0.2920353982300885,
+        "unweighted": 0.25696594427244585,
+        "survival": 0.016224188790560472,
+        "denominator": 678,
+        "new_count": 634,
+        "common_N": 0.33641975308641975,
+        "common_N_active": 0.2762345679012346,
+        "reference_coverage": 0.4861111111111111
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261402,
+    "arm": "BM",
+    "moves": 4390,
+    "moved_ids": 2973,
+    "cargo_units": 4979,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.1996879875195008,
+        "active": 0.1684867394695788,
+        "unweighted": 0.20956719817767655,
+        "survival": 0.028081123244929798,
+        "denominator": 641,
+        "new_count": 590,
+        "common_N": 0.16203703703703703,
+        "common_N_active": 0.125,
+        "reference_coverage": 0.48148148148148145
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261403,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.4326465927099842,
+        "active": 0.35974643423137875,
+        "unweighted": 0.4479638009049774,
+        "survival": 0.01584786053882726,
+        "denominator": 631,
+        "new_count": 576,
+        "common_N": 0.4326465927099842,
+        "common_N_active": 0.35974643423137875,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261403,
+    "arm": "NM",
+    "moves": 4366,
+    "moved_ids": 2921,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.1963470319634703,
+        "active": 0.167427701674277,
+        "unweighted": 0.21920668058455114,
+        "survival": 0.0182648401826484,
+        "denominator": 657,
+        "new_count": 603,
+        "common_N": 0.11410459587955626,
+        "common_N_active": 0.09508716323296355,
+        "reference_coverage": 0.6386687797147385
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261403,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3669421487603306,
+        "active": 0.30082644628099175,
+        "unweighted": 0.2591240875912409,
+        "survival": 0.01652892561983471,
+        "denominator": 605,
+        "new_count": 592,
+        "common_N": 0.37400950871632327,
+        "common_N_active": 0.3074484944532488,
+        "reference_coverage": 0.7036450079239303
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261403,
+    "arm": "BM",
+    "moves": 4357,
+    "moved_ids": 2939,
+    "cargo_units": 5093,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.21068249258160238,
+        "active": 0.17210682492581603,
+        "unweighted": 0.22632794457274827,
+        "survival": 0.013353115727002967,
+        "denominator": 674,
+        "new_count": 613,
+        "common_N": 0.17274167987321712,
+        "common_N_active": 0.1473851030110935,
+        "reference_coverage": 0.6957210776545166
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261404,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.2144026186579378,
+        "active": 0.1783960720130933,
+        "unweighted": 0.23271889400921658,
+        "survival": 0.009819967266775777,
+        "denominator": 611,
+        "new_count": 633,
+        "common_N": 0.2144026186579378,
+        "common_N_active": 0.1783960720130933,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261404,
+    "arm": "NM",
+    "moves": 4215,
+    "moved_ids": 2929,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.22042139384116693,
+        "active": 0.17504051863857376,
+        "unweighted": 0.2356020942408377,
+        "survival": 0.02593192868719611,
+        "denominator": 617,
+        "new_count": 634,
+        "common_N": 0.18821603927986907,
+        "common_N_active": 0.14566284779050737,
+        "reference_coverage": 0.33387888707037644
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261404,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.2605177993527508,
+        "active": 0.21359223300970873,
+        "unweighted": 0.30183727034120733,
+        "survival": 0.014563106796116505,
+        "denominator": 618,
+        "new_count": 610,
+        "common_N": 0.2078559738134206,
+        "common_N_active": 0.1783960720130933,
+        "reference_coverage": 0.32896890343698854
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261404,
+    "arm": "BM",
+    "moves": 4239,
+    "moved_ids": 2918,
+    "cargo_units": 4876,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.2324159021406728,
+        "active": 0.1926605504587156,
+        "unweighted": 0.22110552763819097,
+        "survival": 0.024464831804281346,
+        "denominator": 654,
+        "new_count": 621,
+        "common_N": 0.23240589198036007,
+        "common_N_active": 0.18330605564648117,
+        "reference_coverage": 0.36824877250409166
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261405,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3149078726968174,
+        "active": 0.2663316582914573,
+        "unweighted": 0.27676240208877284,
+        "survival": 0.01507537688442211,
+        "denominator": 597,
+        "new_count": 609,
+        "common_N": 0.3149078726968174,
+        "common_N_active": 0.2663316582914573,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261405,
+    "arm": "NM",
+    "moves": 4364,
+    "moved_ids": 3008,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.22672672672672672,
+        "active": 0.1981981981981982,
+        "unweighted": 0.22911694510739858,
+        "survival": 0.012012012012012012,
+        "denominator": 666,
+        "new_count": 639,
+        "common_N": 0.24288107202680068,
+        "common_N_active": 0.21608040201005024,
+        "reference_coverage": 0.44221105527638194
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261405,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3459715639810427,
+        "active": 0.2890995260663507,
+        "unweighted": 0.2887323943661972,
+        "survival": 0.014218009478672985,
+        "denominator": 633,
+        "new_count": 619,
+        "common_N": 0.3232830820770519,
+        "common_N_active": 0.2830820770519263,
+        "reference_coverage": 0.3869346733668342
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261405,
+    "arm": "BM",
+    "moves": 4282,
+    "moved_ids": 2900,
+    "cargo_units": 4753,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3562691131498471,
+        "active": 0.3165137614678899,
+        "unweighted": 0.35646687697160884,
+        "survival": 0.013761467889908258,
+        "denominator": 654,
+        "new_count": 637,
+        "common_N": 0.34338358458961477,
+        "common_N_active": 0.2914572864321608,
+        "reference_coverage": 0.44221105527638194
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261406,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3365695792880259,
+        "active": 0.2783171521035599,
+        "unweighted": 0.26571428571428574,
+        "survival": 0.014563106796116505,
+        "denominator": 618,
+        "new_count": 617,
+        "common_N": 0.3365695792880259,
+        "common_N_active": 0.2783171521035599,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261406,
+    "arm": "NM",
+    "moves": 4274,
+    "moved_ids": 2951,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.19292604501607716,
+        "active": 0.15916398713826366,
+        "unweighted": 0.21286031042128603,
+        "survival": 0.01607717041800643,
+        "denominator": 622,
+        "new_count": 646,
+        "common_N": 0.15372168284789645,
+        "common_N_active": 0.12135922330097088,
+        "reference_coverage": 0.5
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261406,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.24052718286655683,
+        "active": 0.18945634266886327,
+        "unweighted": 0.25555555555555554,
+        "survival": 0.013179571663920923,
+        "denominator": 607,
+        "new_count": 605,
+        "common_N": 0.20550161812297735,
+        "common_N_active": 0.1650485436893204,
+        "reference_coverage": 0.49514563106796117
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261406,
+    "arm": "BM",
+    "moves": 4360,
+    "moved_ids": 2963,
+    "cargo_units": 5050,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.2260061919504644,
+        "active": 0.19504643962848298,
+        "unweighted": 0.2682926829268293,
+        "survival": 0.018575851393188854,
+        "denominator": 646,
+        "new_count": 647,
+        "common_N": 0.1796116504854369,
+        "common_N_active": 0.1634304207119741,
+        "reference_coverage": 0.517799352750809
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261407,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3504823151125402,
+        "active": 0.2829581993569132,
+        "unweighted": 0.26993865030674846,
+        "survival": 0.01929260450160772,
+        "denominator": 622,
+        "new_count": 593,
+        "common_N": 0.3504823151125402,
+        "common_N_active": 0.2829581993569132,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261407,
+    "arm": "NM",
+    "moves": 4321,
+    "moved_ids": 2983,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.2071097372488408,
+        "active": 0.1839258114374034,
+        "unweighted": 0.24528301886792453,
+        "survival": 0.017001545595054096,
+        "denominator": 647,
+        "new_count": 603,
+        "common_N": 0.20257234726688103,
+        "common_N_active": 0.17363344051446947,
+        "reference_coverage": 0.5337620578778135
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261407,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3408723747980614,
+        "active": 0.2875605815831987,
+        "unweighted": 0.3645833333333333,
+        "survival": 0.017770597738287562,
+        "denominator": 619,
+        "new_count": 582,
+        "common_N": 0.3327974276527331,
+        "common_N_active": 0.27813504823151125,
+        "reference_coverage": 0.5578778135048231
+      }
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261407,
+    "arm": "BM",
+    "moves": 4324,
+    "moved_ids": 2887,
+    "cargo_units": 4760,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3409090909090909,
+        "active": 0.27435064935064934,
+        "unweighted": 0.30434782608695654,
+        "survival": 0.00974025974025974,
+        "denominator": 616,
+        "new_count": 625,
+        "common_N": 0.3247588424437299,
+        "common_N_active": 0.2652733118971061,
+        "reference_coverage": 0.5610932475884244
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261400,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.500600720865038,
+        "active": 0.4088906688025631,
+        "unweighted": 0.4713302752293578,
+        "survival": 0.01962354825790949,
+        "denominator": 2497,
+        "new_count": 2405,
+        "common_N": 0.500600720865038,
+        "common_N_active": 0.4088906688025631,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261400,
+    "arm": "NM",
+    "moves": 17148,
+    "moved_ids": 11669,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.39851097178683387,
+        "active": 0.3393416927899687,
+        "unweighted": 0.46959459459459457,
+        "survival": 0.01920062695924765,
+        "denominator": 2552,
+        "new_count": 2453,
+        "common_N": 0.3392070484581498,
+        "common_N_active": 0.28594313175810976,
+        "reference_coverage": 0.7577092511013216
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261400,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.5289382905327712,
+        "active": 0.42008432349559216,
+        "unweighted": 0.44642857142857145,
+        "survival": 0.018781142200076657,
+        "denominator": 2609,
+        "new_count": 2465,
+        "common_N": 0.5250300360432519,
+        "common_N_active": 0.42851421706047255,
+        "reference_coverage": 0.7016419703644373
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261400,
+    "arm": "BM",
+    "moves": 17172,
+    "moved_ids": 11713,
+    "cargo_units": 19342,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.4241954245831718,
+        "active": 0.351686700271423,
+        "unweighted": 0.4394736842105263,
+        "survival": 0.018611865063978286,
+        "denominator": 2579,
+        "new_count": 2495,
+        "common_N": 0.3960752903484181,
+        "common_N_active": 0.32999599519423306,
+        "reference_coverage": 0.7513015618742491
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261401,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.4774959083469722,
+        "active": 0.3903436988543372,
+        "unweighted": 0.4644495412844037,
+        "survival": 0.013911620294599018,
+        "denominator": 2444,
+        "new_count": 2400,
+        "common_N": 0.4774959083469722,
+        "common_N_active": 0.3903436988543372,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261401,
+    "arm": "NM",
+    "moves": 17445,
+    "moved_ids": 11746,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.39509536784741145,
+        "active": 0.3343713507201246,
+        "unweighted": 0.46414803392444104,
+        "survival": 0.021019852082522383,
+        "denominator": 2569,
+        "new_count": 2515,
+        "common_N": 0.31219312602291327,
+        "common_N_active": 0.2602291325695581,
+        "reference_coverage": 0.7774140752864157
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261401,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.48737785016286644,
+        "active": 0.3998371335504886,
+        "unweighted": 0.45465116279069767,
+        "survival": 0.014657980456026058,
+        "denominator": 2456,
+        "new_count": 2482,
+        "common_N": 0.5028641571194763,
+        "common_N_active": 0.41121112929623566,
+        "reference_coverage": 0.7238134206219312
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261401,
+    "arm": "BM",
+    "moves": 17412,
+    "moved_ids": 11567,
+    "cargo_units": 19819,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.42497046081134304,
+        "active": 0.3576211106734935,
+        "unweighted": 0.46339285714285716,
+        "survival": 0.016935801496652227,
+        "denominator": 2539,
+        "new_count": 2500,
+        "common_N": 0.3792962356792144,
+        "common_N_active": 0.31751227495908346,
+        "reference_coverage": 0.7520458265139116
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261402,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.490211433046202,
+        "active": 0.3966327329678935,
+        "unweighted": 0.4715909090909091,
+        "survival": 0.016836335160532498,
+        "denominator": 2554,
+        "new_count": 2495,
+        "common_N": 0.490211433046202,
+        "common_N_active": 0.3966327329678935,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261402,
+    "arm": "NM",
+    "moves": 17106,
+    "moved_ids": 11751,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.424839076107535,
+        "active": 0.3559257856872397,
+        "unweighted": 0.45034843205574915,
+        "survival": 0.019310867095797046,
+        "denominator": 2641,
+        "new_count": 2544,
+        "common_N": 0.38332028191072826,
+        "common_N_active": 0.3183241973375098,
+        "reference_coverage": 0.745497259201253
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261402,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.5086103323988787,
+        "active": 0.41890268321986385,
+        "unweighted": 0.46980676328502413,
+        "survival": 0.01922306768121746,
+        "denominator": 2497,
+        "new_count": 2477,
+        "common_N": 0.5113547376664056,
+        "common_N_active": 0.42364917776037586,
+        "reference_coverage": 0.7188723570869224
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261402,
+    "arm": "BM",
+    "moves": 17669,
+    "moved_ids": 11795,
+    "cargo_units": 20204,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.41214917339484813,
+        "active": 0.34409842368319876,
+        "unweighted": 0.4675324675324675,
+        "survival": 0.019992310649750097,
+        "denominator": 2601,
+        "new_count": 2474,
+        "common_N": 0.38332028191072826,
+        "common_N_active": 0.31989036805011745,
+        "reference_coverage": 0.7572435395458105
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261403,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.579559118236473,
+        "active": 0.4653306613226453,
+        "unweighted": 0.4782608695652174,
+        "survival": 0.01963927855711423,
+        "denominator": 2495,
+        "new_count": 2407,
+        "common_N": 0.579559118236473,
+        "common_N_active": 0.4653306613226453,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261403,
+    "arm": "NM",
+    "moves": 17256,
+    "moved_ids": 11760,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.44522144522144524,
+        "active": 0.36985236985236986,
+        "unweighted": 0.4818181818181818,
+        "survival": 0.017482517482517484,
+        "denominator": 2574,
+        "new_count": 2523,
+        "common_N": 0.3531062124248497,
+        "common_N_active": 0.2925851703406814,
+        "reference_coverage": 0.857314629258517
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261403,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.5347334410339257,
+        "active": 0.4430533117932149,
+        "unweighted": 0.47080745341614905,
+        "survival": 0.018578352180936994,
+        "denominator": 2476,
+        "new_count": 2445,
+        "common_N": 0.4865731462925852,
+        "common_N_active": 0.39919839679358715,
+        "reference_coverage": 0.8645290581162325
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261403,
+    "arm": "BM",
+    "moves": 17148,
+    "moved_ids": 11558,
+    "cargo_units": 19093,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.4496619083395943,
+        "active": 0.36476333583771603,
+        "unweighted": 0.46898002103049424,
+        "survival": 0.021036814425244178,
+        "denominator": 2662,
+        "new_count": 2522,
+        "common_N": 0.4072144288577154,
+        "common_N_active": 0.32905811623246495,
+        "reference_coverage": 0.8581162324649299
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261404,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.49314546839299317,
+        "active": 0.3990860624523991,
+        "unweighted": 0.4532544378698225,
+        "survival": 0.017517136329017517,
+        "denominator": 2626,
+        "new_count": 2475,
+        "common_N": 0.49314546839299317,
+        "common_N_active": 0.3990860624523991,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261404,
+    "arm": "NM",
+    "moves": 16909,
+    "moved_ids": 11651,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.3961911874533234,
+        "active": 0.32598954443614636,
+        "unweighted": 0.47368421052631576,
+        "survival": 0.020537714712471993,
+        "denominator": 2678,
+        "new_count": 2473,
+        "common_N": 0.31683168316831684,
+        "common_N_active": 0.26808834729626807,
+        "reference_coverage": 0.7772277227722773
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261404,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.5337672904800651,
+        "active": 0.4340927583401139,
+        "unweighted": 0.45359477124183006,
+        "survival": 0.018307567127746133,
+        "denominator": 2458,
+        "new_count": 2472,
+        "common_N": 0.472962680883473,
+        "common_N_active": 0.381949733434882,
+        "reference_coverage": 0.746001523229246
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261404,
+    "arm": "BM",
+    "moves": 17380,
+    "moved_ids": 11656,
+    "cargo_units": 19326,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.4326625386996904,
+        "active": 0.36106811145510836,
+        "unweighted": 0.4397163120567376,
+        "survival": 0.018575851393188854,
+        "denominator": 2584,
+        "new_count": 2476,
+        "common_N": 0.3465346534653465,
+        "common_N_active": 0.2871287128712871,
+        "reference_coverage": 0.7734196496572734
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261405,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.4879471228615863,
+        "active": 0.3930793157076205,
+        "unweighted": 0.4669926650366748,
+        "survival": 0.019440124416796267,
+        "denominator": 2572,
+        "new_count": 2422,
+        "common_N": 0.4879471228615863,
+        "common_N_active": 0.3930793157076205,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261405,
+    "arm": "NM",
+    "moves": 17073,
+    "moved_ids": 11596,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.4209320091673033,
+        "active": 0.34110007639419404,
+        "unweighted": 0.47533206831119545,
+        "survival": 0.01871657754010695,
+        "denominator": 2618,
+        "new_count": 2477,
+        "common_N": 0.3631415241057543,
+        "common_N_active": 0.29237947122861585,
+        "reference_coverage": 0.7597200622083982
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261405,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.5399134880062918,
+        "active": 0.4416044042469524,
+        "unweighted": 0.4318471337579618,
+        "survival": 0.02005505308690523,
+        "denominator": 2543,
+        "new_count": 2378,
+        "common_N": 0.5349922239502333,
+        "common_N_active": 0.43001555209953346,
+        "reference_coverage": 0.750388802488336
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261405,
+    "arm": "BM",
+    "moves": 17443,
+    "moved_ids": 11773,
+    "cargo_units": 19261,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.46945210878990934,
+        "active": 0.3870713441072132,
+        "unweighted": 0.4613778705636743,
+        "survival": 0.015372487189594008,
+        "denominator": 2537,
+        "new_count": 2463,
+        "common_N": 0.42534992223950235,
+        "common_N_active": 0.3468118195956454,
+        "reference_coverage": 0.7636080870917574
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261406,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.514525993883792,
+        "active": 0.4246941896024465,
+        "unweighted": 0.4691516709511568,
+        "survival": 0.017201834862385322,
+        "denominator": 2616,
+        "new_count": 2540,
+        "common_N": 0.514525993883792,
+        "common_N_active": 0.4246941896024465,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261406,
+    "arm": "NM",
+    "moves": 17241,
+    "moved_ids": 11788,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.38832006067500946,
+        "active": 0.3200606750094805,
+        "unweighted": 0.46694560669456064,
+        "survival": 0.016685627607129314,
+        "denominator": 2637,
+        "new_count": 2508,
+        "common_N": 0.2974006116207951,
+        "common_N_active": 0.24311926605504589,
+        "reference_coverage": 0.8042813455657493
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261406,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.5870809484873263,
+        "active": 0.4697465249386754,
+        "unweighted": 0.44745222929936307,
+        "survival": 0.01839738348323794,
+        "denominator": 2446,
+        "new_count": 2427,
+        "common_N": 0.5561926605504587,
+        "common_N_active": 0.4441896024464832,
+        "reference_coverage": 0.7457951070336392
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261406,
+    "arm": "BM",
+    "moves": 17178,
+    "moved_ids": 11682,
+    "cargo_units": 19356,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.42412297989751674,
+        "active": 0.35001970831690976,
+        "unweighted": 0.4632352941176471,
+        "survival": 0.01931415057154119,
+        "denominator": 2537,
+        "new_count": 2489,
+        "common_N": 0.35053516819571867,
+        "common_N_active": 0.2886085626911315,
+        "reference_coverage": 0.7943425076452599
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261407,
+    "arm": "N",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.47851335656213706,
+        "active": 0.3914053426248548,
+        "unweighted": 0.4709051724137931,
+        "survival": 0.018583042973286876,
+        "denominator": 2583,
+        "new_count": 2501,
+        "common_N": 0.47851335656213706,
+        "common_N_active": 0.3914053426248548,
+        "reference_coverage": 1.0
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261407,
+    "arm": "NM",
+    "moves": 17000,
+    "moved_ids": 11650,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.38762338648443434,
+        "active": 0.32725892179195143,
+        "unweighted": 0.4296675191815857,
+        "survival": 0.018223234624145785,
+        "denominator": 2634,
+        "new_count": 2498,
+        "common_N": 0.3596593108788231,
+        "common_N_active": 0.29771583430120013,
+        "reference_coverage": 0.7332559039876113
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261407,
+    "arm": "B",
+    "moves": 0,
+    "moved_ids": 0,
+    "cargo_units": 0,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.49008938981733385,
+        "active": 0.40225417800233193,
+        "unweighted": 0.4284274193548387,
+        "survival": 0.018266614846482704,
+        "denominator": 2573,
+        "new_count": 2558,
+        "common_N": 0.4800619434765776,
+        "common_N_active": 0.38637243515292297,
+        "reference_coverage": 0.7123499806426635
+      }
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261407,
+    "arm": "BM",
+    "moves": 17377,
+    "moved_ids": 11713,
+    "cargo_units": 19358,
+    "audits": 6,
+    "series": [
+      {
+        "own": 0.44980842911877394,
+        "active": 0.3701149425287356,
+        "unweighted": 0.4755877034358047,
+        "survival": 0.016475095785440614,
+        "denominator": 2610,
+        "new_count": 2526,
+        "common_N": 0.41231126596980255,
+        "common_N_active": 0.3329461866047232,
+        "reference_coverage": 0.727061556329849
+      }
+    ]
+  }
+]
