@@ -1,5 +1,9 @@
 # Research map
 
+## Latest A1 audit remediation (2026-12-10)
+
+[Results and reproducibility](experiments/r0/a1_revision/RESULTS.md). 72 scale histories restored on PC (all24 archived pooled values and48 depletion onsets reproduced); 64 N/NM/B/BM histories with independent identity/cargo audits; 32 same-history aligned/shifted mask replays; 132000 finite-count calibration replicates. Mobility reduced weighted role recurrence at tested p=.01, especially L64; spatial alignment increased inventory/production without corresponding weighted renewal gain. No closure inference. Historical recurrence now also reported per actor-role exposure; legal chemical opportunity null and direct moving-constraint assay still pending. Full raw PC paths and scale file hashes indexed in report. R0 and reserved32 seeds unchanged. Earlier planning entries below are historical.
+
 ## Research baseline
 
 **Read the [R0 research charter](foundations/R0_CHARTER.md) first.** The programme investigates self-maintenance, self-reference and open-ended rewriting within a causally continuous system, with organizational scale open to emergence. The following table records earlier research lines and their evidence; the previous embodied-integration roadmap is now historical.
