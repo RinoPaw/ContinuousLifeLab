@@ -1,0 +1,210 @@
+[
+  {
+    "0": {
+      "birth": 1374,
+      "death": 1353,
+      "activation": 2631,
+      "energy": 6398,
+      "feed": 6724,
+      "heat": 6619,
+      "occupancy": 677,
+      "mapped_act": 0,
+      "mapped_birth": 0
+    },
+    "4": {
+      "birth": 1612,
+      "death": 1508,
+      "activation": 3499,
+      "energy": 6847,
+      "feed": 7576,
+      "heat": 7022,
+      "occupancy": 760,
+      "mapped_act": 2514,
+      "mapped_birth": 1072
+    },
+    "seed": 160,
+    "matched": false
+  },
+  {
+    "0": {
+      "birth": 1305,
+      "death": 1335,
+      "activation": 2870,
+      "energy": 6800,
+      "feed": 6978,
+      "heat": 6682,
+      "occupancy": 632,
+      "mapped_act": 0,
+      "mapped_birth": 0
+    },
+    "4": {
+      "birth": 1565,
+      "death": 1479,
+      "activation": 4282,
+      "energy": 7589,
+      "feed": 8364,
+      "heat": 7279,
+      "occupancy": 748,
+      "mapped_act": 3262,
+      "mapped_birth": 1147
+    },
+    "seed": 161,
+    "matched": false
+  },
+  {
+    "0": {
+      "birth": 1250,
+      "death": 1231,
+      "activation": 2859,
+      "energy": 6724,
+      "feed": 6967,
+      "heat": 6663,
+      "occupancy": 614,
+      "mapped_act": 0,
+      "mapped_birth": 0
+    },
+    "4": {
+      "birth": 1541,
+      "death": 1415,
+      "activation": 4274,
+      "energy": 7514,
+      "feed": 8377,
+      "heat": 7283,
+      "occupancy": 721,
+      "mapped_act": 3119,
+      "mapped_birth": 1005
+    },
+    "seed": 162,
+    "matched": false
+  },
+  {
+    "0": {
+      "birth": 1310,
+      "death": 1339,
+      "activation": 3107,
+      "energy": 6938,
+      "feed": 7146,
+      "heat": 6730,
+      "occupancy": 626,
+      "mapped_act": 0,
+      "mapped_birth": 0
+    },
+    "4": {
+      "birth": 1572,
+      "death": 1484,
+      "activation": 4550,
+      "energy": 7744,
+      "feed": 8576,
+      "heat": 7354,
+      "occupancy": 743,
+      "mapped_act": 3397,
+      "mapped_birth": 1095
+    },
+    "seed": 163,
+    "matched": false
+  },
+  {
+    "0": {
+      "birth": 1227,
+      "death": 1190,
+      "activation": 2787,
+      "energy": 6713,
+      "feed": 7005,
+      "heat": 6670,
+      "occupancy": 621,
+      "mapped_act": 0,
+      "mapped_birth": 0
+    },
+    "4": {
+      "birth": 1549,
+      "death": 1399,
+      "activation": 4487,
+      "energy": 7646,
+      "feed": 8689,
+      "heat": 7421,
+      "occupancy": 734,
+      "mapped_act": 3285,
+      "mapped_birth": 1030
+    },
+    "seed": 164,
+    "matched": false
+  },
+  {
+    "0": {
+      "birth": 1281,
+      "death": 1286,
+      "activation": 3036,
+      "energy": 6903,
+      "feed": 7167,
+      "heat": 6829,
+      "occupancy": 659,
+      "mapped_act": 0,
+      "mapped_birth": 0
+    },
+    "4": {
+      "birth": 1507,
+      "death": 1437,
+      "activation": 4346,
+      "energy": 7623,
+      "feed": 8475,
+      "heat": 7417,
+      "occupancy": 734,
+      "mapped_act": 3225,
+      "mapped_birth": 1059
+    },
+    "seed": 165,
+    "matched": false
+  },
+  {
+    "0": {
+      "birth": 1345,
+      "death": 1315,
+      "activation": 2922,
+      "energy": 6717,
+      "feed": 6912,
+      "heat": 6618,
+      "occupancy": 679,
+      "mapped_act": 0,
+      "mapped_birth": 0
+    },
+    "4": {
+      "birth": 1588,
+      "death": 1477,
+      "activation": 4462,
+      "energy": 7624,
+      "feed": 8448,
+      "heat": 7247,
+      "occupancy": 760,
+      "mapped_act": 3332,
+      "mapped_birth": 1089
+    },
+    "seed": 166,
+    "matched": false
+  },
+  {
+    "0": {
+      "birth": 1321,
+      "death": 1297,
+      "activation": 2788,
+      "energy": 6639,
+      "feed": 6841,
+      "heat": 6535,
+      "occupancy": 656,
+      "mapped_act": 0,
+      "mapped_birth": 0
+    },
+    "4": {
+      "birth": 1607,
+      "death": 1480,
+      "activation": 4030,
+      "energy": 7276,
+      "feed": 8069,
+      "heat": 7126,
+      "occupancy": 759,
+      "mapped_act": 2992,
+      "mapped_birth": 1113
+    },
+    "seed": 167,
+    "matched": false
+  }
+]
