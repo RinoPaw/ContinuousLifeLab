@@ -1,0 +1,1089 @@
+{
+  "distance": {
+    "n": 29587,
+    "mean": 1.617321035202389,
+    "rms": 1.8987181548866996,
+    "q": [
+      1,
+      1,
+      1.4142135623730951,
+      2.23606797749979,
+      3,
+      3.605551275463989,
+      5
+    ]
+  },
+  "lag_sweeps": {
+    "n": 29587,
+    "mean": 133.99155047508197,
+    "rms": 201.1884997829716,
+    "q": [
+      4.983203125000003,
+      20.62939453125,
+      78.240234375,
+      196.3173828125,
+      353.5859375,
+      460.5896484374998,
+      642.51802734375
+    ]
+  },
+  "fraction_dist_le4": 0.9671139351742319,
+  "rows": [
+    {
+      "seed": 160,
+      "kind": "full",
+      "t": 128,
+      "max": 2,
+      "window": 1,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 160,
+      "kind": "full",
+      "t": 256,
+      "max": 4,
+      "window": 2,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 160,
+      "kind": "full",
+      "t": 512,
+      "max": 12,
+      "window": 857,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 160,
+      "kind": "full",
+      "t": 768,
+      "max": 21,
+      "window": 633,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 160,
+      "kind": "signature",
+      "t": 128,
+      "max": 8,
+      "window": 6,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 160,
+      "kind": "signature",
+      "t": 256,
+      "max": 13,
+      "window": 4,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 160,
+      "kind": "signature",
+      "t": 512,
+      "max": 26,
+      "window": 665,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 160,
+      "kind": "signature",
+      "t": 768,
+      "max": 41,
+      "window": 665,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 160,
+      "kind": "species",
+      "t": 128,
+      "max": 7,
+      "window": 33,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 160,
+      "kind": "species",
+      "t": 256,
+      "max": 13,
+      "window": 34,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 160,
+      "kind": "species",
+      "t": 512,
+      "max": 30,
+      "window": 857,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 160,
+      "kind": "species",
+      "t": 768,
+      "max": 48,
+      "window": 921,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "full",
+      "t": 128,
+      "max": 1,
+      "window": 100,
+      "pair": [
+        3385,
+        6214
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "full",
+      "t": 256,
+      "max": 2,
+      "window": 277,
+      "pair": [
+        3385,
+        6214
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "full",
+      "t": 512,
+      "max": 8,
+      "window": 615,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "full",
+      "t": 768,
+      "max": 16,
+      "window": 248,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "signature",
+      "t": 128,
+      "max": 6,
+      "window": 376,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "signature",
+      "t": 256,
+      "max": 14,
+      "window": 691,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "signature",
+      "t": 512,
+      "max": 22,
+      "window": 691,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "signature",
+      "t": 768,
+      "max": 31,
+      "window": 283,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "species",
+      "t": 128,
+      "max": 5,
+      "window": 753,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "species",
+      "t": 256,
+      "max": 11,
+      "window": 440,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "species",
+      "t": 512,
+      "max": 28,
+      "window": 658,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 161,
+      "kind": "species",
+      "t": 768,
+      "max": 45,
+      "window": 7,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "full",
+      "t": 128,
+      "max": 2,
+      "window": 168,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "full",
+      "t": 256,
+      "max": 6,
+      "window": 203,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "full",
+      "t": 512,
+      "max": 16,
+      "window": 267,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "full",
+      "t": 768,
+      "max": 22,
+      "window": 267,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "signature",
+      "t": 128,
+      "max": 8,
+      "window": 912,
+      "pair": [
+        70,
+        313
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "signature",
+      "t": 256,
+      "max": 11,
+      "window": 235,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "signature",
+      "t": 512,
+      "max": 26,
+      "window": 269,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "signature",
+      "t": 768,
+      "max": 36,
+      "window": 269,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "species",
+      "t": 128,
+      "max": 7,
+      "window": 508,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "species",
+      "t": 256,
+      "max": 12,
+      "window": 505,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "species",
+      "t": 512,
+      "max": 32,
+      "window": 268,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 162,
+      "kind": "species",
+      "t": 768,
+      "max": 47,
+      "window": 270,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "full",
+      "t": 128,
+      "max": 1,
+      "window": 613,
+      "pair": [
+        3385,
+        6214
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "full",
+      "t": 256,
+      "max": 4,
+      "window": 10,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "full",
+      "t": 512,
+      "max": 9,
+      "window": 1003,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "full",
+      "t": 768,
+      "max": 12,
+      "window": 1003,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "signature",
+      "t": 128,
+      "max": 5,
+      "window": 255,
+      "pair": [
+        70,
+        313
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "signature",
+      "t": 256,
+      "max": 13,
+      "window": 12,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "signature",
+      "t": 512,
+      "max": 22,
+      "window": 263,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "signature",
+      "t": 768,
+      "max": 26,
+      "window": 13,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "species",
+      "t": 128,
+      "max": 5,
+      "window": 680,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "species",
+      "t": 256,
+      "max": 12,
+      "window": 2,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "species",
+      "t": 512,
+      "max": 29,
+      "window": 755,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 163,
+      "kind": "species",
+      "t": 768,
+      "max": 45,
+      "window": 941,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "full",
+      "t": 128,
+      "max": 2,
+      "window": 432,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "full",
+      "t": 256,
+      "max": 5,
+      "window": 371,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "full",
+      "t": 512,
+      "max": 10,
+      "window": 334,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "full",
+      "t": 768,
+      "max": 14,
+      "window": 842,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "signature",
+      "t": 128,
+      "max": 8,
+      "window": 465,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "signature",
+      "t": 256,
+      "max": 12,
+      "window": 467,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "signature",
+      "t": 512,
+      "max": 23,
+      "window": 650,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "signature",
+      "t": 768,
+      "max": 36,
+      "window": 746,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "species",
+      "t": 128,
+      "max": 4,
+      "window": 15,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "species",
+      "t": 256,
+      "max": 9,
+      "window": 650,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "species",
+      "t": 512,
+      "max": 27,
+      "window": 79,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 164,
+      "kind": "species",
+      "t": 768,
+      "max": 41,
+      "window": 1009,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "full",
+      "t": 128,
+      "max": 2,
+      "window": 131,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "full",
+      "t": 256,
+      "max": 5,
+      "window": 295,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "full",
+      "t": 512,
+      "max": 9,
+      "window": 570,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "full",
+      "t": 768,
+      "max": 16,
+      "window": 14,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "signature",
+      "t": 128,
+      "max": 6,
+      "window": 604,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "signature",
+      "t": 256,
+      "max": 13,
+      "window": 541,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "signature",
+      "t": 512,
+      "max": 31,
+      "window": 540,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "signature",
+      "t": 768,
+      "max": 37,
+      "window": 506,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "species",
+      "t": 128,
+      "max": 4,
+      "window": 157,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "species",
+      "t": 256,
+      "max": 12,
+      "window": 295,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "species",
+      "t": 512,
+      "max": 27,
+      "window": 506,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 165,
+      "kind": "species",
+      "t": 768,
+      "max": 49,
+      "window": 801,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "full",
+      "t": 128,
+      "max": 2,
+      "window": 270,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "full",
+      "t": 256,
+      "max": 7,
+      "window": 582,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "full",
+      "t": 512,
+      "max": 18,
+      "window": 302,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "full",
+      "t": 768,
+      "max": 29,
+      "window": 335,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "signature",
+      "t": 128,
+      "max": 12,
+      "window": 301,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "signature",
+      "t": 256,
+      "max": 20,
+      "window": 334,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "signature",
+      "t": 512,
+      "max": 41,
+      "window": 335,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "signature",
+      "t": 768,
+      "max": 62,
+      "window": 335,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "species",
+      "t": 128,
+      "max": 9,
+      "window": 612,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "species",
+      "t": 256,
+      "max": 14,
+      "window": 203,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "species",
+      "t": 512,
+      "max": 36,
+      "window": 175,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 166,
+      "kind": "species",
+      "t": 768,
+      "max": 57,
+      "window": 205,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "full",
+      "t": 128,
+      "max": 2,
+      "window": 143,
+      "pair": [
+        3385,
+        4166
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "full",
+      "t": 256,
+      "max": 3,
+      "window": 323,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "full",
+      "t": 512,
+      "max": 8,
+      "window": 340,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "full",
+      "t": 768,
+      "max": 15,
+      "window": 215,
+      "pair": [
+        3385,
+        6252
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "signature",
+      "t": 128,
+      "max": 7,
+      "window": 974,
+      "pair": [
+        70,
+        313
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "signature",
+      "t": 256,
+      "max": 11,
+      "window": 258,
+      "pair": [
+        70,
+        313
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "signature",
+      "t": 512,
+      "max": 18,
+      "window": 42,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "signature",
+      "t": 768,
+      "max": 33,
+      "window": 245,
+      "pair": [
+        108,
+        313
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "species",
+      "t": 128,
+      "max": 6,
+      "window": 356,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "species",
+      "t": 256,
+      "max": 14,
+      "window": 356,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "species",
+      "t": 512,
+      "max": 32,
+      "window": 356,
+      "pair": [
+        3,
+        6
+      ]
+    },
+    {
+      "seed": 167,
+      "kind": "species",
+      "t": 768,
+      "max": 49,
+      "window": 356,
+      "pair": [
+        3,
+        6
+      ]
+    }
+  ]
+}
