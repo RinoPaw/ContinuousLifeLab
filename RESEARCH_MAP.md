@@ -1,8 +1,8 @@
 # Research map
 
-## Scientific question
+## Research baseline
 
-Can a continuously acting organism learn to regulate internal physiology, cope with delayed consequences, and develop transferable memory and structure under resource constraints? Can learning expand its recoverable capacity to explore unknown environments? Real-valued state/action dynamics at declared discrete time steps; no body reset within a life. Survival and exploration are distinct evaluation dimensions.
+**Read the [R0 research charter](foundations/R0_CHARTER.md) first.** The programme investigates self-maintenance, self-reference and open-ended rewriting within a causally continuous system, with organizational scale open to emergence. The following table records earlier research lines and their evidence; the previous embodied-integration roadmap is now historical.
 
 **Latest consolidated evidence:** [2026-12-09 research status](docs/research/EXPERIMENT_STATUS_20261209.md) · [archive index and reproducibility](docs/research/ARCHIVE_INDEX_20261209.md).
 
@@ -17,8 +17,8 @@ Can a continuously acting organism learn to regulate internal physiology, cope w
 
 ## Next
 
-Freeze a discriminative feasible dual-demand stress environment before scoring learned arbitration. Preserve same-information controls, causal observations and resource ledgers. Then investigate novel-context acquisition, learned time scales and recoverable exploration. Current 9D results are finite-horizon pilot/feasibility results, not proof of perpetual life. The complete original local research history and early material batches remain partially unsynchronized; consult the archive index.
+Review historical experimental evidence against R0, including material substrate, logical cells and embodied learning. Identify candidate substrates, their assumptions, demonstrated causal mechanisms and remaining gaps. Propose a unified construction route and its experimental admission answers for project-owner review before major model changes.
 
-Stop rules: no new stand-alone microbenchmark sequence unless tied to a measured closed-loop failure and a return test. Keep exploratory and confirmation seeds separate; no indefinite threshold tuning. Match information and budgets; label privileged controls. Preserve negative results and freeze criteria before evaluation.
+Preserve the earlier results and protocols, including the 9D dual-demand pilots and their unresolved coordination question. The complete original local research history and early material batches remain partially unsynchronized; consult the archive index. Follow R0 for new experiment admission, evidence standards and charter review.
 
 See [protocol](experiments/round9/README.md), [evidence](docs/research/EVIDENCE.md) and [archive](archive/README.md).
