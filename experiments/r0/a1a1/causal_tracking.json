@@ -1,0 +1,330 @@
+[
+  {
+    "seed": 160,
+    "discovery": 4,
+    "window": 2,
+    "pair": [
+      3385,
+      6252
+    ],
+    "fixed": [
+      18,
+      5
+    ],
+    "moving": [
+      22,
+      13
+    ],
+    "path": [
+      2,
+      33,
+      34,
+      34,
+      3,
+      996,
+      964,
+      964,
+      964,
+      933,
+      934,
+      965,
+      965,
+      934,
+      934,
+      965
+    ],
+    "shift_rank": 0.0673828125,
+    "shift_median": 5,
+    "weak_components": 464,
+    "nodes": 4345,
+    "largest": 51,
+    "max_chain": 8
+  },
+  {
+    "seed": 161,
+    "discovery": 2,
+    "window": 39,
+    "pair": [
+      3347,
+      6252
+    ],
+    "fixed": [
+      6,
+      7
+    ],
+    "moving": [
+      6,
+      7
+    ],
+    "path": [
+      39,
+      39,
+      39,
+      39,
+      39,
+      39,
+      39,
+      39,
+      39,
+      39,
+      39,
+      70,
+      70,
+      70,
+      70,
+      70
+    ],
+    "shift_rank": 0.005859375,
+    "shift_median": 1,
+    "weak_components": 450,
+    "nodes": 4230,
+    "largest": 37,
+    "max_chain": 9
+  },
+  {
+    "seed": 162,
+    "discovery": 6,
+    "window": 203,
+    "pair": [
+      3385,
+      6252
+    ],
+    "fixed": [
+      13,
+      8
+    ],
+    "moving": [
+      17,
+      8
+    ],
+    "path": [
+      203,
+      235,
+      234,
+      201,
+      201,
+      201,
+      234,
+      235,
+      235,
+      235,
+      202,
+      202,
+      202,
+      234,
+      234,
+      234
+    ],
+    "shift_rank": 0.080078125,
+    "shift_median": 3,
+    "weak_components": 473,
+    "nodes": 4063,
+    "largest": 49,
+    "max_chain": 10
+  },
+  {
+    "seed": 163,
+    "discovery": 4,
+    "window": 10,
+    "pair": [
+      3385,
+      6252
+    ],
+    "fixed": [
+      13,
+      6
+    ],
+    "moving": [
+      17,
+      5
+    ],
+    "path": [
+      10,
+      11,
+      11,
+      11,
+      11,
+      1002,
+      11,
+      11,
+      11,
+      42,
+      42,
+      11,
+      11,
+      1002,
+      9,
+      9
+    ],
+    "shift_rank": 0.287109375,
+    "shift_median": 3,
+    "weak_components": 480,
+    "nodes": 4260,
+    "largest": 52,
+    "max_chain": 8
+  },
+  {
+    "seed": 164,
+    "discovery": 5,
+    "window": 371,
+    "pair": [
+      3385,
+      6252
+    ],
+    "fixed": [
+      2,
+      6
+    ],
+    "moving": [
+      3,
+      6
+    ],
+    "path": [
+      371,
+      371,
+      371,
+      338,
+      338,
+      338,
+      338,
+      305,
+      305,
+      304,
+      271,
+      271,
+      238,
+      207,
+      207,
+      207
+    ],
+    "shift_rank": 0.6044921875,
+    "shift_median": 3,
+    "weak_components": 464,
+    "nodes": 3857,
+    "largest": 37,
+    "max_chain": 8
+  },
+  {
+    "seed": 165,
+    "discovery": 5,
+    "window": 295,
+    "pair": [
+      3385,
+      6252
+    ],
+    "fixed": [
+      15,
+      4
+    ],
+    "moving": [
+      11,
+      7
+    ],
+    "path": [
+      295,
+      263,
+      294,
+      261,
+      261,
+      292,
+      324,
+      324,
+      324,
+      324,
+      324,
+      355,
+      322,
+      291,
+      291,
+      291
+    ],
+    "shift_rank": 0.2392578125,
+    "shift_median": 4,
+    "weak_components": 477,
+    "nodes": 4237,
+    "largest": 49,
+    "max_chain": 9
+  },
+  {
+    "seed": 166,
+    "discovery": 7,
+    "window": 582,
+    "pair": [
+      3385,
+      6252
+    ],
+    "fixed": [
+      12,
+      5
+    ],
+    "moving": [
+      12,
+      5
+    ],
+    "path": [
+      582,
+      582,
+      582,
+      582,
+      582,
+      582,
+      582,
+      582,
+      582,
+      582,
+      582,
+      582,
+      582,
+      582,
+      582,
+      582
+    ],
+    "shift_rank": 0.4384765625,
+    "shift_median": 4,
+    "weak_components": 463,
+    "nodes": 4206,
+    "largest": 39,
+    "max_chain": 8
+  },
+  {
+    "seed": 167,
+    "discovery": 3,
+    "window": 449,
+    "pair": [
+      3347,
+      6252
+    ],
+    "fixed": [
+      10,
+      3
+    ],
+    "moving": [
+      13,
+      2
+    ],
+    "path": [
+      449,
+      449,
+      449,
+      449,
+      416,
+      416,
+      416,
+      417,
+      417,
+      384,
+      384,
+      384,
+      384,
+      384,
+      384,
+      384
+    ],
+    "shift_rank": 0.482421875,
+    "shift_median": 1,
+    "weak_components": 493,
+    "nodes": 4153,
+    "largest": 65,
+    "max_chain": 9
+  }
+]
