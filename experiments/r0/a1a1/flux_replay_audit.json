@@ -1,0 +1,50 @@
+[
+  {
+    "seed": 160,
+    "identical_files": 9,
+    "contributions": 3881,
+    "flux_sha256": "f80a6c9127a5fd17110cb863a376214e0c11fbbf93f406af2b24f8434f34f9ff"
+  },
+  {
+    "seed": 161,
+    "identical_files": 9,
+    "contributions": 3780,
+    "flux_sha256": "7b8a81aa8cd4ede149de4e50cffb496ada74b00d5bb003166e9029544d4ad62a"
+  },
+  {
+    "seed": 162,
+    "identical_files": 9,
+    "contributions": 3590,
+    "flux_sha256": "ea9cec39bcef6a6ec266ea1567f482723f2b9b50e265c3d11fb9f7d74611842c"
+  },
+  {
+    "seed": 163,
+    "identical_files": 9,
+    "contributions": 3780,
+    "flux_sha256": "742c255d6bdd0feb7d8da6dce4b164a3b485ca33d69e9af5df7c044ef6e36214"
+  },
+  {
+    "seed": 164,
+    "identical_files": 9,
+    "contributions": 3393,
+    "flux_sha256": "c9773877b69d0e0088ff6826bc6da7364e6ab39be610feeccedb380483bfcbd7"
+  },
+  {
+    "seed": 165,
+    "identical_files": 9,
+    "contributions": 3760,
+    "flux_sha256": "7d9805875ed1230e7f74835b7ee43a93f7447c2451222cac0c7d3bebe87b15e5"
+  },
+  {
+    "seed": 166,
+    "identical_files": 9,
+    "contributions": 3743,
+    "flux_sha256": "92966c4df95d2b2b6abf9d67541e2df5cf102934b83140ab30ba7d53c74217b4"
+  },
+  {
+    "seed": 167,
+    "identical_files": 9,
+    "contributions": 3660,
+    "flux_sha256": "cafc69a86e26d7fdb22e7941fbe10be7c6065788d2a3bb2e44f483a730098160"
+  }
+]
