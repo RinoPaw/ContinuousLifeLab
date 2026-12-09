@@ -1,0 +1,255 @@
+{
+  "question": "空间维度如何影响资源再相遇、催化过程相互维持与内生组织形成？",
+  "date": "2026-12-10",
+  "major_model_change": true,
+  "approval": "pending",
+  "formal_seeds": "frozen",
+  "queries": [
+    {
+      "id": "Q1",
+      "query": "Madina Ono Ikegami Cellular Evolution in a 3D Lattice Artificial Chemistry 2003 13 directions 64",
+      "provider": "public web search",
+      "regime": "same",
+      "status": "rendered article body inspected"
+    },
+    {
+      "id": "Q2",
+      "query": "Madina Ikegami Cellular Dynamics in a 3D Molecular Dynamics System with Chemistry 2004",
+      "provider": "public web search",
+      "regime": "same",
+      "status": "abstract/author publication listing only"
+    },
+    {
+      "id": "Q3",
+      "query": "reaction diffusion two three dimensional autocatalytic systems stability robustness 2020",
+      "provider": "public web search",
+      "regime": "same",
+      "status": "indexed article excerpts; direct page inaccessible"
+    },
+    {
+      "id": "Q4",
+      "query": "reaction diffusion recurrent encounters dimensionality diffusion limited reaction two three dimensions random walks reversible binding",
+      "provider": "public web search",
+      "regime": "cross",
+      "status": "indexed abstracts and excerpts; some direct pages unavailable"
+    },
+    {
+      "id": "Q5",
+      "query": "percolation thresholds square simple cubic lattice site percolation 0.592746 0.311608",
+      "provider": "public web search",
+      "regime": "cross",
+      "status": "primary article abstract located"
+    },
+    {
+      "id": "Q6",
+      "query": "contact process lattice dimension coordination number critical infection rate spatial population contact process square cubic lattice",
+      "provider": "public web search",
+      "regime": "cross",
+      "status": "indexed primary abstracts; not full reading"
+    },
+    {
+      "id": "Q7",
+      "query": "spatial ecology autocatalytic hypercycle compartmentalization crowding molecular discreteness Kaneko 2014",
+      "provider": "public web search",
+      "regime": "same",
+      "status": "indexed article excerpts"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Cellular Evolution in a 3D Lattice Artificial Chemistry",
+      "url": "https://doi.org/10.1007/978-3-540-39432-7_7",
+      "depth": "fulltext",
+      "anchor": "Academia.edu rendered body, sections 2–4; https://www.academia.edu/14396352/Cellular_Evolution_in_a_3D_Lattice_Artificial_Chemistry",
+      "limit": "Rendered extraction equations may be garbled; figures and supplementary artifacts not checked; preset anisotropic membrane species; not a controlled isolated dimension effect.",
+      "query": "Q1"
+    },
+    {
+      "id": "S2",
+      "title": "Cellular dynamics in a 3D molecular dynamics system with chemistry",
+      "url": "https://www.tcbg.illinois.edu/Research/namd/citations/abstracts/WOS%3A000231382900077.html",
+      "depth": "abstract",
+      "anchor": "indexed abstract; lab bibliography uses variant title",
+      "limit": "Full text and precise bibliographic details need checking.",
+      "query": "Q2"
+    },
+    {
+      "id": "S3",
+      "title": "Stability and robustness of asymptotic autocatalytic systems",
+      "url": "https://www.nature.com/articles/s41598-020-72580-9",
+      "depth": "method_excerpt",
+      "anchor": "indexed article excerpt on extension to polar and spherical symmetry",
+      "limit": "Direct page open failed; only excerpt inspected; imposed spatial symmetry and compartment.",
+      "query": "Q3"
+    },
+    {
+      "id": "S4",
+      "title": "Theory of bi-molecular association dynamics in 2D for accurate model and experimental parameterization of binding rates",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4552703/",
+      "depth": "method_excerpt",
+      "anchor": "indexed excerpts on binding/search dependence on dimensionality",
+      "limit": "Direct full article access blocked by browser check; no equations extracted.",
+      "query": "Q4"
+    },
+    {
+      "id": "S5",
+      "title": "Reduction-of-dimensionality kinetics at reaction-limited cell surface receptors",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8011892/",
+      "depth": "abstract",
+      "anchor": "PubMed abstract",
+      "limit": "Different biochemical receptor model; not evidence that Yuan needs a membrane.",
+      "query": "Q4"
+    },
+    {
+      "id": "S6",
+      "title": "The limits of chemosensation vary across dimensions",
+      "url": "https://www.nature.com/articles/ncomms8468",
+      "depth": "method_excerpt",
+      "anchor": "indexed excerpts on receptor noise and bounded domains",
+      "limit": "Direct page inaccessible; sensing differs from constraint closure.",
+      "query": "Q4"
+    },
+    {
+      "id": "S7",
+      "title": "Monte Carlo study of the site-percolation model in two and three dimensions",
+      "url": "https://doi.org/10.1103/PhysRevE.72.016126",
+      "depth": "abstract",
+      "anchor": "APS abstract",
+      "limit": "Independent site occupation, infinite-lattice threshold; reactive correlated Yuan configurations cannot use threshold directly.",
+      "query": "Q5"
+    },
+    {
+      "id": "S8",
+      "title": "The critical infection rate of the high-dimensional two-stage contact process",
+      "url": "https://doi.org/10.1016/j.spl.2018.05.006",
+      "depth": "abstract",
+      "anchor": "indexed publisher abstract",
+      "limit": "High-dimension asymptotic theorem, not a numerical 2D vs 3D prediction for Yuan.",
+      "query": "Q6"
+    },
+    {
+      "id": "S9",
+      "title": "Compartmentalization and Cell Division through Molecular Discreteness and Crowding in a Catalytic Reaction Network",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4284459/",
+      "depth": "method_excerpt",
+      "anchor": "indexed excerpts on crowding and catalytic hypercycle",
+      "limit": "Species-specific replication/degradation and different occupancy constraints; exact rules not yet reviewed.",
+      "query": "Q7"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "type": "source_report",
+      "text": "3D LAC produces a range of membrane morphologies under chemical and anisotropic interaction rules; dimension and membrane physics are jointly involved.",
+      "sources": [
+        "S1"
+      ],
+      "limit": "Reported result; no independent reproduction or direct transfer to Yuan."
+    },
+    {
+      "id": "C2",
+      "type": "source_report",
+      "text": "The autocatalytic reaction-diffusion study extends its model to polar/spherically symmetric cases and reports dimension/shape-dependent precursor transport.",
+      "sources": [
+        "S3"
+      ],
+      "limit": "Excerpt only; not autonomous boundary generation."
+    },
+    {
+      "id": "C3",
+      "type": "source_report",
+      "text": "Dimension affects diffusive association kinetics and adsorption can provide an additional surface search pathway.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "limit": "Model-specific mechanisms; no causal claim about Yuan."
+    },
+    {
+      "id": "C4",
+      "type": "source_report",
+      "text": "Independent site percolation thresholds differ between square and simple-cubic lattices.",
+      "sources": [
+        "S7"
+      ],
+      "limit": "Not a threshold for correlated reactive occupancy."
+    },
+    {
+      "id": "C5",
+      "type": "inference",
+      "text": "Coordination number, particle encounter recurrence, and boundary topology should be treated as separable competing explanations of a dimensional effect.",
+      "sources": [
+        "S1",
+        "S3",
+        "S4",
+        "S7",
+        "S8"
+      ],
+      "limit": "Proposed research decomposition; no experimental result."
+    },
+    {
+      "id": "C6",
+      "type": "proposal",
+      "text": "Measure encounter and boundary transport before changing native chemistry; use dimension-matched proposal and per-edge matched alternatives rather than choosing a favorable normalization.",
+      "sources": [
+        "S1",
+        "S4",
+        "S7"
+      ],
+      "limit": "Requires owner-approved protocol and implementation."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "status": "candidate",
+      "mechanism": "3D changes repeated encounters and residence even at equal per-site transport proposal rate.",
+      "prediction": "At matched site density/lifetime, return-before-decay and repeated partner encounter distributions differ between 2D and 3D; functional renewal tracks this exposure.",
+      "rival": "H2: coordination-driven mixing/production explains changes without altered conditional encounter effects.",
+      "falsified_if": "Exposure distributions and measured renewal differences do not follow the directional predictions once transport is calibrated.",
+      "assumption": "Finite periodic worlds and reaction lifetime matter; infinite random-walk limits cannot be applied directly.",
+      "sources": [
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "id": "H2",
+      "status": "candidate",
+      "mechanism": "Increased coordination changes feasible reaction routes and passive connectedness.",
+      "prediction": "A 2D six-neighbor lattice may reproduce some 3D connectedness/eligible actor effects; geometry-conditioned null absorbs changes in observational networks.",
+      "rival": "H3: dimension-specific boundary topology leaves residual local causal coupling after coordination control.",
+      "falsified_if": "Matching degree/opportunity fails to explain the effect and a separately measured topology-dependent mechanism accounts for it.",
+      "assumption": "Triangular 2D and cubic 3D differ in loops and metric; degree matching is imperfect.",
+      "sources": [
+        "S7",
+        "S8"
+      ]
+    },
+    {
+      "id": "H3",
+      "status": "candidate",
+      "mechanism": "3D enables different self-produced boundary topologies, potentially allowing transport and renewal to become mutually constrained.",
+      "prediction": "Endogenously maintained structures exhibit selective transport and reciprocal downstream renewal beyond passive geometry controls, through multiple lifetimes.",
+      "rival": "H1/H2 or passive aggregation; morphology alone is insufficient.",
+      "falsified_if": "Adequately exposed intervention finds no bounded selective transport or reciprocal renewal benefit in the particular tested law and parameter range.",
+      "assumption": "Yuan has no designated anisotropic membrane mechanism; 3D alone may not produce boundaries.",
+      "sources": [
+        "S1",
+        "S9"
+      ]
+    },
+    {
+      "id": "H0",
+      "status": "candidate",
+      "mechanism": "No organizational change from spatial dimension under tested physics; changes are measurement, opportunity, or finite-size effects.",
+      "prediction": "After exposure, null and scale calibration, direct causal renewal effects remain within a prospectively specified equivalence margin.",
+      "rival": "H1–H3 predict effects under specified conditions.",
+      "falsified_if": "Independent held-out adequately exposed local causal renewal effect exceeds frozen margin with appropriate controls.",
+      "assumption": "Margin and sample size still need independent calibration; no negative result currently exists.",
+      "sources": []
+    }
+  ]
+}
