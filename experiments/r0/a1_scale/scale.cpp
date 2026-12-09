@@ -57,7 +57,7 @@ struct W{int L,chem,seed,mode,rate;RNG r;Chem law;vector<Site>x;vector<array<vec
  t++;}}
 
  void check(){array<int,4> a{};array<int,16> p{};for(int i=0;i<L*L;i++){auto&s=x[i];if(s.e<0||s.e>4)abort();if((s.g<0)!=(s.rule==EMPTY)||(s.g<0)!=(s.id==0))abort();if(s.g>=0){if(comp(s.rule,inv(s.rule))!=idperm())abort();p[s.g]++;a[s.g/4]++;a[s.g%4]++;}for(int k=0;k<4;k++){if(s.f[k]<0||s.v[k]<0||s.v[k]!=(int)tags[i][k].size()||s.v[k]!=(int)provenance[i][k].size())abort();a[k]+=s.f[k]+s.v[k];}}if(a!=total||p!=pop||stock()+heat!=e0+feed)abort();}
- void sample(){check();for(int z=0;z<2;z++){int w=8+8*z;array<U,4> f{},v{};U occ=0,charge=0;for(int i=L/2-w/2;i<L/2+w/2;i++)for(int j=L/2-w/2;j<L/2+w/2;j++){auto&s=x[i*L+j];occ+=s.g>=0;charge+=s.e;for(int k=0;k<4;k++){f[k]+=s.f[k];v[k]+=s.v[k];}}localf<<t/(L*L)<<','<<w<<','<<occ<<','<<charge;for(auto n:f)localf<<','<<n;for(auto n:v)localf<<','<<n;for(auto n:localcnt[z])localf<<','<<n;localf<<','<<stock()<<'\n';}}
+ void sample(){check();for(int z=0;z<2;z++){int w=8+8*z;array<U,4> f{},v{};U occ=0,charge=0;for(int i=L/2-w/2;i<L/2+w/2;i++)for(int j=L/2-w/2;j<L/2+w/2;j++){auto&s=x[i*L+j];occ+=s.g>=0;charge+=s.e;for(int k=0;k<4;k++){f[k]+=s.f[k];v[k]+=s.v[k];}}localf<<t/(L*L)<<','<<w<<','<<occ<<','<<charge;for(auto n:f)localf<<','<<n;for(auto n:v)localf<<','<<n;for(auto n:localcnt[z])localf<<','<<n;U gv=0;for(auto& u:x)for(int n:u.v)gv+=n;localf<<','<<stock()<<','<<gv<<'\n';}}
  void save(int arm){check();string name="history_"+to_string(L)+"_"+to_string(chem)+"_"+to_string(seed)+"_"+to_string(mode)+"_"+to_string(rate)+"_"+to_string(arm)+"_"+to_string(t);
  ofstream f(name+".bin",ios::binary);for(auto&s:x){int a[10]={s.g,s.e,s.f[0],s.f[1],s.f[2],s.f[3],s.v[0],s.v[1],s.v[2],s.v[3]};f.write((char*)a,sizeof(a));f.write((char*)&s.rule,4);}ofstream e(name+".edges",ios::binary);for(auto*a:{&ass,&activ})e.write((char*)a->data(),256*8);if(!f||!e)abort();
  printf("%d,%d,%d,%d,%d,%d,%llu,%llu,%llu,%llu,%llu,%llu,%llu,%llu,%d,%d",L,chem,seed,mode,rate,arm,t,e0,feed,heat,stock(),act,birth,death,off,off2);for(int v:pop)printf(",%d",v);for(int v:total)printf(",%d",v);printf(",%llu,%llu,%llu,%llu\n",block,novel,novelact,novelbirth);}
@@ -66,7 +66,7 @@ struct W{int L,chem,seed,mode,rate;RNG r;Chem law;vector<Site>x;vector<array<vec
 int main(int argc,char**argv){if(argc!=4)return 1;int L=atoi(argv[1]),seed=atoi(argv[2]);target_width=atoi(argv[3]);if((L!=32&&L!=64&&L!=128)||(target_width!=0&&target_width!=8&&target_width!=16))return 1;
  printf("L,chem,seed,mode,rate,arm,t,e0,feed,heat,energy,activation,birth,death,off,off2");for(int i=0;i<16;i++)printf(",p%d",i);for(int i=0;i<4;i++)printf(",mass%d",i);puts(",blocked,novel,novelact,novelbirth");
  logf0.open("lineage.bin",ios::binary);fluxlog.open("flux.bin",ios::binary);events.open("events.bin",ios::binary);localf.open("local.csv");if(!logf0||!fluxlog||!events||!localf)return 2;
- localf<<"sweep,width,occupancy,charge,f0,f1,f2,f3,v0,v1,v2,v3,activation,relaxation,assembly,imports,exports,quench,global_energy\n";
+ localf<<"sweep,width,occupancy,charge,f0,f1,f2,f3,v0,v1,v2,v3,activation,relaxation,assembly,imports,exports,quench,global_energy,global_activated\n";
  W w(L,16,seed,2,4);w.save(0);w.sample();
  for(int t=16;t<=2048;t+=16){w.run(16ULL*L*L);w.sample();if(t==128||t==512||t==768||t==1536||t==2048)w.save(t<=512?0:1);}
  if(!logf0||!fluxlog||!events||!localf)return 3;fprintf(stderr,"quench,%llu\n",(unsigned long long)quenched);return 0;
