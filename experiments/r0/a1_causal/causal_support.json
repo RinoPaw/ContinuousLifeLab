@@ -1,0 +1,1005 @@
+[
+  {
+    "L": 32,
+    "seed": 261200,
+    "arm": "N",
+    "max_min": 23,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 4,
+    "controls": [
+      3180,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261200,
+    "arm": "P",
+    "max_min": 19,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 5,
+    "controls": [
+      null,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261200,
+    "arm": "B",
+    "max_min": 20,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 22,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261201,
+    "arm": "N",
+    "max_min": 16,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 15,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261201,
+    "arm": "P",
+    "max_min": 18,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 8,
+    "controls": [
+      3180,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261201,
+    "arm": "B",
+    "max_min": 10,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 2,
+    "controls": [
+      3347,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261202,
+    "arm": "N",
+    "max_min": 18,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 6,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261202,
+    "arm": "P",
+    "max_min": 28,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 16,
+    "controls": [
+      null,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261202,
+    "arm": "B",
+    "max_min": 10,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 2,
+    "controls": [
+      6214,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261203,
+    "arm": "N",
+    "max_min": 16,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 2,
+    "controls": [
+      6457,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261203,
+    "arm": "P",
+    "max_min": 15,
+    "pair": [
+      6252,
+      12396
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 15,
+    "controls": [
+      null,
+      3387
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261203,
+    "arm": "B",
+    "max_min": 25,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 12,
+    "controls": [
+      null,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261204,
+    "arm": "N",
+    "max_min": 18,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 7,
+    "controls": [
+      3180,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261204,
+    "arm": "P",
+    "max_min": 16,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 18,
+    "controls": [
+      3347,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261204,
+    "arm": "B",
+    "max_min": 12,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 4,
+    "controls": [
+      3180,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261205,
+    "arm": "N",
+    "max_min": 19,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 9,
+    "controls": [
+      3347,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261205,
+    "arm": "P",
+    "max_min": 29,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 8,
+    "controls": [
+      6214,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261205,
+    "arm": "B",
+    "max_min": 14,
+    "pair": [
+      1299,
+      3347
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": true,
+    "held_match": true,
+    "forward_min": 10,
+    "controls": [
+      3142,
+      3180
+    ],
+    "held_diffs": [
+      [
+        0.04878048780487805,
+        0.096203818590319
+      ],
+      [
+        0.04,
+        0.10429735557784388
+      ]
+    ],
+    "stock": {
+      "3347": {
+        "n": 29,
+        "mobile": 1.9655172413793103,
+        "bound": 0.9310344827586207
+      },
+      "1299": {
+        "n": 5,
+        "mobile": 1.2,
+        "bound": 1.4
+      },
+      "3180": {
+        "n": 25,
+        "mobile": 2.28,
+        "bound": 1.4
+      },
+      "3142": {
+        "n": 4,
+        "mobile": 1.0,
+        "bound": 1.0
+      }
+    }
+  },
+  {
+    "L": 32,
+    "seed": 261206,
+    "arm": "N",
+    "max_min": 24,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 15,
+    "controls": [
+      null,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261206,
+    "arm": "P",
+    "max_min": 17,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 7,
+    "controls": [
+      null,
+      3347
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261206,
+    "arm": "B",
+    "max_min": 32,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 9,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261207,
+    "arm": "N",
+    "max_min": 19,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": true,
+    "held_match": false,
+    "forward_min": 2,
+    "controls": [
+      3347,
+      3347
+    ],
+    "held_diffs": [
+      [
+        0.3707865168539326,
+        0.2530615415592923
+      ],
+      [
+        1.44,
+        0.6965168706679121
+      ]
+    ],
+    "stock": {
+      "6457": {
+        "n": 7,
+        "mobile": 1.7142857142857142,
+        "bound": 0.0
+      },
+      "3347": {
+        "n": 29,
+        "mobile": 2.6206896551724137,
+        "bound": 0.0
+      },
+      "3180": {
+        "n": 22,
+        "mobile": 2.4545454545454546,
+        "bound": 0.0
+      }
+    }
+  },
+  {
+    "L": 32,
+    "seed": 261207,
+    "arm": "P",
+    "max_min": 15,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": false,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 5,
+    "controls": [
+      3180,
+      null
+    ]
+  },
+  {
+    "L": 32,
+    "seed": 261207,
+    "arm": "B",
+    "max_min": 27,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 11,
+    "controls": [
+      null,
+      3347
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261200,
+    "arm": "N",
+    "max_min": 124,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 60,
+    "controls": [
+      null,
+      null
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261200,
+    "arm": "P",
+    "max_min": 92,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 39,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261200,
+    "arm": "B",
+    "max_min": 85,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 29,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261201,
+    "arm": "N",
+    "max_min": 67,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 31,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261201,
+    "arm": "P",
+    "max_min": 88,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 46,
+    "controls": [
+      null,
+      3347
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261201,
+    "arm": "B",
+    "max_min": 57,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 42,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261202,
+    "arm": "N",
+    "max_min": 88,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 49,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261202,
+    "arm": "P",
+    "max_min": 76,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 64,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261202,
+    "arm": "B",
+    "max_min": 67,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 27,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261203,
+    "arm": "N",
+    "max_min": 64,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 25,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261203,
+    "arm": "P",
+    "max_min": 59,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 34,
+    "controls": [
+      3180,
+      null
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261203,
+    "arm": "B",
+    "max_min": 62,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 25,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261204,
+    "arm": "N",
+    "max_min": 71,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": true,
+    "held_match": true,
+    "forward_min": 38,
+    "controls": [
+      3347,
+      6214
+    ],
+    "held_diffs": [
+      [
+        0.1,
+        0.13788541892795117
+      ],
+      [
+        0.18,
+        0.1812832183924516
+      ]
+    ],
+    "stock": {
+      "6457": {
+        "n": 51,
+        "mobile": 3.019607843137255,
+        "bound": 0.0
+      },
+      "3347": {
+        "n": 86,
+        "mobile": 2.988372093023256,
+        "bound": 0.0
+      },
+      "3180": {
+        "n": 99,
+        "mobile": 3.101010101010101,
+        "bound": 0.0
+      },
+      "6214": {
+        "n": 87,
+        "mobile": 2.954022988505747,
+        "bound": 0.0
+      }
+    }
+  },
+  {
+    "L": 64,
+    "seed": 261204,
+    "arm": "P",
+    "max_min": 79,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 43,
+    "controls": [
+      3347,
+      null
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261204,
+    "arm": "B",
+    "max_min": 68,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 36,
+    "controls": [
+      6214,
+      null
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261205,
+    "arm": "N",
+    "max_min": 57,
+    "pair": [
+      6214,
+      6252
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 36,
+    "controls": [
+      3347,
+      null
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261205,
+    "arm": "P",
+    "max_min": 73,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 56,
+    "controls": [
+      null,
+      3347
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261205,
+    "arm": "B",
+    "max_min": 64,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 23,
+    "controls": [
+      6214,
+      null
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261206,
+    "arm": "N",
+    "max_min": 61,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 47,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261206,
+    "arm": "P",
+    "max_min": 70,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 24,
+    "controls": [
+      6214,
+      null
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261206,
+    "arm": "B",
+    "max_min": 56,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 33,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261207,
+    "arm": "N",
+    "max_min": 61,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 25,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261207,
+    "arm": "P",
+    "max_min": 90,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 62,
+    "controls": [
+      null,
+      6214
+    ]
+  },
+  {
+    "L": 64,
+    "seed": 261207,
+    "arm": "B",
+    "max_min": 78,
+    "pair": [
+      3180,
+      6457
+    ],
+    "discovery": true,
+    "recurrence": true,
+    "matched": false,
+    "held_match": false,
+    "forward_min": 40,
+    "controls": [
+      null,
+      3347
+    ]
+  }
+]
