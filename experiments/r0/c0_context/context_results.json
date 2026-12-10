@@ -1,0 +1,494 @@
+[
+  {
+    "size": 32,
+    "arm": "S",
+    "mode": 2,
+    "pre_F": 103,
+    "pre_rules": 349,
+    "prefix_counts": {
+      "lineage.bin": 10387,
+      "events.bin": 55732,
+      "flux.bin": 4910
+    },
+    "prefix_snapshots": 5,
+    "snapshots": 7,
+    "all_births": 10314,
+    "all_activations": 24671,
+    "full": {
+      "birth": 5404,
+      "activation": 12672,
+      "death": 5446,
+      "distinct_rules": 1314,
+      "distinct_F": 275,
+      "new_rules": 1102,
+      "new_F": 175,
+      "new_F_births": 1028,
+      "changed_F": {
+        "n": 3034,
+        "acted": 2105,
+        "assembled": 1404,
+        "material_used": 1258
+      },
+      "hidden_rule": {
+        "n": 269,
+        "acted": 160,
+        "assembled": 128,
+        "material_used": 94
+      },
+      "new_F_carriers": {
+        "n": 1028,
+        "acted": 708,
+        "assembled": 463,
+        "material_used": 361
+      },
+      "activation_by_new_F": 2391,
+      "assembly_by_new_F": 848,
+      "fresh_material_birth": 4239,
+      "material_from_new_F": 592,
+      "with_partner": 3913
+    },
+    "late": {
+      "birth": 2668,
+      "activation": 6522,
+      "death": 2671,
+      "distinct_rules": 943,
+      "distinct_F": 258,
+      "new_rules": 795,
+      "new_F": 163,
+      "new_F_births": 718,
+      "changed_F": {
+        "n": 1555,
+        "acted": 1074,
+        "assembled": 678,
+        "material_used": 510
+      },
+      "hidden_rule": {
+        "n": 101,
+        "acted": 57,
+        "assembled": 48,
+        "material_used": 22
+      },
+      "new_F_carriers": {
+        "n": 718,
+        "acted": 486,
+        "assembled": 314,
+        "material_used": 212
+      },
+      "activation_by_new_F": 1773,
+      "assembly_by_new_F": 646,
+      "fresh_material_birth": 2467,
+      "material_from_new_F": 481,
+      "with_partner": 1900
+    }
+  },
+  {
+    "size": 32,
+    "arm": "C",
+    "mode": 1,
+    "pre_F": 103,
+    "pre_rules": 349,
+    "prefix_counts": {
+      "lineage.bin": 10387,
+      "events.bin": 55732,
+      "flux.bin": 4910
+    },
+    "prefix_snapshots": 5,
+    "snapshots": 7,
+    "all_births": 10454,
+    "all_activations": 22287,
+    "full": {
+      "birth": 5544,
+      "activation": 10288,
+      "death": 5566,
+      "distinct_rules": 112,
+      "distinct_F": 51,
+      "new_rules": 0,
+      "new_F": 0,
+      "new_F_births": 0,
+      "changed_F": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "hidden_rule": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "new_F_carriers": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "activation_by_new_F": 0,
+      "assembly_by_new_F": 0,
+      "fresh_material_birth": 4382,
+      "material_from_new_F": 0,
+      "with_partner": 4063
+    },
+    "late": {
+      "birth": 2762,
+      "activation": 4975,
+      "death": 2785,
+      "distinct_rules": 57,
+      "distinct_F": 30,
+      "new_rules": 0,
+      "new_F": 0,
+      "new_F_births": 0,
+      "changed_F": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "hidden_rule": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "new_F_carriers": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "activation_by_new_F": 0,
+      "assembly_by_new_F": 0,
+      "fresh_material_birth": 2567,
+      "material_from_new_F": 0,
+      "with_partner": 2016
+    }
+  },
+  {
+    "size": 32,
+    "arm": "J",
+    "mode": 3,
+    "pre_F": 103,
+    "pre_rules": 349,
+    "prefix_counts": {
+      "lineage.bin": 10387,
+      "events.bin": 55732,
+      "flux.bin": 4910
+    },
+    "prefix_snapshots": 5,
+    "snapshots": 7,
+    "all_births": 10281,
+    "all_activations": 23967,
+    "full": {
+      "birth": 5371,
+      "activation": 11968,
+      "death": 5399,
+      "distinct_rules": 661,
+      "distinct_F": 226,
+      "new_rules": 505,
+      "new_F": 138,
+      "new_F_births": 665,
+      "changed_F": {
+        "n": 2558,
+        "acted": 1706,
+        "assembled": 1155,
+        "material_used": 1010
+      },
+      "hidden_rule": {
+        "n": 209,
+        "acted": 127,
+        "assembled": 103,
+        "material_used": 77
+      },
+      "new_F_carriers": {
+        "n": 665,
+        "acted": 477,
+        "assembled": 320,
+        "material_used": 254
+      },
+      "activation_by_new_F": 1719,
+      "assembly_by_new_F": 617,
+      "fresh_material_birth": 4228,
+      "material_from_new_F": 433,
+      "with_partner": 3893
+    },
+    "late": {
+      "birth": 2615,
+      "activation": 5888,
+      "death": 2646,
+      "distinct_rules": 437,
+      "distinct_F": 178,
+      "new_rules": 340,
+      "new_F": 107,
+      "new_F_births": 444,
+      "changed_F": {
+        "n": 1226,
+        "acted": 796,
+        "assembled": 508,
+        "material_used": 375
+      },
+      "hidden_rule": {
+        "n": 83,
+        "acted": 46,
+        "assembled": 34,
+        "material_used": 20
+      },
+      "new_F_carriers": {
+        "n": 444,
+        "acted": 312,
+        "assembled": 199,
+        "material_used": 142
+      },
+      "activation_by_new_F": 1140,
+      "assembly_by_new_F": 430,
+      "fresh_material_birth": 2433,
+      "material_from_new_F": 328,
+      "with_partner": 1850
+    }
+  },
+  {
+    "size": 64,
+    "arm": "S",
+    "mode": 2,
+    "pre_F": 260,
+    "pre_rules": 1517,
+    "prefix_counts": {
+      "lineage.bin": 42794,
+      "events.bin": 239494,
+      "flux.bin": 20285
+    },
+    "prefix_snapshots": 5,
+    "snapshots": 7,
+    "all_births": 40955,
+    "all_activations": 100380,
+    "full": {
+      "birth": 20670,
+      "activation": 49686,
+      "death": 20737,
+      "distinct_rules": 4411,
+      "distinct_F": 311,
+      "new_rules": 3601,
+      "new_F": 51,
+      "new_F_births": 827,
+      "changed_F": {
+        "n": 11956,
+        "acted": 8260,
+        "assembled": 5505,
+        "material_used": 4700
+      },
+      "hidden_rule": {
+        "n": 695,
+        "acted": 439,
+        "assembled": 331,
+        "material_used": 259
+      },
+      "new_F_carriers": {
+        "n": 827,
+        "acted": 611,
+        "assembled": 394,
+        "material_used": 303
+      },
+      "activation_by_new_F": 2037,
+      "assembly_by_new_F": 722,
+      "fresh_material_birth": 16007,
+      "material_from_new_F": 526,
+      "with_partner": 14362
+    },
+    "late": {
+      "birth": 10118,
+      "activation": 24760,
+      "death": 10117,
+      "distinct_rules": 3060,
+      "distinct_F": 310,
+      "new_rules": 2540,
+      "new_F": 50,
+      "new_F_births": 544,
+      "changed_F": {
+        "n": 6084,
+        "acted": 4133,
+        "assembled": 2613,
+        "material_used": 1818
+      },
+      "hidden_rule": {
+        "n": 264,
+        "acted": 156,
+        "assembled": 114,
+        "material_used": 67
+      },
+      "new_F_carriers": {
+        "n": 544,
+        "acted": 388,
+        "assembled": 250,
+        "material_used": 157
+      },
+      "activation_by_new_F": 1365,
+      "assembly_by_new_F": 530,
+      "fresh_material_birth": 9373,
+      "material_from_new_F": 386,
+      "with_partner": 7003
+    }
+  },
+  {
+    "size": 64,
+    "arm": "C",
+    "mode": 1,
+    "pre_F": 260,
+    "pre_rules": 1517,
+    "prefix_counts": {
+      "lineage.bin": 42794,
+      "events.bin": 239494,
+      "flux.bin": 20285
+    },
+    "prefix_snapshots": 5,
+    "snapshots": 7,
+    "all_births": 41901,
+    "all_activations": 91770,
+    "full": {
+      "birth": 21616,
+      "activation": 41076,
+      "death": 21443,
+      "distinct_rules": 403,
+      "distinct_F": 151,
+      "new_rules": 0,
+      "new_F": 0,
+      "new_F_births": 0,
+      "changed_F": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "hidden_rule": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "new_F_carriers": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "activation_by_new_F": 0,
+      "assembly_by_new_F": 0,
+      "fresh_material_birth": 16642,
+      "material_from_new_F": 0,
+      "with_partner": 15605
+    },
+    "late": {
+      "birth": 10895,
+      "activation": 20378,
+      "death": 10745,
+      "distinct_rules": 199,
+      "distinct_F": 85,
+      "new_rules": 0,
+      "new_F": 0,
+      "new_F_births": 0,
+      "changed_F": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "hidden_rule": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "new_F_carriers": {
+        "n": 0,
+        "acted": 0,
+        "assembled": 0,
+        "material_used": 0
+      },
+      "activation_by_new_F": 0,
+      "assembly_by_new_F": 0,
+      "fresh_material_birth": 10067,
+      "material_from_new_F": 0,
+      "with_partner": 8008
+    }
+  },
+  {
+    "size": 64,
+    "arm": "J",
+    "mode": 3,
+    "pre_F": 260,
+    "pre_rules": 1517,
+    "prefix_counts": {
+      "lineage.bin": 42794,
+      "events.bin": 239494,
+      "flux.bin": 20285
+    },
+    "prefix_snapshots": 5,
+    "snapshots": 7,
+    "all_births": 40380,
+    "all_activations": 97461,
+    "full": {
+      "birth": 20095,
+      "activation": 46767,
+      "death": 20181,
+      "distinct_rules": 2899,
+      "distinct_F": 311,
+      "new_rules": 2252,
+      "new_F": 51,
+      "new_F_births": 575,
+      "changed_F": {
+        "n": 9279,
+        "acted": 6377,
+        "assembled": 4275,
+        "material_used": 3692
+      },
+      "hidden_rule": {
+        "n": 485,
+        "acted": 292,
+        "assembled": 233,
+        "material_used": 186
+      },
+      "new_F_carriers": {
+        "n": 575,
+        "acted": 433,
+        "assembled": 260,
+        "material_used": 241
+      },
+      "activation_by_new_F": 1627,
+      "assembly_by_new_F": 450,
+      "fresh_material_birth": 15412,
+      "material_from_new_F": 418,
+      "with_partner": 13876
+    },
+    "late": {
+      "birth": 9903,
+      "activation": 23600,
+      "death": 9856,
+      "distinct_rules": 1847,
+      "distinct_F": 306,
+      "new_rules": 1462,
+      "new_F": 49,
+      "new_F_births": 374,
+      "changed_F": {
+        "n": 4481,
+        "acted": 3002,
+        "assembled": 1958,
+        "material_used": 1385
+      },
+      "hidden_rule": {
+        "n": 163,
+        "acted": 105,
+        "assembled": 76,
+        "material_used": 54
+      },
+      "new_F_carriers": {
+        "n": 374,
+        "acted": 269,
+        "assembled": 159,
+        "material_used": 122
+      },
+      "activation_by_new_F": 1104,
+      "assembly_by_new_F": 311,
+      "fresh_material_birth": 9129,
+      "material_from_new_F": 322,
+      "with_partner": 6792
+    }
+  }
+]
