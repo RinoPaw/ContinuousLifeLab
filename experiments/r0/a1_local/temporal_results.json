@@ -1,0 +1,5067 @@
+[
+  {
+    "run": "baseline",
+    "rows": [
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "origin": 512,
+        "source": 108,
+        "target": 313,
+        "births": 459,
+        "all_material": {
+          "n": 459,
+          "age_quantiles": [
+            5.221435546875001,
+            108.591796875,
+            557.449365234375,
+            817.8853759765625
+          ],
+          "age_ge": [
+            270,
+            209,
+            133,
+            57
+          ],
+          "dead": 248,
+          "post_death_gap": [
+            14.825781250000007,
+            179.314453125,
+            539.0677490234376,
+            796.6378002929688
+          ],
+          "pre_material": 179,
+          "old_carrier_new_material": 82,
+          "new_carrier_new_material": 198,
+          "new_source_ids": 174
+        },
+        "local_counterpart_material": {
+          "n": 165,
+          "age_quantiles": [
+            3.4730957031250003,
+            65.200927734375,
+            438.4133300781248,
+            791.1885546875
+          ],
+          "age_ge": [
+            84,
+            57,
+            35,
+            15
+          ],
+          "dead": 75,
+          "post_death_gap": [
+            18.40419921875,
+            158.5947265625,
+            513.3970703125001,
+            704.8673046875001
+          ],
+          "pre_material": 56,
+          "old_carrier_new_material": 32,
+          "new_carrier_new_material": 77,
+          "new_source_ids": 64
+        },
+        "executor": {
+          "n": 118,
+          "new": 77,
+          "new_ids": 64
+        },
+        "partner": {
+          "n": 120,
+          "new": 85,
+          "new_ids": 72
+        }
+      },
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "origin": 512,
+        "source": 313,
+        "target": 108,
+        "births": 827,
+        "all_material": {
+          "n": 827,
+          "age_quantiles": [
+            8.98017578125,
+            113.43310546875,
+            580.595361328125,
+            885.1701367187502
+          ],
+          "age_ge": [
+            516,
+            386,
+            246,
+            108
+          ],
+          "dead": 488,
+          "post_death_gap": [
+            13.9035400390625,
+            146.623046875,
+            591.1177978515625,
+            871.6179272460937
+          ],
+          "pre_material": 317,
+          "old_carrier_new_material": 159,
+          "new_carrier_new_material": 351,
+          "new_source_ids": 294
+        },
+        "local_counterpart_material": {
+          "n": 327,
+          "age_quantiles": [
+            11.972900390625,
+            136.649169921875,
+            624.0648925781252,
+            909.0150781250001
+          ],
+          "age_ge": [
+            218,
+            168,
+            113,
+            51
+          ],
+          "dead": 210,
+          "post_death_gap": [
+            16.797021484375,
+            165.90380859375,
+            619.317041015625,
+            871.2654638671875
+          ],
+          "pre_material": 145,
+          "old_carrier_new_material": 64,
+          "new_carrier_new_material": 118,
+          "new_source_ids": 89
+        },
+        "executor": {
+          "n": 136,
+          "new": 102,
+          "new_ids": 82
+        },
+        "partner": {
+          "n": 134,
+          "new": 100,
+          "new_ids": 82
+        }
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 361,
+        "all_material": {
+          "n": 361,
+          "age_quantiles": [
+            3.646728515625,
+            131.335693359375,
+            560.713623046875,
+            1225.096435546875
+          ],
+          "age_ge": [
+            227,
+            183,
+            117,
+            45
+          ],
+          "dead": 201,
+          "post_death_gap": [
+            33.545654296875,
+            177.14306640625,
+            778.94580078125,
+            1208.07958984375
+          ],
+          "pre_material": 146,
+          "old_carrier_new_material": 68,
+          "new_carrier_new_material": 147,
+          "new_source_ids": 137
+        },
+        "local_counterpart_material": {
+          "n": 122,
+          "age_quantiles": [
+            3.270117187500001,
+            121.535400390625,
+            600.1896972656251,
+            1156.3827612304685
+          ],
+          "age_ge": [
+            78,
+            60,
+            42,
+            17
+          ],
+          "dead": 66,
+          "post_death_gap": [
+            28.629638671875,
+            214.902099609375,
+            733.2685546875,
+            1243.1321044921854
+          ],
+          "pre_material": 52,
+          "old_carrier_new_material": 25,
+          "new_carrier_new_material": 45,
+          "new_source_ids": 38
+        },
+        "executor": {
+          "n": 72,
+          "new": 52,
+          "new_ids": 39
+        },
+        "partner": {
+          "n": 90,
+          "new": 55,
+          "new_ids": 44
+        }
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 595,
+        "all_material": {
+          "n": 595,
+          "age_quantiles": [
+            8.365478515625002,
+            120.75390625,
+            583.5088867187501,
+            1181.8748779296832
+          ],
+          "age_ge": [
+            373,
+            292,
+            180,
+            74
+          ],
+          "dead": 342,
+          "post_death_gap": [
+            14.051611328125,
+            149.978759765625,
+            629.5648925781251,
+            1146.8179418945308
+          ],
+          "pre_material": 203,
+          "old_carrier_new_material": 121,
+          "new_carrier_new_material": 271,
+          "new_source_ids": 234
+        },
+        "local_counterpart_material": {
+          "n": 179,
+          "age_quantiles": [
+            11.26923828125,
+            133.535888671875,
+            629.4487792968755,
+            1176.3134326171873
+          ],
+          "age_ge": [
+            122,
+            91,
+            54,
+            27
+          ],
+          "dead": 109,
+          "post_death_gap": [
+            13.611328125,
+            160.840576171875,
+            669.997900390625,
+            1061.75859375
+          ],
+          "pre_material": 72,
+          "old_carrier_new_material": 44,
+          "new_carrier_new_material": 63,
+          "new_source_ids": 52
+        },
+        "executor": {
+          "n": 85,
+          "new": 62,
+          "new_ids": 50
+        },
+        "partner": {
+          "n": 81,
+          "new": 59,
+          "new_ids": 49
+        }
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "origin": 1536,
+        "source": 108,
+        "target": 313,
+        "births": 181,
+        "all_material": {
+          "n": 181,
+          "age_quantiles": [
+            5.427490234375,
+            131.817138671875,
+            644.2216796875,
+            1267.2846191406204
+          ],
+          "age_ge": [
+            114,
+            93,
+            56,
+            25
+          ],
+          "dead": 93,
+          "post_death_gap": [
+            22.202783203125,
+            146.303466796875,
+            770.90068359375,
+            1434.9558886718748
+          ],
+          "pre_material": 85,
+          "old_carrier_new_material": 36,
+          "new_carrier_new_material": 60,
+          "new_source_ids": 57
+        },
+        "local_counterpart_material": {
+          "n": 58,
+          "age_quantiles": [
+            4.1294921875,
+            84.0660400390625,
+            457.5069580078129,
+            1233.074787597656
+          ],
+          "age_ge": [
+            32,
+            24,
+            15,
+            6
+          ],
+          "dead": 24,
+          "post_death_gap": [
+            24.959716796875004,
+            122.9857177734375,
+            724.7523681640623,
+            1412.5106176757808
+          ],
+          "pre_material": 22,
+          "old_carrier_new_material": 17,
+          "new_carrier_new_material": 19,
+          "new_source_ids": 17
+        },
+        "executor": {
+          "n": 30,
+          "new": 19,
+          "new_ids": 16
+        },
+        "partner": {
+          "n": 37,
+          "new": 21,
+          "new_ids": 16
+        }
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "origin": 1536,
+        "source": 313,
+        "target": 108,
+        "births": 358,
+        "all_material": {
+          "n": 358,
+          "age_quantiles": [
+            8.6692138671875,
+            110.8336181640625,
+            571.1028564453127,
+            1265.6330664062505
+          ],
+          "age_ge": [
+            223,
+            165,
+            109,
+            43
+          ],
+          "dead": 208,
+          "post_death_gap": [
+            12.7076171875,
+            154.7327880859375,
+            640.2256347656252,
+            1314.2793872070313
+          ],
+          "pre_material": 161,
+          "old_carrier_new_material": 77,
+          "new_carrier_new_material": 120,
+          "new_source_ids": 109
+        },
+        "local_counterpart_material": {
+          "n": 78,
+          "age_quantiles": [
+            5.2759521484375,
+            120.6544189453125,
+            580.0645507812496,
+            1183.4084716796892
+          ],
+          "age_ge": [
+            48,
+            39,
+            24,
+            9
+          ],
+          "dead": 46,
+          "post_death_gap": [
+            23.258056640625,
+            177.8743896484375,
+            738.055908203125,
+            1292.346350097655
+          ],
+          "pre_material": 35,
+          "old_carrier_new_material": 19,
+          "new_carrier_new_material": 24,
+          "new_source_ids": 21
+        },
+        "executor": {
+          "n": 21,
+          "new": 15,
+          "new_ids": 14
+        },
+        "partner": {
+          "n": 23,
+          "new": 12,
+          "new_ids": 11
+        }
+      },
+      {
+        "window": [
+          1024,
+          1152
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 109,
+        "all_material": {
+          "n": 109,
+          "age_quantiles": [
+            3.5283691406250006,
+            113.603759765625,
+            501.04560546875007,
+            1039.3450976562501
+          ],
+          "age_ge": [
+            63,
+            50,
+            30,
+            11
+          ],
+          "dead": 56,
+          "post_death_gap": [
+            39.756591796875,
+            184.6251220703125,
+            602.5123291015625,
+            982.2125122070314
+          ],
+          "pre_material": 67,
+          "old_carrier_new_material": 25,
+          "new_carrier_new_material": 17,
+          "new_source_ids": 16
+        },
+        "local_counterpart_material": {
+          "n": 41,
+          "age_quantiles": [
+            2.958251953125,
+            113.603759765625,
+            559.660400390625,
+            825.625341796875
+          ],
+          "age_ge": [
+            23,
+            18,
+            14,
+            6
+          ],
+          "dead": 18,
+          "post_death_gap": [
+            106.80019531250001,
+            387.6729736328125,
+            595.8323486328126,
+            763.4155371093749
+          ],
+          "pre_material": 25,
+          "old_carrier_new_material": 9,
+          "new_carrier_new_material": 7,
+          "new_source_ids": 6
+        },
+        "executor": {
+          "n": 20,
+          "new": 5,
+          "new_ids": 3
+        },
+        "partner": {
+          "n": 30,
+          "new": 8,
+          "new_ids": 8
+        }
+      },
+      {
+        "window": [
+          1024,
+          1152
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 157,
+        "all_material": {
+          "n": 157,
+          "age_quantiles": [
+            6.725878906250003,
+            81.697021484375,
+            579.11611328125,
+            1060.9256152343748
+          ],
+          "age_ge": [
+            90,
+            66,
+            43,
+            20
+          ],
+          "dead": 83,
+          "post_death_gap": [
+            27.815771484375002,
+            160.840576171875,
+            648.2705566406249,
+            1032.2235009765623
+          ],
+          "pre_material": 94,
+          "old_carrier_new_material": 41,
+          "new_carrier_new_material": 22,
+          "new_source_ids": 21
+        },
+        "local_counterpart_material": {
+          "n": 61,
+          "age_quantiles": [
+            8.80712890625,
+            72.429443359375,
+            402.499755859375,
+            927.9161621093746
+          ],
+          "age_ge": [
+            36,
+            23,
+            14,
+            5
+          ],
+          "dead": 31,
+          "post_death_gap": [
+            28.8984375,
+            157.856689453125,
+            642.159423828125,
+            722.14501953125
+          ],
+          "pre_material": 35,
+          "old_carrier_new_material": 21,
+          "new_carrier_new_material": 5,
+          "new_source_ids": 5
+        },
+        "executor": {
+          "n": 27,
+          "new": 15,
+          "new_ids": 14
+        },
+        "partner": {
+          "n": 24,
+          "new": 10,
+          "new_ids": 10
+        }
+      },
+      {
+        "window": [
+          1152,
+          1280
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 94,
+        "all_material": {
+          "n": 94,
+          "age_quantiles": [
+            4.3852294921875,
+            142.2738037109375,
+            566.8134521484376,
+            1228.735666503906
+          ],
+          "age_ge": [
+            63,
+            48,
+            29,
+            12
+          ],
+          "dead": 54,
+          "post_death_gap": [
+            25.940673828125014,
+            168.7042236328125,
+            908.2540527343754,
+            1139.307492675781
+          ],
+          "pre_material": 39,
+          "old_carrier_new_material": 22,
+          "new_carrier_new_material": 33,
+          "new_source_ids": 32
+        },
+        "local_counterpart_material": {
+          "n": 36,
+          "age_quantiles": [
+            6.191162109375,
+            142.4444580078125,
+            546.2684326171875,
+            1139.666125488281
+          ],
+          "age_ge": [
+            26,
+            19,
+            11,
+            5
+          ],
+          "dead": 22,
+          "post_death_gap": [
+            17.4266357421875,
+            125.3121337890625,
+            969.1545166015637,
+            1102.2265991210936
+          ],
+          "pre_material": 13,
+          "old_carrier_new_material": 9,
+          "new_carrier_new_material": 14,
+          "new_source_ids": 14
+        },
+        "executor": {
+          "n": 18,
+          "new": 13,
+          "new_ids": 12
+        },
+        "partner": {
+          "n": 28,
+          "new": 18,
+          "new_ids": 17
+        }
+      },
+      {
+        "window": [
+          1152,
+          1280
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 157,
+        "all_material": {
+          "n": 157,
+          "age_quantiles": [
+            6.872998046875001,
+            128.887451171875,
+            590.816162109375,
+            881.9910644531249
+          ],
+          "age_ge": [
+            102,
+            79,
+            47,
+            20
+          ],
+          "dead": 93,
+          "post_death_gap": [
+            13.247851562500001,
+            137.390625,
+            535.7037597656249,
+            787.6105175781248
+          ],
+          "pre_material": 62,
+          "old_carrier_new_material": 37,
+          "new_carrier_new_material": 58,
+          "new_source_ids": 56
+        },
+        "local_counterpart_material": {
+          "n": 53,
+          "age_quantiles": [
+            6.7281738281250005,
+            128.887451171875,
+            600.25546875,
+            853.4887792968749
+          ],
+          "age_ge": [
+            36,
+            27,
+            15,
+            10
+          ],
+          "dead": 34,
+          "post_death_gap": [
+            12.267578125,
+            103.3909912109375,
+            632.8145263671875,
+            767.5804077148438
+          ],
+          "pre_material": 21,
+          "old_carrier_new_material": 14,
+          "new_carrier_new_material": 18,
+          "new_source_ids": 17
+        },
+        "executor": {
+          "n": 27,
+          "new": 21,
+          "new_ids": 19
+        },
+        "partner": {
+          "n": 26,
+          "new": 21,
+          "new_ids": 19
+        }
+      },
+      {
+        "window": [
+          1280,
+          1408
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 83,
+        "all_material": {
+          "n": 83,
+          "age_quantiles": [
+            3.809179687500001,
+            141.04052734375,
+            557.787548828125,
+            1107.751054687499
+          ],
+          "age_ge": [
+            51,
+            43,
+            31,
+            11
+          ],
+          "dead": 44,
+          "post_death_gap": [
+            58.160083007812496,
+            172.530029296875,
+            674.0781982421877,
+            1107.3910375976564
+          ],
+          "pre_material": 25,
+          "old_carrier_new_material": 13,
+          "new_carrier_new_material": 45,
+          "new_source_ids": 45
+        },
+        "local_counterpart_material": {
+          "n": 25,
+          "age_quantiles": [
+            5.588671875,
+            119.410400390625,
+            415.5576171875,
+            846.9482617187489
+          ],
+          "age_ge": [
+            17,
+            12,
+            8,
+            1
+          ],
+          "dead": 13,
+          "post_death_gap": [
+            68.61611328125,
+            162.368896484375,
+            381.3316894531251,
+            905.5473242187494
+          ],
+          "pre_material": 7,
+          "old_carrier_new_material": 4,
+          "new_carrier_new_material": 14,
+          "new_source_ids": 14
+        },
+        "executor": {
+          "n": 19,
+          "new": 19,
+          "new_ids": 18
+        },
+        "partner": {
+          "n": 18,
+          "new": 16,
+          "new_ids": 13
+        }
+      },
+      {
+        "window": [
+          1280,
+          1408
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 143,
+        "all_material": {
+          "n": 143,
+          "age_quantiles": [
+            10.654931640625,
+            153.443359375,
+            579.9749999999999,
+            1278.5081103515647
+          ],
+          "age_ge": [
+            95,
+            78,
+            45,
+            17
+          ],
+          "dead": 84,
+          "post_death_gap": [
+            19.0606689453125,
+            131.12255859375,
+            746.0098632812504,
+            1171.8833837890627
+          ],
+          "pre_material": 27,
+          "old_carrier_new_material": 31,
+          "new_carrier_new_material": 85,
+          "new_source_ids": 77
+        },
+        "local_counterpart_material": {
+          "n": 34,
+          "age_quantiles": [
+            21.191748046875006,
+            180.0498046875,
+            876.0253417968748,
+            1277.605290527344
+          ],
+          "age_ge": [
+            26,
+            22,
+            13,
+            6
+          ],
+          "dead": 23,
+          "post_death_gap": [
+            18.971923828125,
+            108.628662109375,
+            1010.8025878906251,
+            1220.8458984375002
+          ],
+          "pre_material": 8,
+          "old_carrier_new_material": 5,
+          "new_carrier_new_material": 21,
+          "new_source_ids": 16
+        },
+        "executor": {
+          "n": 17,
+          "new": 12,
+          "new_ids": 12
+        },
+        "partner": {
+          "n": 17,
+          "new": 15,
+          "new_ids": 14
+        }
+      },
+      {
+        "window": [
+          1408,
+          1536
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 75,
+        "all_material": {
+          "n": 75,
+          "age_quantiles": [
+            3.0404296875,
+            150.506591796875,
+            822.6074218750016,
+            1479.3377050781253
+          ],
+          "age_ge": [
+            50,
+            42,
+            27,
+            11
+          ],
+          "dead": 47,
+          "post_death_gap": [
+            14.686474609375,
+            169.75390625,
+            908.987548828125,
+            1452.4869482421875
+          ],
+          "pre_material": 15,
+          "old_carrier_new_material": 8,
+          "new_carrier_new_material": 52,
+          "new_source_ids": 50
+        },
+        "local_counterpart_material": {
+          "n": 20,
+          "age_quantiles": [
+            2.877294921875,
+            172.8245849609375,
+            931.4962158203128,
+            1437.5692480468745
+          ],
+          "age_ge": [
+            12,
+            11,
+            9,
+            5
+          ],
+          "dead": 13,
+          "post_death_gap": [
+            12.057763671875001,
+            314.9267578125,
+            1013.2767578125004,
+            1445.8025195312496
+          ],
+          "pre_material": 7,
+          "old_carrier_new_material": 3,
+          "new_carrier_new_material": 10,
+          "new_source_ids": 8
+        },
+        "executor": {
+          "n": 15,
+          "new": 15,
+          "new_ids": 11
+        },
+        "partner": {
+          "n": 14,
+          "new": 13,
+          "new_ids": 12
+        }
+      },
+      {
+        "window": [
+          1408,
+          1536
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 138,
+        "all_material": {
+          "n": 138,
+          "age_quantiles": [
+            8.9648681640625,
+            132.2271728515625,
+            561.5243164062499,
+            1423.8369506835936
+          ],
+          "age_ge": [
+            86,
+            69,
+            45,
+            17
+          ],
+          "dead": 82,
+          "post_death_gap": [
+            9.1528564453125,
+            185.8350830078125,
+            622.4492187500002,
+            1394.576982421875
+          ],
+          "pre_material": 20,
+          "old_carrier_new_material": 12,
+          "new_carrier_new_material": 106,
+          "new_source_ids": 97
+        },
+        "local_counterpart_material": {
+          "n": 31,
+          "age_quantiles": [
+            21.336181640625,
+            204.992431640625,
+            669.69384765625,
+            1256.778002929687
+          ],
+          "age_ge": [
+            24,
+            19,
+            12,
+            6
+          ],
+          "dead": 21,
+          "post_death_gap": [
+            5.989013671875,
+            235.677001953125,
+            631.488037109375,
+            985.1255859375002
+          ],
+          "pre_material": 8,
+          "old_carrier_new_material": 4,
+          "new_carrier_new_material": 19,
+          "new_source_ids": 18
+        },
+        "executor": {
+          "n": 14,
+          "new": 14,
+          "new_ids": 14
+        },
+        "partner": {
+          "n": 14,
+          "new": 13,
+          "new_ids": 12
+        }
+      }
+    ]
+  },
+  {
+    "run": "d0_arm1",
+    "rows": [
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "origin": 512,
+        "source": 108,
+        "target": 313,
+        "births": 459,
+        "all_material": {
+          "n": 459,
+          "age_quantiles": [
+            5.221435546875001,
+            108.591796875,
+            557.449365234375,
+            817.8853759765625
+          ],
+          "age_ge": [
+            270,
+            209,
+            133,
+            57
+          ],
+          "dead": 248,
+          "post_death_gap": [
+            14.825781250000007,
+            179.314453125,
+            539.0677490234376,
+            796.6378002929688
+          ],
+          "pre_material": 179,
+          "old_carrier_new_material": 82,
+          "new_carrier_new_material": 198,
+          "new_source_ids": 174
+        },
+        "local_counterpart_material": {
+          "n": 165,
+          "age_quantiles": [
+            3.4730957031250003,
+            65.200927734375,
+            438.4133300781248,
+            791.1885546875
+          ],
+          "age_ge": [
+            84,
+            57,
+            35,
+            15
+          ],
+          "dead": 75,
+          "post_death_gap": [
+            18.40419921875,
+            158.5947265625,
+            513.3970703125001,
+            704.8673046875001
+          ],
+          "pre_material": 56,
+          "old_carrier_new_material": 32,
+          "new_carrier_new_material": 77,
+          "new_source_ids": 64
+        },
+        "executor": {
+          "n": 118,
+          "new": 77,
+          "new_ids": 64
+        },
+        "partner": {
+          "n": 120,
+          "new": 85,
+          "new_ids": 72
+        }
+      },
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "origin": 512,
+        "source": 313,
+        "target": 108,
+        "births": 827,
+        "all_material": {
+          "n": 827,
+          "age_quantiles": [
+            8.98017578125,
+            113.43310546875,
+            580.595361328125,
+            885.1701367187502
+          ],
+          "age_ge": [
+            516,
+            386,
+            246,
+            108
+          ],
+          "dead": 488,
+          "post_death_gap": [
+            13.9035400390625,
+            146.623046875,
+            591.1177978515625,
+            871.6179272460937
+          ],
+          "pre_material": 317,
+          "old_carrier_new_material": 159,
+          "new_carrier_new_material": 351,
+          "new_source_ids": 294
+        },
+        "local_counterpart_material": {
+          "n": 327,
+          "age_quantiles": [
+            11.972900390625,
+            136.649169921875,
+            624.0648925781252,
+            909.0150781250001
+          ],
+          "age_ge": [
+            218,
+            168,
+            113,
+            51
+          ],
+          "dead": 210,
+          "post_death_gap": [
+            16.797021484375,
+            165.90380859375,
+            619.317041015625,
+            871.2654638671875
+          ],
+          "pre_material": 145,
+          "old_carrier_new_material": 64,
+          "new_carrier_new_material": 118,
+          "new_source_ids": 89
+        },
+        "executor": {
+          "n": 136,
+          "new": 102,
+          "new_ids": 82
+        },
+        "partner": {
+          "n": 134,
+          "new": 100,
+          "new_ids": 82
+        }
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 329,
+        "all_material": {
+          "n": 329,
+          "age_quantiles": [
+            3.586474609375001,
+            123.660400390625,
+            535.8139160156248,
+            1226.0862792968749
+          ],
+          "age_ge": [
+            204,
+            162,
+            102,
+            37
+          ],
+          "dead": 179,
+          "post_death_gap": [
+            34.289257812500004,
+            167.96240234375,
+            779.8581542968751,
+            1251.5266894531248
+          ],
+          "pre_material": 129,
+          "old_carrier_new_material": 64,
+          "new_carrier_new_material": 136,
+          "new_source_ids": 125
+        },
+        "local_counterpart_material": {
+          "n": 117,
+          "age_quantiles": [
+            3.220849609375,
+            116.143798828125,
+            544.2254882812501,
+            1152.7514941406253
+          ],
+          "age_ge": [
+            72,
+            55,
+            37,
+            14
+          ],
+          "dead": 61,
+          "post_death_gap": [
+            19.23388671875,
+            200.4296875,
+            651.6845703125,
+            1262.3108886718744
+          ],
+          "pre_material": 46,
+          "old_carrier_new_material": 25,
+          "new_carrier_new_material": 46,
+          "new_source_ids": 38
+        },
+        "executor": {
+          "n": 53,
+          "new": 38,
+          "new_ids": 32
+        },
+        "partner": {
+          "n": 83,
+          "new": 51,
+          "new_ids": 42
+        }
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 605,
+        "all_material": {
+          "n": 605,
+          "age_quantiles": [
+            8.272021484375001,
+            114.681640625,
+            576.4076171875,
+            1126.2890820312505
+          ],
+          "age_ge": [
+            373,
+            286,
+            173,
+            71
+          ],
+          "dead": 343,
+          "post_death_gap": [
+            14.694824218750002,
+            143.214111328125,
+            631.1634765625,
+            1113.4251708984366
+          ],
+          "pre_material": 201,
+          "old_carrier_new_material": 130,
+          "new_carrier_new_material": 274,
+          "new_source_ids": 229
+        },
+        "local_counterpart_material": {
+          "n": 180,
+          "age_quantiles": [
+            11.2697509765625,
+            135.8326416015625,
+            595.9807861328125,
+            1174.062502441408
+          ],
+          "age_ge": [
+            121,
+            92,
+            55,
+            27
+          ],
+          "dead": 111,
+          "post_death_gap": [
+            12.97314453125,
+            160.840576171875,
+            669.559326171875,
+            1061.5323486328125
+          ],
+          "pre_material": 75,
+          "old_carrier_new_material": 48,
+          "new_carrier_new_material": 57,
+          "new_source_ids": 45
+        },
+        "executor": {
+          "n": 83,
+          "new": 59,
+          "new_ids": 48
+        },
+        "partner": {
+          "n": 81,
+          "new": 57,
+          "new_ids": 46
+        }
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "origin": 1536,
+        "source": 108,
+        "target": 313,
+        "births": 178,
+        "all_material": {
+          "n": 178,
+          "age_quantiles": [
+            5.866918945312499,
+            148.944091796875,
+            672.1115722656251,
+            1503.9856054687489
+          ],
+          "age_ge": [
+            112,
+            94,
+            58,
+            28
+          ],
+          "dead": 98,
+          "post_death_gap": [
+            21.459277343750003,
+            221.3717041015625,
+            780.1907958984375,
+            1427.4695727539065
+          ],
+          "pre_material": 83,
+          "old_carrier_new_material": 32,
+          "new_carrier_new_material": 63,
+          "new_source_ids": 62
+        },
+        "local_counterpart_material": {
+          "n": 56,
+          "age_quantiles": [
+            2.7047119140625,
+            127.457275390625,
+            801.3935546875,
+            1527.5941406250004
+          ],
+          "age_ge": [
+            34,
+            28,
+            17,
+            11
+          ],
+          "dead": 30,
+          "post_death_gap": [
+            19.088793945312503,
+            143.5369873046875,
+            920.6332519531253,
+            1499.369997558594
+          ],
+          "pre_material": 25,
+          "old_carrier_new_material": 11,
+          "new_carrier_new_material": 20,
+          "new_source_ids": 20
+        },
+        "executor": {
+          "n": 30,
+          "new": 22,
+          "new_ids": 18
+        },
+        "partner": {
+          "n": 38,
+          "new": 20,
+          "new_ids": 17
+        }
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "origin": 1536,
+        "source": 313,
+        "target": 108,
+        "births": 377,
+        "all_material": {
+          "n": 377,
+          "age_quantiles": [
+            11.839794921875,
+            126.1572265625,
+            625.1875000000006,
+            1216.5100878906262
+          ],
+          "age_ge": [
+            254,
+            187,
+            119,
+            53
+          ],
+          "dead": 235,
+          "post_death_gap": [
+            16.248779296875,
+            151.913818359375,
+            745.66962890625,
+            1312.0903173828124
+          ],
+          "pre_material": 183,
+          "old_carrier_new_material": 78,
+          "new_carrier_new_material": 116,
+          "new_source_ids": 104
+        },
+        "local_counterpart_material": {
+          "n": 68,
+          "age_quantiles": [
+            10.436181640625001,
+            187.6502685546875,
+            768.226708984375,
+            1225.8393798828117
+          ],
+          "age_ge": [
+            50,
+            41,
+            25,
+            10
+          ],
+          "dead": 46,
+          "post_death_gap": [
+            27.1336669921875,
+            197.626220703125,
+            738.055908203125,
+            1292.346350097655
+          ],
+          "pre_material": 37,
+          "old_carrier_new_material": 16,
+          "new_carrier_new_material": 15,
+          "new_source_ids": 14
+        },
+        "executor": {
+          "n": 29,
+          "new": 22,
+          "new_ids": 21
+        },
+        "partner": {
+          "n": 31,
+          "new": 19,
+          "new_ids": 17
+        }
+      },
+      {
+        "window": [
+          1024,
+          1152
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 100,
+        "all_material": {
+          "n": 100,
+          "age_quantiles": [
+            2.949365234375,
+            112.818603515625,
+            499.55637207031265,
+            1044.6696630859376
+          ],
+          "age_ge": [
+            56,
+            45,
+            28,
+            10
+          ],
+          "dead": 52,
+          "post_death_gap": [
+            38.371630859375,
+            182.3424072265625,
+            636.5333984374998,
+            984.6896704101564
+          ],
+          "pre_material": 59,
+          "old_carrier_new_material": 24,
+          "new_carrier_new_material": 17,
+          "new_source_ids": 16
+        },
+        "local_counterpart_material": {
+          "n": 40,
+          "age_quantiles": [
+            2.8674072265625,
+            115.6270751953125,
+            536.5080322265626,
+            825.8365698242187
+          ],
+          "age_ge": [
+            22,
+            18,
+            14,
+            5
+          ],
+          "dead": 18,
+          "post_death_gap": [
+            106.80019531250001,
+            308.48974609375,
+            576.3504394531251,
+            763.4155371093749
+          ],
+          "pre_material": 24,
+          "old_carrier_new_material": 9,
+          "new_carrier_new_material": 7,
+          "new_source_ids": 6
+        },
+        "executor": {
+          "n": 15,
+          "new": 5,
+          "new_ids": 3
+        },
+        "partner": {
+          "n": 28,
+          "new": 8,
+          "new_ids": 8
+        }
+      },
+      {
+        "window": [
+          1024,
+          1152
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 159,
+        "all_material": {
+          "n": 159,
+          "age_quantiles": [
+            7.089257812500001,
+            80.294677734375,
+            578.2248046875001,
+            1060.5466943359372
+          ],
+          "age_ge": [
+            91,
+            66,
+            43,
+            20
+          ],
+          "dead": 84,
+          "post_death_gap": [
+            26.7609375,
+            159.3486328125,
+            647.5066650390626,
+            1031.9331030273438
+          ],
+          "pre_material": 95,
+          "old_carrier_new_material": 42,
+          "new_carrier_new_material": 22,
+          "new_source_ids": 21
+        },
+        "local_counterpart_material": {
+          "n": 63,
+          "age_quantiles": [
+            9.071826171875001,
+            72.429443359375,
+            395.17553710937517,
+            922.1706835937507
+          ],
+          "age_ge": [
+            37,
+            23,
+            14,
+            5
+          ],
+          "dead": 32,
+          "post_death_gap": [
+            28.5677490234375,
+            152.349853515625,
+            618.960229492188,
+            721.4251220703126
+          ],
+          "pre_material": 36,
+          "old_carrier_new_material": 22,
+          "new_carrier_new_material": 5,
+          "new_source_ids": 5
+        },
+        "executor": {
+          "n": 27,
+          "new": 14,
+          "new_ids": 13
+        },
+        "partner": {
+          "n": 24,
+          "new": 10,
+          "new_ids": 10
+        }
+      },
+      {
+        "window": [
+          1152,
+          1280
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 87,
+        "all_material": {
+          "n": 87,
+          "age_quantiles": [
+            4.595654296875,
+            130.582763671875,
+            526.7257324218751,
+            1230.5189404296875
+          ],
+          "age_ge": [
+            57,
+            44,
+            26,
+            10
+          ],
+          "dead": 48,
+          "post_death_gap": [
+            19.8062255859375,
+            168.7042236328125,
+            956.8429199218751,
+            1143.191774902344
+          ],
+          "pre_material": 36,
+          "old_carrier_new_material": 20,
+          "new_carrier_new_material": 31,
+          "new_source_ids": 29
+        },
+        "local_counterpart_material": {
+          "n": 34,
+          "age_quantiles": [
+            5.761767578125001,
+            123.746337890625,
+            558.5126220703124,
+            1141.0435327148439
+          ],
+          "age_ge": [
+            24,
+            17,
+            10,
+            5
+          ],
+          "dead": 20,
+          "post_death_gap": [
+            16.636669921875,
+            120.892333984375,
+            1030.5846679687502,
+            1102.8603149414062
+          ],
+          "pre_material": 12,
+          "old_carrier_new_material": 9,
+          "new_carrier_new_material": 13,
+          "new_source_ids": 13
+        },
+        "executor": {
+          "n": 16,
+          "new": 11,
+          "new_ids": 10
+        },
+        "partner": {
+          "n": 27,
+          "new": 18,
+          "new_ids": 17
+        }
+      },
+      {
+        "window": [
+          1152,
+          1280
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 153,
+        "all_material": {
+          "n": 153,
+          "age_quantiles": [
+            5.288769531250002,
+            117.2265625,
+            583.2485839843754,
+            883.7016113281246
+          ],
+          "age_ge": [
+            95,
+            72,
+            43,
+            18
+          ],
+          "dead": 86,
+          "post_death_gap": [
+            12.6025390625,
+            133.815185546875,
+            531.823974609375,
+            794.2669433593755
+          ],
+          "pre_material": 56,
+          "old_carrier_new_material": 39,
+          "new_carrier_new_material": 58,
+          "new_source_ids": 56
+        },
+        "local_counterpart_material": {
+          "n": 50,
+          "age_quantiles": [
+            6.4515625000000005,
+            134.8170166015625,
+            595.9807861328125,
+            854.0476025390625
+          ],
+          "age_ge": [
+            34,
+            26,
+            15,
+            9
+          ],
+          "dead": 33,
+          "post_death_gap": [
+            11.8181640625,
+            107.089599609375,
+            640.7189941406251,
+            767.936865234375
+          ],
+          "pre_material": 21,
+          "old_carrier_new_material": 15,
+          "new_carrier_new_material": 14,
+          "new_source_ids": 13
+        },
+        "executor": {
+          "n": 24,
+          "new": 18,
+          "new_ids": 17
+        },
+        "partner": {
+          "n": 24,
+          "new": 19,
+          "new_ids": 17
+        }
+      },
+      {
+        "window": [
+          1280,
+          1408
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 77,
+        "all_material": {
+          "n": 77,
+          "age_quantiles": [
+            4.86181640625,
+            150.22412109375,
+            449.41044921875016,
+            1021.7724218749986
+          ],
+          "age_ge": [
+            50,
+            41,
+            29,
+            7
+          ],
+          "dead": 41,
+          "post_death_gap": [
+            61.48388671875,
+            167.9169921875,
+            492.636474609375,
+            1081.2764648437505
+          ],
+          "pre_material": 21,
+          "old_carrier_new_material": 14,
+          "new_carrier_new_material": 42,
+          "new_source_ids": 42
+        },
+        "local_counterpart_material": {
+          "n": 23,
+          "age_quantiles": [
+            5.3595214843750005,
+            116.143798828125,
+            393.46025390625005,
+            434.308837890625
+          ],
+          "age_ge": [
+            15,
+            10,
+            6,
+            0
+          ],
+          "dead": 11,
+          "post_death_gap": [
+            68.57470703125,
+            150.840576171875,
+            290.072509765625,
+            392.73908691406257
+          ],
+          "pre_material": 5,
+          "old_carrier_new_material": 4,
+          "new_carrier_new_material": 14,
+          "new_source_ids": 14
+        },
+        "executor": {
+          "n": 15,
+          "new": 15,
+          "new_ids": 14
+        },
+        "partner": {
+          "n": 14,
+          "new": 12,
+          "new_ids": 11
+        }
+      },
+      {
+        "window": [
+          1280,
+          1408
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 149,
+        "all_material": {
+          "n": 149,
+          "age_quantiles": [
+            11.203564453125,
+            154.145751953125,
+            701.6337402343754,
+            1268.0255566406267
+          ],
+          "age_ge": [
+            98,
+            82,
+            49,
+            19
+          ],
+          "dead": 88,
+          "post_death_gap": [
+            19.8982421875,
+            137.76123046875,
+            803.0116210937499,
+            1167.373598632812
+          ],
+          "pre_material": 31,
+          "old_carrier_new_material": 35,
+          "new_carrier_new_material": 83,
+          "new_source_ids": 73
+        },
+        "local_counterpart_material": {
+          "n": 38,
+          "age_quantiles": [
+            17.4709228515625,
+            203.2227783203125,
+            788.515185546876,
+            1268.6015698242193
+          ],
+          "age_ge": [
+            28,
+            25,
+            15,
+            7
+          ],
+          "dead": 26,
+          "post_death_gap": [
+            19.2381591796875,
+            183.3734130859375,
+            950.677490234375,
+            1214.761962890625
+          ],
+          "pre_material": 10,
+          "old_carrier_new_material": 7,
+          "new_carrier_new_material": 21,
+          "new_source_ids": 15
+        },
+        "executor": {
+          "n": 16,
+          "new": 11,
+          "new_ids": 11
+        },
+        "partner": {
+          "n": 17,
+          "new": 14,
+          "new_ids": 13
+        }
+      },
+      {
+        "window": [
+          1408,
+          1536
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 65,
+        "all_material": {
+          "n": 65,
+          "age_quantiles": [
+            2.6927734375,
+            114.587890625,
+            872.7279296875,
+            1483.4874609375
+          ],
+          "age_ge": [
+            41,
+            32,
+            19,
+            10
+          ],
+          "dead": 38,
+          "post_death_gap": [
+            13.837915039062501,
+            144.1973876953125,
+            906.9107666015626,
+            1460.307038574219
+          ],
+          "pre_material": 13,
+          "old_carrier_new_material": 6,
+          "new_carrier_new_material": 46,
+          "new_source_ids": 44
+        },
+        "local_counterpart_material": {
+          "n": 20,
+          "age_quantiles": [
+            3.9510986328125,
+            118.7001953125,
+            734.1195556640628,
+            1395.960593261718
+          ],
+          "age_ge": [
+            11,
+            10,
+            7,
+            4
+          ],
+          "dead": 12,
+          "post_death_gap": [
+            11.7017333984375,
+            255.2958984375,
+            636.42998046875,
+            1399.9714086914066
+          ],
+          "pre_material": 5,
+          "old_carrier_new_material": 3,
+          "new_carrier_new_material": 12,
+          "new_source_ids": 10
+        },
+        "executor": {
+          "n": 7,
+          "new": 7,
+          "new_ids": 7
+        },
+        "partner": {
+          "n": 14,
+          "new": 13,
+          "new_ids": 12
+        }
+      },
+      {
+        "window": [
+          1408,
+          1536
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 144,
+        "all_material": {
+          "n": 144,
+          "age_quantiles": [
+            8.8229736328125,
+            111.96435546875,
+            498.6995849609379,
+            1339.4315771484364
+          ],
+          "age_ge": [
+            89,
+            66,
+            38,
+            14
+          ],
+          "dead": 85,
+          "post_death_gap": [
+            12.894189453125003,
+            144.657470703125,
+            558.7478515625003,
+            1179.972158203124
+          ],
+          "pre_material": 19,
+          "old_carrier_new_material": 14,
+          "new_carrier_new_material": 111,
+          "new_source_ids": 102
+        },
+        "local_counterpart_material": {
+          "n": 29,
+          "age_quantiles": [
+            20.381542968750004,
+            213.115966796875,
+            671.8314453125,
+            1266.5104296874995
+          ],
+          "age_ge": [
+            22,
+            18,
+            11,
+            6
+          ],
+          "dead": 20,
+          "post_death_gap": [
+            32.5035888671875,
+            205.428466796875,
+            640.3614990234377,
+            988.4368725585933
+          ],
+          "pre_material": 8,
+          "old_carrier_new_material": 4,
+          "new_carrier_new_material": 17,
+          "new_source_ids": 16
+        },
+        "executor": {
+          "n": 16,
+          "new": 16,
+          "new_ids": 15
+        },
+        "partner": {
+          "n": 16,
+          "new": 14,
+          "new_ids": 12
+        }
+      }
+    ]
+  },
+  {
+    "run": "d0_arm2",
+    "rows": [
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "origin": 512,
+        "source": 108,
+        "target": 313,
+        "births": 459,
+        "all_material": {
+          "n": 459,
+          "age_quantiles": [
+            5.221435546875001,
+            108.591796875,
+            557.449365234375,
+            817.8853759765625
+          ],
+          "age_ge": [
+            270,
+            209,
+            133,
+            57
+          ],
+          "dead": 248,
+          "post_death_gap": [
+            14.825781250000007,
+            179.314453125,
+            539.0677490234376,
+            796.6378002929688
+          ],
+          "pre_material": 179,
+          "old_carrier_new_material": 82,
+          "new_carrier_new_material": 198,
+          "new_source_ids": 174
+        },
+        "local_counterpart_material": {
+          "n": 165,
+          "age_quantiles": [
+            3.4730957031250003,
+            65.200927734375,
+            438.4133300781248,
+            791.1885546875
+          ],
+          "age_ge": [
+            84,
+            57,
+            35,
+            15
+          ],
+          "dead": 75,
+          "post_death_gap": [
+            18.40419921875,
+            158.5947265625,
+            513.3970703125001,
+            704.8673046875001
+          ],
+          "pre_material": 56,
+          "old_carrier_new_material": 32,
+          "new_carrier_new_material": 77,
+          "new_source_ids": 64
+        },
+        "executor": {
+          "n": 118,
+          "new": 77,
+          "new_ids": 64
+        },
+        "partner": {
+          "n": 120,
+          "new": 85,
+          "new_ids": 72
+        }
+      },
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "origin": 512,
+        "source": 313,
+        "target": 108,
+        "births": 827,
+        "all_material": {
+          "n": 827,
+          "age_quantiles": [
+            8.98017578125,
+            113.43310546875,
+            580.595361328125,
+            885.1701367187502
+          ],
+          "age_ge": [
+            516,
+            386,
+            246,
+            108
+          ],
+          "dead": 488,
+          "post_death_gap": [
+            13.9035400390625,
+            146.623046875,
+            591.1177978515625,
+            871.6179272460937
+          ],
+          "pre_material": 317,
+          "old_carrier_new_material": 159,
+          "new_carrier_new_material": 351,
+          "new_source_ids": 294
+        },
+        "local_counterpart_material": {
+          "n": 327,
+          "age_quantiles": [
+            11.972900390625,
+            136.649169921875,
+            624.0648925781252,
+            909.0150781250001
+          ],
+          "age_ge": [
+            218,
+            168,
+            113,
+            51
+          ],
+          "dead": 210,
+          "post_death_gap": [
+            16.797021484375,
+            165.90380859375,
+            619.317041015625,
+            871.2654638671875
+          ],
+          "pre_material": 145,
+          "old_carrier_new_material": 64,
+          "new_carrier_new_material": 118,
+          "new_source_ids": 89
+        },
+        "executor": {
+          "n": 136,
+          "new": 102,
+          "new_ids": 82
+        },
+        "partner": {
+          "n": 134,
+          "new": 100,
+          "new_ids": 82
+        }
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 374,
+        "all_material": {
+          "n": 374,
+          "age_quantiles": [
+            3.6714111328125005,
+            128.7445068359375,
+            598.1749755859373,
+            1180.8297949218738
+          ],
+          "age_ge": [
+            234,
+            188,
+            120,
+            50
+          ],
+          "dead": 212,
+          "post_death_gap": [
+            33.742822265625,
+            179.725830078125,
+            730.5664062500001,
+            1166.4974682617178
+          ],
+          "pre_material": 153,
+          "old_carrier_new_material": 65,
+          "new_carrier_new_material": 156,
+          "new_source_ids": 146
+        },
+        "local_counterpart_material": {
+          "n": 127,
+          "age_quantiles": [
+            3.9156738281250005,
+            123.660400390625,
+            625.8411132812503,
+            1119.8305859374998
+          ],
+          "age_ge": [
+            80,
+            63,
+            42,
+            20
+          ],
+          "dead": 70,
+          "post_death_gap": [
+            19.0330810546875,
+            214.902099609375,
+            696.7267578125002,
+            1105.2886059570312
+          ],
+          "pre_material": 55,
+          "old_carrier_new_material": 22,
+          "new_carrier_new_material": 50,
+          "new_source_ids": 43
+        },
+        "executor": {
+          "n": 79,
+          "new": 59,
+          "new_ids": 43
+        },
+        "partner": {
+          "n": 91,
+          "new": 56,
+          "new_ids": 43
+        }
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 603,
+        "all_material": {
+          "n": 603,
+          "age_quantiles": [
+            7.2145019531250005,
+            112.7763671875,
+            589.6189941406252,
+            1126.3940136718754
+          ],
+          "age_ge": [
+            369,
+            286,
+            177,
+            75
+          ],
+          "dead": 342,
+          "post_death_gap": [
+            14.642822265625,
+            147.5621337890625,
+            631.3257568359376,
+            1114.0181274414047
+          ],
+          "pre_material": 207,
+          "old_carrier_new_material": 121,
+          "new_carrier_new_material": 275,
+          "new_source_ids": 237
+        },
+        "local_counterpart_material": {
+          "n": 178,
+          "age_quantiles": [
+            7.0044189453125,
+            103.73486328125,
+            625.8950439453125,
+            1178.5643627929664
+          ],
+          "age_ge": [
+            113,
+            82,
+            49,
+            27
+          ],
+          "dead": 105,
+          "post_death_gap": [
+            13.15302734375,
+            122.09423828125,
+            661.6549316406251,
+            1062.211083984375
+          ],
+          "pre_material": 72,
+          "old_carrier_new_material": 42,
+          "new_carrier_new_material": 64,
+          "new_source_ids": 54
+        },
+        "executor": {
+          "n": 89,
+          "new": 66,
+          "new_ids": 54
+        },
+        "partner": {
+          "n": 84,
+          "new": 61,
+          "new_ids": 51
+        }
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "origin": 1536,
+        "source": 108,
+        "target": 313,
+        "births": 208,
+        "all_material": {
+          "n": 208,
+          "age_quantiles": [
+            6.555419921875001,
+            102.782958984375,
+            648.7265136718752,
+            1340.4460913085964
+          ],
+          "age_ge": [
+            126,
+            99,
+            57,
+            26
+          ],
+          "dead": 108,
+          "post_death_gap": [
+            26.165893554687507,
+            131.251953125,
+            771.339697265625,
+            1400.0538598632788
+          ],
+          "pre_material": 88,
+          "old_carrier_new_material": 43,
+          "new_carrier_new_material": 77,
+          "new_source_ids": 73
+        },
+        "local_counterpart_material": {
+          "n": 69,
+          "age_quantiles": [
+            4.629150390625,
+            75.496826171875,
+            549.1520507812504,
+            1436.7691113281235
+          ],
+          "age_ge": [
+            39,
+            30,
+            21,
+            8
+          ],
+          "dead": 35,
+          "post_death_gap": [
+            25.804931640625004,
+            126.899658203125,
+            723.9207031250002,
+            1410.4523828124984
+          ],
+          "pre_material": 26,
+          "old_carrier_new_material": 20,
+          "new_carrier_new_material": 23,
+          "new_source_ids": 20
+        },
+        "executor": {
+          "n": 26,
+          "new": 19,
+          "new_ids": 16
+        },
+        "partner": {
+          "n": 41,
+          "new": 27,
+          "new_ids": 22
+        }
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "origin": 1536,
+        "source": 313,
+        "target": 108,
+        "births": 351,
+        "all_material": {
+          "n": 351,
+          "age_quantiles": [
+            8.590087890625,
+            131.64794921875,
+            589.976318359375,
+            1481.356689453125
+          ],
+          "age_ge": [
+            224,
+            178,
+            125,
+            47
+          ],
+          "dead": 218,
+          "post_death_gap": [
+            15.09775390625,
+            182.8753662109375,
+            657.2908935546877,
+            1460.039374999997
+          ],
+          "pre_material": 181,
+          "old_carrier_new_material": 70,
+          "new_carrier_new_material": 100,
+          "new_source_ids": 92
+        },
+        "local_counterpart_material": {
+          "n": 78,
+          "age_quantiles": [
+            17.1689208984375,
+            163.6114501953125,
+            768.2267089843749,
+            1571.3913671875011
+          ],
+          "age_ge": [
+            53,
+            45,
+            30,
+            12
+          ],
+          "dead": 53,
+          "post_death_gap": [
+            21.96943359375,
+            186.4921875,
+            740.66435546875,
+            1617.3174316406241
+          ],
+          "pre_material": 41,
+          "old_carrier_new_material": 24,
+          "new_carrier_new_material": 13,
+          "new_source_ids": 12
+        },
+        "executor": {
+          "n": 26,
+          "new": 18,
+          "new_ids": 15
+        },
+        "partner": {
+          "n": 28,
+          "new": 13,
+          "new_ids": 13
+        }
+      },
+      {
+        "window": [
+          1024,
+          1152
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 109,
+        "all_material": {
+          "n": 109,
+          "age_quantiles": [
+            3.5283691406250006,
+            113.603759765625,
+            501.04560546875007,
+            1039.3450976562501
+          ],
+          "age_ge": [
+            63,
+            50,
+            30,
+            11
+          ],
+          "dead": 56,
+          "post_death_gap": [
+            39.756591796875,
+            184.6251220703125,
+            602.5123291015625,
+            982.2125122070314
+          ],
+          "pre_material": 67,
+          "old_carrier_new_material": 25,
+          "new_carrier_new_material": 17,
+          "new_source_ids": 16
+        },
+        "local_counterpart_material": {
+          "n": 41,
+          "age_quantiles": [
+            2.958251953125,
+            113.603759765625,
+            559.660400390625,
+            825.625341796875
+          ],
+          "age_ge": [
+            23,
+            18,
+            14,
+            6
+          ],
+          "dead": 18,
+          "post_death_gap": [
+            106.80019531250001,
+            387.6729736328125,
+            595.8323486328126,
+            763.4155371093749
+          ],
+          "pre_material": 25,
+          "old_carrier_new_material": 9,
+          "new_carrier_new_material": 7,
+          "new_source_ids": 6
+        },
+        "executor": {
+          "n": 20,
+          "new": 5,
+          "new_ids": 3
+        },
+        "partner": {
+          "n": 30,
+          "new": 8,
+          "new_ids": 8
+        }
+      },
+      {
+        "window": [
+          1024,
+          1152
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 158,
+        "all_material": {
+          "n": 158,
+          "age_quantiles": [
+            6.907568359375002,
+            82.65087890625,
+            578.670458984375,
+            1060.7361547851565
+          ],
+          "age_ge": [
+            91,
+            65,
+            42,
+            20
+          ],
+          "dead": 83,
+          "post_death_gap": [
+            27.815771484375002,
+            160.840576171875,
+            648.2705566406249,
+            1032.2235009765623
+          ],
+          "pre_material": 94,
+          "old_carrier_new_material": 41,
+          "new_carrier_new_material": 23,
+          "new_source_ids": 22
+        },
+        "local_counterpart_material": {
+          "n": 60,
+          "age_quantiles": [
+            8.489990234375002,
+            71.7802734375,
+            406.77905273437506,
+            930.7889013671866
+          ],
+          "age_ge": [
+            35,
+            22,
+            13,
+            5
+          ],
+          "dead": 30,
+          "post_death_gap": [
+            28.8616943359375,
+            159.3486328125,
+            642.9233154296875,
+            722.8649169921875
+          ],
+          "pre_material": 34,
+          "old_carrier_new_material": 21,
+          "new_carrier_new_material": 5,
+          "new_source_ids": 5
+        },
+        "executor": {
+          "n": 27,
+          "new": 15,
+          "new_ids": 14
+        },
+        "partner": {
+          "n": 24,
+          "new": 10,
+          "new_ids": 10
+        }
+      },
+      {
+        "window": [
+          1152,
+          1280
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 96,
+        "all_material": {
+          "n": 96,
+          "age_quantiles": [
+            4.5865478515625,
+            132.4686279296875,
+            675.497314453125,
+            1228.2261596679687
+          ],
+          "age_ge": [
+            64,
+            48,
+            29,
+            13
+          ],
+          "dead": 58,
+          "post_death_gap": [
+            31.072021484375004,
+            158.6392822265625,
+            857.3890136718755,
+            1136.7179711914061
+          ],
+          "pre_material": 40,
+          "old_carrier_new_material": 21,
+          "new_carrier_new_material": 35,
+          "new_source_ids": 34
+        },
+        "local_counterpart_material": {
+          "n": 37,
+          "age_quantiles": [
+            6.405859375,
+            137.273193359375,
+            540.1463378906249,
+            1138.9774218750001
+          ],
+          "age_ge": [
+            26,
+            19,
+            10,
+            5
+          ],
+          "dead": 23,
+          "post_death_gap": [
+            17.62744140625,
+            115.707763671875,
+            912.9032714843754,
+            1101.9097412109375
+          ],
+          "pre_material": 13,
+          "old_carrier_new_material": 9,
+          "new_carrier_new_material": 15,
+          "new_source_ids": 15
+        },
+        "executor": {
+          "n": 19,
+          "new": 14,
+          "new_ids": 13
+        },
+        "partner": {
+          "n": 28,
+          "new": 18,
+          "new_ids": 17
+        }
+      },
+      {
+        "window": [
+          1152,
+          1280
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 162,
+        "all_material": {
+          "n": 162,
+          "age_quantiles": [
+            4.916552734375,
+            125.311767578125,
+            586.8167968750003,
+            879.8528808593744
+          ],
+          "age_ge": [
+            103,
+            80,
+            47,
+            20
+          ],
+          "dead": 95,
+          "post_death_gap": [
+            13.2916015625,
+            137.390625,
+            533.1172363281252,
+            785.7086816406252
+          ],
+          "pre_material": 64,
+          "old_carrier_new_material": 36,
+          "new_carrier_new_material": 62,
+          "new_source_ids": 60
+        },
+        "local_counterpart_material": {
+          "n": 55,
+          "age_quantiles": [
+            5.6209960937500005,
+            125.656494140625,
+            599.034130859375,
+            853.11623046875
+          ],
+          "age_ge": [
+            36,
+            27,
+            15,
+            10
+          ],
+          "dead": 36,
+          "post_death_gap": [
+            10.7237548828125,
+            97.97998046875,
+            608.3179931640625,
+            766.8674926757812
+          ],
+          "pre_material": 21,
+          "old_carrier_new_material": 13,
+          "new_carrier_new_material": 21,
+          "new_source_ids": 20
+        },
+        "executor": {
+          "n": 27,
+          "new": 21,
+          "new_ids": 19
+        },
+        "partner": {
+          "n": 26,
+          "new": 21,
+          "new_ids": 19
+        }
+      },
+      {
+        "window": [
+          1280,
+          1408
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 86,
+        "all_material": {
+          "n": 86,
+          "age_quantiles": [
+            4.794677734375,
+            151.4100341796875,
+            613.1787109375,
+            1112.8947509765637
+          ],
+          "age_ge": [
+            53,
+            46,
+            34,
+            14
+          ],
+          "dead": 50,
+          "post_death_gap": [
+            54.756811523437506,
+            189.9158935546875,
+            690.339453125,
+            1106.262924804687
+          ],
+          "pre_material": 29,
+          "old_carrier_new_material": 12,
+          "new_carrier_new_material": 45,
+          "new_source_ids": 45
+        },
+        "local_counterpart_material": {
+          "n": 25,
+          "age_quantiles": [
+            5.588671875,
+            150.22412109375,
+            498.44228515625014,
+            882.5417968749992
+          ],
+          "age_ge": [
+            17,
+            14,
+            10,
+            3
+          ],
+          "dead": 15,
+          "post_death_gap": [
+            67.165966796875,
+            203.7197265625,
+            463.47036132812497,
+            905.4648828124997
+          ],
+          "pre_material": 9,
+          "old_carrier_new_material": 3,
+          "new_carrier_new_material": 13,
+          "new_source_ids": 13
+        },
+        "executor": {
+          "n": 23,
+          "new": 23,
+          "new_ids": 21
+        },
+        "partner": {
+          "n": 18,
+          "new": 16,
+          "new_ids": 13
+        }
+      },
+      {
+        "window": [
+          1280,
+          1408
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 143,
+        "all_material": {
+          "n": 143,
+          "age_quantiles": [
+            11.003466796875001,
+            145.073974609375,
+            729.4790527343749,
+            1278.5081103515647
+          ],
+          "age_ge": [
+            93,
+            74,
+            42,
+            21
+          ],
+          "dead": 83,
+          "post_death_gap": [
+            19.743701171875,
+            140.271240234375,
+            815.0541015624999,
+            1173.0108300781242
+          ],
+          "pre_material": 31,
+          "old_carrier_new_material": 28,
+          "new_carrier_new_material": 84,
+          "new_source_ids": 77
+        },
+        "local_counterpart_material": {
+          "n": 33,
+          "age_quantiles": [
+            19.29873046875,
+            149.528564453125,
+            897.9028808593752,
+            1279.856220703125
+          ],
+          "age_ge": [
+            24,
+            18,
+            10,
+            7
+          ],
+          "dead": 21,
+          "post_death_gap": [
+            18.79443359375,
+            85.647216796875,
+            1050.885986328125,
+            1224.9018554687502
+          ],
+          "pre_material": 9,
+          "old_carrier_new_material": 4,
+          "new_carrier_new_material": 20,
+          "new_source_ids": 16
+        },
+        "executor": {
+          "n": 17,
+          "new": 12,
+          "new_ids": 12
+        },
+        "partner": {
+          "n": 16,
+          "new": 14,
+          "new_ids": 13
+        }
+      },
+      {
+        "window": [
+          1408,
+          1536
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 83,
+        "all_material": {
+          "n": 83,
+          "age_quantiles": [
+            2.70537109375,
+            143.506591796875,
+            708.239453125,
+            1189.7823730468724
+          ],
+          "age_ge": [
+            54,
+            44,
+            27,
+            12
+          ],
+          "dead": 48,
+          "post_death_gap": [
+            14.741357421875,
+            197.0830078125,
+            906.9107666015626,
+            1263.6773535156253
+          ],
+          "pre_material": 17,
+          "old_carrier_new_material": 7,
+          "new_carrier_new_material": 59,
+          "new_source_ids": 57
+        },
+        "local_counterpart_material": {
+          "n": 24,
+          "age_quantiles": [
+            3.2597900390625005,
+            119.7117919921875,
+            851.1044677734374,
+            1097.425517578125
+          ],
+          "age_ge": [
+            14,
+            12,
+            8,
+            6
+          ],
+          "dead": 14,
+          "post_death_gap": [
+            12.4137939453125,
+            340.869140625,
+            878.5949707031253,
+            1087.0565771484373
+          ],
+          "pre_material": 8,
+          "old_carrier_new_material": 1,
+          "new_carrier_new_material": 15,
+          "new_source_ids": 13
+        },
+        "executor": {
+          "n": 17,
+          "new": 17,
+          "new_ids": 13
+        },
+        "partner": {
+          "n": 15,
+          "new": 14,
+          "new_ids": 12
+        }
+      },
+      {
+        "window": [
+          1408,
+          1536
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 140,
+        "all_material": {
+          "n": 140,
+          "age_quantiles": [
+            6.5672851562500005,
+            115.1024169921875,
+            504.16350097656283,
+            1345.3230029296853
+          ],
+          "age_ge": [
+            82,
+            67,
+            46,
+            14
+          ],
+          "dead": 81,
+          "post_death_gap": [
+            9.09375,
+            172.361328125,
+            571.98486328125,
+            1190.3828613281257
+          ],
+          "pre_material": 18,
+          "old_carrier_new_material": 16,
+          "new_carrier_new_material": 106,
+          "new_source_ids": 99
+        },
+        "local_counterpart_material": {
+          "n": 30,
+          "age_quantiles": [
+            4.89111328125,
+            126.0106201171875,
+            652.2486572265625,
+            1193.273459472657
+          ],
+          "age_ge": [
+            18,
+            15,
+            11,
+            5
+          ],
+          "dead": 18,
+          "post_death_gap": [
+            5.3184814453125,
+            167.0784912109375,
+            628.2496826171875,
+            979.9745605468743
+          ],
+          "pre_material": 8,
+          "old_carrier_new_material": 4,
+          "new_carrier_new_material": 18,
+          "new_source_ids": 17
+        },
+        "executor": {
+          "n": 18,
+          "new": 18,
+          "new_ids": 18
+        },
+        "partner": {
+          "n": 18,
+          "new": 16,
+          "new_ids": 15
+        }
+      }
+    ]
+  },
+  {
+    "run": "d1_arm1",
+    "rows": [
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "origin": 512,
+        "source": 108,
+        "target": 313,
+        "births": 459,
+        "all_material": {
+          "n": 459,
+          "age_quantiles": [
+            5.221435546875001,
+            108.591796875,
+            557.449365234375,
+            817.8853759765625
+          ],
+          "age_ge": [
+            270,
+            209,
+            133,
+            57
+          ],
+          "dead": 248,
+          "post_death_gap": [
+            14.825781250000007,
+            179.314453125,
+            539.0677490234376,
+            796.6378002929688
+          ],
+          "pre_material": 179,
+          "old_carrier_new_material": 82,
+          "new_carrier_new_material": 198,
+          "new_source_ids": 174
+        },
+        "local_counterpart_material": {
+          "n": 165,
+          "age_quantiles": [
+            3.4730957031250003,
+            65.200927734375,
+            438.4133300781248,
+            791.1885546875
+          ],
+          "age_ge": [
+            84,
+            57,
+            35,
+            15
+          ],
+          "dead": 75,
+          "post_death_gap": [
+            18.40419921875,
+            158.5947265625,
+            513.3970703125001,
+            704.8673046875001
+          ],
+          "pre_material": 56,
+          "old_carrier_new_material": 32,
+          "new_carrier_new_material": 77,
+          "new_source_ids": 64
+        },
+        "executor": {
+          "n": 118,
+          "new": 77,
+          "new_ids": 64
+        },
+        "partner": {
+          "n": 120,
+          "new": 85,
+          "new_ids": 72
+        }
+      },
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "origin": 512,
+        "source": 313,
+        "target": 108,
+        "births": 827,
+        "all_material": {
+          "n": 827,
+          "age_quantiles": [
+            8.98017578125,
+            113.43310546875,
+            580.595361328125,
+            885.1701367187502
+          ],
+          "age_ge": [
+            516,
+            386,
+            246,
+            108
+          ],
+          "dead": 488,
+          "post_death_gap": [
+            13.9035400390625,
+            146.623046875,
+            591.1177978515625,
+            871.6179272460937
+          ],
+          "pre_material": 317,
+          "old_carrier_new_material": 159,
+          "new_carrier_new_material": 351,
+          "new_source_ids": 294
+        },
+        "local_counterpart_material": {
+          "n": 327,
+          "age_quantiles": [
+            11.972900390625,
+            136.649169921875,
+            624.0648925781252,
+            909.0150781250001
+          ],
+          "age_ge": [
+            218,
+            168,
+            113,
+            51
+          ],
+          "dead": 210,
+          "post_death_gap": [
+            16.797021484375,
+            165.90380859375,
+            619.317041015625,
+            871.2654638671875
+          ],
+          "pre_material": 145,
+          "old_carrier_new_material": 64,
+          "new_carrier_new_material": 118,
+          "new_source_ids": 89
+        },
+        "executor": {
+          "n": 136,
+          "new": 102,
+          "new_ids": 82
+        },
+        "partner": {
+          "n": 134,
+          "new": 100,
+          "new_ids": 82
+        }
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 349,
+        "all_material": {
+          "n": 349,
+          "age_quantiles": [
+            3.7125488281250005,
+            129.24755859375,
+            559.871044921875,
+            1225.4676269531249
+          ],
+          "age_ge": [
+            221,
+            176,
+            111,
+            42
+          ],
+          "dead": 197,
+          "post_death_gap": [
+            31.468457031250004,
+            165.87841796875,
+            723.7792968750001,
+            1215.9790624999985
+          ],
+          "pre_material": 141,
+          "old_carrier_new_material": 66,
+          "new_carrier_new_material": 142,
+          "new_source_ids": 130
+        },
+        "local_counterpart_material": {
+          "n": 119,
+          "age_quantiles": [
+            3.180322265625,
+            121.74169921875,
+            582.0590820312501,
+            1157.4381884765623
+          ],
+          "age_ge": [
+            75,
+            57,
+            40,
+            16
+          ],
+          "dead": 65,
+          "post_death_gap": [
+            16.637158203125,
+            200.4296875,
+            742.4040039062502,
+            1246.9678613281249
+          ],
+          "pre_material": 50,
+          "old_carrier_new_material": 22,
+          "new_carrier_new_material": 47,
+          "new_source_ids": 41
+        },
+        "executor": {
+          "n": 64,
+          "new": 44,
+          "new_ids": 32
+        },
+        "partner": {
+          "n": 87,
+          "new": 53,
+          "new_ids": 42
+        }
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 579,
+        "all_material": {
+          "n": 579,
+          "age_quantiles": [
+            8.134667968750003,
+            124.967041015625,
+            585.0348144531251,
+            1194.4031982421895
+          ],
+          "age_ge": [
+            363,
+            286,
+            174,
+            75
+          ],
+          "dead": 341,
+          "post_death_gap": [
+            13.99169921875,
+            157.856689453125,
+            629.865234375,
+            1146.9618164062504
+          ],
+          "pre_material": 205,
+          "old_carrier_new_material": 116,
+          "new_carrier_new_material": 258,
+          "new_source_ids": 224
+        },
+        "local_counterpart_material": {
+          "n": 182,
+          "age_quantiles": [
+            11.531518554687503,
+            135.8326416015625,
+            647.7026123046877,
+            1169.5606420898432
+          ],
+          "age_ge": [
+            127,
+            94,
+            55,
+            29
+          ],
+          "dead": 113,
+          "post_death_gap": [
+            13.469970703125,
+            146.843017578125,
+            671.313623046875,
+            1061.306103515625
+          ],
+          "pre_material": 76,
+          "old_carrier_new_material": 43,
+          "new_carrier_new_material": 63,
+          "new_source_ids": 51
+        },
+        "executor": {
+          "n": 74,
+          "new": 54,
+          "new_ids": 45
+        },
+        "partner": {
+          "n": 69,
+          "new": 50,
+          "new_ids": 41
+        }
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "origin": 1536,
+        "source": 108,
+        "target": 313,
+        "births": 180,
+        "all_material": {
+          "n": 180,
+          "age_quantiles": [
+            4.6375732421875,
+            103.07421875,
+            629.6089843749999,
+            1371.2561938476583
+          ],
+          "age_ge": [
+            103,
+            86,
+            50,
+            24
+          ],
+          "dead": 91,
+          "post_death_gap": [
+            14.3349609375,
+            126.899658203125,
+            771.470947265625,
+            1437.9504150390617
+          ],
+          "pre_material": 76,
+          "old_carrier_new_material": 39,
+          "new_carrier_new_material": 65,
+          "new_source_ids": 64
+        },
+        "local_counterpart_material": {
+          "n": 50,
+          "age_quantiles": [
+            4.286499023437501,
+            103.424072265625,
+            845.1275146484376,
+            1453.0382006835932
+          ],
+          "age_ge": [
+            28,
+            23,
+            14,
+            9
+          ],
+          "dead": 22,
+          "post_death_gap": [
+            22.1751220703125,
+            122.9857177734375,
+            946.7301757812502,
+            1510.9897363281248
+          ],
+          "pre_material": 22,
+          "old_carrier_new_material": 14,
+          "new_carrier_new_material": 14,
+          "new_source_ids": 14
+        },
+        "executor": {
+          "n": 29,
+          "new": 20,
+          "new_ids": 18
+        },
+        "partner": {
+          "n": 29,
+          "new": 19,
+          "new_ids": 15
+        }
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "origin": 1536,
+        "source": 313,
+        "target": 108,
+        "births": 377,
+        "all_material": {
+          "n": 377,
+          "age_quantiles": [
+            8.466162109375,
+            119.635498046875,
+            550.6788574218751,
+            1055.5642089843752
+          ],
+          "age_ge": [
+            240,
+            182,
+            113,
+            42
+          ],
+          "dead": 230,
+          "post_death_gap": [
+            14.7680419921875,
+            140.645751953125,
+            561.039697265625,
+            1232.8267114257833
+          ],
+          "pre_material": 175,
+          "old_carrier_new_material": 83,
+          "new_carrier_new_material": 119,
+          "new_source_ids": 108
+        },
+        "local_counterpart_material": {
+          "n": 76,
+          "age_quantiles": [
+            4.18408203125,
+            138.989501953125,
+            691.3485107421875,
+            1563.3757934570312
+          ],
+          "age_ge": [
+            46,
+            40,
+            26,
+            11
+          ],
+          "dead": 49,
+          "post_death_gap": [
+            17.9384765625,
+            153.059326171875,
+            735.4474609375001,
+            1592.3388281249993
+          ],
+          "pre_material": 38,
+          "old_carrier_new_material": 14,
+          "new_carrier_new_material": 24,
+          "new_source_ids": 22
+        },
+        "executor": {
+          "n": 23,
+          "new": 13,
+          "new_ids": 12
+        },
+        "partner": {
+          "n": 24,
+          "new": 14,
+          "new_ids": 11
+        }
+      },
+      {
+        "window": [
+          1024,
+          1152
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 109,
+        "all_material": {
+          "n": 109,
+          "age_quantiles": [
+            3.5283691406250006,
+            113.603759765625,
+            501.04560546875007,
+            968.6945410156253
+          ],
+          "age_ge": [
+            63,
+            50,
+            30,
+            11
+          ],
+          "dead": 56,
+          "post_death_gap": [
+            39.756591796875,
+            184.6251220703125,
+            602.5123291015625,
+            949.8006469726566
+          ],
+          "pre_material": 67,
+          "old_carrier_new_material": 25,
+          "new_carrier_new_material": 17,
+          "new_source_ids": 16
+        },
+        "local_counterpart_material": {
+          "n": 41,
+          "age_quantiles": [
+            2.958251953125,
+            113.603759765625,
+            559.660400390625,
+            825.625341796875
+          ],
+          "age_ge": [
+            23,
+            18,
+            14,
+            6
+          ],
+          "dead": 18,
+          "post_death_gap": [
+            106.80019531250001,
+            387.6729736328125,
+            595.8323486328126,
+            763.4155371093749
+          ],
+          "pre_material": 25,
+          "old_carrier_new_material": 9,
+          "new_carrier_new_material": 7,
+          "new_source_ids": 6
+        },
+        "executor": {
+          "n": 20,
+          "new": 5,
+          "new_ids": 3
+        },
+        "partner": {
+          "n": 30,
+          "new": 8,
+          "new_ids": 8
+        }
+      },
+      {
+        "window": [
+          1024,
+          1152
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 153,
+        "all_material": {
+          "n": 153,
+          "age_quantiles": [
+            7.723535156250001,
+            80.294677734375,
+            560.7517578125,
+            1061.6834570312499
+          ],
+          "age_ge": [
+            87,
+            64,
+            41,
+            18
+          ],
+          "dead": 81,
+          "post_death_gap": [
+            28.531005859375,
+            157.856689453125,
+            642.159423828125,
+            1032.804296875
+          ],
+          "pre_material": 91,
+          "old_carrier_new_material": 41,
+          "new_carrier_new_material": 21,
+          "new_source_ids": 20
+        },
+        "local_counterpart_material": {
+          "n": 62,
+          "age_quantiles": [
+            8.939477539062501,
+            74.4716796875,
+            437.3513183593749,
+            925.0434228515627
+          ],
+          "age_ge": [
+            37,
+            24,
+            14,
+            5
+          ],
+          "dead": 32,
+          "post_death_gap": [
+            29.51728515625,
+            152.349853515625,
+            618.960229492188,
+            721.4251220703126
+          ],
+          "pre_material": 36,
+          "old_carrier_new_material": 21,
+          "new_carrier_new_material": 5,
+          "new_source_ids": 5
+        },
+        "executor": {
+          "n": 24,
+          "new": 15,
+          "new_ids": 14
+        },
+        "partner": {
+          "n": 21,
+          "new": 10,
+          "new_ids": 10
+        }
+      },
+      {
+        "window": [
+          1152,
+          1280
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 90,
+        "all_material": {
+          "n": 90,
+          "age_quantiles": [
+            4.8060791015625,
+            142.2738037109375,
+            609.4523925781277,
+            1229.7546801757812
+          ],
+          "age_ge": [
+            60,
+            46,
+            29,
+            11
+          ],
+          "dead": 54,
+          "post_death_gap": [
+            42.231298828125,
+            158.6392822265625,
+            908.2540527343754,
+            1139.307492675781
+          ],
+          "pre_material": 38,
+          "old_carrier_new_material": 20,
+          "new_carrier_new_material": 32,
+          "new_source_ids": 31
+        },
+        "local_counterpart_material": {
+          "n": 35,
+          "age_quantiles": [
+            5.9764648437500005,
+            137.273193359375,
+            552.3905273437501,
+            1140.3548291015622
+          ],
+          "age_ge": [
+            25,
+            18,
+            11,
+            5
+          ],
+          "dead": 23,
+          "post_death_gap": [
+            24.900341796875004,
+            115.707763671875,
+            912.9032714843754,
+            1101.9097412109375
+          ],
+          "pre_material": 13,
+          "old_carrier_new_material": 7,
+          "new_carrier_new_material": 15,
+          "new_source_ids": 15
+        },
+        "executor": {
+          "n": 16,
+          "new": 11,
+          "new_ids": 10
+        },
+        "partner": {
+          "n": 26,
+          "new": 18,
+          "new_ids": 17
+        }
+      },
+      {
+        "window": [
+          1152,
+          1280
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 157,
+        "all_material": {
+          "n": 157,
+          "age_quantiles": [
+            6.872998046875001,
+            138.229736328125,
+            590.816162109375,
+            960.5450195312497
+          ],
+          "age_ge": [
+            104,
+            82,
+            49,
+            21
+          ],
+          "dead": 99,
+          "post_death_gap": [
+            13.3791015625,
+            142.986083984375,
+            539.140966796875,
+            875.7453808593749
+          ],
+          "pre_material": 65,
+          "old_carrier_new_material": 38,
+          "new_carrier_new_material": 54,
+          "new_source_ids": 51
+        },
+        "local_counterpart_material": {
+          "n": 55,
+          "age_quantiles": [
+            6.838671875,
+            147.0791015625,
+            615.13076171875,
+            948.6065722656251
+          ],
+          "age_ge": [
+            39,
+            30,
+            17,
+            12
+          ],
+          "dead": 37,
+          "post_death_gap": [
+            12.7626953125,
+            107.089599609375,
+            677.2954589843749,
+            861.4375683593751
+          ],
+          "pre_material": 24,
+          "old_carrier_new_material": 14,
+          "new_carrier_new_material": 17,
+          "new_source_ids": 16
+        },
+        "executor": {
+          "n": 26,
+          "new": 20,
+          "new_ids": 19
+        },
+        "partner": {
+          "n": 25,
+          "new": 19,
+          "new_ids": 17
+        }
+      },
+      {
+        "window": [
+          1280,
+          1408
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 80,
+        "all_material": {
+          "n": 80,
+          "age_quantiles": [
+            4.377758789062501,
+            133.89208984375,
+            547.5462890625001,
+            1111.9989111328116
+          ],
+          "age_ge": [
+            48,
+            41,
+            27,
+            10
+          ],
+          "dead": 41,
+          "post_death_gap": [
+            52.89453125,
+            150.840576171875,
+            641.0966796875,
+            1114.4158203125003
+          ],
+          "pre_material": 22,
+          "old_carrier_new_material": 14,
+          "new_carrier_new_material": 44,
+          "new_source_ids": 43
+        },
+        "local_counterpart_material": {
+          "n": 22,
+          "age_quantiles": [
+            5.2449462890625,
+            98.5303955078125,
+            405.45375976562514,
+            863.046586914062
+          ],
+          "age_ge": [
+            14,
+            10,
+            7,
+            1
+          ],
+          "dead": 11,
+          "post_death_gap": [
+            68.78173828125,
+            162.368896484375,
+            290.072509765625,
+            905.5354003906252
+          ],
+          "pre_material": 6,
+          "old_carrier_new_material": 4,
+          "new_carrier_new_material": 12,
+          "new_source_ids": 12
+        },
+        "executor": {
+          "n": 18,
+          "new": 18,
+          "new_ids": 16
+        },
+        "partner": {
+          "n": 17,
+          "new": 14,
+          "new_ids": 12
+        }
+      },
+      {
+        "window": [
+          1280,
+          1408
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 142,
+        "all_material": {
+          "n": 142,
+          "age_quantiles": [
+            10.454394531250001,
+            149.045654296875,
+            582.3148925781252,
+            1280.2552026367193
+          ],
+          "age_ge": [
+            93,
+            77,
+            40,
+            16
+          ],
+          "dead": 83,
+          "post_death_gap": [
+            14.919287109375006,
+            133.97265625,
+            686.2490234374998,
+            1173.0108300781242
+          ],
+          "pre_material": 27,
+          "old_carrier_new_material": 26,
+          "new_carrier_new_material": 89,
+          "new_source_ids": 80
+        },
+        "local_counterpart_material": {
+          "n": 36,
+          "age_quantiles": [
+            24.647216796875,
+            163.386962890625,
+            832.270263671875,
+            1273.1034301757809
+          ],
+          "age_ge": [
+            27,
+            22,
+            12,
+            5
+          ],
+          "dead": 24,
+          "post_death_gap": [
+            15.199243164062501,
+            76.5159912109375,
+            990.7608886718749,
+            1218.8179199218748
+          ],
+          "pre_material": 8,
+          "old_carrier_new_material": 5,
+          "new_carrier_new_material": 23,
+          "new_source_ids": 18
+        },
+        "executor": {
+          "n": 14,
+          "new": 9,
+          "new_ids": 9
+        },
+        "partner": {
+          "n": 13,
+          "new": 12,
+          "new_ids": 11
+        }
+      },
+      {
+        "window": [
+          1408,
+          1536
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 70,
+        "all_material": {
+          "n": 70,
+          "age_quantiles": [
+            3.2136474609375,
+            151.79052734375,
+            720.4833251953125,
+            1481.4125830078126
+          ],
+          "age_ge": [
+            50,
+            39,
+            25,
+            10
+          ],
+          "dead": 46,
+          "post_death_gap": [
+            11.861328125,
+            151.7340087890625,
+            870.8580322265625,
+            1453.3558471679685
+          ],
+          "pre_material": 14,
+          "old_carrier_new_material": 7,
+          "new_carrier_new_material": 49,
+          "new_source_ids": 48
+        },
+        "local_counterpart_material": {
+          "n": 21,
+          "age_quantiles": [
+            2.65625,
+            129.24755859375,
+            714.6220703125,
+            1433.7546875000003
+          ],
+          "age_ge": [
+            13,
+            11,
+            8,
+            4
+          ],
+          "dead": 13,
+          "post_death_gap": [
+            8.700000000000001,
+            195.6650390625,
+            1013.2767578125004,
+            1445.8025195312496
+          ],
+          "pre_material": 6,
+          "old_carrier_new_material": 2,
+          "new_carrier_new_material": 13,
+          "new_source_ids": 12
+        },
+        "executor": {
+          "n": 10,
+          "new": 10,
+          "new_ids": 8
+        },
+        "partner": {
+          "n": 14,
+          "new": 13,
+          "new_ids": 12
+        }
+      },
+      {
+        "window": [
+          1408,
+          1536
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 127,
+        "all_material": {
+          "n": 127,
+          "age_quantiles": [
+            8.618310546875,
+            125.5517578125,
+            591.2331542968751,
+            1427.5162841796873
+          ],
+          "age_ge": [
+            79,
+            63,
+            44,
+            20
+          ],
+          "dead": 78,
+          "post_death_gap": [
+            9.5074951171875,
+            216.68505859375,
+            656.6360351562498,
+            1394.775498046875
+          ],
+          "pre_material": 22,
+          "old_carrier_new_material": 11,
+          "new_carrier_new_material": 94,
+          "new_source_ids": 88
+        },
+        "local_counterpart_material": {
+          "n": 29,
+          "age_quantiles": [
+            19.321972656250004,
+            176.83447265625,
+            671.8314453125,
+            1266.5104296874995
+          ],
+          "age_ge": [
+            24,
+            18,
+            12,
+            7
+          ],
+          "dead": 20,
+          "post_death_gap": [
+            5.7655029296875,
+            245.4642333984375,
+            640.3614990234377,
+            988.4368725585933
+          ],
+          "pre_material": 8,
+          "old_carrier_new_material": 3,
+          "new_carrier_new_material": 18,
+          "new_source_ids": 16
+        },
+        "executor": {
+          "n": 10,
+          "new": 10,
+          "new_ids": 10
+        },
+        "partner": {
+          "n": 10,
+          "new": 9,
+          "new_ids": 9
+        }
+      }
+    ]
+  },
+  {
+    "run": "d1_arm2",
+    "rows": [
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "origin": 512,
+        "source": 108,
+        "target": 313,
+        "births": 459,
+        "all_material": {
+          "n": 459,
+          "age_quantiles": [
+            5.221435546875001,
+            108.591796875,
+            557.449365234375,
+            817.8853759765625
+          ],
+          "age_ge": [
+            270,
+            209,
+            133,
+            57
+          ],
+          "dead": 248,
+          "post_death_gap": [
+            14.825781250000007,
+            179.314453125,
+            539.0677490234376,
+            796.6378002929688
+          ],
+          "pre_material": 179,
+          "old_carrier_new_material": 82,
+          "new_carrier_new_material": 198,
+          "new_source_ids": 174
+        },
+        "local_counterpart_material": {
+          "n": 165,
+          "age_quantiles": [
+            3.4730957031250003,
+            65.200927734375,
+            438.4133300781248,
+            791.1885546875
+          ],
+          "age_ge": [
+            84,
+            57,
+            35,
+            15
+          ],
+          "dead": 75,
+          "post_death_gap": [
+            18.40419921875,
+            158.5947265625,
+            513.3970703125001,
+            704.8673046875001
+          ],
+          "pre_material": 56,
+          "old_carrier_new_material": 32,
+          "new_carrier_new_material": 77,
+          "new_source_ids": 64
+        },
+        "executor": {
+          "n": 118,
+          "new": 77,
+          "new_ids": 64
+        },
+        "partner": {
+          "n": 120,
+          "new": 85,
+          "new_ids": 72
+        }
+      },
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "origin": 512,
+        "source": 313,
+        "target": 108,
+        "births": 827,
+        "all_material": {
+          "n": 827,
+          "age_quantiles": [
+            8.98017578125,
+            113.43310546875,
+            580.595361328125,
+            885.1701367187502
+          ],
+          "age_ge": [
+            516,
+            386,
+            246,
+            108
+          ],
+          "dead": 488,
+          "post_death_gap": [
+            13.9035400390625,
+            146.623046875,
+            591.1177978515625,
+            871.6179272460937
+          ],
+          "pre_material": 317,
+          "old_carrier_new_material": 159,
+          "new_carrier_new_material": 351,
+          "new_source_ids": 294
+        },
+        "local_counterpart_material": {
+          "n": 327,
+          "age_quantiles": [
+            11.972900390625,
+            136.649169921875,
+            624.0648925781252,
+            909.0150781250001
+          ],
+          "age_ge": [
+            218,
+            168,
+            113,
+            51
+          ],
+          "dead": 210,
+          "post_death_gap": [
+            16.797021484375,
+            165.90380859375,
+            619.317041015625,
+            871.2654638671875
+          ],
+          "pre_material": 145,
+          "old_carrier_new_material": 64,
+          "new_carrier_new_material": 118,
+          "new_source_ids": 89
+        },
+        "executor": {
+          "n": 136,
+          "new": 102,
+          "new_ids": 82
+        },
+        "partner": {
+          "n": 134,
+          "new": 100,
+          "new_ids": 82
+        }
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 376,
+        "all_material": {
+          "n": 376,
+          "age_quantiles": [
+            3.789306640625,
+            125.6429443359375,
+            560.18701171875,
+            1178.7928466796875
+          ],
+          "age_ge": [
+            235,
+            186,
+            120,
+            46
+          ],
+          "dead": 208,
+          "post_death_gap": [
+            32.28120117187501,
+            177.2930908203125,
+            736.5284667968757,
+            1205.6673242187503
+          ],
+          "pre_material": 147,
+          "old_carrier_new_material": 69,
+          "new_carrier_new_material": 160,
+          "new_source_ids": 148
+        },
+        "local_counterpart_material": {
+          "n": 129,
+          "age_quantiles": [
+            3.563037109375,
+            116.74267578125,
+            582.0590820312501,
+            1153.92009765625
+          ],
+          "age_ge": [
+            81,
+            61,
+            43,
+            17
+          ],
+          "dead": 69,
+          "post_death_gap": [
+            31.299707031250012,
+            204.688232421875,
+            705.8622070312503,
+            1231.6248339843723
+          ],
+          "pre_material": 53,
+          "old_carrier_new_material": 24,
+          "new_carrier_new_material": 52,
+          "new_source_ids": 43
+        },
+        "executor": {
+          "n": 73,
+          "new": 52,
+          "new_ids": 40
+        },
+        "partner": {
+          "n": 92,
+          "new": 57,
+          "new_ids": 44
+        }
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 590,
+        "all_material": {
+          "n": 590,
+          "age_quantiles": [
+            8.7980712890625,
+            125.2593994140625,
+            584.8447998046876,
+            1185.789978027345
+          ],
+          "age_ge": [
+            376,
+            292,
+            180,
+            75
+          ],
+          "dead": 345,
+          "post_death_gap": [
+            14.798828125,
+            151.67626953125,
+            622.2353515625002,
+            1146.386318359375
+          ],
+          "pre_material": 208,
+          "old_carrier_new_material": 122,
+          "new_carrier_new_material": 260,
+          "new_source_ids": 228
+        },
+        "local_counterpart_material": {
+          "n": 177,
+          "age_quantiles": [
+            11.268212890625,
+            128.887451171875,
+            634.6641601562501,
+            1180.8152929687521
+          ],
+          "age_ge": [
+            120,
+            89,
+            55,
+            28
+          ],
+          "dead": 109,
+          "post_death_gap": [
+            13.33291015625,
+            160.840576171875,
+            669.997900390625,
+            1061.75859375
+          ],
+          "pre_material": 76,
+          "old_carrier_new_material": 42,
+          "new_carrier_new_material": 59,
+          "new_source_ids": 52
+        },
+        "executor": {
+          "n": 85,
+          "new": 63,
+          "new_ids": 51
+        },
+        "partner": {
+          "n": 82,
+          "new": 60,
+          "new_ids": 51
+        }
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "origin": 1536,
+        "source": 108,
+        "target": 313,
+        "births": 202,
+        "all_material": {
+          "n": 202,
+          "age_quantiles": [
+            7.3388916015625,
+            135.4949951171875,
+            668.3781982421875,
+            1220.6225561523438
+          ],
+          "age_ge": [
+            135,
+            105,
+            69,
+            32
+          ],
+          "dead": 109,
+          "post_death_gap": [
+            22.36875,
+            212.054443359375,
+            730.6708007812501,
+            1144.0726757812502
+          ],
+          "pre_material": 90,
+          "old_carrier_new_material": 44,
+          "new_carrier_new_material": 68,
+          "new_source_ids": 65
+        },
+        "local_counterpart_material": {
+          "n": 68,
+          "age_quantiles": [
+            6.4450439453125,
+            112.276123046875,
+            735.1585205078126,
+            1337.6592797851556
+          ],
+          "age_ge": [
+            43,
+            32,
+            25,
+            13
+          ],
+          "dead": 33,
+          "post_death_gap": [
+            24.114501953125,
+            318.394287109375,
+            762.7309082031251,
+            1412.7789453125
+          ],
+          "pre_material": 29,
+          "old_carrier_new_material": 18,
+          "new_carrier_new_material": 21,
+          "new_source_ids": 20
+        },
+        "executor": {
+          "n": 21,
+          "new": 15,
+          "new_ids": 14
+        },
+        "partner": {
+          "n": 44,
+          "new": 28,
+          "new_ids": 20
+        }
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "origin": 1536,
+        "source": 313,
+        "target": 108,
+        "births": 382,
+        "all_material": {
+          "n": 382,
+          "age_quantiles": [
+            11.7151611328125,
+            128.00439453125,
+            624.7833984375003,
+            1232.0078369140624
+          ],
+          "age_ge": [
+            251,
+            191,
+            125,
+            50
+          ],
+          "dead": 231,
+          "post_death_gap": [
+            15.621337890625,
+            165.09423828125,
+            653.347412109375,
+            1211.5520507812494
+          ],
+          "pre_material": 195,
+          "old_carrier_new_material": 72,
+          "new_carrier_new_material": 115,
+          "new_source_ids": 102
+        },
+        "local_counterpart_material": {
+          "n": 76,
+          "age_quantiles": [
+            11.6043701171875,
+            102.4256591796875,
+            457.1553955078125,
+            1170.6776733398438
+          ],
+          "age_ge": [
+            45,
+            37,
+            23,
+            7
+          ],
+          "dead": 43,
+          "post_death_gap": [
+            25.448388671875,
+            146.383056640625,
+            880.7649902343752,
+            1288.8345556640618
+          ],
+          "pre_material": 37,
+          "old_carrier_new_material": 16,
+          "new_carrier_new_material": 23,
+          "new_source_ids": 20
+        },
+        "executor": {
+          "n": 27,
+          "new": 18,
+          "new_ids": 16
+        },
+        "partner": {
+          "n": 23,
+          "new": 12,
+          "new_ids": 11
+        }
+      },
+      {
+        "window": [
+          1024,
+          1152
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 110,
+        "all_material": {
+          "n": 110,
+          "age_quantiles": [
+            3.586572265625,
+            112.818603515625,
+            499.55637207031265,
+            1038.704396972656
+          ],
+          "age_ge": [
+            64,
+            50,
+            30,
+            11
+          ],
+          "dead": 57,
+          "post_death_gap": [
+            40.10283203125,
+            182.008544921875,
+            593.3112792968749,
+            981.5932226562498
+          ],
+          "pre_material": 67,
+          "old_carrier_new_material": 26,
+          "new_carrier_new_material": 17,
+          "new_source_ids": 16
+        },
+        "local_counterpart_material": {
+          "n": 41,
+          "age_quantiles": [
+            2.958251953125,
+            113.603759765625,
+            559.660400390625,
+            825.625341796875
+          ],
+          "age_ge": [
+            23,
+            18,
+            14,
+            6
+          ],
+          "dead": 18,
+          "post_death_gap": [
+            106.80019531250001,
+            387.6729736328125,
+            595.8323486328126,
+            763.4155371093749
+          ],
+          "pre_material": 25,
+          "old_carrier_new_material": 9,
+          "new_carrier_new_material": 7,
+          "new_source_ids": 6
+        },
+        "executor": {
+          "n": 20,
+          "new": 5,
+          "new_ids": 3
+        },
+        "partner": {
+          "n": 30,
+          "new": 8,
+          "new_ids": 8
+        }
+      },
+      {
+        "window": [
+          1024,
+          1152
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 156,
+        "all_material": {
+          "n": 156,
+          "age_quantiles": [
+            6.544189453125,
+            80.995849609375,
+            579.561767578125,
+            1061.1150756835934
+          ],
+          "age_ge": [
+            89,
+            65,
+            43,
+            20
+          ],
+          "dead": 82,
+          "post_death_gap": [
+            27.7263671875,
+            163.837890625,
+            649.0344482421875,
+            1032.5138989257812
+          ],
+          "pre_material": 93,
+          "old_carrier_new_material": 41,
+          "new_carrier_new_material": 22,
+          "new_source_ids": 21
+        },
+        "local_counterpart_material": {
+          "n": 61,
+          "age_quantiles": [
+            8.80712890625,
+            72.429443359375,
+            402.499755859375,
+            927.9161621093746
+          ],
+          "age_ge": [
+            36,
+            23,
+            14,
+            5
+          ],
+          "dead": 31,
+          "post_death_gap": [
+            28.8984375,
+            157.856689453125,
+            642.159423828125,
+            722.14501953125
+          ],
+          "pre_material": 35,
+          "old_carrier_new_material": 21,
+          "new_carrier_new_material": 5,
+          "new_source_ids": 5
+        },
+        "executor": {
+          "n": 27,
+          "new": 15,
+          "new_ids": 14
+        },
+        "partner": {
+          "n": 24,
+          "new": 10,
+          "new_ids": 10
+        }
+      },
+      {
+        "window": [
+          1152,
+          1280
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 94,
+        "all_material": {
+          "n": 94,
+          "age_quantiles": [
+            4.525244140625,
+            126.4969482421875,
+            535.0265625000001,
+            1169.9767407226557
+          ],
+          "age_ge": [
+            61,
+            46,
+            29,
+            11
+          ],
+          "dead": 53,
+          "post_death_gap": [
+            21.125585937500002,
+            173.4287109375,
+            920.9703125000005,
+            1139.9548730468748
+          ],
+          "pre_material": 38,
+          "old_carrier_new_material": 22,
+          "new_carrier_new_material": 34,
+          "new_source_ids": 33
+        },
+        "local_counterpart_material": {
+          "n": 37,
+          "age_quantiles": [
+            4.85673828125,
+            147.61572265625,
+            540.1463378906249,
+            1138.9774218750001
+          ],
+          "age_ge": [
+            26,
+            19,
+            12,
+            5
+          ],
+          "dead": 22,
+          "post_death_gap": [
+            17.4266357421875,
+            144.107666015625,
+            969.1545166015637,
+            1102.2265991210936
+          ],
+          "pre_material": 14,
+          "old_carrier_new_material": 8,
+          "new_carrier_new_material": 15,
+          "new_source_ids": 15
+        },
+        "executor": {
+          "n": 18,
+          "new": 13,
+          "new_ids": 12
+        },
+        "partner": {
+          "n": 27,
+          "new": 17,
+          "new_ids": 16
+        }
+      },
+      {
+        "window": [
+          1152,
+          1280
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 160,
+        "all_material": {
+          "n": 160,
+          "age_quantiles": [
+            7.1149169921875,
+            138.0855712890625,
+            591.85361328125,
+            880.7081542968749
+          ],
+          "age_ge": [
+            107,
+            84,
+            49,
+            21
+          ],
+          "dead": 98,
+          "post_death_gap": [
+            13.357226562500001,
+            136.9410400390625,
+            539.56630859375,
+            782.8559277343751
+          ],
+          "pre_material": 64,
+          "old_carrier_new_material": 40,
+          "new_carrier_new_material": 56,
+          "new_source_ids": 54
+        },
+        "local_counterpart_material": {
+          "n": 53,
+          "age_quantiles": [
+            9.152685546875002,
+            140.74658203125,
+            600.25546875,
+            853.4887792968749
+          ],
+          "age_ge": [
+            37,
+            28,
+            16,
+            10
+          ],
+          "dead": 35,
+          "post_death_gap": [
+            12.4326171875,
+            107.089599609375,
+            620.5662597656252,
+            767.2239501953123
+          ],
+          "pre_material": 22,
+          "old_carrier_new_material": 14,
+          "new_carrier_new_material": 17,
+          "new_source_ids": 16
+        },
+        "executor": {
+          "n": 29,
+          "new": 23,
+          "new_ids": 21
+        },
+        "partner": {
+          "n": 28,
+          "new": 23,
+          "new_ids": 21
+        }
+      },
+      {
+        "window": [
+          1280,
+          1408
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 92,
+        "all_material": {
+          "n": 92,
+          "age_quantiles": [
+            4.5127685546875,
+            118.0765380859375,
+            544.2217773437501,
+            1095.007485351563
+          ],
+          "age_ge": [
+            57,
+            45,
+            33,
+            11
+          ],
+          "dead": 49,
+          "post_death_gap": [
+            36.263378906250004,
+            167.9169921875,
+            650.5199707031252,
+            1102.7625976562492
+          ],
+          "pre_material": 26,
+          "old_carrier_new_material": 13,
+          "new_carrier_new_material": 53,
+          "new_source_ids": 52
+        },
+        "local_counterpart_material": {
+          "n": 29,
+          "age_quantiles": [
+            5.103662109375,
+            116.143798828125,
+            413.87841796875,
+            836.1031249999994
+          ],
+          "age_ge": [
+            19,
+            12,
+            8,
+            1
+          ],
+          "dead": 14,
+          "post_death_gap": [
+            66.9311767578125,
+            156.604736328125,
+            369.9242919921876,
+            912.6812377929683
+          ],
+          "pre_material": 7,
+          "old_carrier_new_material": 4,
+          "new_carrier_new_material": 18,
+          "new_source_ids": 17
+        },
+        "executor": {
+          "n": 18,
+          "new": 18,
+          "new_ids": 17
+        },
+        "partner": {
+          "n": 21,
+          "new": 19,
+          "new_ids": 15
+        }
+      },
+      {
+        "window": [
+          1280,
+          1408
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 141,
+        "all_material": {
+          "n": 141,
+          "age_quantiles": [
+            10.936767578125,
+            155.895263671875,
+            584.65478515625,
+            1282.002294921874
+          ],
+          "age_ge": [
+            94,
+            78,
+            46,
+            17
+          ],
+          "dead": 82,
+          "post_death_gap": [
+            18.6461181640625,
+            142.0435791015625,
+            779.194042968751,
+            1174.1382763671872
+          ],
+          "pre_material": 30,
+          "old_carrier_new_material": 32,
+          "new_carrier_new_material": 79,
+          "new_source_ids": 74
+        },
+        "local_counterpart_material": {
+          "n": 33,
+          "age_quantiles": [
+            21.707763671875004,
+            180.124267578125,
+            897.9028808593752,
+            1279.856220703125
+          ],
+          "age_ge": [
+            25,
+            22,
+            13,
+            6
+          ],
+          "dead": 23,
+          "post_death_gap": [
+            13.997851562500001,
+            85.647216796875,
+            1010.8025878906251,
+            1220.8458984375002
+          ],
+          "pre_material": 9,
+          "old_carrier_new_material": 5,
+          "new_carrier_new_material": 19,
+          "new_source_ids": 17
+        },
+        "executor": {
+          "n": 16,
+          "new": 12,
+          "new_ids": 12
+        },
+        "partner": {
+          "n": 16,
+          "new": 14,
+          "new_ids": 13
+        }
+      },
+      {
+        "window": [
+          1408,
+          1536
+        ],
+        "origin": 1024,
+        "source": 108,
+        "target": 313,
+        "births": 80,
+        "all_material": {
+          "n": 80,
+          "age_quantiles": [
+            3.2136474609375,
+            145.07763671875,
+            732.6196289062516,
+            1477.2628271484373
+          ],
+          "age_ge": [
+            53,
+            45,
+            28,
+            13
+          ],
+          "dead": 49,
+          "post_death_gap": [
+            26.40815429687501,
+            195.6650390625,
+            904.8339843750001,
+            1450.7491503906247
+          ],
+          "pre_material": 16,
+          "old_carrier_new_material": 8,
+          "new_carrier_new_material": 56,
+          "new_source_ids": 54
+        },
+        "local_counterpart_material": {
+          "n": 22,
+          "age_quantiles": [
+            3.0211669921875,
+            134.7606201171875,
+            890.0994384765629,
+            1429.9401269531247
+          ],
+          "age_ge": [
+            13,
+            12,
+            9,
+            5
+          ],
+          "dead": 15,
+          "post_death_gap": [
+            12.769824218750001,
+            248.54052734375,
+            922.8787109374998,
+            1438.0268896484372
+          ],
+          "pre_material": 7,
+          "old_carrier_new_material": 3,
+          "new_carrier_new_material": 12,
+          "new_source_ids": 10
+        },
+        "executor": {
+          "n": 17,
+          "new": 16,
+          "new_ids": 13
+        },
+        "partner": {
+          "n": 14,
+          "new": 13,
+          "new_ids": 12
+        }
+      },
+      {
+        "window": [
+          1408,
+          1536
+        ],
+        "origin": 1024,
+        "source": 313,
+        "target": 108,
+        "births": 133,
+        "all_material": {
+          "n": 133,
+          "age_quantiles": [
+            9.396142578125001,
+            124.715576171875,
+            551.9560546875,
+            1425.5093750000003
+          ],
+          "age_ge": [
+            86,
+            65,
+            42,
+            17
+          ],
+          "dead": 83,
+          "post_death_gap": [
+            10.065966796875003,
+            168.26123046875,
+            580.58564453125,
+            1394.527353515625
+          ],
+          "pre_material": 21,
+          "old_carrier_new_material": 9,
+          "new_carrier_new_material": 103,
+          "new_source_ids": 97
+        },
+        "local_counterpart_material": {
+          "n": 30,
+          "age_quantiles": [
+            19.719555664062504,
+            184.106201171875,
+            670.7626464843751,
+            1261.6442163085942
+          ],
+          "age_ge": [
+            22,
+            16,
+            12,
+            7
+          ],
+          "dead": 20,
+          "post_death_gap": [
+            5.7655029296875,
+            294.577392578125,
+            640.3614990234377,
+            988.4368725585933
+          ],
+          "pre_material": 10,
+          "old_carrier_new_material": 2,
+          "new_carrier_new_material": 18,
+          "new_source_ids": 17
+        },
+        "executor": {
+          "n": 13,
+          "new": 13,
+          "new_ids": 13
+        },
+        "partner": {
+          "n": 14,
+          "new": 13,
+          "new_ids": 12
+        }
+      }
+    ]
+  }
+]
