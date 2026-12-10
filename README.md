@@ -7,9 +7,9 @@ Yuan investigates the joint emergence of self-maintenance, self-reference and op
 ## Start here
 
 - **[R0 research charter](foundations/R0_CHARTER.md)**: authoritative ontology, criteria, research boundaries and experiment admission.
-- [Agent guide](AGENTS.md): shared workflow for AI research assistants.
-- [Research map](RESEARCH_MAP.md): historical evidence, current priorities and R0 alignment.
-- [Integration protocol](experiments/round9/README.md): controls, metrics and information boundaries.
+- [Agent guide](AGENTS.md): shared workflow and the canonical-authority register for all project records.
+- [Research map](RESEARCH_MAP.md): the sole current programme status and priority record.
+- [Historical integration protocol](experiments/round9/README.md): controls, metrics and information boundaries.
 - [Evidence ledger](docs/research/EVIDENCE.md): claims, limitations and provenance.
 - [Archive index](archive/README.md): exact original history, recovered snapshot and the separate cloud diagnostics.
 
@@ -35,4 +35,4 @@ The runner executes the recovered fixed20 9B reference without modifying its lea
 | archive/ | Historical source index and legacy baselines |
 | docs/research/ | Evidence, research rules and migration provenance |
 
-The historical experiments provide mechanisms and evidence for the R0 research programme. The next research step is an R0-aligned evidence review and selection of a unified substrate, with new designs evaluated through the charter's admission process.
+The historical experiments provide evidence for the R0 programme. Consult the research map for current work and AGENTS.md for the canonical location of any record; do not maintain competing live copies.
