@@ -4,7 +4,7 @@ This is the sole editable programme-level status and priority record. For govern
 
 ## Current status — 2026-12-10
 
-R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. Owner approved separate C1-E/F contact physics and differential symmetric material transport with randomized face-map controls on 2026-12-10; owner continuation after explicit C2-L proposal approved isolated reversible joins and local contextual access; further major basal changes require approval. Current evidence is limited to the tested spatial artificial chemistries, principally 2D; do not generalize to all life or all substrates.
+R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. Owner approved separate C1-E/F contact physics and differential symmetric material transport with randomized face-map controls on 2026-12-10; owner continuation after explicit C2-L proposal approved isolated reversible joins and local contextual access; owner continuation after explicit C2-X proposal approved isolated costed cooperative catalytic pilot; further major basal changes require approval. Current evidence is limited to the tested spatial artificial chemistries, principally 2D; do not generalize to all life or all substrates.
 
 | Workstream | Current state and authoritative evidence |
 |---|---|
@@ -17,6 +17,8 @@ R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. Owner a
 | Historical embodied research and early material batches | [Archive index](docs/research/ARCHIVE_INDEX_20261209.md), [round 9 protocol](experiments/round9/README.md), [historical evidence](docs/research/EVIDENCE.md). Unresolved historical questions are retained, not current alternative roadmaps. |
 
 ## Current open work
+
+- [C2-X cooperative catalytic pilot](experiments/r0/c2_cooperative/EXECUTION.md): isolated owner-approved experimental extension, Tencent CPU8 runs2 reused development seeds261600/260900 L32 onset512/horizon1024,8,388,608 updates all exit0 with native runtime conservation and bond checks. O/I/R/X, fixed native proposal budget, R relay Q/X compound P∘Q with one extra actor charge per successful cooperative reaction, native inheritance. Raw and manifests retained. First auditor relative path error fixed, subsequent deployment/execution invocation blocked; stopped, no retry or alternative access. Long prefix/regression and realized novelty/renewal outcomes unverified. No causal inference or R0 pass, no formal seeds/PC/GPU. C1 independent acceptance separate.
 
 - [C2-X local cooperative pathways](docs/research/c2-new-pathways-20261210/REPORT.md): read-only Tencent CPU56 audited C2 state snapshots and6400 base-rule/resource combinations. Outgoing-bond19471 local geometries, compound strict novel eligible1216 activation/553 assembly channels; both individual products blocked but compound available1012/398 geometry-type instances. All survive extra one actor-charge static eligibility. No new global species, actual reaction, causal renewal or open-endedness claim. Proposed costed local P∘Q catalytic option with fixed proposal budget, no automatic retry, native inheritance and relay/inert controls; requires approval before native implementation. No new runs, law, formal seed, PC/GPU or C1 audit access.
 
