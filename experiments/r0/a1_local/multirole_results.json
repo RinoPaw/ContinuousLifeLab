@@ -1,0 +1,1107 @@
+[
+  {
+    "run": "baseline",
+    "rows": [
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 459,
+        "mask": [
+          107,
+          124,
+          97,
+          0,
+          41,
+          0,
+          90,
+          0
+        ],
+        "local_mask": [
+          129,
+          118,
+          92,
+          0,
+          47,
+          0,
+          73,
+          0
+        ],
+        "no_partner": 132,
+        "activator_dead_before_birth": 248,
+        "counterpart_activator_dead": 86,
+        "distinct_signatures": 71,
+        "distinct_actors": 15,
+        "effective_signatures": 9.046373824552363,
+        "top_actor_share": 0.5729847494553377
+      },
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 827,
+        "mask": [
+          345,
+          2,
+          339,
+          0,
+          2,
+          139,
+          0,
+          0
+        ],
+        "local_mask": [
+          362,
+          4,
+          327,
+          0,
+          2,
+          132,
+          0,
+          0
+        ],
+        "no_partner": 247,
+        "activator_dead_before_birth": 488,
+        "counterpart_activator_dead": 219,
+        "distinct_signatures": 98,
+        "distinct_actors": 14,
+        "effective_signatures": 10.366801570339382,
+        "top_actor_share": 0.6396614268440145
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 361,
+        "mask": [
+          118,
+          75,
+          74,
+          0,
+          36,
+          0,
+          58,
+          0
+        ],
+        "local_mask": [
+          129,
+          72,
+          70,
+          0,
+          38,
+          0,
+          52,
+          0
+        ],
+        "no_partner": 121,
+        "activator_dead_before_birth": 201,
+        "counterpart_activator_dead": 73,
+        "distinct_signatures": 94,
+        "distinct_actors": 13,
+        "effective_signatures": 12.863587010166814,
+        "top_actor_share": 0.592797783933518
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 595,
+        "mask": [
+          320,
+          6,
+          182,
+          0,
+          4,
+          83,
+          0,
+          0
+        ],
+        "local_mask": [
+          327,
+          8,
+          179,
+          0,
+          4,
+          77,
+          0,
+          0
+        ],
+        "no_partner": 181,
+        "activator_dead_before_birth": 342,
+        "counterpart_activator_dead": 112,
+        "distinct_signatures": 147,
+        "distinct_actors": 19,
+        "effective_signatures": 17.329531548289197,
+        "top_actor_share": 0.6151260504201681
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 181,
+        "mask": [
+          71,
+          30,
+          42,
+          0,
+          14,
+          0,
+          24,
+          0
+        ],
+        "local_mask": [
+          75,
+          30,
+          39,
+          0,
+          18,
+          0,
+          19,
+          0
+        ],
+        "no_partner": 49,
+        "activator_dead_before_birth": 93,
+        "counterpart_activator_dead": 27,
+        "distinct_signatures": 82,
+        "distinct_actors": 15,
+        "effective_signatures": 22.331970006816633,
+        "top_actor_share": 0.4530386740331492
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 358,
+        "mask": [
+          250,
+          1,
+          82,
+          0,
+          4,
+          21,
+          0,
+          0
+        ],
+        "local_mask": [
+          255,
+          2,
+          78,
+          0,
+          4,
+          19,
+          0,
+          0
+        ],
+        "no_partner": 106,
+        "activator_dead_before_birth": 208,
+        "counterpart_activator_dead": 48,
+        "distinct_signatures": 127,
+        "distinct_actors": 22,
+        "effective_signatures": 29.902939804013066,
+        "top_actor_share": 0.5949720670391061
+      }
+    ]
+  },
+  {
+    "run": "d0_arm1",
+    "rows": [
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 459,
+        "mask": [
+          107,
+          124,
+          97,
+          0,
+          41,
+          0,
+          90,
+          0
+        ],
+        "local_mask": [
+          129,
+          118,
+          92,
+          0,
+          47,
+          0,
+          73,
+          0
+        ],
+        "no_partner": 132,
+        "activator_dead_before_birth": 248,
+        "counterpart_activator_dead": 86,
+        "distinct_signatures": 71,
+        "distinct_actors": 15,
+        "effective_signatures": 9.046373824552363,
+        "top_actor_share": 0.5729847494553377
+      },
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 827,
+        "mask": [
+          345,
+          2,
+          339,
+          0,
+          2,
+          139,
+          0,
+          0
+        ],
+        "local_mask": [
+          362,
+          4,
+          327,
+          0,
+          2,
+          132,
+          0,
+          0
+        ],
+        "no_partner": 247,
+        "activator_dead_before_birth": 488,
+        "counterpart_activator_dead": 219,
+        "distinct_signatures": 98,
+        "distinct_actors": 14,
+        "effective_signatures": 10.366801570339382,
+        "top_actor_share": 0.6396614268440145
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 329,
+        "mask": [
+          115,
+          55,
+          73,
+          0,
+          33,
+          0,
+          53,
+          0
+        ],
+        "local_mask": [
+          124,
+          53,
+          69,
+          0,
+          35,
+          0,
+          48,
+          0
+        ],
+        "no_partner": 115,
+        "activator_dead_before_birth": 179,
+        "counterpart_activator_dead": 67,
+        "distinct_signatures": 94,
+        "distinct_actors": 14,
+        "effective_signatures": 12.442924474077481,
+        "top_actor_share": 0.6109422492401215
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 605,
+        "mask": [
+          331,
+          7,
+          183,
+          0,
+          4,
+          80,
+          0,
+          0
+        ],
+        "local_mask": [
+          338,
+          6,
+          180,
+          0,
+          4,
+          77,
+          0,
+          0
+        ],
+        "no_partner": 189,
+        "activator_dead_before_birth": 343,
+        "counterpart_activator_dead": 114,
+        "distinct_signatures": 146,
+        "distinct_actors": 19,
+        "effective_signatures": 17.76216819527345,
+        "top_actor_share": 0.6214876033057851
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 178,
+        "mask": [
+          68,
+          30,
+          41,
+          0,
+          18,
+          0,
+          21,
+          0
+        ],
+        "local_mask": [
+          71,
+          30,
+          39,
+          0,
+          21,
+          0,
+          17,
+          0
+        ],
+        "no_partner": 51,
+        "activator_dead_before_birth": 98,
+        "counterpart_activator_dead": 32,
+        "distinct_signatures": 76,
+        "distinct_actors": 18,
+        "effective_signatures": 23.059679767103347,
+        "top_actor_share": 0.47752808988764045
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 377,
+        "mask": [
+          268,
+          3,
+          74,
+          0,
+          6,
+          26,
+          0,
+          0
+        ],
+        "local_mask": [
+          274,
+          4,
+          68,
+          0,
+          6,
+          25,
+          0,
+          0
+        ],
+        "no_partner": 113,
+        "activator_dead_before_birth": 235,
+        "counterpart_activator_dead": 49,
+        "distinct_signatures": 130,
+        "distinct_actors": 21,
+        "effective_signatures": 33.735817707097084,
+        "top_actor_share": 0.5464190981432361
+      }
+    ]
+  },
+  {
+    "run": "d0_arm2",
+    "rows": [
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 459,
+        "mask": [
+          107,
+          124,
+          97,
+          0,
+          41,
+          0,
+          90,
+          0
+        ],
+        "local_mask": [
+          129,
+          118,
+          92,
+          0,
+          47,
+          0,
+          73,
+          0
+        ],
+        "no_partner": 132,
+        "activator_dead_before_birth": 248,
+        "counterpart_activator_dead": 86,
+        "distinct_signatures": 71,
+        "distinct_actors": 15,
+        "effective_signatures": 9.046373824552363,
+        "top_actor_share": 0.5729847494553377
+      },
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 827,
+        "mask": [
+          345,
+          2,
+          339,
+          0,
+          2,
+          139,
+          0,
+          0
+        ],
+        "local_mask": [
+          362,
+          4,
+          327,
+          0,
+          2,
+          132,
+          0,
+          0
+        ],
+        "no_partner": 247,
+        "activator_dead_before_birth": 488,
+        "counterpart_activator_dead": 219,
+        "distinct_signatures": 98,
+        "distinct_actors": 14,
+        "effective_signatures": 10.366801570339382,
+        "top_actor_share": 0.6396614268440145
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 374,
+        "mask": [
+          116,
+          82,
+          81,
+          0,
+          39,
+          0,
+          56,
+          0
+        ],
+        "local_mask": [
+          128,
+          79,
+          76,
+          0,
+          40,
+          0,
+          51,
+          0
+        ],
+        "no_partner": 124,
+        "activator_dead_before_birth": 212,
+        "counterpart_activator_dead": 77,
+        "distinct_signatures": 95,
+        "distinct_actors": 14,
+        "effective_signatures": 12.33909668313338,
+        "top_actor_share": 0.5828877005347594
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 603,
+        "mask": [
+          326,
+          6,
+          181,
+          0,
+          3,
+          87,
+          0,
+          0
+        ],
+        "local_mask": [
+          333,
+          8,
+          178,
+          0,
+          3,
+          81,
+          0,
+          0
+        ],
+        "no_partner": 174,
+        "activator_dead_before_birth": 342,
+        "counterpart_activator_dead": 108,
+        "distinct_signatures": 144,
+        "distinct_actors": 19,
+        "effective_signatures": 17.18135425034258,
+        "top_actor_share": 0.6119402985074627
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 208,
+        "mask": [
+          89,
+          26,
+          51,
+          0,
+          16,
+          0,
+          26,
+          0
+        ],
+        "local_mask": [
+          93,
+          26,
+          48,
+          0,
+          20,
+          0,
+          21,
+          0
+        ],
+        "no_partner": 68,
+        "activator_dead_before_birth": 108,
+        "counterpart_activator_dead": 38,
+        "distinct_signatures": 91,
+        "distinct_actors": 15,
+        "effective_signatures": 21.524378109452737,
+        "top_actor_share": 0.5144230769230769
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 351,
+        "mask": [
+          238,
+          3,
+          81,
+          0,
+          5,
+          24,
+          0,
+          0
+        ],
+        "local_mask": [
+          242,
+          3,
+          78,
+          0,
+          5,
+          23,
+          0,
+          0
+        ],
+        "no_partner": 112,
+        "activator_dead_before_birth": 218,
+        "counterpart_activator_dead": 55,
+        "distinct_signatures": 127,
+        "distinct_actors": 22,
+        "effective_signatures": 28.711489163365183,
+        "top_actor_share": 0.5897435897435898
+      }
+    ]
+  },
+  {
+    "run": "d1_arm1",
+    "rows": [
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 459,
+        "mask": [
+          107,
+          124,
+          97,
+          0,
+          41,
+          0,
+          90,
+          0
+        ],
+        "local_mask": [
+          129,
+          118,
+          92,
+          0,
+          47,
+          0,
+          73,
+          0
+        ],
+        "no_partner": 132,
+        "activator_dead_before_birth": 248,
+        "counterpart_activator_dead": 86,
+        "distinct_signatures": 71,
+        "distinct_actors": 15,
+        "effective_signatures": 9.046373824552363,
+        "top_actor_share": 0.5729847494553377
+      },
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 827,
+        "mask": [
+          345,
+          2,
+          339,
+          0,
+          2,
+          139,
+          0,
+          0
+        ],
+        "local_mask": [
+          362,
+          4,
+          327,
+          0,
+          2,
+          132,
+          0,
+          0
+        ],
+        "no_partner": 247,
+        "activator_dead_before_birth": 488,
+        "counterpart_activator_dead": 219,
+        "distinct_signatures": 98,
+        "distinct_actors": 14,
+        "effective_signatures": 10.366801570339382,
+        "top_actor_share": 0.6396614268440145
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 349,
+        "mask": [
+          116,
+          66,
+          77,
+          0,
+          37,
+          0,
+          53,
+          0
+        ],
+        "local_mask": [
+          127,
+          64,
+          71,
+          0,
+          39,
+          0,
+          48,
+          0
+        ],
+        "no_partner": 115,
+        "activator_dead_before_birth": 197,
+        "counterpart_activator_dead": 73,
+        "distinct_signatures": 97,
+        "distinct_actors": 14,
+        "effective_signatures": 13.112391000107655,
+        "top_actor_share": 0.5845272206303725
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 579,
+        "mask": [
+          313,
+          7,
+          185,
+          0,
+          3,
+          71,
+          0,
+          0
+        ],
+        "local_mask": [
+          320,
+          8,
+          182,
+          0,
+          3,
+          66,
+          0,
+          0
+        ],
+        "no_partner": 183,
+        "activator_dead_before_birth": 341,
+        "counterpart_activator_dead": 116,
+        "distinct_signatures": 145,
+        "distinct_actors": 19,
+        "effective_signatures": 16.95619847251024,
+        "top_actor_share": 0.6269430051813472
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 180,
+        "mask": [
+          84,
+          29,
+          37,
+          0,
+          13,
+          0,
+          17,
+          0
+        ],
+        "local_mask": [
+          86,
+          29,
+          36,
+          0,
+          15,
+          0,
+          14,
+          0
+        ],
+        "no_partner": 51,
+        "activator_dead_before_birth": 91,
+        "counterpart_activator_dead": 22,
+        "distinct_signatures": 93,
+        "distinct_actors": 16,
+        "effective_signatures": 24.695121951219512,
+        "top_actor_share": 0.46111111111111114
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 377,
+        "mask": [
+          268,
+          2,
+          83,
+          0,
+          3,
+          21,
+          0,
+          0
+        ],
+        "local_mask": [
+          275,
+          2,
+          76,
+          0,
+          3,
+          21,
+          0,
+          0
+        ],
+        "no_partner": 133,
+        "activator_dead_before_birth": 230,
+        "counterpart_activator_dead": 53,
+        "distinct_signatures": 122,
+        "distinct_actors": 22,
+        "effective_signatures": 27.170521888740204,
+        "top_actor_share": 0.6153846153846154
+      }
+    ]
+  },
+  {
+    "run": "d1_arm2",
+    "rows": [
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 459,
+        "mask": [
+          107,
+          124,
+          97,
+          0,
+          41,
+          0,
+          90,
+          0
+        ],
+        "local_mask": [
+          129,
+          118,
+          92,
+          0,
+          47,
+          0,
+          73,
+          0
+        ],
+        "no_partner": 132,
+        "activator_dead_before_birth": 248,
+        "counterpart_activator_dead": 86,
+        "distinct_signatures": 71,
+        "distinct_actors": 15,
+        "effective_signatures": 9.046373824552363,
+        "top_actor_share": 0.5729847494553377
+      },
+      {
+        "window": [
+          512,
+          1024
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 827,
+        "mask": [
+          345,
+          2,
+          339,
+          0,
+          2,
+          139,
+          0,
+          0
+        ],
+        "local_mask": [
+          362,
+          4,
+          327,
+          0,
+          2,
+          132,
+          0,
+          0
+        ],
+        "no_partner": 247,
+        "activator_dead_before_birth": 488,
+        "counterpart_activator_dead": 219,
+        "distinct_signatures": 98,
+        "distinct_actors": 14,
+        "effective_signatures": 10.366801570339382,
+        "top_actor_share": 0.6396614268440145
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 376,
+        "mask": [
+          126,
+          76,
+          78,
+          0,
+          36,
+          0,
+          60,
+          0
+        ],
+        "local_mask": [
+          136,
+          73,
+          75,
+          0,
+          38,
+          0,
+          54,
+          0
+        ],
+        "no_partner": 125,
+        "activator_dead_before_birth": 208,
+        "counterpart_activator_dead": 75,
+        "distinct_signatures": 98,
+        "distinct_actors": 13,
+        "effective_signatures": 12.826710215931772,
+        "top_actor_share": 0.5851063829787234
+      },
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 590,
+        "mask": [
+          316,
+          6,
+          180,
+          0,
+          5,
+          83,
+          0,
+          0
+        ],
+        "local_mask": [
+          323,
+          8,
+          177,
+          0,
+          5,
+          77,
+          0,
+          0
+        ],
+        "no_partner": 176,
+        "activator_dead_before_birth": 345,
+        "counterpart_activator_dead": 112,
+        "distinct_signatures": 145,
+        "distinct_actors": 19,
+        "effective_signatures": 17.85860865996306,
+        "top_actor_share": 0.6
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "source": 108,
+        "target": 313,
+        "births": 202,
+        "mask": [
+          89,
+          22,
+          46,
+          0,
+          15,
+          0,
+          30,
+          0
+        ],
+        "local_mask": [
+          94,
+          21,
+          43,
+          0,
+          19,
+          0,
+          25,
+          0
+        ],
+        "no_partner": 65,
+        "activator_dead_before_birth": 109,
+        "counterpart_activator_dead": 36,
+        "distinct_signatures": 84,
+        "distinct_actors": 14,
+        "effective_signatures": 18.943361188486538,
+        "top_actor_share": 0.5198019801980198
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "source": 313,
+        "target": 108,
+        "births": 382,
+        "mask": [
+          272,
+          4,
+          81,
+          0,
+          1,
+          24,
+          0,
+          0
+        ],
+        "local_mask": [
+          278,
+          5,
+          76,
+          0,
+          1,
+          22,
+          0,
+          0
+        ],
+        "no_partner": 114,
+        "activator_dead_before_birth": 231,
+        "counterpart_activator_dead": 45,
+        "distinct_signatures": 127,
+        "distinct_actors": 22,
+        "effective_signatures": 30.45158597662771,
+        "top_actor_share": 0.599476439790576
+      }
+    ]
+  }
+]
