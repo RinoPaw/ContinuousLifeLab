@@ -1,0 +1,6309 @@
+{
+  "rows": [
+    {
+      "seed": 260900,
+      "t": 512,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 336,
+          "activation": {
+            "native": 31,
+            "relay_added": 23,
+            "compound_added": 34,
+            "strict": 89,
+            "strict_eligible": 23,
+            "lost_substitution": 19,
+            "union": 65,
+            "reverse_strict_eligible": 19,
+            "native_blocked_compound_available": 27,
+            "both_blocked_compound_available": 16
+          },
+          "assembly": {
+            "native": 25,
+            "relay_added": 21,
+            "compound_added": 24,
+            "strict": 239,
+            "strict_eligible": 14,
+            "lost_substitution": 14,
+            "union": 49,
+            "reverse_strict_eligible": 11,
+            "native_blocked_compound_available": 15,
+            "both_blocked_compound_available": 4
+          }
+        },
+        "incoming": {
+          "n": 336,
+          "activation": {
+            "native": 21,
+            "relay_added": 26,
+            "compound_added": 34,
+            "strict": 91,
+            "strict_eligible": 22,
+            "lost_substitution": 14,
+            "union": 55,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 32,
+            "both_blocked_compound_available": 19
+          },
+          "assembly": {
+            "native": 17,
+            "relay_added": 16,
+            "compound_added": 20,
+            "strict": 248,
+            "strict_eligible": 13,
+            "lost_substitution": 11,
+            "union": 37,
+            "reverse_strict_eligible": 10,
+            "native_blocked_compound_available": 14,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "unlinked": {
+          "n": 1038,
+          "activation": {
+            "native": 81,
+            "relay_added": 72,
+            "compound_added": 113,
+            "strict": 316,
+            "strict_eligible": 79,
+            "lost_substitution": 43,
+            "union": 194,
+            "reverse_strict_eligible": 83,
+            "native_blocked_compound_available": 101,
+            "both_blocked_compound_available": 64
+          },
+          "assembly": {
+            "native": 49,
+            "relay_added": 40,
+            "compound_added": 39,
+            "strict": 781,
+            "strict_eligible": 26,
+            "lost_substitution": 30,
+            "union": 88,
+            "reverse_strict_eligible": 24,
+            "native_blocked_compound_available": 28,
+            "both_blocked_compound_available": 17
+          }
+        }
+      }
+    },
+    {
+      "seed": 260900,
+      "t": 768,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 340,
+          "activation": {
+            "native": 35,
+            "relay_added": 19,
+            "compound_added": 31,
+            "strict": 114,
+            "strict_eligible": 26,
+            "lost_substitution": 18,
+            "union": 66,
+            "reverse_strict_eligible": 26,
+            "native_blocked_compound_available": 26,
+            "both_blocked_compound_available": 19
+          },
+          "assembly": {
+            "native": 16,
+            "relay_added": 12,
+            "compound_added": 17,
+            "strict": 278,
+            "strict_eligible": 12,
+            "lost_substitution": 9,
+            "union": 33,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "incoming": {
+          "n": 340,
+          "activation": {
+            "native": 23,
+            "relay_added": 31,
+            "compound_added": 41,
+            "strict": 112,
+            "strict_eligible": 27,
+            "lost_substitution": 13,
+            "union": 64,
+            "reverse_strict_eligible": 29,
+            "native_blocked_compound_available": 40,
+            "both_blocked_compound_available": 24
+          },
+          "assembly": {
+            "native": 25,
+            "relay_added": 8,
+            "compound_added": 17,
+            "strict": 269,
+            "strict_eligible": 14,
+            "lost_substitution": 16,
+            "union": 42,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "unlinked": {
+          "n": 1100,
+          "activation": {
+            "native": 90,
+            "relay_added": 100,
+            "compound_added": 112,
+            "strict": 348,
+            "strict_eligible": 73,
+            "lost_substitution": 45,
+            "union": 202,
+            "reverse_strict_eligible": 68,
+            "native_blocked_compound_available": 105,
+            "both_blocked_compound_available": 62
+          },
+          "assembly": {
+            "native": 40,
+            "relay_added": 50,
+            "compound_added": 48,
+            "strict": 875,
+            "strict_eligible": 29,
+            "lost_substitution": 22,
+            "union": 88,
+            "reverse_strict_eligible": 37,
+            "native_blocked_compound_available": 40,
+            "both_blocked_compound_available": 22
+          }
+        }
+      }
+    },
+    {
+      "seed": 260900,
+      "t": 768,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 349,
+          "activation": {
+            "native": 24,
+            "relay_added": 23,
+            "compound_added": 38,
+            "strict": 118,
+            "strict_eligible": 29,
+            "lost_substitution": 13,
+            "union": 62,
+            "reverse_strict_eligible": 30,
+            "native_blocked_compound_available": 34,
+            "both_blocked_compound_available": 24
+          },
+          "assembly": {
+            "native": 22,
+            "relay_added": 16,
+            "compound_added": 14,
+            "strict": 301,
+            "strict_eligible": 8,
+            "lost_substitution": 15,
+            "union": 36,
+            "reverse_strict_eligible": 8,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 5
+          }
+        },
+        "incoming": {
+          "n": 349,
+          "activation": {
+            "native": 26,
+            "relay_added": 27,
+            "compound_added": 38,
+            "strict": 117,
+            "strict_eligible": 28,
+            "lost_substitution": 14,
+            "union": 64,
+            "reverse_strict_eligible": 26,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 25
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 13,
+            "compound_added": 20,
+            "strict": 300,
+            "strict_eligible": 14,
+            "lost_substitution": 10,
+            "union": 35,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 18,
+            "both_blocked_compound_available": 11
+          }
+        },
+        "unlinked": {
+          "n": 1072,
+          "activation": {
+            "native": 79,
+            "relay_added": 82,
+            "compound_added": 110,
+            "strict": 370,
+            "strict_eligible": 82,
+            "lost_substitution": 35,
+            "union": 189,
+            "reverse_strict_eligible": 76,
+            "native_blocked_compound_available": 105,
+            "both_blocked_compound_available": 75
+          },
+          "assembly": {
+            "native": 46,
+            "relay_added": 30,
+            "compound_added": 46,
+            "strict": 989,
+            "strict_eligible": 30,
+            "lost_substitution": 25,
+            "union": 92,
+            "reverse_strict_eligible": 32,
+            "native_blocked_compound_available": 34,
+            "both_blocked_compound_available": 21
+          }
+        }
+      }
+    },
+    {
+      "seed": 260900,
+      "t": 768,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 327,
+          "activation": {
+            "native": 23,
+            "relay_added": 25,
+            "compound_added": 30,
+            "strict": 106,
+            "strict_eligible": 24,
+            "lost_substitution": 14,
+            "union": 53,
+            "reverse_strict_eligible": 17,
+            "native_blocked_compound_available": 27,
+            "both_blocked_compound_available": 21
+          },
+          "assembly": {
+            "native": 18,
+            "relay_added": 14,
+            "compound_added": 12,
+            "strict": 280,
+            "strict_eligible": 6,
+            "lost_substitution": 11,
+            "union": 30,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 5
+          }
+        },
+        "incoming": {
+          "n": 327,
+          "activation": {
+            "native": 23,
+            "relay_added": 27,
+            "compound_added": 36,
+            "strict": 103,
+            "strict_eligible": 26,
+            "lost_substitution": 11,
+            "union": 59,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 24
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 12,
+            "compound_added": 13,
+            "strict": 275,
+            "strict_eligible": 7,
+            "lost_substitution": 8,
+            "union": 28,
+            "reverse_strict_eligible": 8,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "unlinked": {
+          "n": 1122,
+          "activation": {
+            "native": 77,
+            "relay_added": 95,
+            "compound_added": 133,
+            "strict": 338,
+            "strict_eligible": 80,
+            "lost_substitution": 33,
+            "union": 210,
+            "reverse_strict_eligible": 82,
+            "native_blocked_compound_available": 127,
+            "both_blocked_compound_available": 71
+          },
+          "assembly": {
+            "native": 61,
+            "relay_added": 38,
+            "compound_added": 35,
+            "strict": 907,
+            "strict_eligible": 19,
+            "lost_substitution": 38,
+            "union": 96,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 29,
+            "both_blocked_compound_available": 15
+          }
+        }
+      }
+    },
+    {
+      "seed": 260900,
+      "t": 1024,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 368,
+          "activation": {
+            "native": 28,
+            "relay_added": 27,
+            "compound_added": 37,
+            "strict": 130,
+            "strict_eligible": 28,
+            "lost_substitution": 15,
+            "union": 65,
+            "reverse_strict_eligible": 32,
+            "native_blocked_compound_available": 34,
+            "both_blocked_compound_available": 22
+          },
+          "assembly": {
+            "native": 29,
+            "relay_added": 12,
+            "compound_added": 9,
+            "strict": 349,
+            "strict_eligible": 7,
+            "lost_substitution": 18,
+            "union": 38,
+            "reverse_strict_eligible": 6,
+            "native_blocked_compound_available": 6,
+            "both_blocked_compound_available": 5
+          }
+        },
+        "incoming": {
+          "n": 368,
+          "activation": {
+            "native": 29,
+            "relay_added": 29,
+            "compound_added": 45,
+            "strict": 130,
+            "strict_eligible": 32,
+            "lost_substitution": 13,
+            "union": 74,
+            "reverse_strict_eligible": 24,
+            "native_blocked_compound_available": 44,
+            "both_blocked_compound_available": 29
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 24,
+            "compound_added": 24,
+            "strict": 332,
+            "strict_eligible": 17,
+            "lost_substitution": 8,
+            "union": 39,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 16,
+            "both_blocked_compound_available": 10
+          }
+        },
+        "unlinked": {
+          "n": 1210,
+          "activation": {
+            "native": 103,
+            "relay_added": 105,
+            "compound_added": 130,
+            "strict": 407,
+            "strict_eligible": 84,
+            "lost_substitution": 71,
+            "union": 233,
+            "reverse_strict_eligible": 80,
+            "native_blocked_compound_available": 113,
+            "both_blocked_compound_available": 69
+          },
+          "assembly": {
+            "native": 47,
+            "relay_added": 44,
+            "compound_added": 47,
+            "strict": 1043,
+            "strict_eligible": 29,
+            "lost_substitution": 31,
+            "union": 94,
+            "reverse_strict_eligible": 27,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 20
+          }
+        }
+      }
+    },
+    {
+      "seed": 260900,
+      "t": 1024,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 371,
+          "activation": {
+            "native": 17,
+            "relay_added": 25,
+            "compound_added": 43,
+            "strict": 124,
+            "strict_eligible": 30,
+            "lost_substitution": 12,
+            "union": 60,
+            "reverse_strict_eligible": 30,
+            "native_blocked_compound_available": 40,
+            "both_blocked_compound_available": 28
+          },
+          "assembly": {
+            "native": 16,
+            "relay_added": 17,
+            "compound_added": 19,
+            "strict": 339,
+            "strict_eligible": 12,
+            "lost_substitution": 11,
+            "union": 35,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "incoming": {
+          "n": 371,
+          "activation": {
+            "native": 27,
+            "relay_added": 29,
+            "compound_added": 38,
+            "strict": 126,
+            "strict_eligible": 27,
+            "lost_substitution": 20,
+            "union": 65,
+            "reverse_strict_eligible": 29,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 22
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 12,
+            "compound_added": 18,
+            "strict": 346,
+            "strict_eligible": 13,
+            "lost_substitution": 7,
+            "union": 33,
+            "reverse_strict_eligible": 12,
+            "native_blocked_compound_available": 14,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "unlinked": {
+          "n": 1218,
+          "activation": {
+            "native": 76,
+            "relay_added": 100,
+            "compound_added": 123,
+            "strict": 437,
+            "strict_eligible": 88,
+            "lost_substitution": 48,
+            "union": 199,
+            "reverse_strict_eligible": 96,
+            "native_blocked_compound_available": 116,
+            "both_blocked_compound_available": 70
+          },
+          "assembly": {
+            "native": 51,
+            "relay_added": 43,
+            "compound_added": 59,
+            "strict": 1162,
+            "strict_eligible": 39,
+            "lost_substitution": 33,
+            "union": 110,
+            "reverse_strict_eligible": 27,
+            "native_blocked_compound_available": 44,
+            "both_blocked_compound_available": 26
+          }
+        }
+      }
+    },
+    {
+      "seed": 260900,
+      "t": 1024,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 351,
+          "activation": {
+            "native": 21,
+            "relay_added": 23,
+            "compound_added": 31,
+            "strict": 114,
+            "strict_eligible": 22,
+            "lost_substitution": 12,
+            "union": 52,
+            "reverse_strict_eligible": 24,
+            "native_blocked_compound_available": 30,
+            "both_blocked_compound_available": 20
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 12,
+            "compound_added": 18,
+            "strict": 306,
+            "strict_eligible": 11,
+            "lost_substitution": 8,
+            "union": 33,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 15,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "incoming": {
+          "n": 351,
+          "activation": {
+            "native": 30,
+            "relay_added": 27,
+            "compound_added": 40,
+            "strict": 119,
+            "strict_eligible": 28,
+            "lost_substitution": 12,
+            "union": 70,
+            "reverse_strict_eligible": 20,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 23
+          },
+          "assembly": {
+            "native": 20,
+            "relay_added": 12,
+            "compound_added": 16,
+            "strict": 302,
+            "strict_eligible": 12,
+            "lost_substitution": 12,
+            "union": 36,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "unlinked": {
+          "n": 1094,
+          "activation": {
+            "native": 71,
+            "relay_added": 87,
+            "compound_added": 86,
+            "strict": 347,
+            "strict_eligible": 59,
+            "lost_substitution": 44,
+            "union": 157,
+            "reverse_strict_eligible": 59,
+            "native_blocked_compound_available": 80,
+            "both_blocked_compound_available": 42
+          },
+          "assembly": {
+            "native": 55,
+            "relay_added": 22,
+            "compound_added": 36,
+            "strict": 957,
+            "strict_eligible": 26,
+            "lost_substitution": 28,
+            "union": 91,
+            "reverse_strict_eligible": 21,
+            "native_blocked_compound_available": 25,
+            "both_blocked_compound_available": 16
+          }
+        }
+      }
+    },
+    {
+      "seed": 260901,
+      "t": 512,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 351,
+          "activation": {
+            "native": 20,
+            "relay_added": 17,
+            "compound_added": 19,
+            "strict": 85,
+            "strict_eligible": 14,
+            "lost_substitution": 6,
+            "union": 39,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 17,
+            "both_blocked_compound_available": 11
+          },
+          "assembly": {
+            "native": 20,
+            "relay_added": 11,
+            "compound_added": 5,
+            "strict": 259,
+            "strict_eligible": 1,
+            "lost_substitution": 9,
+            "union": 25,
+            "reverse_strict_eligible": 2,
+            "native_blocked_compound_available": 5,
+            "both_blocked_compound_available": 1
+          }
+        },
+        "incoming": {
+          "n": 351,
+          "activation": {
+            "native": 35,
+            "relay_added": 26,
+            "compound_added": 30,
+            "strict": 90,
+            "strict_eligible": 21,
+            "lost_substitution": 14,
+            "union": 65,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 25,
+            "both_blocked_compound_available": 16
+          },
+          "assembly": {
+            "native": 10,
+            "relay_added": 16,
+            "compound_added": 9,
+            "strict": 254,
+            "strict_eligible": 4,
+            "lost_substitution": 5,
+            "union": 19,
+            "reverse_strict_eligible": 6,
+            "native_blocked_compound_available": 9,
+            "both_blocked_compound_available": 4
+          }
+        },
+        "unlinked": {
+          "n": 1116,
+          "activation": {
+            "native": 79,
+            "relay_added": 91,
+            "compound_added": 108,
+            "strict": 287,
+            "strict_eligible": 59,
+            "lost_substitution": 38,
+            "union": 187,
+            "reverse_strict_eligible": 61,
+            "native_blocked_compound_available": 100,
+            "both_blocked_compound_available": 54
+          },
+          "assembly": {
+            "native": 46,
+            "relay_added": 47,
+            "compound_added": 51,
+            "strict": 886,
+            "strict_eligible": 31,
+            "lost_substitution": 27,
+            "union": 97,
+            "reverse_strict_eligible": 35,
+            "native_blocked_compound_available": 40,
+            "both_blocked_compound_available": 18
+          }
+        }
+      }
+    },
+    {
+      "seed": 260901,
+      "t": 768,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 336,
+          "activation": {
+            "native": 16,
+            "relay_added": 21,
+            "compound_added": 31,
+            "strict": 104,
+            "strict_eligible": 22,
+            "lost_substitution": 10,
+            "union": 47,
+            "reverse_strict_eligible": 17,
+            "native_blocked_compound_available": 29,
+            "both_blocked_compound_available": 20
+          },
+          "assembly": {
+            "native": 13,
+            "relay_added": 17,
+            "compound_added": 16,
+            "strict": 283,
+            "strict_eligible": 12,
+            "lost_substitution": 5,
+            "union": 29,
+            "reverse_strict_eligible": 11,
+            "native_blocked_compound_available": 14,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "incoming": {
+          "n": 336,
+          "activation": {
+            "native": 21,
+            "relay_added": 22,
+            "compound_added": 29,
+            "strict": 99,
+            "strict_eligible": 20,
+            "lost_substitution": 9,
+            "union": 50,
+            "reverse_strict_eligible": 20,
+            "native_blocked_compound_available": 27,
+            "both_blocked_compound_available": 18
+          },
+          "assembly": {
+            "native": 13,
+            "relay_added": 11,
+            "compound_added": 8,
+            "strict": 282,
+            "strict_eligible": 4,
+            "lost_substitution": 7,
+            "union": 21,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 8,
+            "both_blocked_compound_available": 3
+          }
+        },
+        "unlinked": {
+          "n": 1114,
+          "activation": {
+            "native": 75,
+            "relay_added": 83,
+            "compound_added": 101,
+            "strict": 344,
+            "strict_eligible": 70,
+            "lost_substitution": 35,
+            "union": 176,
+            "reverse_strict_eligible": 71,
+            "native_blocked_compound_available": 94,
+            "both_blocked_compound_available": 59
+          },
+          "assembly": {
+            "native": 58,
+            "relay_added": 52,
+            "compound_added": 50,
+            "strict": 954,
+            "strict_eligible": 35,
+            "lost_substitution": 39,
+            "union": 108,
+            "reverse_strict_eligible": 28,
+            "native_blocked_compound_available": 37,
+            "both_blocked_compound_available": 23
+          }
+        }
+      }
+    },
+    {
+      "seed": 260901,
+      "t": 768,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 376,
+          "activation": {
+            "native": 27,
+            "relay_added": 30,
+            "compound_added": 26,
+            "strict": 121,
+            "strict_eligible": 12,
+            "lost_substitution": 19,
+            "union": 53,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 24,
+            "both_blocked_compound_available": 10
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 14,
+            "compound_added": 18,
+            "strict": 321,
+            "strict_eligible": 9,
+            "lost_substitution": 8,
+            "union": 33,
+            "reverse_strict_eligible": 8,
+            "native_blocked_compound_available": 15,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "incoming": {
+          "n": 376,
+          "activation": {
+            "native": 23,
+            "relay_added": 30,
+            "compound_added": 42,
+            "strict": 123,
+            "strict_eligible": 32,
+            "lost_substitution": 10,
+            "union": 65,
+            "reverse_strict_eligible": 33,
+            "native_blocked_compound_available": 39,
+            "both_blocked_compound_available": 27
+          },
+          "assembly": {
+            "native": 12,
+            "relay_added": 23,
+            "compound_added": 17,
+            "strict": 339,
+            "strict_eligible": 10,
+            "lost_substitution": 7,
+            "union": 29,
+            "reverse_strict_eligible": 12,
+            "native_blocked_compound_available": 14,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "unlinked": {
+          "n": 1184,
+          "activation": {
+            "native": 64,
+            "relay_added": 86,
+            "compound_added": 115,
+            "strict": 377,
+            "strict_eligible": 81,
+            "lost_substitution": 36,
+            "union": 179,
+            "reverse_strict_eligible": 80,
+            "native_blocked_compound_available": 106,
+            "both_blocked_compound_available": 67
+          },
+          "assembly": {
+            "native": 35,
+            "relay_added": 41,
+            "compound_added": 51,
+            "strict": 1097,
+            "strict_eligible": 33,
+            "lost_substitution": 21,
+            "union": 86,
+            "reverse_strict_eligible": 36,
+            "native_blocked_compound_available": 44,
+            "both_blocked_compound_available": 27
+          }
+        }
+      }
+    },
+    {
+      "seed": 260901,
+      "t": 768,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 370,
+          "activation": {
+            "native": 18,
+            "relay_added": 21,
+            "compound_added": 26,
+            "strict": 126,
+            "strict_eligible": 17,
+            "lost_substitution": 14,
+            "union": 44,
+            "reverse_strict_eligible": 20,
+            "native_blocked_compound_available": 24,
+            "both_blocked_compound_available": 13
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 13,
+            "compound_added": 15,
+            "strict": 346,
+            "strict_eligible": 12,
+            "lost_substitution": 7,
+            "union": 30,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 11,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "incoming": {
+          "n": 370,
+          "activation": {
+            "native": 25,
+            "relay_added": 18,
+            "compound_added": 33,
+            "strict": 117,
+            "strict_eligible": 25,
+            "lost_substitution": 17,
+            "union": 58,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 28,
+            "both_blocked_compound_available": 18
+          },
+          "assembly": {
+            "native": 16,
+            "relay_added": 16,
+            "compound_added": 17,
+            "strict": 342,
+            "strict_eligible": 11,
+            "lost_substitution": 10,
+            "union": 33,
+            "reverse_strict_eligible": 9,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "unlinked": {
+          "n": 1216,
+          "activation": {
+            "native": 52,
+            "relay_added": 79,
+            "compound_added": 114,
+            "strict": 365,
+            "strict_eligible": 74,
+            "lost_substitution": 22,
+            "union": 166,
+            "reverse_strict_eligible": 73,
+            "native_blocked_compound_available": 109,
+            "both_blocked_compound_available": 67
+          },
+          "assembly": {
+            "native": 41,
+            "relay_added": 41,
+            "compound_added": 41,
+            "strict": 1052,
+            "strict_eligible": 25,
+            "lost_substitution": 24,
+            "union": 82,
+            "reverse_strict_eligible": 32,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 18
+          }
+        }
+      }
+    },
+    {
+      "seed": 260901,
+      "t": 1024,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 359,
+          "activation": {
+            "native": 27,
+            "relay_added": 20,
+            "compound_added": 35,
+            "strict": 147,
+            "strict_eligible": 26,
+            "lost_substitution": 17,
+            "union": 62,
+            "reverse_strict_eligible": 15,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 24
+          },
+          "assembly": {
+            "native": 12,
+            "relay_added": 13,
+            "compound_added": 22,
+            "strict": 331,
+            "strict_eligible": 15,
+            "lost_substitution": 5,
+            "union": 34,
+            "reverse_strict_eligible": 19,
+            "native_blocked_compound_available": 16,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "incoming": {
+          "n": 359,
+          "activation": {
+            "native": 23,
+            "relay_added": 32,
+            "compound_added": 41,
+            "strict": 135,
+            "strict_eligible": 28,
+            "lost_substitution": 16,
+            "union": 64,
+            "reverse_strict_eligible": 38,
+            "native_blocked_compound_available": 39,
+            "both_blocked_compound_available": 21
+          },
+          "assembly": {
+            "native": 17,
+            "relay_added": 9,
+            "compound_added": 19,
+            "strict": 351,
+            "strict_eligible": 15,
+            "lost_substitution": 14,
+            "union": 36,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "unlinked": {
+          "n": 1086,
+          "activation": {
+            "native": 69,
+            "relay_added": 111,
+            "compound_added": 108,
+            "strict": 374,
+            "strict_eligible": 61,
+            "lost_substitution": 40,
+            "union": 177,
+            "reverse_strict_eligible": 72,
+            "native_blocked_compound_available": 101,
+            "both_blocked_compound_available": 53
+          },
+          "assembly": {
+            "native": 39,
+            "relay_added": 44,
+            "compound_added": 44,
+            "strict": 999,
+            "strict_eligible": 26,
+            "lost_substitution": 26,
+            "union": 83,
+            "reverse_strict_eligible": 29,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 18
+          }
+        }
+      }
+    },
+    {
+      "seed": 260901,
+      "t": 1024,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 357,
+          "activation": {
+            "native": 34,
+            "relay_added": 28,
+            "compound_added": 33,
+            "strict": 122,
+            "strict_eligible": 26,
+            "lost_substitution": 21,
+            "union": 67,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 30,
+            "both_blocked_compound_available": 18
+          },
+          "assembly": {
+            "native": 16,
+            "relay_added": 20,
+            "compound_added": 21,
+            "strict": 315,
+            "strict_eligible": 15,
+            "lost_substitution": 10,
+            "union": 37,
+            "reverse_strict_eligible": 11,
+            "native_blocked_compound_available": 16,
+            "both_blocked_compound_available": 10
+          }
+        },
+        "incoming": {
+          "n": 357,
+          "activation": {
+            "native": 29,
+            "relay_added": 33,
+            "compound_added": 34,
+            "strict": 128,
+            "strict_eligible": 27,
+            "lost_substitution": 20,
+            "union": 63,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 32,
+            "both_blocked_compound_available": 21
+          },
+          "assembly": {
+            "native": 10,
+            "relay_added": 8,
+            "compound_added": 8,
+            "strict": 304,
+            "strict_eligible": 6,
+            "lost_substitution": 6,
+            "union": 18,
+            "reverse_strict_eligible": 8,
+            "native_blocked_compound_available": 7,
+            "both_blocked_compound_available": 5
+          }
+        },
+        "unlinked": {
+          "n": 1132,
+          "activation": {
+            "native": 85,
+            "relay_added": 102,
+            "compound_added": 118,
+            "strict": 388,
+            "strict_eligible": 75,
+            "lost_substitution": 44,
+            "union": 203,
+            "reverse_strict_eligible": 75,
+            "native_blocked_compound_available": 105,
+            "both_blocked_compound_available": 62
+          },
+          "assembly": {
+            "native": 48,
+            "relay_added": 45,
+            "compound_added": 54,
+            "strict": 1027,
+            "strict_eligible": 32,
+            "lost_substitution": 29,
+            "union": 102,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 37,
+            "both_blocked_compound_available": 21
+          }
+        }
+      }
+    },
+    {
+      "seed": 260901,
+      "t": 1024,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 380,
+          "activation": {
+            "native": 16,
+            "relay_added": 31,
+            "compound_added": 34,
+            "strict": 121,
+            "strict_eligible": 17,
+            "lost_substitution": 11,
+            "union": 50,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 16
+          },
+          "assembly": {
+            "native": 18,
+            "relay_added": 13,
+            "compound_added": 13,
+            "strict": 355,
+            "strict_eligible": 8,
+            "lost_substitution": 9,
+            "union": 31,
+            "reverse_strict_eligible": 8,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "incoming": {
+          "n": 380,
+          "activation": {
+            "native": 21,
+            "relay_added": 25,
+            "compound_added": 33,
+            "strict": 128,
+            "strict_eligible": 20,
+            "lost_substitution": 14,
+            "union": 54,
+            "reverse_strict_eligible": 27,
+            "native_blocked_compound_available": 31,
+            "both_blocked_compound_available": 17
+          },
+          "assembly": {
+            "native": 9,
+            "relay_added": 16,
+            "compound_added": 17,
+            "strict": 348,
+            "strict_eligible": 9,
+            "lost_substitution": 6,
+            "union": 26,
+            "reverse_strict_eligible": 9,
+            "native_blocked_compound_available": 14,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "unlinked": {
+          "n": 1272,
+          "activation": {
+            "native": 81,
+            "relay_added": 76,
+            "compound_added": 102,
+            "strict": 404,
+            "strict_eligible": 72,
+            "lost_substitution": 44,
+            "union": 183,
+            "reverse_strict_eligible": 82,
+            "native_blocked_compound_available": 98,
+            "both_blocked_compound_available": 63
+          },
+          "assembly": {
+            "native": 48,
+            "relay_added": 36,
+            "compound_added": 49,
+            "strict": 1170,
+            "strict_eligible": 38,
+            "lost_substitution": 28,
+            "union": 97,
+            "reverse_strict_eligible": 39,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 26
+          }
+        }
+      }
+    },
+    {
+      "seed": 260902,
+      "t": 512,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 346,
+          "activation": {
+            "native": 17,
+            "relay_added": 27,
+            "compound_added": 34,
+            "strict": 85,
+            "strict_eligible": 20,
+            "lost_substitution": 6,
+            "union": 51,
+            "reverse_strict_eligible": 15,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 16
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 14,
+            "compound_added": 13,
+            "strict": 245,
+            "strict_eligible": 8,
+            "lost_substitution": 4,
+            "union": 27,
+            "reverse_strict_eligible": 8,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "incoming": {
+          "n": 346,
+          "activation": {
+            "native": 18,
+            "relay_added": 23,
+            "compound_added": 25,
+            "strict": 81,
+            "strict_eligible": 13,
+            "lost_substitution": 6,
+            "union": 43,
+            "reverse_strict_eligible": 21,
+            "native_blocked_compound_available": 24,
+            "both_blocked_compound_available": 11
+          },
+          "assembly": {
+            "native": 18,
+            "relay_added": 16,
+            "compound_added": 17,
+            "strict": 241,
+            "strict_eligible": 7,
+            "lost_substitution": 9,
+            "union": 35,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 15,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "unlinked": {
+          "n": 1058,
+          "activation": {
+            "native": 86,
+            "relay_added": 68,
+            "compound_added": 90,
+            "strict": 276,
+            "strict_eligible": 57,
+            "lost_substitution": 48,
+            "union": 176,
+            "reverse_strict_eligible": 52,
+            "native_blocked_compound_available": 84,
+            "both_blocked_compound_available": 48
+          },
+          "assembly": {
+            "native": 46,
+            "relay_added": 38,
+            "compound_added": 39,
+            "strict": 773,
+            "strict_eligible": 21,
+            "lost_substitution": 29,
+            "union": 85,
+            "reverse_strict_eligible": 19,
+            "native_blocked_compound_available": 27,
+            "both_blocked_compound_available": 11
+          }
+        }
+      }
+    },
+    {
+      "seed": 260902,
+      "t": 768,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 342,
+          "activation": {
+            "native": 27,
+            "relay_added": 29,
+            "compound_added": 35,
+            "strict": 100,
+            "strict_eligible": 24,
+            "lost_substitution": 12,
+            "union": 62,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 35,
+            "both_blocked_compound_available": 22
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 11,
+            "compound_added": 16,
+            "strict": 263,
+            "strict_eligible": 13,
+            "lost_substitution": 7,
+            "union": 30,
+            "reverse_strict_eligible": 10,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 10
+          }
+        },
+        "incoming": {
+          "n": 342,
+          "activation": {
+            "native": 15,
+            "relay_added": 28,
+            "compound_added": 37,
+            "strict": 97,
+            "strict_eligible": 23,
+            "lost_substitution": 7,
+            "union": 52,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 20
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 20,
+            "compound_added": 29,
+            "strict": 261,
+            "strict_eligible": 22,
+            "lost_substitution": 9,
+            "union": 43,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 22,
+            "both_blocked_compound_available": 13
+          }
+        },
+        "unlinked": {
+          "n": 1042,
+          "activation": {
+            "native": 84,
+            "relay_added": 85,
+            "compound_added": 99,
+            "strict": 346,
+            "strict_eligible": 70,
+            "lost_substitution": 48,
+            "union": 183,
+            "reverse_strict_eligible": 64,
+            "native_blocked_compound_available": 89,
+            "both_blocked_compound_available": 53
+          },
+          "assembly": {
+            "native": 41,
+            "relay_added": 43,
+            "compound_added": 47,
+            "strict": 854,
+            "strict_eligible": 36,
+            "lost_substitution": 23,
+            "union": 88,
+            "reverse_strict_eligible": 33,
+            "native_blocked_compound_available": 42,
+            "both_blocked_compound_available": 30
+          }
+        }
+      }
+    },
+    {
+      "seed": 260902,
+      "t": 768,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 359,
+          "activation": {
+            "native": 23,
+            "relay_added": 25,
+            "compound_added": 39,
+            "strict": 108,
+            "strict_eligible": 28,
+            "lost_substitution": 12,
+            "union": 62,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 35,
+            "both_blocked_compound_available": 24
+          },
+          "assembly": {
+            "native": 21,
+            "relay_added": 16,
+            "compound_added": 11,
+            "strict": 282,
+            "strict_eligible": 4,
+            "lost_substitution": 14,
+            "union": 32,
+            "reverse_strict_eligible": 10,
+            "native_blocked_compound_available": 7,
+            "both_blocked_compound_available": 2
+          }
+        },
+        "incoming": {
+          "n": 359,
+          "activation": {
+            "native": 23,
+            "relay_added": 29,
+            "compound_added": 41,
+            "strict": 108,
+            "strict_eligible": 28,
+            "lost_substitution": 10,
+            "union": 64,
+            "reverse_strict_eligible": 28,
+            "native_blocked_compound_available": 34,
+            "both_blocked_compound_available": 21
+          },
+          "assembly": {
+            "native": 11,
+            "relay_added": 14,
+            "compound_added": 15,
+            "strict": 290,
+            "strict_eligible": 12,
+            "lost_substitution": 6,
+            "union": 26,
+            "reverse_strict_eligible": 12,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "unlinked": {
+          "n": 1162,
+          "activation": {
+            "native": 78,
+            "relay_added": 73,
+            "compound_added": 93,
+            "strict": 310,
+            "strict_eligible": 58,
+            "lost_substitution": 34,
+            "union": 171,
+            "reverse_strict_eligible": 56,
+            "native_blocked_compound_available": 87,
+            "both_blocked_compound_available": 49
+          },
+          "assembly": {
+            "native": 36,
+            "relay_added": 30,
+            "compound_added": 37,
+            "strict": 901,
+            "strict_eligible": 25,
+            "lost_substitution": 20,
+            "union": 73,
+            "reverse_strict_eligible": 16,
+            "native_blocked_compound_available": 31,
+            "both_blocked_compound_available": 16
+          }
+        }
+      }
+    },
+    {
+      "seed": 260902,
+      "t": 768,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 351,
+          "activation": {
+            "native": 18,
+            "relay_added": 17,
+            "compound_added": 22,
+            "strict": 97,
+            "strict_eligible": 16,
+            "lost_substitution": 8,
+            "union": 40,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 21,
+            "both_blocked_compound_available": 13
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 15,
+            "compound_added": 12,
+            "strict": 237,
+            "strict_eligible": 5,
+            "lost_substitution": 8,
+            "union": 27,
+            "reverse_strict_eligible": 4,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 4
+          }
+        },
+        "incoming": {
+          "n": 351,
+          "activation": {
+            "native": 22,
+            "relay_added": 27,
+            "compound_added": 39,
+            "strict": 104,
+            "strict_eligible": 29,
+            "lost_substitution": 13,
+            "union": 61,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 23
+          },
+          "assembly": {
+            "native": 16,
+            "relay_added": 15,
+            "compound_added": 12,
+            "strict": 245,
+            "strict_eligible": 8,
+            "lost_substitution": 11,
+            "union": 28,
+            "reverse_strict_eligible": 5,
+            "native_blocked_compound_available": 8,
+            "both_blocked_compound_available": 4
+          }
+        },
+        "unlinked": {
+          "n": 1106,
+          "activation": {
+            "native": 65,
+            "relay_added": 67,
+            "compound_added": 104,
+            "strict": 370,
+            "strict_eligible": 64,
+            "lost_substitution": 39,
+            "union": 169,
+            "reverse_strict_eligible": 63,
+            "native_blocked_compound_available": 97,
+            "both_blocked_compound_available": 57
+          },
+          "assembly": {
+            "native": 36,
+            "relay_added": 35,
+            "compound_added": 41,
+            "strict": 934,
+            "strict_eligible": 28,
+            "lost_substitution": 20,
+            "union": 77,
+            "reverse_strict_eligible": 29,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 22
+          }
+        }
+      }
+    },
+    {
+      "seed": 260902,
+      "t": 1024,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 346,
+          "activation": {
+            "native": 29,
+            "relay_added": 28,
+            "compound_added": 41,
+            "strict": 115,
+            "strict_eligible": 25,
+            "lost_substitution": 18,
+            "union": 70,
+            "reverse_strict_eligible": 30,
+            "native_blocked_compound_available": 37,
+            "both_blocked_compound_available": 23
+          },
+          "assembly": {
+            "native": 6,
+            "relay_added": 18,
+            "compound_added": 21,
+            "strict": 301,
+            "strict_eligible": 15,
+            "lost_substitution": 4,
+            "union": 27,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 18,
+            "both_blocked_compound_available": 11
+          }
+        },
+        "incoming": {
+          "n": 346,
+          "activation": {
+            "native": 27,
+            "relay_added": 35,
+            "compound_added": 39,
+            "strict": 122,
+            "strict_eligible": 27,
+            "lost_substitution": 16,
+            "union": 66,
+            "reverse_strict_eligible": 26,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 24
+          },
+          "assembly": {
+            "native": 16,
+            "relay_added": 13,
+            "compound_added": 16,
+            "strict": 300,
+            "strict_eligible": 13,
+            "lost_substitution": 10,
+            "union": 32,
+            "reverse_strict_eligible": 10,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "unlinked": {
+          "n": 1114,
+          "activation": {
+            "native": 77,
+            "relay_added": 83,
+            "compound_added": 120,
+            "strict": 420,
+            "strict_eligible": 87,
+            "lost_substitution": 49,
+            "union": 197,
+            "reverse_strict_eligible": 90,
+            "native_blocked_compound_available": 112,
+            "both_blocked_compound_available": 77
+          },
+          "assembly": {
+            "native": 37,
+            "relay_added": 33,
+            "compound_added": 35,
+            "strict": 1013,
+            "strict_eligible": 30,
+            "lost_substitution": 26,
+            "union": 72,
+            "reverse_strict_eligible": 28,
+            "native_blocked_compound_available": 26,
+            "both_blocked_compound_available": 19
+          }
+        }
+      }
+    },
+    {
+      "seed": 260902,
+      "t": 1024,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 355,
+          "activation": {
+            "native": 24,
+            "relay_added": 36,
+            "compound_added": 40,
+            "strict": 127,
+            "strict_eligible": 27,
+            "lost_substitution": 12,
+            "union": 64,
+            "reverse_strict_eligible": 34,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 22
+          },
+          "assembly": {
+            "native": 11,
+            "relay_added": 17,
+            "compound_added": 13,
+            "strict": 311,
+            "strict_eligible": 8,
+            "lost_substitution": 6,
+            "union": 24,
+            "reverse_strict_eligible": 9,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 4
+          }
+        },
+        "incoming": {
+          "n": 355,
+          "activation": {
+            "native": 28,
+            "relay_added": 24,
+            "compound_added": 49,
+            "strict": 136,
+            "strict_eligible": 37,
+            "lost_substitution": 15,
+            "union": 77,
+            "reverse_strict_eligible": 31,
+            "native_blocked_compound_available": 46,
+            "both_blocked_compound_available": 30
+          },
+          "assembly": {
+            "native": 19,
+            "relay_added": 11,
+            "compound_added": 20,
+            "strict": 321,
+            "strict_eligible": 13,
+            "lost_substitution": 12,
+            "union": 39,
+            "reverse_strict_eligible": 9,
+            "native_blocked_compound_available": 17,
+            "both_blocked_compound_available": 11
+          }
+        },
+        "unlinked": {
+          "n": 1076,
+          "activation": {
+            "native": 68,
+            "relay_added": 74,
+            "compound_added": 102,
+            "strict": 376,
+            "strict_eligible": 67,
+            "lost_substitution": 44,
+            "union": 170,
+            "reverse_strict_eligible": 71,
+            "native_blocked_compound_available": 95,
+            "both_blocked_compound_available": 59
+          },
+          "assembly": {
+            "native": 43,
+            "relay_added": 35,
+            "compound_added": 37,
+            "strict": 966,
+            "strict_eligible": 19,
+            "lost_substitution": 33,
+            "union": 80,
+            "reverse_strict_eligible": 21,
+            "native_blocked_compound_available": 29,
+            "both_blocked_compound_available": 16
+          }
+        }
+      }
+    },
+    {
+      "seed": 260902,
+      "t": 1024,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 347,
+          "activation": {
+            "native": 20,
+            "relay_added": 17,
+            "compound_added": 20,
+            "strict": 120,
+            "strict_eligible": 12,
+            "lost_substitution": 13,
+            "union": 40,
+            "reverse_strict_eligible": 11,
+            "native_blocked_compound_available": 18,
+            "both_blocked_compound_available": 9
+          },
+          "assembly": {
+            "native": 7,
+            "relay_added": 13,
+            "compound_added": 13,
+            "strict": 270,
+            "strict_eligible": 4,
+            "lost_substitution": 3,
+            "union": 20,
+            "reverse_strict_eligible": 3,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 3
+          }
+        },
+        "incoming": {
+          "n": 347,
+          "activation": {
+            "native": 21,
+            "relay_added": 20,
+            "compound_added": 28,
+            "strict": 120,
+            "strict_eligible": 18,
+            "lost_substitution": 13,
+            "union": 49,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 28,
+            "both_blocked_compound_available": 17
+          },
+          "assembly": {
+            "native": 16,
+            "relay_added": 14,
+            "compound_added": 15,
+            "strict": 263,
+            "strict_eligible": 7,
+            "lost_substitution": 10,
+            "union": 31,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 4
+          }
+        },
+        "unlinked": {
+          "n": 1248,
+          "activation": {
+            "native": 77,
+            "relay_added": 88,
+            "compound_added": 108,
+            "strict": 387,
+            "strict_eligible": 64,
+            "lost_substitution": 34,
+            "union": 185,
+            "reverse_strict_eligible": 63,
+            "native_blocked_compound_available": 100,
+            "both_blocked_compound_available": 52
+          },
+          "assembly": {
+            "native": 42,
+            "relay_added": 47,
+            "compound_added": 50,
+            "strict": 981,
+            "strict_eligible": 29,
+            "lost_substitution": 17,
+            "union": 92,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 46,
+            "both_blocked_compound_available": 22
+          }
+        }
+      }
+    },
+    {
+      "seed": 260903,
+      "t": 512,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 368,
+          "activation": {
+            "native": 16,
+            "relay_added": 15,
+            "compound_added": 23,
+            "strict": 96,
+            "strict_eligible": 20,
+            "lost_substitution": 8,
+            "union": 39,
+            "reverse_strict_eligible": 21,
+            "native_blocked_compound_available": 22,
+            "both_blocked_compound_available": 19
+          },
+          "assembly": {
+            "native": 13,
+            "relay_added": 20,
+            "compound_added": 14,
+            "strict": 274,
+            "strict_eligible": 5,
+            "lost_substitution": 9,
+            "union": 27,
+            "reverse_strict_eligible": 6,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 4
+          }
+        },
+        "incoming": {
+          "n": 368,
+          "activation": {
+            "native": 21,
+            "relay_added": 29,
+            "compound_added": 32,
+            "strict": 94,
+            "strict_eligible": 21,
+            "lost_substitution": 13,
+            "union": 53,
+            "reverse_strict_eligible": 19,
+            "native_blocked_compound_available": 30,
+            "both_blocked_compound_available": 14
+          },
+          "assembly": {
+            "native": 17,
+            "relay_added": 25,
+            "compound_added": 19,
+            "strict": 277,
+            "strict_eligible": 8,
+            "lost_substitution": 12,
+            "union": 36,
+            "reverse_strict_eligible": 9,
+            "native_blocked_compound_available": 15,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "unlinked": {
+          "n": 1184,
+          "activation": {
+            "native": 79,
+            "relay_added": 71,
+            "compound_added": 90,
+            "strict": 349,
+            "strict_eligible": 55,
+            "lost_substitution": 33,
+            "union": 169,
+            "reverse_strict_eligible": 53,
+            "native_blocked_compound_available": 88,
+            "both_blocked_compound_available": 51
+          },
+          "assembly": {
+            "native": 48,
+            "relay_added": 49,
+            "compound_added": 41,
+            "strict": 953,
+            "strict_eligible": 21,
+            "lost_substitution": 28,
+            "union": 89,
+            "reverse_strict_eligible": 24,
+            "native_blocked_compound_available": 26,
+            "both_blocked_compound_available": 12
+          }
+        }
+      }
+    },
+    {
+      "seed": 260903,
+      "t": 768,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 351,
+          "activation": {
+            "native": 19,
+            "relay_added": 21,
+            "compound_added": 40,
+            "strict": 117,
+            "strict_eligible": 31,
+            "lost_substitution": 12,
+            "union": 59,
+            "reverse_strict_eligible": 31,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 23
+          },
+          "assembly": {
+            "native": 17,
+            "relay_added": 14,
+            "compound_added": 22,
+            "strict": 323,
+            "strict_eligible": 13,
+            "lost_substitution": 11,
+            "union": 39,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 19,
+            "both_blocked_compound_available": 12
+          }
+        },
+        "incoming": {
+          "n": 351,
+          "activation": {
+            "native": 23,
+            "relay_added": 32,
+            "compound_added": 39,
+            "strict": 123,
+            "strict_eligible": 25,
+            "lost_substitution": 13,
+            "union": 62,
+            "reverse_strict_eligible": 26,
+            "native_blocked_compound_available": 35,
+            "both_blocked_compound_available": 22
+          },
+          "assembly": {
+            "native": 9,
+            "relay_added": 16,
+            "compound_added": 24,
+            "strict": 322,
+            "strict_eligible": 17,
+            "lost_substitution": 6,
+            "union": 33,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 19,
+            "both_blocked_compound_available": 12
+          }
+        },
+        "unlinked": {
+          "n": 1082,
+          "activation": {
+            "native": 68,
+            "relay_added": 86,
+            "compound_added": 109,
+            "strict": 348,
+            "strict_eligible": 81,
+            "lost_substitution": 31,
+            "union": 177,
+            "reverse_strict_eligible": 66,
+            "native_blocked_compound_available": 100,
+            "both_blocked_compound_available": 65
+          },
+          "assembly": {
+            "native": 50,
+            "relay_added": 34,
+            "compound_added": 49,
+            "strict": 918,
+            "strict_eligible": 35,
+            "lost_substitution": 26,
+            "union": 99,
+            "reverse_strict_eligible": 36,
+            "native_blocked_compound_available": 38,
+            "both_blocked_compound_available": 28
+          }
+        }
+      }
+    },
+    {
+      "seed": 260903,
+      "t": 768,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 308,
+          "activation": {
+            "native": 21,
+            "relay_added": 22,
+            "compound_added": 26,
+            "strict": 98,
+            "strict_eligible": 17,
+            "lost_substitution": 10,
+            "union": 47,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 23,
+            "both_blocked_compound_available": 14
+          },
+          "assembly": {
+            "native": 22,
+            "relay_added": 13,
+            "compound_added": 17,
+            "strict": 279,
+            "strict_eligible": 10,
+            "lost_substitution": 12,
+            "union": 39,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 14,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "incoming": {
+          "n": 308,
+          "activation": {
+            "native": 20,
+            "relay_added": 17,
+            "compound_added": 30,
+            "strict": 102,
+            "strict_eligible": 25,
+            "lost_substitution": 7,
+            "union": 50,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 30,
+            "both_blocked_compound_available": 23
+          },
+          "assembly": {
+            "native": 19,
+            "relay_added": 11,
+            "compound_added": 26,
+            "strict": 283,
+            "strict_eligible": 17,
+            "lost_substitution": 8,
+            "union": 45,
+            "reverse_strict_eligible": 16,
+            "native_blocked_compound_available": 22,
+            "both_blocked_compound_available": 12
+          }
+        },
+        "unlinked": {
+          "n": 1110,
+          "activation": {
+            "native": 75,
+            "relay_added": 73,
+            "compound_added": 82,
+            "strict": 360,
+            "strict_eligible": 60,
+            "lost_substitution": 40,
+            "union": 157,
+            "reverse_strict_eligible": 61,
+            "native_blocked_compound_available": 76,
+            "both_blocked_compound_available": 51
+          },
+          "assembly": {
+            "native": 49,
+            "relay_added": 44,
+            "compound_added": 47,
+            "strict": 979,
+            "strict_eligible": 27,
+            "lost_substitution": 30,
+            "union": 96,
+            "reverse_strict_eligible": 24,
+            "native_blocked_compound_available": 31,
+            "both_blocked_compound_available": 20
+          }
+        }
+      }
+    },
+    {
+      "seed": 260903,
+      "t": 768,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 351,
+          "activation": {
+            "native": 19,
+            "relay_added": 25,
+            "compound_added": 33,
+            "strict": 114,
+            "strict_eligible": 19,
+            "lost_substitution": 14,
+            "union": 52,
+            "reverse_strict_eligible": 20,
+            "native_blocked_compound_available": 29,
+            "both_blocked_compound_available": 14
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 17,
+            "compound_added": 18,
+            "strict": 289,
+            "strict_eligible": 7,
+            "lost_substitution": 10,
+            "union": 32,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 5
+          }
+        },
+        "incoming": {
+          "n": 351,
+          "activation": {
+            "native": 22,
+            "relay_added": 26,
+            "compound_added": 38,
+            "strict": 117,
+            "strict_eligible": 27,
+            "lost_substitution": 12,
+            "union": 60,
+            "reverse_strict_eligible": 24,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 22
+          },
+          "assembly": {
+            "native": 17,
+            "relay_added": 10,
+            "compound_added": 18,
+            "strict": 293,
+            "strict_eligible": 13,
+            "lost_substitution": 11,
+            "union": 35,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "unlinked": {
+          "n": 1110,
+          "activation": {
+            "native": 75,
+            "relay_added": 70,
+            "compound_added": 102,
+            "strict": 370,
+            "strict_eligible": 80,
+            "lost_substitution": 37,
+            "union": 177,
+            "reverse_strict_eligible": 86,
+            "native_blocked_compound_available": 95,
+            "both_blocked_compound_available": 72
+          },
+          "assembly": {
+            "native": 46,
+            "relay_added": 28,
+            "compound_added": 43,
+            "strict": 969,
+            "strict_eligible": 29,
+            "lost_substitution": 27,
+            "union": 89,
+            "reverse_strict_eligible": 26,
+            "native_blocked_compound_available": 27,
+            "both_blocked_compound_available": 16
+          }
+        }
+      }
+    },
+    {
+      "seed": 260903,
+      "t": 1024,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 374,
+          "activation": {
+            "native": 23,
+            "relay_added": 32,
+            "compound_added": 30,
+            "strict": 109,
+            "strict_eligible": 19,
+            "lost_substitution": 12,
+            "union": 53,
+            "reverse_strict_eligible": 21,
+            "native_blocked_compound_available": 29,
+            "both_blocked_compound_available": 15
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 14,
+            "compound_added": 14,
+            "strict": 301,
+            "strict_eligible": 10,
+            "lost_substitution": 7,
+            "union": 28,
+            "reverse_strict_eligible": 11,
+            "native_blocked_compound_available": 7,
+            "both_blocked_compound_available": 5
+          }
+        },
+        "incoming": {
+          "n": 374,
+          "activation": {
+            "native": 21,
+            "relay_added": 27,
+            "compound_added": 27,
+            "strict": 120,
+            "strict_eligible": 19,
+            "lost_substitution": 11,
+            "union": 48,
+            "reverse_strict_eligible": 12,
+            "native_blocked_compound_available": 24,
+            "both_blocked_compound_available": 16
+          },
+          "assembly": {
+            "native": 11,
+            "relay_added": 11,
+            "compound_added": 8,
+            "strict": 323,
+            "strict_eligible": 5,
+            "lost_substitution": 6,
+            "union": 19,
+            "reverse_strict_eligible": 4,
+            "native_blocked_compound_available": 5,
+            "both_blocked_compound_available": 2
+          }
+        },
+        "unlinked": {
+          "n": 1254,
+          "activation": {
+            "native": 75,
+            "relay_added": 79,
+            "compound_added": 97,
+            "strict": 363,
+            "strict_eligible": 59,
+            "lost_substitution": 36,
+            "union": 172,
+            "reverse_strict_eligible": 65,
+            "native_blocked_compound_available": 93,
+            "both_blocked_compound_available": 54
+          },
+          "assembly": {
+            "native": 49,
+            "relay_added": 37,
+            "compound_added": 38,
+            "strict": 1033,
+            "strict_eligible": 20,
+            "lost_substitution": 27,
+            "union": 87,
+            "reverse_strict_eligible": 24,
+            "native_blocked_compound_available": 28,
+            "both_blocked_compound_available": 11
+          }
+        }
+      }
+    },
+    {
+      "seed": 260903,
+      "t": 1024,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 373,
+          "activation": {
+            "native": 19,
+            "relay_added": 21,
+            "compound_added": 38,
+            "strict": 122,
+            "strict_eligible": 29,
+            "lost_substitution": 11,
+            "union": 57,
+            "reverse_strict_eligible": 27,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 26
+          },
+          "assembly": {
+            "native": 22,
+            "relay_added": 16,
+            "compound_added": 7,
+            "strict": 297,
+            "strict_eligible": 4,
+            "lost_substitution": 14,
+            "union": 29,
+            "reverse_strict_eligible": 4,
+            "native_blocked_compound_available": 5,
+            "both_blocked_compound_available": 2
+          }
+        },
+        "incoming": {
+          "n": 373,
+          "activation": {
+            "native": 25,
+            "relay_added": 27,
+            "compound_added": 39,
+            "strict": 113,
+            "strict_eligible": 22,
+            "lost_substitution": 11,
+            "union": 64,
+            "reverse_strict_eligible": 27,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 18
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 15,
+            "compound_added": 20,
+            "strict": 303,
+            "strict_eligible": 12,
+            "lost_substitution": 12,
+            "union": 35,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 15,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "unlinked": {
+          "n": 1198,
+          "activation": {
+            "native": 68,
+            "relay_added": 74,
+            "compound_added": 102,
+            "strict": 376,
+            "strict_eligible": 67,
+            "lost_substitution": 32,
+            "union": 170,
+            "reverse_strict_eligible": 70,
+            "native_blocked_compound_available": 95,
+            "both_blocked_compound_available": 52
+          },
+          "assembly": {
+            "native": 50,
+            "relay_added": 43,
+            "compound_added": 35,
+            "strict": 1054,
+            "strict_eligible": 20,
+            "lost_substitution": 23,
+            "union": 85,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 25,
+            "both_blocked_compound_available": 14
+          }
+        }
+      }
+    },
+    {
+      "seed": 260903,
+      "t": 1024,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 394,
+          "activation": {
+            "native": 29,
+            "relay_added": 28,
+            "compound_added": 31,
+            "strict": 121,
+            "strict_eligible": 17,
+            "lost_substitution": 16,
+            "union": 60,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 29,
+            "both_blocked_compound_available": 16
+          },
+          "assembly": {
+            "native": 12,
+            "relay_added": 11,
+            "compound_added": 12,
+            "strict": 320,
+            "strict_eligible": 6,
+            "lost_substitution": 7,
+            "union": 24,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 7,
+            "both_blocked_compound_available": 5
+          }
+        },
+        "incoming": {
+          "n": 394,
+          "activation": {
+            "native": 26,
+            "relay_added": 19,
+            "compound_added": 35,
+            "strict": 126,
+            "strict_eligible": 27,
+            "lost_substitution": 9,
+            "union": 61,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 35,
+            "both_blocked_compound_available": 27
+          },
+          "assembly": {
+            "native": 21,
+            "relay_added": 20,
+            "compound_added": 12,
+            "strict": 330,
+            "strict_eligible": 7,
+            "lost_substitution": 5,
+            "union": 33,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 9,
+            "both_blocked_compound_available": 5
+          }
+        },
+        "unlinked": {
+          "n": 1268,
+          "activation": {
+            "native": 73,
+            "relay_added": 75,
+            "compound_added": 113,
+            "strict": 410,
+            "strict_eligible": 80,
+            "lost_substitution": 44,
+            "union": 186,
+            "reverse_strict_eligible": 80,
+            "native_blocked_compound_available": 101,
+            "both_blocked_compound_available": 64
+          },
+          "assembly": {
+            "native": 49,
+            "relay_added": 35,
+            "compound_added": 48,
+            "strict": 1108,
+            "strict_eligible": 31,
+            "lost_substitution": 19,
+            "union": 97,
+            "reverse_strict_eligible": 32,
+            "native_blocked_compound_available": 37,
+            "both_blocked_compound_available": 24
+          }
+        }
+      }
+    },
+    {
+      "seed": 260904,
+      "t": 512,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 329,
+          "activation": {
+            "native": 19,
+            "relay_added": 23,
+            "compound_added": 24,
+            "strict": 88,
+            "strict_eligible": 13,
+            "lost_substitution": 11,
+            "union": 43,
+            "reverse_strict_eligible": 11,
+            "native_blocked_compound_available": 22,
+            "both_blocked_compound_available": 11
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 23,
+            "compound_added": 17,
+            "strict": 221,
+            "strict_eligible": 6,
+            "lost_substitution": 7,
+            "union": 31,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 1
+          }
+        },
+        "incoming": {
+          "n": 329,
+          "activation": {
+            "native": 28,
+            "relay_added": 15,
+            "compound_added": 27,
+            "strict": 86,
+            "strict_eligible": 21,
+            "lost_substitution": 13,
+            "union": 55,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 26,
+            "both_blocked_compound_available": 18
+          },
+          "assembly": {
+            "native": 11,
+            "relay_added": 13,
+            "compound_added": 15,
+            "strict": 224,
+            "strict_eligible": 10,
+            "lost_substitution": 6,
+            "union": 26,
+            "reverse_strict_eligible": 9,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "unlinked": {
+          "n": 1018,
+          "activation": {
+            "native": 70,
+            "relay_added": 82,
+            "compound_added": 85,
+            "strict": 235,
+            "strict_eligible": 39,
+            "lost_substitution": 38,
+            "union": 155,
+            "reverse_strict_eligible": 41,
+            "native_blocked_compound_available": 73,
+            "both_blocked_compound_available": 28
+          },
+          "assembly": {
+            "native": 47,
+            "relay_added": 38,
+            "compound_added": 36,
+            "strict": 694,
+            "strict_eligible": 18,
+            "lost_substitution": 28,
+            "union": 83,
+            "reverse_strict_eligible": 17,
+            "native_blocked_compound_available": 27,
+            "both_blocked_compound_available": 12
+          }
+        }
+      }
+    },
+    {
+      "seed": 260904,
+      "t": 768,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 296,
+          "activation": {
+            "native": 24,
+            "relay_added": 27,
+            "compound_added": 31,
+            "strict": 91,
+            "strict_eligible": 20,
+            "lost_substitution": 10,
+            "union": 55,
+            "reverse_strict_eligible": 19,
+            "native_blocked_compound_available": 29,
+            "both_blocked_compound_available": 17
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 13,
+            "compound_added": 15,
+            "strict": 221,
+            "strict_eligible": 9,
+            "lost_substitution": 6,
+            "union": 29,
+            "reverse_strict_eligible": 9,
+            "native_blocked_compound_available": 14,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "incoming": {
+          "n": 296,
+          "activation": {
+            "native": 16,
+            "relay_added": 19,
+            "compound_added": 28,
+            "strict": 84,
+            "strict_eligible": 21,
+            "lost_substitution": 7,
+            "union": 44,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 27,
+            "both_blocked_compound_available": 18
+          },
+          "assembly": {
+            "native": 19,
+            "relay_added": 6,
+            "compound_added": 5,
+            "strict": 215,
+            "strict_eligible": 4,
+            "lost_substitution": 10,
+            "union": 24,
+            "reverse_strict_eligible": 5,
+            "native_blocked_compound_available": 4,
+            "both_blocked_compound_available": 2
+          }
+        },
+        "unlinked": {
+          "n": 984,
+          "activation": {
+            "native": 64,
+            "relay_added": 86,
+            "compound_added": 116,
+            "strict": 288,
+            "strict_eligible": 73,
+            "lost_substitution": 33,
+            "union": 180,
+            "reverse_strict_eligible": 67,
+            "native_blocked_compound_available": 110,
+            "both_blocked_compound_available": 61
+          },
+          "assembly": {
+            "native": 36,
+            "relay_added": 42,
+            "compound_added": 28,
+            "strict": 760,
+            "strict_eligible": 18,
+            "lost_substitution": 18,
+            "union": 64,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 19,
+            "both_blocked_compound_available": 6
+          }
+        }
+      }
+    },
+    {
+      "seed": 260904,
+      "t": 768,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 319,
+          "activation": {
+            "native": 23,
+            "relay_added": 15,
+            "compound_added": 31,
+            "strict": 110,
+            "strict_eligible": 24,
+            "lost_substitution": 16,
+            "union": 54,
+            "reverse_strict_eligible": 21,
+            "native_blocked_compound_available": 29,
+            "both_blocked_compound_available": 20
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 8,
+            "compound_added": 13,
+            "strict": 282,
+            "strict_eligible": 11,
+            "lost_substitution": 11,
+            "union": 27,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "incoming": {
+          "n": 319,
+          "activation": {
+            "native": 27,
+            "relay_added": 19,
+            "compound_added": 29,
+            "strict": 105,
+            "strict_eligible": 23,
+            "lost_substitution": 13,
+            "union": 56,
+            "reverse_strict_eligible": 20,
+            "native_blocked_compound_available": 26,
+            "both_blocked_compound_available": 19
+          },
+          "assembly": {
+            "native": 20,
+            "relay_added": 8,
+            "compound_added": 15,
+            "strict": 283,
+            "strict_eligible": 12,
+            "lost_substitution": 9,
+            "union": 35,
+            "reverse_strict_eligible": 11,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "unlinked": {
+          "n": 988,
+          "activation": {
+            "native": 66,
+            "relay_added": 74,
+            "compound_added": 94,
+            "strict": 292,
+            "strict_eligible": 57,
+            "lost_substitution": 37,
+            "union": 160,
+            "reverse_strict_eligible": 51,
+            "native_blocked_compound_available": 87,
+            "both_blocked_compound_available": 47
+          },
+          "assembly": {
+            "native": 39,
+            "relay_added": 33,
+            "compound_added": 41,
+            "strict": 808,
+            "strict_eligible": 24,
+            "lost_substitution": 25,
+            "union": 80,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 34,
+            "both_blocked_compound_available": 19
+          }
+        }
+      }
+    },
+    {
+      "seed": 260904,
+      "t": 768,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 301,
+          "activation": {
+            "native": 27,
+            "relay_added": 25,
+            "compound_added": 41,
+            "strict": 106,
+            "strict_eligible": 31,
+            "lost_substitution": 17,
+            "union": 68,
+            "reverse_strict_eligible": 29,
+            "native_blocked_compound_available": 37,
+            "both_blocked_compound_available": 28
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 11,
+            "compound_added": 12,
+            "strict": 256,
+            "strict_eligible": 10,
+            "lost_substitution": 7,
+            "union": 27,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "incoming": {
+          "n": 301,
+          "activation": {
+            "native": 19,
+            "relay_added": 25,
+            "compound_added": 26,
+            "strict": 104,
+            "strict_eligible": 15,
+            "lost_substitution": 16,
+            "union": 45,
+            "reverse_strict_eligible": 15,
+            "native_blocked_compound_available": 24,
+            "both_blocked_compound_available": 11
+          },
+          "assembly": {
+            "native": 16,
+            "relay_added": 13,
+            "compound_added": 16,
+            "strict": 250,
+            "strict_eligible": 9,
+            "lost_substitution": 14,
+            "union": 32,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 14,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "unlinked": {
+          "n": 964,
+          "activation": {
+            "native": 59,
+            "relay_added": 80,
+            "compound_added": 89,
+            "strict": 265,
+            "strict_eligible": 49,
+            "lost_substitution": 28,
+            "union": 148,
+            "reverse_strict_eligible": 47,
+            "native_blocked_compound_available": 85,
+            "both_blocked_compound_available": 45
+          },
+          "assembly": {
+            "native": 37,
+            "relay_added": 31,
+            "compound_added": 38,
+            "strict": 753,
+            "strict_eligible": 23,
+            "lost_substitution": 22,
+            "union": 75,
+            "reverse_strict_eligible": 19,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 16
+          }
+        }
+      }
+    },
+    {
+      "seed": 260904,
+      "t": 1024,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 349,
+          "activation": {
+            "native": 28,
+            "relay_added": 20,
+            "compound_added": 33,
+            "strict": 117,
+            "strict_eligible": 26,
+            "lost_substitution": 20,
+            "union": 61,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 27,
+            "both_blocked_compound_available": 21
+          },
+          "assembly": {
+            "native": 13,
+            "relay_added": 12,
+            "compound_added": 15,
+            "strict": 312,
+            "strict_eligible": 10,
+            "lost_substitution": 6,
+            "union": 28,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "incoming": {
+          "n": 349,
+          "activation": {
+            "native": 22,
+            "relay_added": 33,
+            "compound_added": 39,
+            "strict": 120,
+            "strict_eligible": 22,
+            "lost_substitution": 14,
+            "union": 61,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 38,
+            "both_blocked_compound_available": 21
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 18,
+            "compound_added": 13,
+            "strict": 325,
+            "strict_eligible": 5,
+            "lost_substitution": 9,
+            "union": 27,
+            "reverse_strict_eligible": 5,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 4
+          }
+        },
+        "unlinked": {
+          "n": 1046,
+          "activation": {
+            "native": 71,
+            "relay_added": 99,
+            "compound_added": 108,
+            "strict": 358,
+            "strict_eligible": 69,
+            "lost_substitution": 41,
+            "union": 179,
+            "reverse_strict_eligible": 72,
+            "native_blocked_compound_available": 96,
+            "both_blocked_compound_available": 54
+          },
+          "assembly": {
+            "native": 33,
+            "relay_added": 35,
+            "compound_added": 37,
+            "strict": 970,
+            "strict_eligible": 26,
+            "lost_substitution": 20,
+            "union": 70,
+            "reverse_strict_eligible": 27,
+            "native_blocked_compound_available": 29,
+            "both_blocked_compound_available": 16
+          }
+        }
+      }
+    },
+    {
+      "seed": 260904,
+      "t": 1024,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 348,
+          "activation": {
+            "native": 17,
+            "relay_added": 20,
+            "compound_added": 53,
+            "strict": 127,
+            "strict_eligible": 42,
+            "lost_substitution": 12,
+            "union": 70,
+            "reverse_strict_eligible": 38,
+            "native_blocked_compound_available": 50,
+            "both_blocked_compound_available": 38
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 14,
+            "compound_added": 19,
+            "strict": 376,
+            "strict_eligible": 15,
+            "lost_substitution": 7,
+            "union": 33,
+            "reverse_strict_eligible": 17,
+            "native_blocked_compound_available": 15,
+            "both_blocked_compound_available": 10
+          }
+        },
+        "incoming": {
+          "n": 348,
+          "activation": {
+            "native": 23,
+            "relay_added": 20,
+            "compound_added": 43,
+            "strict": 128,
+            "strict_eligible": 33,
+            "lost_substitution": 17,
+            "union": 66,
+            "reverse_strict_eligible": 40,
+            "native_blocked_compound_available": 40,
+            "both_blocked_compound_available": 28
+          },
+          "assembly": {
+            "native": 18,
+            "relay_added": 14,
+            "compound_added": 19,
+            "strict": 375,
+            "strict_eligible": 15,
+            "lost_substitution": 9,
+            "union": 37,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 16,
+            "both_blocked_compound_available": 10
+          }
+        },
+        "unlinked": {
+          "n": 1212,
+          "activation": {
+            "native": 75,
+            "relay_added": 105,
+            "compound_added": 143,
+            "strict": 440,
+            "strict_eligible": 101,
+            "lost_substitution": 50,
+            "union": 218,
+            "reverse_strict_eligible": 95,
+            "native_blocked_compound_available": 131,
+            "both_blocked_compound_available": 85
+          },
+          "assembly": {
+            "native": 67,
+            "relay_added": 34,
+            "compound_added": 65,
+            "strict": 1233,
+            "strict_eligible": 54,
+            "lost_substitution": 40,
+            "union": 132,
+            "reverse_strict_eligible": 47,
+            "native_blocked_compound_available": 38,
+            "both_blocked_compound_available": 32
+          }
+        }
+      }
+    },
+    {
+      "seed": 260904,
+      "t": 1024,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 367,
+          "activation": {
+            "native": 29,
+            "relay_added": 24,
+            "compound_added": 27,
+            "strict": 125,
+            "strict_eligible": 16,
+            "lost_substitution": 18,
+            "union": 56,
+            "reverse_strict_eligible": 16,
+            "native_blocked_compound_available": 23,
+            "both_blocked_compound_available": 12
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 11,
+            "compound_added": 18,
+            "strict": 325,
+            "strict_eligible": 13,
+            "lost_substitution": 9,
+            "union": 32,
+            "reverse_strict_eligible": 10,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 10
+          }
+        },
+        "incoming": {
+          "n": 367,
+          "activation": {
+            "native": 31,
+            "relay_added": 28,
+            "compound_added": 30,
+            "strict": 121,
+            "strict_eligible": 18,
+            "lost_substitution": 18,
+            "union": 61,
+            "reverse_strict_eligible": 17,
+            "native_blocked_compound_available": 24,
+            "both_blocked_compound_available": 11
+          },
+          "assembly": {
+            "native": 19,
+            "relay_added": 17,
+            "compound_added": 26,
+            "strict": 321,
+            "strict_eligible": 18,
+            "lost_substitution": 12,
+            "union": 45,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 20,
+            "both_blocked_compound_available": 13
+          }
+        },
+        "unlinked": {
+          "n": 1252,
+          "activation": {
+            "native": 82,
+            "relay_added": 88,
+            "compound_added": 120,
+            "strict": 448,
+            "strict_eligible": 81,
+            "lost_substitution": 44,
+            "union": 202,
+            "reverse_strict_eligible": 92,
+            "native_blocked_compound_available": 113,
+            "both_blocked_compound_available": 68
+          },
+          "assembly": {
+            "native": 50,
+            "relay_added": 42,
+            "compound_added": 54,
+            "strict": 1122,
+            "strict_eligible": 36,
+            "lost_substitution": 29,
+            "union": 104,
+            "reverse_strict_eligible": 36,
+            "native_blocked_compound_available": 43,
+            "both_blocked_compound_available": 24
+          }
+        }
+      }
+    },
+    {
+      "seed": 260905,
+      "t": 512,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 358,
+          "activation": {
+            "native": 28,
+            "relay_added": 23,
+            "compound_added": 30,
+            "strict": 89,
+            "strict_eligible": 16,
+            "lost_substitution": 19,
+            "union": 58,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 28,
+            "both_blocked_compound_available": 16
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 15,
+            "compound_added": 11,
+            "strict": 232,
+            "strict_eligible": 4,
+            "lost_substitution": 6,
+            "union": 25,
+            "reverse_strict_eligible": 6,
+            "native_blocked_compound_available": 9,
+            "both_blocked_compound_available": 2
+          }
+        },
+        "incoming": {
+          "n": 358,
+          "activation": {
+            "native": 28,
+            "relay_added": 31,
+            "compound_added": 35,
+            "strict": 91,
+            "strict_eligible": 21,
+            "lost_substitution": 12,
+            "union": 63,
+            "reverse_strict_eligible": 15,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 19
+          },
+          "assembly": {
+            "native": 16,
+            "relay_added": 22,
+            "compound_added": 21,
+            "strict": 225,
+            "strict_eligible": 11,
+            "lost_substitution": 11,
+            "union": 37,
+            "reverse_strict_eligible": 8,
+            "native_blocked_compound_available": 15,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "unlinked": {
+          "n": 1120,
+          "activation": {
+            "native": 72,
+            "relay_added": 81,
+            "compound_added": 91,
+            "strict": 299,
+            "strict_eligible": 54,
+            "lost_substitution": 41,
+            "union": 163,
+            "reverse_strict_eligible": 57,
+            "native_blocked_compound_available": 90,
+            "both_blocked_compound_available": 48
+          },
+          "assembly": {
+            "native": 36,
+            "relay_added": 34,
+            "compound_added": 31,
+            "strict": 782,
+            "strict_eligible": 19,
+            "lost_substitution": 22,
+            "union": 67,
+            "reverse_strict_eligible": 19,
+            "native_blocked_compound_available": 23,
+            "both_blocked_compound_available": 15
+          }
+        }
+      }
+    },
+    {
+      "seed": 260905,
+      "t": 768,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 316,
+          "activation": {
+            "native": 17,
+            "relay_added": 17,
+            "compound_added": 22,
+            "strict": 81,
+            "strict_eligible": 15,
+            "lost_substitution": 12,
+            "union": 39,
+            "reverse_strict_eligible": 15,
+            "native_blocked_compound_available": 22,
+            "both_blocked_compound_available": 10
+          },
+          "assembly": {
+            "native": 8,
+            "relay_added": 10,
+            "compound_added": 12,
+            "strict": 229,
+            "strict_eligible": 8,
+            "lost_substitution": 3,
+            "union": 20,
+            "reverse_strict_eligible": 10,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "incoming": {
+          "n": 316,
+          "activation": {
+            "native": 20,
+            "relay_added": 26,
+            "compound_added": 21,
+            "strict": 81,
+            "strict_eligible": 10,
+            "lost_substitution": 8,
+            "union": 41,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 21,
+            "both_blocked_compound_available": 8
+          },
+          "assembly": {
+            "native": 20,
+            "relay_added": 15,
+            "compound_added": 21,
+            "strict": 215,
+            "strict_eligible": 11,
+            "lost_substitution": 8,
+            "union": 41,
+            "reverse_strict_eligible": 11,
+            "native_blocked_compound_available": 18,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "unlinked": {
+          "n": 976,
+          "activation": {
+            "native": 76,
+            "relay_added": 81,
+            "compound_added": 95,
+            "strict": 272,
+            "strict_eligible": 54,
+            "lost_substitution": 34,
+            "union": 171,
+            "reverse_strict_eligible": 55,
+            "native_blocked_compound_available": 86,
+            "both_blocked_compound_available": 42
+          },
+          "assembly": {
+            "native": 34,
+            "relay_added": 46,
+            "compound_added": 42,
+            "strict": 746,
+            "strict_eligible": 21,
+            "lost_substitution": 20,
+            "union": 76,
+            "reverse_strict_eligible": 20,
+            "native_blocked_compound_available": 35,
+            "both_blocked_compound_available": 12
+          }
+        }
+      }
+    },
+    {
+      "seed": 260905,
+      "t": 768,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 345,
+          "activation": {
+            "native": 23,
+            "relay_added": 21,
+            "compound_added": 28,
+            "strict": 96,
+            "strict_eligible": 18,
+            "lost_substitution": 12,
+            "union": 51,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 25,
+            "both_blocked_compound_available": 13
+          },
+          "assembly": {
+            "native": 19,
+            "relay_added": 9,
+            "compound_added": 16,
+            "strict": 282,
+            "strict_eligible": 12,
+            "lost_substitution": 11,
+            "union": 35,
+            "reverse_strict_eligible": 10,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "incoming": {
+          "n": 345,
+          "activation": {
+            "native": 28,
+            "relay_added": 28,
+            "compound_added": 36,
+            "strict": 101,
+            "strict_eligible": 24,
+            "lost_substitution": 13,
+            "union": 64,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 30,
+            "both_blocked_compound_available": 17
+          },
+          "assembly": {
+            "native": 22,
+            "relay_added": 12,
+            "compound_added": 16,
+            "strict": 275,
+            "strict_eligible": 14,
+            "lost_substitution": 11,
+            "union": 38,
+            "reverse_strict_eligible": 16,
+            "native_blocked_compound_available": 11,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "unlinked": {
+          "n": 1052,
+          "activation": {
+            "native": 71,
+            "relay_added": 76,
+            "compound_added": 80,
+            "strict": 274,
+            "strict_eligible": 41,
+            "lost_substitution": 28,
+            "union": 151,
+            "reverse_strict_eligible": 43,
+            "native_blocked_compound_available": 77,
+            "both_blocked_compound_available": 36
+          },
+          "assembly": {
+            "native": 38,
+            "relay_added": 39,
+            "compound_added": 38,
+            "strict": 826,
+            "strict_eligible": 21,
+            "lost_substitution": 23,
+            "union": 76,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 27,
+            "both_blocked_compound_available": 12
+          }
+        }
+      }
+    },
+    {
+      "seed": 260905,
+      "t": 768,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 330,
+          "activation": {
+            "native": 28,
+            "relay_added": 26,
+            "compound_added": 28,
+            "strict": 105,
+            "strict_eligible": 19,
+            "lost_substitution": 12,
+            "union": 56,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 27,
+            "both_blocked_compound_available": 14
+          },
+          "assembly": {
+            "native": 18,
+            "relay_added": 10,
+            "compound_added": 16,
+            "strict": 248,
+            "strict_eligible": 11,
+            "lost_substitution": 7,
+            "union": 34,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "incoming": {
+          "n": 330,
+          "activation": {
+            "native": 29,
+            "relay_added": 20,
+            "compound_added": 18,
+            "strict": 96,
+            "strict_eligible": 12,
+            "lost_substitution": 16,
+            "union": 47,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 16,
+            "both_blocked_compound_available": 9
+          },
+          "assembly": {
+            "native": 12,
+            "relay_added": 10,
+            "compound_added": 14,
+            "strict": 251,
+            "strict_eligible": 11,
+            "lost_substitution": 7,
+            "union": 26,
+            "reverse_strict_eligible": 12,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "unlinked": {
+          "n": 1100,
+          "activation": {
+            "native": 75,
+            "relay_added": 78,
+            "compound_added": 115,
+            "strict": 348,
+            "strict_eligible": 72,
+            "lost_substitution": 44,
+            "union": 190,
+            "reverse_strict_eligible": 72,
+            "native_blocked_compound_available": 106,
+            "both_blocked_compound_available": 55
+          },
+          "assembly": {
+            "native": 36,
+            "relay_added": 33,
+            "compound_added": 48,
+            "strict": 914,
+            "strict_eligible": 34,
+            "lost_substitution": 23,
+            "union": 84,
+            "reverse_strict_eligible": 29,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 24
+          }
+        }
+      }
+    },
+    {
+      "seed": 260905,
+      "t": 1024,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 320,
+          "activation": {
+            "native": 27,
+            "relay_added": 28,
+            "compound_added": 32,
+            "strict": 105,
+            "strict_eligible": 18,
+            "lost_substitution": 15,
+            "union": 59,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 30,
+            "both_blocked_compound_available": 14
+          },
+          "assembly": {
+            "native": 12,
+            "relay_added": 12,
+            "compound_added": 20,
+            "strict": 283,
+            "strict_eligible": 13,
+            "lost_substitution": 9,
+            "union": 32,
+            "reverse_strict_eligible": 11,
+            "native_blocked_compound_available": 19,
+            "both_blocked_compound_available": 12
+          }
+        },
+        "incoming": {
+          "n": 320,
+          "activation": {
+            "native": 26,
+            "relay_added": 23,
+            "compound_added": 22,
+            "strict": 105,
+            "strict_eligible": 13,
+            "lost_substitution": 17,
+            "union": 48,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 22,
+            "both_blocked_compound_available": 11
+          },
+          "assembly": {
+            "native": 13,
+            "relay_added": 10,
+            "compound_added": 12,
+            "strict": 279,
+            "strict_eligible": 9,
+            "lost_substitution": 10,
+            "union": 25,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "unlinked": {
+          "n": 964,
+          "activation": {
+            "native": 72,
+            "relay_added": 104,
+            "compound_added": 86,
+            "strict": 326,
+            "strict_eligible": 42,
+            "lost_substitution": 45,
+            "union": 158,
+            "reverse_strict_eligible": 48,
+            "native_blocked_compound_available": 80,
+            "both_blocked_compound_available": 38
+          },
+          "assembly": {
+            "native": 35,
+            "relay_added": 29,
+            "compound_added": 39,
+            "strict": 834,
+            "strict_eligible": 26,
+            "lost_substitution": 22,
+            "union": 74,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 20
+          }
+        }
+      }
+    },
+    {
+      "seed": 260905,
+      "t": 1024,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 337,
+          "activation": {
+            "native": 30,
+            "relay_added": 19,
+            "compound_added": 25,
+            "strict": 95,
+            "strict_eligible": 14,
+            "lost_substitution": 14,
+            "union": 55,
+            "reverse_strict_eligible": 19,
+            "native_blocked_compound_available": 24,
+            "both_blocked_compound_available": 13
+          },
+          "assembly": {
+            "native": 13,
+            "relay_added": 8,
+            "compound_added": 14,
+            "strict": 273,
+            "strict_eligible": 12,
+            "lost_substitution": 6,
+            "union": 27,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 11
+          }
+        },
+        "incoming": {
+          "n": 337,
+          "activation": {
+            "native": 19,
+            "relay_added": 22,
+            "compound_added": 32,
+            "strict": 97,
+            "strict_eligible": 20,
+            "lost_substitution": 11,
+            "union": 51,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 31,
+            "both_blocked_compound_available": 18
+          },
+          "assembly": {
+            "native": 21,
+            "relay_added": 8,
+            "compound_added": 11,
+            "strict": 273,
+            "strict_eligible": 9,
+            "lost_substitution": 12,
+            "union": 32,
+            "reverse_strict_eligible": 11,
+            "native_blocked_compound_available": 7,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "unlinked": {
+          "n": 978,
+          "activation": {
+            "native": 78,
+            "relay_added": 83,
+            "compound_added": 86,
+            "strict": 301,
+            "strict_eligible": 48,
+            "lost_substitution": 39,
+            "union": 164,
+            "reverse_strict_eligible": 48,
+            "native_blocked_compound_available": 75,
+            "both_blocked_compound_available": 39
+          },
+          "assembly": {
+            "native": 36,
+            "relay_added": 28,
+            "compound_added": 38,
+            "strict": 824,
+            "strict_eligible": 26,
+            "lost_substitution": 23,
+            "union": 74,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 34,
+            "both_blocked_compound_available": 22
+          }
+        }
+      }
+    },
+    {
+      "seed": 260905,
+      "t": 1024,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 349,
+          "activation": {
+            "native": 16,
+            "relay_added": 25,
+            "compound_added": 32,
+            "strict": 112,
+            "strict_eligible": 19,
+            "lost_substitution": 10,
+            "union": 48,
+            "reverse_strict_eligible": 16,
+            "native_blocked_compound_available": 30,
+            "both_blocked_compound_available": 17
+          },
+          "assembly": {
+            "native": 8,
+            "relay_added": 8,
+            "compound_added": 23,
+            "strict": 289,
+            "strict_eligible": 18,
+            "lost_substitution": 7,
+            "union": 31,
+            "reverse_strict_eligible": 15,
+            "native_blocked_compound_available": 18,
+            "both_blocked_compound_available": 14
+          }
+        },
+        "incoming": {
+          "n": 349,
+          "activation": {
+            "native": 25,
+            "relay_added": 17,
+            "compound_added": 24,
+            "strict": 109,
+            "strict_eligible": 15,
+            "lost_substitution": 15,
+            "union": 49,
+            "reverse_strict_eligible": 21,
+            "native_blocked_compound_available": 21,
+            "both_blocked_compound_available": 12
+          },
+          "assembly": {
+            "native": 18,
+            "relay_added": 10,
+            "compound_added": 18,
+            "strict": 282,
+            "strict_eligible": 12,
+            "lost_substitution": 16,
+            "union": 36,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 11,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "unlinked": {
+          "n": 1090,
+          "activation": {
+            "native": 63,
+            "relay_added": 71,
+            "compound_added": 109,
+            "strict": 341,
+            "strict_eligible": 77,
+            "lost_substitution": 34,
+            "union": 172,
+            "reverse_strict_eligible": 73,
+            "native_blocked_compound_available": 99,
+            "both_blocked_compound_available": 60
+          },
+          "assembly": {
+            "native": 41,
+            "relay_added": 42,
+            "compound_added": 46,
+            "strict": 847,
+            "strict_eligible": 24,
+            "lost_substitution": 26,
+            "union": 87,
+            "reverse_strict_eligible": 26,
+            "native_blocked_compound_available": 34,
+            "both_blocked_compound_available": 15
+          }
+        }
+      }
+    },
+    {
+      "seed": 260906,
+      "t": 512,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 324,
+          "activation": {
+            "native": 30,
+            "relay_added": 26,
+            "compound_added": 37,
+            "strict": 105,
+            "strict_eligible": 25,
+            "lost_substitution": 18,
+            "union": 67,
+            "reverse_strict_eligible": 29,
+            "native_blocked_compound_available": 34,
+            "both_blocked_compound_available": 23
+          },
+          "assembly": {
+            "native": 23,
+            "relay_added": 13,
+            "compound_added": 17,
+            "strict": 257,
+            "strict_eligible": 12,
+            "lost_substitution": 8,
+            "union": 40,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "incoming": {
+          "n": 324,
+          "activation": {
+            "native": 38,
+            "relay_added": 30,
+            "compound_added": 38,
+            "strict": 109,
+            "strict_eligible": 27,
+            "lost_substitution": 18,
+            "union": 76,
+            "reverse_strict_eligible": 24,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 21
+          },
+          "assembly": {
+            "native": 23,
+            "relay_added": 14,
+            "compound_added": 13,
+            "strict": 258,
+            "strict_eligible": 8,
+            "lost_substitution": 14,
+            "union": 36,
+            "reverse_strict_eligible": 10,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "unlinked": {
+          "n": 1006,
+          "activation": {
+            "native": 74,
+            "relay_added": 72,
+            "compound_added": 96,
+            "strict": 291,
+            "strict_eligible": 61,
+            "lost_substitution": 41,
+            "union": 170,
+            "reverse_strict_eligible": 63,
+            "native_blocked_compound_available": 82,
+            "both_blocked_compound_available": 43
+          },
+          "assembly": {
+            "native": 36,
+            "relay_added": 42,
+            "compound_added": 48,
+            "strict": 775,
+            "strict_eligible": 30,
+            "lost_substitution": 15,
+            "union": 84,
+            "reverse_strict_eligible": 27,
+            "native_blocked_compound_available": 37,
+            "both_blocked_compound_available": 20
+          }
+        }
+      }
+    },
+    {
+      "seed": 260906,
+      "t": 768,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 321,
+          "activation": {
+            "native": 24,
+            "relay_added": 34,
+            "compound_added": 42,
+            "strict": 91,
+            "strict_eligible": 27,
+            "lost_substitution": 10,
+            "union": 66,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 38,
+            "both_blocked_compound_available": 21
+          },
+          "assembly": {
+            "native": 12,
+            "relay_added": 16,
+            "compound_added": 15,
+            "strict": 256,
+            "strict_eligible": 10,
+            "lost_substitution": 7,
+            "union": 27,
+            "reverse_strict_eligible": 9,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "incoming": {
+          "n": 321,
+          "activation": {
+            "native": 23,
+            "relay_added": 32,
+            "compound_added": 33,
+            "strict": 86,
+            "strict_eligible": 19,
+            "lost_substitution": 12,
+            "union": 56,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 30,
+            "both_blocked_compound_available": 16
+          },
+          "assembly": {
+            "native": 16,
+            "relay_added": 14,
+            "compound_added": 13,
+            "strict": 256,
+            "strict_eligible": 11,
+            "lost_substitution": 7,
+            "union": 29,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "unlinked": {
+          "n": 1020,
+          "activation": {
+            "native": 112,
+            "relay_added": 79,
+            "compound_added": 87,
+            "strict": 290,
+            "strict_eligible": 57,
+            "lost_substitution": 55,
+            "union": 199,
+            "reverse_strict_eligible": 67,
+            "native_blocked_compound_available": 79,
+            "both_blocked_compound_available": 51
+          },
+          "assembly": {
+            "native": 47,
+            "relay_added": 30,
+            "compound_added": 45,
+            "strict": 855,
+            "strict_eligible": 31,
+            "lost_substitution": 21,
+            "union": 92,
+            "reverse_strict_eligible": 28,
+            "native_blocked_compound_available": 38,
+            "both_blocked_compound_available": 24
+          }
+        }
+      }
+    },
+    {
+      "seed": 260906,
+      "t": 768,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 331,
+          "activation": {
+            "native": 24,
+            "relay_added": 37,
+            "compound_added": 36,
+            "strict": 103,
+            "strict_eligible": 21,
+            "lost_substitution": 14,
+            "union": 60,
+            "reverse_strict_eligible": 20,
+            "native_blocked_compound_available": 31,
+            "both_blocked_compound_available": 15
+          },
+          "assembly": {
+            "native": 10,
+            "relay_added": 19,
+            "compound_added": 10,
+            "strict": 271,
+            "strict_eligible": 2,
+            "lost_substitution": 4,
+            "union": 20,
+            "reverse_strict_eligible": 3,
+            "native_blocked_compound_available": 10,
+            "both_blocked_compound_available": 2
+          }
+        },
+        "incoming": {
+          "n": 331,
+          "activation": {
+            "native": 24,
+            "relay_added": 30,
+            "compound_added": 43,
+            "strict": 100,
+            "strict_eligible": 26,
+            "lost_substitution": 11,
+            "union": 67,
+            "reverse_strict_eligible": 26,
+            "native_blocked_compound_available": 41,
+            "both_blocked_compound_available": 22
+          },
+          "assembly": {
+            "native": 20,
+            "relay_added": 18,
+            "compound_added": 23,
+            "strict": 277,
+            "strict_eligible": 10,
+            "lost_substitution": 10,
+            "union": 43,
+            "reverse_strict_eligible": 10,
+            "native_blocked_compound_available": 20,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "unlinked": {
+          "n": 1046,
+          "activation": {
+            "native": 82,
+            "relay_added": 65,
+            "compound_added": 96,
+            "strict": 357,
+            "strict_eligible": 68,
+            "lost_substitution": 41,
+            "union": 178,
+            "reverse_strict_eligible": 68,
+            "native_blocked_compound_available": 84,
+            "both_blocked_compound_available": 54
+          },
+          "assembly": {
+            "native": 44,
+            "relay_added": 35,
+            "compound_added": 38,
+            "strict": 936,
+            "strict_eligible": 22,
+            "lost_substitution": 28,
+            "union": 82,
+            "reverse_strict_eligible": 26,
+            "native_blocked_compound_available": 32,
+            "both_blocked_compound_available": 18
+          }
+        }
+      }
+    },
+    {
+      "seed": 260906,
+      "t": 768,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 343,
+          "activation": {
+            "native": 28,
+            "relay_added": 26,
+            "compound_added": 39,
+            "strict": 93,
+            "strict_eligible": 24,
+            "lost_substitution": 11,
+            "union": 67,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 20
+          },
+          "assembly": {
+            "native": 18,
+            "relay_added": 9,
+            "compound_added": 15,
+            "strict": 253,
+            "strict_eligible": 9,
+            "lost_substitution": 10,
+            "union": 33,
+            "reverse_strict_eligible": 10,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 5
+          }
+        },
+        "incoming": {
+          "n": 343,
+          "activation": {
+            "native": 19,
+            "relay_added": 34,
+            "compound_added": 32,
+            "strict": 90,
+            "strict_eligible": 16,
+            "lost_substitution": 10,
+            "union": 51,
+            "reverse_strict_eligible": 20,
+            "native_blocked_compound_available": 30,
+            "both_blocked_compound_available": 13
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 14,
+            "compound_added": 17,
+            "strict": 264,
+            "strict_eligible": 7,
+            "lost_substitution": 5,
+            "union": 31,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 16,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "unlinked": {
+          "n": 986,
+          "activation": {
+            "native": 74,
+            "relay_added": 80,
+            "compound_added": 99,
+            "strict": 295,
+            "strict_eligible": 57,
+            "lost_substitution": 41,
+            "union": 173,
+            "reverse_strict_eligible": 58,
+            "native_blocked_compound_available": 91,
+            "both_blocked_compound_available": 48
+          },
+          "assembly": {
+            "native": 48,
+            "relay_added": 53,
+            "compound_added": 39,
+            "strict": 781,
+            "strict_eligible": 14,
+            "lost_substitution": 21,
+            "union": 87,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 13
+          }
+        }
+      }
+    },
+    {
+      "seed": 260906,
+      "t": 1024,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 340,
+          "activation": {
+            "native": 25,
+            "relay_added": 29,
+            "compound_added": 26,
+            "strict": 121,
+            "strict_eligible": 18,
+            "lost_substitution": 15,
+            "union": 51,
+            "reverse_strict_eligible": 22,
+            "native_blocked_compound_available": 23,
+            "both_blocked_compound_available": 15
+          },
+          "assembly": {
+            "native": 13,
+            "relay_added": 13,
+            "compound_added": 17,
+            "strict": 304,
+            "strict_eligible": 13,
+            "lost_substitution": 9,
+            "union": 30,
+            "reverse_strict_eligible": 12,
+            "native_blocked_compound_available": 15,
+            "both_blocked_compound_available": 10
+          }
+        },
+        "incoming": {
+          "n": 340,
+          "activation": {
+            "native": 27,
+            "relay_added": 37,
+            "compound_added": 33,
+            "strict": 114,
+            "strict_eligible": 16,
+            "lost_substitution": 13,
+            "union": 60,
+            "reverse_strict_eligible": 21,
+            "native_blocked_compound_available": 31,
+            "both_blocked_compound_available": 12
+          },
+          "assembly": {
+            "native": 11,
+            "relay_added": 20,
+            "compound_added": 27,
+            "strict": 312,
+            "strict_eligible": 17,
+            "lost_substitution": 5,
+            "union": 38,
+            "reverse_strict_eligible": 15,
+            "native_blocked_compound_available": 20,
+            "both_blocked_compound_available": 10
+          }
+        },
+        "unlinked": {
+          "n": 1046,
+          "activation": {
+            "native": 72,
+            "relay_added": 93,
+            "compound_added": 103,
+            "strict": 330,
+            "strict_eligible": 66,
+            "lost_substitution": 46,
+            "union": 175,
+            "reverse_strict_eligible": 68,
+            "native_blocked_compound_available": 96,
+            "both_blocked_compound_available": 54
+          },
+          "assembly": {
+            "native": 49,
+            "relay_added": 34,
+            "compound_added": 39,
+            "strict": 921,
+            "strict_eligible": 29,
+            "lost_substitution": 30,
+            "union": 88,
+            "reverse_strict_eligible": 32,
+            "native_blocked_compound_available": 25,
+            "both_blocked_compound_available": 17
+          }
+        }
+      }
+    },
+    {
+      "seed": 260906,
+      "t": 1024,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 331,
+          "activation": {
+            "native": 25,
+            "relay_added": 21,
+            "compound_added": 29,
+            "strict": 100,
+            "strict_eligible": 18,
+            "lost_substitution": 14,
+            "union": 54,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 29,
+            "both_blocked_compound_available": 18
+          },
+          "assembly": {
+            "native": 11,
+            "relay_added": 17,
+            "compound_added": 15,
+            "strict": 266,
+            "strict_eligible": 6,
+            "lost_substitution": 3,
+            "union": 26,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 11,
+            "both_blocked_compound_available": 4
+          }
+        },
+        "incoming": {
+          "n": 331,
+          "activation": {
+            "native": 22,
+            "relay_added": 24,
+            "compound_added": 26,
+            "strict": 96,
+            "strict_eligible": 11,
+            "lost_substitution": 15,
+            "union": 48,
+            "reverse_strict_eligible": 16,
+            "native_blocked_compound_available": 26,
+            "both_blocked_compound_available": 9
+          },
+          "assembly": {
+            "native": 24,
+            "relay_added": 10,
+            "compound_added": 20,
+            "strict": 276,
+            "strict_eligible": 15,
+            "lost_substitution": 13,
+            "union": 44,
+            "reverse_strict_eligible": 15,
+            "native_blocked_compound_available": 13,
+            "both_blocked_compound_available": 10
+          }
+        },
+        "unlinked": {
+          "n": 1160,
+          "activation": {
+            "native": 68,
+            "relay_added": 96,
+            "compound_added": 115,
+            "strict": 368,
+            "strict_eligible": 67,
+            "lost_substitution": 35,
+            "union": 183,
+            "reverse_strict_eligible": 74,
+            "native_blocked_compound_available": 108,
+            "both_blocked_compound_available": 58
+          },
+          "assembly": {
+            "native": 44,
+            "relay_added": 46,
+            "compound_added": 39,
+            "strict": 945,
+            "strict_eligible": 16,
+            "lost_substitution": 26,
+            "union": 83,
+            "reverse_strict_eligible": 16,
+            "native_blocked_compound_available": 24,
+            "both_blocked_compound_available": 9
+          }
+        }
+      }
+    },
+    {
+      "seed": 260906,
+      "t": 1024,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 346,
+          "activation": {
+            "native": 24,
+            "relay_added": 26,
+            "compound_added": 40,
+            "strict": 117,
+            "strict_eligible": 25,
+            "lost_substitution": 16,
+            "union": 64,
+            "reverse_strict_eligible": 27,
+            "native_blocked_compound_available": 37,
+            "both_blocked_compound_available": 21
+          },
+          "assembly": {
+            "native": 22,
+            "relay_added": 10,
+            "compound_added": 11,
+            "strict": 285,
+            "strict_eligible": 9,
+            "lost_substitution": 13,
+            "union": 33,
+            "reverse_strict_eligible": 10,
+            "native_blocked_compound_available": 8,
+            "both_blocked_compound_available": 6
+          }
+        },
+        "incoming": {
+          "n": 346,
+          "activation": {
+            "native": 30,
+            "relay_added": 34,
+            "compound_added": 36,
+            "strict": 112,
+            "strict_eligible": 28,
+            "lost_substitution": 16,
+            "union": 66,
+            "reverse_strict_eligible": 31,
+            "native_blocked_compound_available": 32,
+            "both_blocked_compound_available": 22
+          },
+          "assembly": {
+            "native": 26,
+            "relay_added": 17,
+            "compound_added": 23,
+            "strict": 265,
+            "strict_eligible": 19,
+            "lost_substitution": 16,
+            "union": 49,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 17,
+            "both_blocked_compound_available": 13
+          }
+        },
+        "unlinked": {
+          "n": 1052,
+          "activation": {
+            "native": 72,
+            "relay_added": 75,
+            "compound_added": 115,
+            "strict": 334,
+            "strict_eligible": 79,
+            "lost_substitution": 33,
+            "union": 187,
+            "reverse_strict_eligible": 75,
+            "native_blocked_compound_available": 108,
+            "both_blocked_compound_available": 63
+          },
+          "assembly": {
+            "native": 45,
+            "relay_added": 33,
+            "compound_added": 49,
+            "strict": 865,
+            "strict_eligible": 34,
+            "lost_substitution": 27,
+            "union": 94,
+            "reverse_strict_eligible": 32,
+            "native_blocked_compound_available": 40,
+            "both_blocked_compound_available": 25
+          }
+        }
+      }
+    },
+    {
+      "seed": 260907,
+      "t": 512,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 352,
+          "activation": {
+            "native": 25,
+            "relay_added": 32,
+            "compound_added": 27,
+            "strict": 96,
+            "strict_eligible": 16,
+            "lost_substitution": 13,
+            "union": 52,
+            "reverse_strict_eligible": 21,
+            "native_blocked_compound_available": 25,
+            "both_blocked_compound_available": 14
+          },
+          "assembly": {
+            "native": 17,
+            "relay_added": 19,
+            "compound_added": 18,
+            "strict": 256,
+            "strict_eligible": 8,
+            "lost_substitution": 9,
+            "union": 35,
+            "reverse_strict_eligible": 9,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 5
+          }
+        },
+        "incoming": {
+          "n": 352,
+          "activation": {
+            "native": 18,
+            "relay_added": 29,
+            "compound_added": 41,
+            "strict": 99,
+            "strict_eligible": 27,
+            "lost_substitution": 11,
+            "union": 59,
+            "reverse_strict_eligible": 15,
+            "native_blocked_compound_available": 38,
+            "both_blocked_compound_available": 23
+          },
+          "assembly": {
+            "native": 17,
+            "relay_added": 17,
+            "compound_added": 22,
+            "strict": 251,
+            "strict_eligible": 11,
+            "lost_substitution": 9,
+            "union": 39,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 17,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "unlinked": {
+          "n": 1170,
+          "activation": {
+            "native": 81,
+            "relay_added": 80,
+            "compound_added": 91,
+            "strict": 317,
+            "strict_eligible": 60,
+            "lost_substitution": 45,
+            "union": 172,
+            "reverse_strict_eligible": 55,
+            "native_blocked_compound_available": 83,
+            "both_blocked_compound_available": 48
+          },
+          "assembly": {
+            "native": 50,
+            "relay_added": 40,
+            "compound_added": 36,
+            "strict": 850,
+            "strict_eligible": 20,
+            "lost_substitution": 24,
+            "union": 86,
+            "reverse_strict_eligible": 15,
+            "native_blocked_compound_available": 29,
+            "both_blocked_compound_available": 14
+          }
+        }
+      }
+    },
+    {
+      "seed": 260907,
+      "t": 768,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 355,
+          "activation": {
+            "native": 23,
+            "relay_added": 32,
+            "compound_added": 36,
+            "strict": 111,
+            "strict_eligible": 22,
+            "lost_substitution": 17,
+            "union": 59,
+            "reverse_strict_eligible": 25,
+            "native_blocked_compound_available": 32,
+            "both_blocked_compound_available": 16
+          },
+          "assembly": {
+            "native": 19,
+            "relay_added": 15,
+            "compound_added": 23,
+            "strict": 306,
+            "strict_eligible": 17,
+            "lost_substitution": 14,
+            "union": 42,
+            "reverse_strict_eligible": 17,
+            "native_blocked_compound_available": 17,
+            "both_blocked_compound_available": 11
+          }
+        },
+        "incoming": {
+          "n": 355,
+          "activation": {
+            "native": 23,
+            "relay_added": 29,
+            "compound_added": 41,
+            "strict": 115,
+            "strict_eligible": 22,
+            "lost_substitution": 17,
+            "union": 64,
+            "reverse_strict_eligible": 17,
+            "native_blocked_compound_available": 36,
+            "both_blocked_compound_available": 19
+          },
+          "assembly": {
+            "native": 21,
+            "relay_added": 16,
+            "compound_added": 18,
+            "strict": 298,
+            "strict_eligible": 12,
+            "lost_substitution": 14,
+            "union": 39,
+            "reverse_strict_eligible": 9,
+            "native_blocked_compound_available": 15,
+            "both_blocked_compound_available": 10
+          }
+        },
+        "unlinked": {
+          "n": 1162,
+          "activation": {
+            "native": 87,
+            "relay_added": 91,
+            "compound_added": 111,
+            "strict": 369,
+            "strict_eligible": 66,
+            "lost_substitution": 43,
+            "union": 198,
+            "reverse_strict_eligible": 69,
+            "native_blocked_compound_available": 104,
+            "both_blocked_compound_available": 52
+          },
+          "assembly": {
+            "native": 45,
+            "relay_added": 41,
+            "compound_added": 38,
+            "strict": 962,
+            "strict_eligible": 22,
+            "lost_substitution": 24,
+            "union": 83,
+            "reverse_strict_eligible": 24,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 17
+          }
+        }
+      }
+    },
+    {
+      "seed": 260907,
+      "t": 768,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 375,
+          "activation": {
+            "native": 20,
+            "relay_added": 22,
+            "compound_added": 28,
+            "strict": 124,
+            "strict_eligible": 18,
+            "lost_substitution": 13,
+            "union": 48,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 26,
+            "both_blocked_compound_available": 15
+          },
+          "assembly": {
+            "native": 21,
+            "relay_added": 14,
+            "compound_added": 21,
+            "strict": 317,
+            "strict_eligible": 17,
+            "lost_substitution": 12,
+            "union": 42,
+            "reverse_strict_eligible": 15,
+            "native_blocked_compound_available": 15,
+            "both_blocked_compound_available": 11
+          }
+        },
+        "incoming": {
+          "n": 375,
+          "activation": {
+            "native": 23,
+            "relay_added": 23,
+            "compound_added": 33,
+            "strict": 119,
+            "strict_eligible": 23,
+            "lost_substitution": 10,
+            "union": 56,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 21
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 15,
+            "compound_added": 19,
+            "strict": 315,
+            "strict_eligible": 12,
+            "lost_substitution": 6,
+            "union": 34,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 16,
+            "both_blocked_compound_available": 9
+          }
+        },
+        "unlinked": {
+          "n": 1248,
+          "activation": {
+            "native": 81,
+            "relay_added": 75,
+            "compound_added": 111,
+            "strict": 410,
+            "strict_eligible": 78,
+            "lost_substitution": 50,
+            "union": 192,
+            "reverse_strict_eligible": 75,
+            "native_blocked_compound_available": 103,
+            "both_blocked_compound_available": 66
+          },
+          "assembly": {
+            "native": 46,
+            "relay_added": 45,
+            "compound_added": 41,
+            "strict": 1052,
+            "strict_eligible": 27,
+            "lost_substitution": 25,
+            "union": 87,
+            "reverse_strict_eligible": 30,
+            "native_blocked_compound_available": 34,
+            "both_blocked_compound_available": 20
+          }
+        }
+      }
+    },
+    {
+      "seed": 260907,
+      "t": 768,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 362,
+          "activation": {
+            "native": 17,
+            "relay_added": 20,
+            "compound_added": 23,
+            "strict": 107,
+            "strict_eligible": 17,
+            "lost_substitution": 9,
+            "union": 40,
+            "reverse_strict_eligible": 19,
+            "native_blocked_compound_available": 18,
+            "both_blocked_compound_available": 12
+          },
+          "assembly": {
+            "native": 18,
+            "relay_added": 8,
+            "compound_added": 14,
+            "strict": 301,
+            "strict_eligible": 11,
+            "lost_substitution": 13,
+            "union": 32,
+            "reverse_strict_eligible": 7,
+            "native_blocked_compound_available": 9,
+            "both_blocked_compound_available": 5
+          }
+        },
+        "incoming": {
+          "n": 362,
+          "activation": {
+            "native": 18,
+            "relay_added": 25,
+            "compound_added": 32,
+            "strict": 107,
+            "strict_eligible": 21,
+            "lost_substitution": 12,
+            "union": 50,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 30,
+            "both_blocked_compound_available": 17
+          },
+          "assembly": {
+            "native": 14,
+            "relay_added": 16,
+            "compound_added": 10,
+            "strict": 301,
+            "strict_eligible": 9,
+            "lost_substitution": 9,
+            "union": 24,
+            "reverse_strict_eligible": 13,
+            "native_blocked_compound_available": 7,
+            "both_blocked_compound_available": 4
+          }
+        },
+        "unlinked": {
+          "n": 1148,
+          "activation": {
+            "native": 66,
+            "relay_added": 74,
+            "compound_added": 97,
+            "strict": 364,
+            "strict_eligible": 65,
+            "lost_substitution": 32,
+            "union": 163,
+            "reverse_strict_eligible": 69,
+            "native_blocked_compound_available": 90,
+            "both_blocked_compound_available": 50
+          },
+          "assembly": {
+            "native": 52,
+            "relay_added": 43,
+            "compound_added": 41,
+            "strict": 936,
+            "strict_eligible": 24,
+            "lost_substitution": 21,
+            "union": 93,
+            "reverse_strict_eligible": 20,
+            "native_blocked_compound_available": 34,
+            "both_blocked_compound_available": 17
+          }
+        }
+      }
+    },
+    {
+      "seed": 260907,
+      "t": 1024,
+      "arm": "I",
+      "groups": {
+        "outgoing": {
+          "n": 385,
+          "activation": {
+            "native": 18,
+            "relay_added": 30,
+            "compound_added": 38,
+            "strict": 126,
+            "strict_eligible": 24,
+            "lost_substitution": 14,
+            "union": 56,
+            "reverse_strict_eligible": 29,
+            "native_blocked_compound_available": 37,
+            "both_blocked_compound_available": 18
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 8,
+            "compound_added": 11,
+            "strict": 366,
+            "strict_eligible": 8,
+            "lost_substitution": 10,
+            "union": 26,
+            "reverse_strict_eligible": 11,
+            "native_blocked_compound_available": 11,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "incoming": {
+          "n": 385,
+          "activation": {
+            "native": 25,
+            "relay_added": 38,
+            "compound_added": 46,
+            "strict": 147,
+            "strict_eligible": 31,
+            "lost_substitution": 18,
+            "union": 71,
+            "reverse_strict_eligible": 24,
+            "native_blocked_compound_available": 40,
+            "both_blocked_compound_available": 24
+          },
+          "assembly": {
+            "native": 17,
+            "relay_added": 15,
+            "compound_added": 14,
+            "strict": 366,
+            "strict_eligible": 9,
+            "lost_substitution": 10,
+            "union": 31,
+            "reverse_strict_eligible": 14,
+            "native_blocked_compound_available": 11,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "unlinked": {
+          "n": 1202,
+          "activation": {
+            "native": 97,
+            "relay_added": 115,
+            "compound_added": 123,
+            "strict": 376,
+            "strict_eligible": 73,
+            "lost_substitution": 61,
+            "union": 220,
+            "reverse_strict_eligible": 71,
+            "native_blocked_compound_available": 114,
+            "both_blocked_compound_available": 59
+          },
+          "assembly": {
+            "native": 58,
+            "relay_added": 52,
+            "compound_added": 54,
+            "strict": 1122,
+            "strict_eligible": 35,
+            "lost_substitution": 39,
+            "union": 112,
+            "reverse_strict_eligible": 34,
+            "native_blocked_compound_available": 43,
+            "both_blocked_compound_available": 21
+          }
+        }
+      }
+    },
+    {
+      "seed": 260907,
+      "t": 1024,
+      "arm": "B",
+      "groups": {
+        "outgoing": {
+          "n": 360,
+          "activation": {
+            "native": 18,
+            "relay_added": 33,
+            "compound_added": 36,
+            "strict": 111,
+            "strict_eligible": 21,
+            "lost_substitution": 11,
+            "union": 54,
+            "reverse_strict_eligible": 21,
+            "native_blocked_compound_available": 33,
+            "both_blocked_compound_available": 16
+          },
+          "assembly": {
+            "native": 17,
+            "relay_added": 12,
+            "compound_added": 9,
+            "strict": 290,
+            "strict_eligible": 7,
+            "lost_substitution": 10,
+            "union": 26,
+            "reverse_strict_eligible": 6,
+            "native_blocked_compound_available": 8,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "incoming": {
+          "n": 360,
+          "activation": {
+            "native": 27,
+            "relay_added": 21,
+            "compound_added": 33,
+            "strict": 113,
+            "strict_eligible": 24,
+            "lost_substitution": 14,
+            "union": 60,
+            "reverse_strict_eligible": 20,
+            "native_blocked_compound_available": 30,
+            "both_blocked_compound_available": 21
+          },
+          "assembly": {
+            "native": 17,
+            "relay_added": 15,
+            "compound_added": 14,
+            "strict": 297,
+            "strict_eligible": 7,
+            "lost_substitution": 8,
+            "union": 31,
+            "reverse_strict_eligible": 5,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 7
+          }
+        },
+        "unlinked": {
+          "n": 1194,
+          "activation": {
+            "native": 70,
+            "relay_added": 93,
+            "compound_added": 104,
+            "strict": 345,
+            "strict_eligible": 63,
+            "lost_substitution": 35,
+            "union": 174,
+            "reverse_strict_eligible": 66,
+            "native_blocked_compound_available": 98,
+            "both_blocked_compound_available": 54
+          },
+          "assembly": {
+            "native": 50,
+            "relay_added": 29,
+            "compound_added": 35,
+            "strict": 969,
+            "strict_eligible": 23,
+            "lost_substitution": 31,
+            "union": 85,
+            "reverse_strict_eligible": 23,
+            "native_blocked_compound_available": 25,
+            "both_blocked_compound_available": 14
+          }
+        }
+      }
+    },
+    {
+      "seed": 260907,
+      "t": 1024,
+      "arm": "U",
+      "groups": {
+        "outgoing": {
+          "n": 346,
+          "activation": {
+            "native": 19,
+            "relay_added": 23,
+            "compound_added": 41,
+            "strict": 121,
+            "strict_eligible": 29,
+            "lost_substitution": 9,
+            "union": 60,
+            "reverse_strict_eligible": 24,
+            "native_blocked_compound_available": 40,
+            "both_blocked_compound_available": 26
+          },
+          "assembly": {
+            "native": 17,
+            "relay_added": 12,
+            "compound_added": 25,
+            "strict": 298,
+            "strict_eligible": 18,
+            "lost_substitution": 10,
+            "union": 42,
+            "reverse_strict_eligible": 18,
+            "native_blocked_compound_available": 20,
+            "both_blocked_compound_available": 14
+          }
+        },
+        "incoming": {
+          "n": 346,
+          "activation": {
+            "native": 23,
+            "relay_added": 23,
+            "compound_added": 36,
+            "strict": 116,
+            "strict_eligible": 29,
+            "lost_substitution": 11,
+            "union": 59,
+            "reverse_strict_eligible": 32,
+            "native_blocked_compound_available": 35,
+            "both_blocked_compound_available": 25
+          },
+          "assembly": {
+            "native": 15,
+            "relay_added": 10,
+            "compound_added": 15,
+            "strict": 308,
+            "strict_eligible": 10,
+            "lost_substitution": 10,
+            "union": 30,
+            "reverse_strict_eligible": 12,
+            "native_blocked_compound_available": 12,
+            "both_blocked_compound_available": 8
+          }
+        },
+        "unlinked": {
+          "n": 1148,
+          "activation": {
+            "native": 80,
+            "relay_added": 77,
+            "compound_added": 115,
+            "strict": 375,
+            "strict_eligible": 78,
+            "lost_substitution": 42,
+            "union": 195,
+            "reverse_strict_eligible": 90,
+            "native_blocked_compound_available": 109,
+            "both_blocked_compound_available": 66
+          },
+          "assembly": {
+            "native": 48,
+            "relay_added": 34,
+            "compound_added": 41,
+            "strict": 974,
+            "strict_eligible": 26,
+            "lost_substitution": 27,
+            "union": 89,
+            "reverse_strict_eligible": 28,
+            "native_blocked_compound_available": 28,
+            "both_blocked_compound_available": 16
+          }
+        }
+      }
+    }
+  ],
+  "fixture": [
+    {
+      "i": 0,
+      "j": 0,
+      "actor": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "partner": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 128,
+        "strict": 256,
+        "strict_eligible": 128,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 128,
+        "native_blocked_compound_available": 64,
+        "both_blocked_compound_available": 64
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 128,
+        "strict": 512,
+        "strict_eligible": 128,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 128,
+        "native_blocked_compound_available": 63,
+        "both_blocked_compound_available": 63
+      }
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "actor": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "compound": [
+        [
+          1
+        ],
+        [
+          1,
+          11
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 128,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 128,
+        "strict": 512,
+        "strict_eligible": 128,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 128,
+        "native_blocked_compound_available": 32,
+        "both_blocked_compound_available": 18
+      }
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "actor": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "compound": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      }
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "actor": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "compound": [
+        [
+          1
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 128,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 64,
+        "compound_added": 64,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 64,
+        "union": 192,
+        "reverse_strict_eligible": 64,
+        "native_blocked_compound_available": 36,
+        "both_blocked_compound_available": 0
+      }
+    },
+    {
+      "i": 0,
+      "j": 4,
+      "actor": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compound": [
+        [
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 64,
+        "strict": 256,
+        "strict_eligible": 64,
+        "lost_substitution": 64,
+        "union": 192,
+        "reverse_strict_eligible": 64,
+        "native_blocked_compound_available": 16,
+        "both_blocked_compound_available": 10
+      }
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "actor": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "partner": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "compound": [
+        [
+          3
+        ],
+        [
+          1,
+          11
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 128,
+        "strict": 256,
+        "strict_eligible": 128,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 64,
+        "both_blocked_compound_available": 32
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 128,
+        "strict": 512,
+        "strict_eligible": 128,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 128,
+        "native_blocked_compound_available": 63,
+        "both_blocked_compound_available": 18
+      }
+    },
+    {
+      "i": 1,
+      "j": 1,
+      "actor": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 128,
+        "strict": 512,
+        "strict_eligible": 128,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 128,
+        "native_blocked_compound_available": 32,
+        "both_blocked_compound_available": 32
+      }
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "actor": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      }
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "actor": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          4,
+          11
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 64,
+        "strict": 256,
+        "strict_eligible": 64,
+        "lost_substitution": 64,
+        "union": 192,
+        "reverse_strict_eligible": 128,
+        "native_blocked_compound_available": 36,
+        "both_blocked_compound_available": 16
+      }
+    },
+    {
+      "i": 1,
+      "j": 4,
+      "actor": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          12,
+          14
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 64,
+        "compound_added": 64,
+        "strict": 256,
+        "strict_eligible": 64,
+        "lost_substitution": 64,
+        "union": 192,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 16,
+        "both_blocked_compound_available": 16
+      }
+    },
+    {
+      "i": 2,
+      "j": 0,
+      "actor": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "partner": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "compound": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 128,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 64,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 128,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 63,
+        "both_blocked_compound_available": 0
+      }
+    },
+    {
+      "i": 2,
+      "j": 1,
+      "actor": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 128,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 32,
+        "both_blocked_compound_available": 0
+      }
+    },
+    {
+      "i": 2,
+      "j": 2,
+      "actor": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      }
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "actor": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 64,
+        "compound_added": 64,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 64,
+        "union": 192,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 36,
+        "both_blocked_compound_available": 0
+      }
+    },
+    {
+      "i": 2,
+      "j": 4,
+      "actor": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 64,
+        "compound_added": 64,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 64,
+        "union": 192,
+        "reverse_strict_eligible": 64,
+        "native_blocked_compound_available": 16,
+        "both_blocked_compound_available": 0
+      }
+    },
+    {
+      "i": 3,
+      "j": 0,
+      "actor": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "partner": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "compound": [
+        [
+          2
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 128,
+        "strict": 256,
+        "strict_eligible": 128,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 64,
+        "both_blocked_compound_available": 32
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 64,
+        "compound_added": 128,
+        "strict": 256,
+        "strict_eligible": 64,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 63,
+        "both_blocked_compound_available": 27
+      }
+    },
+    {
+      "i": 3,
+      "j": 1,
+      "actor": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          8,
+          13
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 128,
+        "strict": 512,
+        "strict_eligible": 128,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 64,
+        "native_blocked_compound_available": 32,
+        "both_blocked_compound_available": 16
+      }
+    },
+    {
+      "i": 3,
+      "j": 2,
+      "actor": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 64,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      }
+    },
+    {
+      "i": 3,
+      "j": 3,
+      "actor": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 64,
+        "strict": 256,
+        "strict_eligible": 64,
+        "lost_substitution": 64,
+        "union": 192,
+        "reverse_strict_eligible": 64,
+        "native_blocked_compound_available": 36,
+        "both_blocked_compound_available": 36
+      }
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "actor": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 64,
+        "strict": 256,
+        "strict_eligible": 64,
+        "lost_substitution": 64,
+        "union": 192,
+        "reverse_strict_eligible": 64,
+        "native_blocked_compound_available": 16,
+        "both_blocked_compound_available": 8
+      }
+    },
+    {
+      "i": 4,
+      "j": 0,
+      "actor": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "partner": [
+        [
+          1
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "compound": [
+        [
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 128,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 64,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 128,
+        "strict": 256,
+        "strict_eligible": 64,
+        "lost_substitution": 128,
+        "union": 256,
+        "reverse_strict_eligible": 64,
+        "native_blocked_compound_available": 60,
+        "both_blocked_compound_available": 10
+      }
+    },
+    {
+      "i": 4,
+      "j": 1,
+      "actor": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 64,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 64,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      }
+    },
+    {
+      "i": 4,
+      "j": 2,
+      "actor": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 64,
+        "compound_added": 64,
+        "strict": 256,
+        "strict_eligible": 64,
+        "lost_substitution": 64,
+        "union": 192,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 32,
+        "both_blocked_compound_available": 16
+      }
+    },
+    {
+      "i": 4,
+      "j": 3,
+      "actor": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 128,
+        "compound_added": 64,
+        "strict": 256,
+        "strict_eligible": 64,
+        "lost_substitution": 64,
+        "union": 192,
+        "reverse_strict_eligible": 64,
+        "native_blocked_compound_available": 40,
+        "both_blocked_compound_available": 16
+      }
+    },
+    {
+      "i": 4,
+      "j": 4,
+      "actor": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "partner": [
+        [
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compound": [
+        [
+          0
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "activation": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 0,
+        "strict": 0,
+        "strict_eligible": 0,
+        "lost_substitution": 0,
+        "union": 128,
+        "reverse_strict_eligible": 0,
+        "native_blocked_compound_available": 0,
+        "both_blocked_compound_available": 0
+      },
+      "assembly": {
+        "native": 128,
+        "relay_added": 0,
+        "compound_added": 64,
+        "strict": 256,
+        "strict_eligible": 64,
+        "lost_substitution": 64,
+        "union": 192,
+        "reverse_strict_eligible": 64,
+        "native_blocked_compound_available": 32,
+        "both_blocked_compound_available": 32
+      }
+    }
+  ]
+}
