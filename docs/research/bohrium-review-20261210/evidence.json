@@ -1,0 +1,173 @@
+{
+  "question": "Distinguish internally attainable functions and history-specific interpretation from noisy observation, delayed survival benefit and external probe responses.",
+  "date": "2026-12-10",
+  "major_model_change": false,
+  "formal_seeds": "frozen",
+  "queries": [
+    {
+      "id": "Q0",
+      "query": "Read complete owner-supplied Bohrium review and current map, compare 49 references against hash-matched live catalog",
+      "provider": "uploaded file, GitHub, Reinor",
+      "regime": "local",
+      "status": "complete report and catalog read; original archived"
+    },
+    {
+      "id": "Q1",
+      "query": "Kolchinsky 2024 thermodynamic dissipation does not bound replicator growth decay rates 10.1063/5.0213466",
+      "provider": "public web search",
+      "regime": "same",
+      "status": "abstract verified"
+    },
+    {
+      "id": "Q2",
+      "query": "Libby Ratcliff 2019 shortsighted evolution constrains efficacy long term bet hedging extinction",
+      "provider": "public web search",
+      "regime": "cross",
+      "status": "abstract and indexed excerpt"
+    },
+    {
+      "id": "Q3",
+      "query": "Barnett Meister Rainey 2025 experimental evolution of evolvability science adr2756",
+      "provider": "public web search",
+      "regime": "cross",
+      "status": "abstract verified"
+    },
+    {
+      "id": "Q4",
+      "query": "Mavor Parker 2022 how to stay curious avoiding noisy TVs aleatoric uncertainty estimation",
+      "provider": "public web search",
+      "regime": "cross",
+      "status": "abstract verified"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0",
+      "title": "Bohrium original review",
+      "url": "https://github.com/RinoPaw/yuan/blob/main/docs/research/bohrium-review-20261210/ORIGINAL.md",
+      "depth": "fulltext",
+      "anchor": "sections 2–7 and all bibliography entries",
+      "limit": "Review claims are attributed; primary fulltexts not independently read.",
+      "query": "Q0"
+    },
+    {
+      "id": "S246",
+      "title": "Thermodynamic dissipation does not bound replicator growth and decay rates",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39311073/",
+      "depth": "abstract",
+      "anchor": "abstract",
+      "limit": "Does not give thermodynamic model of Yuan.",
+      "query": "Q1"
+    },
+    {
+      "id": "S248",
+      "title": "Shortsighted Evolution Constrains the Efficacy of Long-Term Bet Hedging",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30794447/",
+      "depth": "abstract",
+      "anchor": "abstract",
+      "limit": "Model-specific, not a universal selection outcome.",
+      "query": "Q2"
+    },
+    {
+      "id": "S247",
+      "title": "Experimental evolution of evolvability",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39977489/",
+      "depth": "abstract",
+      "anchor": "abstract",
+      "limit": "Does not establish endogenous foresight.",
+      "query": "Q3"
+    },
+    {
+      "id": "S249",
+      "title": "How to Stay Curious while avoiding Noisy TVs using Aleatoric Uncertainty Estimation",
+      "url": "https://proceedings.mlr.press/v162/mavor-parker22a.html",
+      "depth": "abstract",
+      "anchor": "abstract",
+      "limit": "Algorithm-specific, not evidence of emergent curiosity.",
+      "query": "Q4"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Bohrium proposes four research questions, not a new mandatory R0 gate.",
+      "type": "source_report",
+      "sources": [
+        "S0"
+      ],
+      "limit": "Section 2 differs from accompanying summary."
+    },
+    {
+      "id": "C2",
+      "text": "Selection in the reported fluctuating-environment model can increase extinction risk.",
+      "type": "source_report",
+      "sources": [
+        "S248"
+      ],
+      "limit": "Abstract only; no transfer to native Yuan."
+    },
+    {
+      "id": "C3",
+      "text": "Localized hypermutation enhanced evolvability in the reported bacterial populations.",
+      "type": "source_report",
+      "sources": [
+        "S247"
+      ],
+      "limit": "Abstract only."
+    },
+    {
+      "id": "C4",
+      "text": "Prediction-error curiosity can fail with action-dependent noise.",
+      "type": "source_report",
+      "sources": [
+        "S249"
+      ],
+      "limit": "Abstract only."
+    },
+    {
+      "id": "C5",
+      "text": "Exact toy enumeration yields preparation benefit thresholds of .07657, .11765, .25381 for actual match .8,.5,.2; reversed readout can reduce survival despite equal cue information.",
+      "type": "observation",
+      "sources": [],
+      "limit": "Prespecified two-response fixed lookup; simulated survival proxy, not native chemistry or learning. See fixture.py/results.json."
+    },
+    {
+      "id": "C6",
+      "text": "External diagnostic response graph and internally attainable opportunity graph are not equivalent.",
+      "type": "inference",
+      "sources": [
+        "S0"
+      ],
+      "limit": "Counterexample with externally injected catalyst; no empirical native evidence."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "mechanism": "Internally produced constraint changes actual attainable function",
+      "prediction": "New internally executed response depends on specific producer after opportunity and resource controls.",
+      "rival": "External intervention supplies missing actuator or stock threshold.",
+      "falsified_if": "Selective producer prevention leaves new functional response unchanged at adequate exposure.",
+      "assumption": "Prospectively identified function, feasible selective intervention and resource support.",
+      "sources": [
+        "S0"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "H2",
+      "mechanism": "History-dependent, internally renewed reader changes preparation direction",
+      "prediction": "Crossed history and cue associations alter unblocked pre-challenge function; reader disruption removes and renewal restores effect.",
+      "rival": "Fixed feedforward, random risk spreading, passive memory or generic readiness.",
+      "falsified_if": "Matched fixed mapping or random response reproduces effect or reader origin remains external.",
+      "assumption": "Independent history/cue manipulation and measurable actual functional outcomes.",
+      "sources": [
+        "S0",
+        "S247",
+        "S248",
+        "S249"
+      ],
+      "status": "candidate"
+    }
+  ]
+}
