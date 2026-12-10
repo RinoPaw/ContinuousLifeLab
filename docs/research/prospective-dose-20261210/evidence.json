@@ -1,0 +1,81 @@
+{
+  "question": "Can discovery-only product/time quotas be realized in the later native sham history without excessive temporal imbalance?",
+  "date": "2026-12-10",
+  "major_model_change": false,
+  "formal_seeds": "frozen",
+  "queries": [
+    {
+      "id": "Q1",
+      "query": "Re-read current A1 local feasibility code and results; execute prospective quota and timing screen on existing PC summary",
+      "provider": "GitHub and Reinor PC read-only analysis",
+      "regime": "local",
+      "status": "executed 64 quota configurations and 8 timing configurations; verified input file SHA256"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Local process feasibility and dimensional scope",
+      "url": "https://github.com/RinoPaw/yuan/blob/main/experiments/r0/a1_local/FEASIBILITY_AND_DIMENSION.md",
+      "depth": "fulltext",
+      "anchor": "Read-only screen and draft next assay",
+      "limit": "Existing sham actual birth counts are not counterfactual eligible proposal counts.",
+      "query": "Q1"
+    },
+    {
+      "id": "S2",
+      "title": "Prospective quota screen",
+      "url": "https://github.com/RinoPaw/yuan/blob/main/docs/research/prospective-dose-20261210/results.json",
+      "depth": "reproduced",
+      "anchor": "Width32 quota32 rows, 64–512 sweep blocks",
+      "limit": "Executed new analysis on prior summary; not independent raw replay or native intervention.",
+      "query": "Q1"
+    },
+    {
+      "id": "S3",
+      "title": "Approximate timing sensitivity",
+      "url": "https://github.com/RinoPaw/yuan/blob/main/docs/research/prospective-dose-20261210/timing_results.json",
+      "depth": "reproduced",
+      "anchor": "Pooled midpoint absolute lag",
+      "limit": "64-sweep bin midpoint, only hypothetical matched pairs, not exact event timing.",
+      "query": "Q1"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "At width32 quota32 full two-direction fill is 7/40 N and 8/40 B with64-sweep strata; 27/40 N and32/40 B with256-sweep strata.",
+      "type": "observation",
+      "sources": [
+        "S2"
+      ],
+      "limit": "Sham-only retrospective development assessment of prospective allocation."
+    },
+    {
+      "id": "C2",
+      "text": "Coarsening increases approximate temporal lag while increasing full fill.",
+      "type": "observation",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "limit": "Descriptive, no causal effect or final policy selection."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "mechanism": "Time-varying eligible birth opportunities make fine discovery quotas nonportable",
+      "prediction": "Broader fixed product/time strata yield more realized support but greater temporal mismatch.",
+      "rival": "Quota scarcity only from small total event count or topology; adequate capacity regardless of time.",
+      "falsified_if": "Independent held-forward histories show stable fine-stratum fill with no substantial benefit from coarsening.",
+      "assumption": "Observed births approximate opportunities in sham; native intervention can change eligibility.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "candidate"
+    }
+  ]
+}
