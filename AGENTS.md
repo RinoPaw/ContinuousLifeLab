@@ -25,3 +25,6 @@ Keep the authoritative charter in one place. Other agent entry points link to it
 ## Research skills
 
 For literature search, cross-field ideation, hypothesis design and evidence audits, load [yuan-research](.agents/skills/yuan-research/SKILL.md). Use its evidence ledger and preserve competing explanations. See the [first exploratory dimension study](docs/research/skills-dimension-pilot/REPORT.md) for an example. This skill supplements R0; no physical change or formal validation is authorized by the skill itself.
+
+## Single literature catalog
+The only editable literature acquisition manifest is Tencent `~/yuan-literature/literature.tsv`. Before assigning IDs or changing status, read that live file and use the existing lock `.literature-tsv.lock`; preserve six-column format and stable IDs. Merge new candidates there immediately, never create a competing acquisition queue. `ai-reading/catalog.jsonl` and `summary.json` are derived indexes. [GitHub literature.tsv](docs/research/literature.tsv) is a snapshot mirror of the live manifest, refreshed from Tencent after changes; never independently edit or infer live download status from a stale mirror. Research notes may refer to stable IDs; they are not acquisition queues. Preserve provenance and do not mark a candidate as downloaded until verified.
