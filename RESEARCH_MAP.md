@@ -4,7 +4,7 @@ This is the sole editable programme-level status and priority record. For govern
 
 ## Current status — 2026-12-10
 
-R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. No further basal-law modification is approved here. Current evidence is limited to the tested spatial artificial chemistries, principally 2D; do not generalize to all life or all substrates.
+R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. Owner approved the separate C1-E/F contact physics experimental branches on 2026-12-10; any further major basal changes require approval. Current evidence is limited to the tested spatial artificial chemistries, principally 2D; do not generalize to all life or all substrates.
 
 | Workstream | Current state and authoritative evidence |
 |---|---|
@@ -17,6 +17,8 @@ R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. No furt
 | Historical embodied research and early material batches | [Archive index](docs/research/ARCHIVE_INDEX_20261209.md), [round 9 protocol](experiments/round9/README.md), [historical evidence](docs/research/EVIDENCE.md). Unresolved historical questions are retained, not current alternative roadmaps. |
 
 ## Current open work
+
+- [C1 native contact physics smoke](experiments/r0/c1_contacts/RESULTS.md): owner-approved C1-E/F separate source, all six arms O/I/E/F/U/V completed 50,331,648 updates, O/I match all26 native files each. Final cumulative births40955/40955/40758/40000/40225/39813, largest clusters1/50/49/44/287/265, achieved binding strengths/transport differ; no matched causal or biological inference. Runtime checks pass; independent event and snapshot validation [handoff](experiments/r0/c1_contacts/HANDOFF.md) due device busy; separate late-summary call blocked. Keep all raw 1.1GB. Next after validation design matched-affinity/transport controls and contact renewal tests. No formal seeds, original N/B unchanged.
 
 - [Constructive mechanisms II: permeability and contact geometry](docs/research/constructive-transport-20261210/REPORT.md): exact two-stock model and 32 numerical settings; equal permeability optimum k*=sqrt((1-rho)*a*delta) for incomplete recycling, full recycling singular low-k limit and slow transient filling. 10x10 torus tangential ring deletion leaves connected100; actual cut splits84/16. Proposed symmetric local contact energy/thermal ledger, edge-only C1-E vs footprint C1-F conductance; generic face affinity, no imposed native boundary. Native changes pending owner review; no native runs or formal seeds. Preserve N/B baseline and C2 competitor. No new acquisition entries.
 
