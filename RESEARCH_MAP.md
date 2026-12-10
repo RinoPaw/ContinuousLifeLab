@@ -18,6 +18,8 @@ R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. No furt
 
 ## Current open work
 
+- [Causal identifiability and pulse/press observer fixture](docs/research/causal-identifiability-20261210/REPORT.md): analytic and numerically checked endpoint-equivalent direct vs resource-mediated models. Develop time-resolved, resource-audited and turnover-specific tests; avoid post-treatment dose selection in primary policy contrasts. Reciprocal pair is one hypothesis, not a general necessity (larger directed cycles possible). Tencent manifest #220 hash-matched; no native run, R0 modification or formal seed use.
+
 - [Gemini cross-disciplinary review and adversarial synthesis](docs/research/gemini-review-20261210/REPORT.md): bistability, kinetic ratchets, externally scaffolded compartments, ultrastability, neutral variation and predictive state are distinct candidate mechanisms/rivals, not closure evidence. Prioritize local reciprocal indirect renewal versus matched dose/stock controls; parallel read-only B/C diagnostic design may proceed without gate promotion. New physical substrate proposals require owner review. Tencent manifest through #216 mirrored and hash-matched; four supplied citations not yet entered (blocked acquisition write). No new experiments or formal seeds used.
 
 - Continue broad literature acquisition, reading, citation tracing and adversarial synthesis beyond the immediate physics questions. Use the [Yuan Research skill](.agents/skills/yuan-research/SKILL.md); do not create separate acquisition queues.
