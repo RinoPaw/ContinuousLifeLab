@@ -53,9 +53,10 @@ if m:
  cs=np.r_[0,np.cumsum(delta,dtype=np.int64)];es=np.r_[0,np.cumsum(energy,dtype=np.int64)]
 else:
  cs=es=np.array([0])
+steps=np.array(e[:,0],copy=True)
 rows=list(csv.DictReader((d/'contacts.csv').open()))
 for row in rows:
- j=int(np.searchsorted(e[:,0],int(row['sweep'])*N,side='left'))
+ j=int(np.searchsorted(steps,int(row['sweep'])*N,side='left'))
  assert int(row['bonds'])==cs[j] and int(row['contact_energy'])==es[j] and int(row['contact_heat'])==-es[j]
  assert int(row['formed'])==int(row['broken'])+int(row['forced'])+int(row['bonds'])
  assert int(row['free_pass'])<=int(row['free_try']) and int(row['active_pass'])<=int(row['active_try'])
