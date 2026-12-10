@@ -1,0 +1,166 @@
+{
+  "parameters": {
+    "cost": 0.05,
+    "wrong": 0.1,
+    "right": 0.9,
+    "rounds": 10
+  },
+  "rows": [
+    {
+      "hazard": 0.02,
+      "cue_accuracy": 0.8,
+      "policy": "none",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": null,
+      "survival_one_round": 0.982,
+      "survival_ten_rounds": 0.8339017358584584
+    },
+    {
+      "hazard": 0.02,
+      "cue_accuracy": 0.8,
+      "policy": "random",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": 0.5,
+      "survival_one_round": 0.9404999999999999,
+      "survival_ten_rounds": 0.541486955492825
+    },
+    {
+      "hazard": 0.02,
+      "cue_accuracy": 0.8,
+      "policy": "cue",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": 0.8,
+      "survival_one_round": 0.94506,
+      "survival_ten_rounds": 0.5683211504024687
+    },
+    {
+      "hazard": 0.02,
+      "cue_accuracy": 0.8,
+      "policy": "inverted",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": 0.19999999999999996,
+      "survival_one_round": 0.93594,
+      "survival_ten_rounds": 0.5157985115590393
+    },
+    {
+      "hazard": 0.02,
+      "cue_accuracy": 0.5,
+      "policy": "cue",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0,
+      "action_match_probability": 0.5,
+      "survival_one_round": 0.9404999999999999,
+      "survival_ten_rounds": 0.541486955492825
+    },
+    {
+      "hazard": 0.1,
+      "cue_accuracy": 0.8,
+      "policy": "none",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": null,
+      "survival_one_round": 0.9100000000000001,
+      "survival_ten_rounds": 0.38941611811810806
+    },
+    {
+      "hazard": 0.1,
+      "cue_accuracy": 0.8,
+      "policy": "random",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": 0.5,
+      "survival_one_round": 0.9024999999999999,
+      "survival_ten_rounds": 0.35848592240854166
+    },
+    {
+      "hazard": 0.1,
+      "cue_accuracy": 0.8,
+      "policy": "cue",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": 0.8,
+      "survival_one_round": 0.9252999999999999,
+      "survival_ten_rounds": 0.4600718080288282
+    },
+    {
+      "hazard": 0.1,
+      "cue_accuracy": 0.8,
+      "policy": "inverted",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": 0.19999999999999996,
+      "survival_one_round": 0.8796999999999999,
+      "survival_ten_rounds": 0.27755299606042144
+    },
+    {
+      "hazard": 0.1,
+      "cue_accuracy": 0.5,
+      "policy": "cue",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0,
+      "action_match_probability": 0.5,
+      "survival_one_round": 0.9025,
+      "survival_ten_rounds": 0.3584859224085421
+    },
+    {
+      "hazard": 0.2,
+      "cue_accuracy": 0.8,
+      "policy": "none",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": null,
+      "survival_one_round": 0.8200000000000001,
+      "survival_ten_rounds": 0.1374480313359607
+    },
+    {
+      "hazard": 0.2,
+      "cue_accuracy": 0.8,
+      "policy": "random",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": 0.5,
+      "survival_one_round": 0.8550000000000001,
+      "survival_ten_rounds": 0.20876666200388666
+    },
+    {
+      "hazard": 0.2,
+      "cue_accuracy": 0.8,
+      "policy": "cue",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": 0.8,
+      "survival_one_round": 0.9006000000000001,
+      "survival_ten_rounds": 0.3510099490147332
+    },
+    {
+      "hazard": 0.2,
+      "cue_accuracy": 0.8,
+      "policy": "inverted",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0.2780719051126377,
+      "action_match_probability": 0.19999999999999996,
+      "survival_one_round": 0.8094000000000001,
+      "survival_ten_rounds": 0.12067908274950859
+    },
+    {
+      "hazard": 0.2,
+      "cue_accuracy": 0.5,
+      "policy": "cue",
+      "cue_entropy_bits": 1,
+      "cue_information_bits": 0,
+      "action_match_probability": 0.5,
+      "survival_one_round": 0.855,
+      "survival_ten_rounds": 0.20876666200388638
+    }
+  ],
+  "thresholds": {
+    "0.2": 0.25380710659898476,
+    "0.5": 0.11764705882352942,
+    "0.8": 0.07656967840735068
+  },
+  "provenance": "Recomputed by JavaScript from the same finite outcome enumeration; cross-check against Python execution. Floating-point formatting can differ."
+}
