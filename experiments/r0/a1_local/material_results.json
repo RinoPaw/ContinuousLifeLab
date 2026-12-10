@@ -1,0 +1,807 @@
+[
+  {
+    "run": "baseline",
+    "events": [
+      100380,
+      357625,
+      45008,
+      40955
+    ],
+    "activation_episodes": 100380,
+    "consumed": 40955,
+    "relaxed": 45008,
+    "right_censored": 14417,
+    "flux_matches": 40955,
+    "metric_samples": 129,
+    "cohorts": [
+      {
+        "cohort": "global",
+        "n": 11486,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 11486
+          },
+          {
+            "elapsed": 128,
+            "consumed": 1737,
+            "relaxed": 2065,
+            "still": 7684
+          },
+          {
+            "elapsed": 256,
+            "consumed": 2835,
+            "relaxed": 3433,
+            "still": 5218
+          },
+          {
+            "elapsed": 384,
+            "consumed": 3528,
+            "relaxed": 4356,
+            "still": 3602
+          },
+          {
+            "elapsed": 512,
+            "consumed": 3918,
+            "relaxed": 4908,
+            "still": 2660
+          },
+          {
+            "elapsed": 768,
+            "consumed": 4452,
+            "relaxed": 5653,
+            "still": 1381
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 4663,
+            "relaxed": 6043,
+            "still": 780
+          }
+        ]
+      },
+      {
+        "cohort": "local_F108",
+        "n": 609,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 609
+          },
+          {
+            "elapsed": 128,
+            "consumed": 88,
+            "relaxed": 112,
+            "still": 409
+          },
+          {
+            "elapsed": 256,
+            "consumed": 150,
+            "relaxed": 173,
+            "still": 286
+          },
+          {
+            "elapsed": 384,
+            "consumed": 193,
+            "relaxed": 220,
+            "still": 196
+          },
+          {
+            "elapsed": 512,
+            "consumed": 212,
+            "relaxed": 238,
+            "still": 159
+          },
+          {
+            "elapsed": 768,
+            "consumed": 247,
+            "relaxed": 272,
+            "still": 90
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 269,
+            "relaxed": 295,
+            "still": 45
+          }
+        ]
+      },
+      {
+        "cohort": "local_F313",
+        "n": 449,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 449
+          },
+          {
+            "elapsed": 128,
+            "consumed": 100,
+            "relaxed": 79,
+            "still": 270
+          },
+          {
+            "elapsed": 256,
+            "consumed": 161,
+            "relaxed": 117,
+            "still": 171
+          },
+          {
+            "elapsed": 384,
+            "consumed": 184,
+            "relaxed": 153,
+            "still": 112
+          },
+          {
+            "elapsed": 512,
+            "consumed": 208,
+            "relaxed": 163,
+            "still": 78
+          },
+          {
+            "elapsed": 768,
+            "consumed": 235,
+            "relaxed": 184,
+            "still": 30
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 238,
+            "relaxed": 194,
+            "still": 17
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "d0_arm1",
+    "events": [
+      100278,
+      357741,
+      45031,
+      40866
+    ],
+    "activation_episodes": 100278,
+    "consumed": 40866,
+    "relaxed": 45031,
+    "right_censored": 14381,
+    "flux_matches": 40866,
+    "metric_samples": 129,
+    "cohorts": [
+      {
+        "cohort": "global",
+        "n": 11486,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 11486
+          },
+          {
+            "elapsed": 128,
+            "consumed": 1731,
+            "relaxed": 2069,
+            "still": 7686
+          },
+          {
+            "elapsed": 256,
+            "consumed": 2820,
+            "relaxed": 3438,
+            "still": 5228
+          },
+          {
+            "elapsed": 384,
+            "consumed": 3508,
+            "relaxed": 4357,
+            "still": 3621
+          },
+          {
+            "elapsed": 512,
+            "consumed": 3901,
+            "relaxed": 4906,
+            "still": 2679
+          },
+          {
+            "elapsed": 768,
+            "consumed": 4432,
+            "relaxed": 5661,
+            "still": 1393
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 4652,
+            "relaxed": 6047,
+            "still": 787
+          }
+        ]
+      },
+      {
+        "cohort": "local_F108",
+        "n": 609,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 609
+          },
+          {
+            "elapsed": 128,
+            "consumed": 87,
+            "relaxed": 112,
+            "still": 410
+          },
+          {
+            "elapsed": 256,
+            "consumed": 146,
+            "relaxed": 171,
+            "still": 292
+          },
+          {
+            "elapsed": 384,
+            "consumed": 186,
+            "relaxed": 215,
+            "still": 208
+          },
+          {
+            "elapsed": 512,
+            "consumed": 202,
+            "relaxed": 234,
+            "still": 173
+          },
+          {
+            "elapsed": 768,
+            "consumed": 242,
+            "relaxed": 277,
+            "still": 90
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 259,
+            "relaxed": 297,
+            "still": 53
+          }
+        ]
+      },
+      {
+        "cohort": "local_F313",
+        "n": 449,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 449
+          },
+          {
+            "elapsed": 128,
+            "consumed": 99,
+            "relaxed": 80,
+            "still": 270
+          },
+          {
+            "elapsed": 256,
+            "consumed": 160,
+            "relaxed": 118,
+            "still": 171
+          },
+          {
+            "elapsed": 384,
+            "consumed": 185,
+            "relaxed": 152,
+            "still": 112
+          },
+          {
+            "elapsed": 512,
+            "consumed": 209,
+            "relaxed": 162,
+            "still": 78
+          },
+          {
+            "elapsed": 768,
+            "consumed": 236,
+            "relaxed": 183,
+            "still": 30
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 240,
+            "relaxed": 195,
+            "still": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "d0_arm2",
+    "events": [
+      100236,
+      357479,
+      44960,
+      40945
+    ],
+    "activation_episodes": 100236,
+    "consumed": 40945,
+    "relaxed": 44960,
+    "right_censored": 14331,
+    "flux_matches": 40945,
+    "metric_samples": 129,
+    "cohorts": [
+      {
+        "cohort": "global",
+        "n": 11486,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 11486
+          },
+          {
+            "elapsed": 128,
+            "consumed": 1737,
+            "relaxed": 2065,
+            "still": 7684
+          },
+          {
+            "elapsed": 256,
+            "consumed": 2835,
+            "relaxed": 3429,
+            "still": 5222
+          },
+          {
+            "elapsed": 384,
+            "consumed": 3535,
+            "relaxed": 4347,
+            "still": 3604
+          },
+          {
+            "elapsed": 512,
+            "consumed": 3926,
+            "relaxed": 4900,
+            "still": 2660
+          },
+          {
+            "elapsed": 768,
+            "consumed": 4452,
+            "relaxed": 5642,
+            "still": 1392
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 4672,
+            "relaxed": 6021,
+            "still": 793
+          }
+        ]
+      },
+      {
+        "cohort": "local_F108",
+        "n": 609,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 609
+          },
+          {
+            "elapsed": 128,
+            "consumed": 88,
+            "relaxed": 112,
+            "still": 409
+          },
+          {
+            "elapsed": 256,
+            "consumed": 151,
+            "relaxed": 173,
+            "still": 285
+          },
+          {
+            "elapsed": 384,
+            "consumed": 196,
+            "relaxed": 221,
+            "still": 192
+          },
+          {
+            "elapsed": 512,
+            "consumed": 213,
+            "relaxed": 238,
+            "still": 158
+          },
+          {
+            "elapsed": 768,
+            "consumed": 247,
+            "relaxed": 277,
+            "still": 85
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 262,
+            "relaxed": 301,
+            "still": 46
+          }
+        ]
+      },
+      {
+        "cohort": "local_F313",
+        "n": 449,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 449
+          },
+          {
+            "elapsed": 128,
+            "consumed": 99,
+            "relaxed": 79,
+            "still": 271
+          },
+          {
+            "elapsed": 256,
+            "consumed": 161,
+            "relaxed": 117,
+            "still": 171
+          },
+          {
+            "elapsed": 384,
+            "consumed": 186,
+            "relaxed": 151,
+            "still": 112
+          },
+          {
+            "elapsed": 512,
+            "consumed": 207,
+            "relaxed": 165,
+            "still": 77
+          },
+          {
+            "elapsed": 768,
+            "consumed": 232,
+            "relaxed": 182,
+            "still": 35
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 240,
+            "relaxed": 193,
+            "still": 16
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "d1_arm1",
+    "events": [
+      100419,
+      357381,
+      45026,
+      40916
+    ],
+    "activation_episodes": 100419,
+    "consumed": 40916,
+    "relaxed": 45026,
+    "right_censored": 14477,
+    "flux_matches": 40916,
+    "metric_samples": 129,
+    "cohorts": [
+      {
+        "cohort": "global",
+        "n": 11486,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 11486
+          },
+          {
+            "elapsed": 128,
+            "consumed": 1735,
+            "relaxed": 2065,
+            "still": 7686
+          },
+          {
+            "elapsed": 256,
+            "consumed": 2834,
+            "relaxed": 3429,
+            "still": 5223
+          },
+          {
+            "elapsed": 384,
+            "consumed": 3528,
+            "relaxed": 4350,
+            "still": 3608
+          },
+          {
+            "elapsed": 512,
+            "consumed": 3924,
+            "relaxed": 4904,
+            "still": 2658
+          },
+          {
+            "elapsed": 768,
+            "consumed": 4454,
+            "relaxed": 5650,
+            "still": 1382
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 4666,
+            "relaxed": 6034,
+            "still": 786
+          }
+        ]
+      },
+      {
+        "cohort": "local_F108",
+        "n": 609,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 609
+          },
+          {
+            "elapsed": 128,
+            "consumed": 86,
+            "relaxed": 113,
+            "still": 410
+          },
+          {
+            "elapsed": 256,
+            "consumed": 150,
+            "relaxed": 173,
+            "still": 286
+          },
+          {
+            "elapsed": 384,
+            "consumed": 195,
+            "relaxed": 218,
+            "still": 196
+          },
+          {
+            "elapsed": 512,
+            "consumed": 214,
+            "relaxed": 235,
+            "still": 160
+          },
+          {
+            "elapsed": 768,
+            "consumed": 254,
+            "relaxed": 268,
+            "still": 87
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 272,
+            "relaxed": 289,
+            "still": 48
+          }
+        ]
+      },
+      {
+        "cohort": "local_F313",
+        "n": 449,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 449
+          },
+          {
+            "elapsed": 128,
+            "consumed": 100,
+            "relaxed": 79,
+            "still": 270
+          },
+          {
+            "elapsed": 256,
+            "consumed": 161,
+            "relaxed": 116,
+            "still": 172
+          },
+          {
+            "elapsed": 384,
+            "consumed": 183,
+            "relaxed": 151,
+            "still": 115
+          },
+          {
+            "elapsed": 512,
+            "consumed": 210,
+            "relaxed": 164,
+            "still": 75
+          },
+          {
+            "elapsed": 768,
+            "consumed": 237,
+            "relaxed": 184,
+            "still": 28
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 244,
+            "relaxed": 192,
+            "still": 13
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "d1_arm2",
+    "events": [
+      100271,
+      357155,
+      44986,
+      40992
+    ],
+    "activation_episodes": 100271,
+    "consumed": 40992,
+    "relaxed": 44986,
+    "right_censored": 14293,
+    "flux_matches": 40992,
+    "metric_samples": 129,
+    "cohorts": [
+      {
+        "cohort": "global",
+        "n": 11486,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 11486
+          },
+          {
+            "elapsed": 128,
+            "consumed": 1736,
+            "relaxed": 2064,
+            "still": 7686
+          },
+          {
+            "elapsed": 256,
+            "consumed": 2840,
+            "relaxed": 3433,
+            "still": 5213
+          },
+          {
+            "elapsed": 384,
+            "consumed": 3538,
+            "relaxed": 4356,
+            "still": 3592
+          },
+          {
+            "elapsed": 512,
+            "consumed": 3931,
+            "relaxed": 4906,
+            "still": 2649
+          },
+          {
+            "elapsed": 768,
+            "consumed": 4450,
+            "relaxed": 5652,
+            "still": 1384
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 4661,
+            "relaxed": 6042,
+            "still": 783
+          }
+        ]
+      },
+      {
+        "cohort": "local_F108",
+        "n": 609,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 609
+          },
+          {
+            "elapsed": 128,
+            "consumed": 86,
+            "relaxed": 112,
+            "still": 411
+          },
+          {
+            "elapsed": 256,
+            "consumed": 151,
+            "relaxed": 174,
+            "still": 284
+          },
+          {
+            "elapsed": 384,
+            "consumed": 194,
+            "relaxed": 221,
+            "still": 194
+          },
+          {
+            "elapsed": 512,
+            "consumed": 216,
+            "relaxed": 239,
+            "still": 154
+          },
+          {
+            "elapsed": 768,
+            "consumed": 251,
+            "relaxed": 270,
+            "still": 88
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 271,
+            "relaxed": 292,
+            "still": 46
+          }
+        ]
+      },
+      {
+        "cohort": "local_F313",
+        "n": 449,
+        "rows": [
+          {
+            "elapsed": 0,
+            "consumed": 0,
+            "relaxed": 0,
+            "still": 449
+          },
+          {
+            "elapsed": 128,
+            "consumed": 100,
+            "relaxed": 79,
+            "still": 270
+          },
+          {
+            "elapsed": 256,
+            "consumed": 162,
+            "relaxed": 115,
+            "still": 172
+          },
+          {
+            "elapsed": 384,
+            "consumed": 187,
+            "relaxed": 152,
+            "still": 110
+          },
+          {
+            "elapsed": 512,
+            "consumed": 213,
+            "relaxed": 161,
+            "still": 75
+          },
+          {
+            "elapsed": 768,
+            "consumed": 231,
+            "relaxed": 188,
+            "still": 30
+          },
+          {
+            "elapsed": 1024,
+            "consumed": 238,
+            "relaxed": 199,
+            "still": 12
+          }
+        ]
+      }
+    ]
+  }
+]
