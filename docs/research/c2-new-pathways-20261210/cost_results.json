@@ -1,0 +1,2074 @@
+[
+  {
+    "seed": 260900,
+    "t": 512,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 23,
+          "both_blocked_cost_available": 16
+        },
+        "assembly": {
+          "strict_cost_eligible": 14,
+          "both_blocked_cost_available": 4
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 22,
+          "both_blocked_cost_available": 19
+        },
+        "assembly": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 79,
+          "both_blocked_cost_available": 64
+        },
+        "assembly": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 17
+        }
+      }
+    }
+  },
+  {
+    "seed": 260900,
+    "t": 768,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 19
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 24
+        },
+        "assembly": {
+          "strict_cost_eligible": 14,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 73,
+          "both_blocked_cost_available": 62
+        },
+        "assembly": {
+          "strict_cost_eligible": 29,
+          "both_blocked_cost_available": 22
+        }
+      }
+    }
+  },
+  {
+    "seed": 260900,
+    "t": 768,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 29,
+          "both_blocked_cost_available": 24
+        },
+        "assembly": {
+          "strict_cost_eligible": 8,
+          "both_blocked_cost_available": 5
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 28,
+          "both_blocked_cost_available": 25
+        },
+        "assembly": {
+          "strict_cost_eligible": 14,
+          "both_blocked_cost_available": 11
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 82,
+          "both_blocked_cost_available": 75
+        },
+        "assembly": {
+          "strict_cost_eligible": 30,
+          "both_blocked_cost_available": 21
+        }
+      }
+    }
+  },
+  {
+    "seed": 260900,
+    "t": 768,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 24,
+          "both_blocked_cost_available": 21
+        },
+        "assembly": {
+          "strict_cost_eligible": 6,
+          "both_blocked_cost_available": 5
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 24
+        },
+        "assembly": {
+          "strict_cost_eligible": 7,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 80,
+          "both_blocked_cost_available": 71
+        },
+        "assembly": {
+          "strict_cost_eligible": 19,
+          "both_blocked_cost_available": 15
+        }
+      }
+    }
+  },
+  {
+    "seed": 260900,
+    "t": 1024,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 28,
+          "both_blocked_cost_available": 22
+        },
+        "assembly": {
+          "strict_cost_eligible": 7,
+          "both_blocked_cost_available": 5
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 32,
+          "both_blocked_cost_available": 29
+        },
+        "assembly": {
+          "strict_cost_eligible": 17,
+          "both_blocked_cost_available": 10
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 84,
+          "both_blocked_cost_available": 69
+        },
+        "assembly": {
+          "strict_cost_eligible": 29,
+          "both_blocked_cost_available": 20
+        }
+      }
+    }
+  },
+  {
+    "seed": 260900,
+    "t": 1024,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 30,
+          "both_blocked_cost_available": 28
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 22
+        },
+        "assembly": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 88,
+          "both_blocked_cost_available": 70
+        },
+        "assembly": {
+          "strict_cost_eligible": 39,
+          "both_blocked_cost_available": 26
+        }
+      }
+    }
+  },
+  {
+    "seed": 260900,
+    "t": 1024,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 22,
+          "both_blocked_cost_available": 20
+        },
+        "assembly": {
+          "strict_cost_eligible": 11,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 28,
+          "both_blocked_cost_available": 23
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 59,
+          "both_blocked_cost_available": 42
+        },
+        "assembly": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 16
+        }
+      }
+    }
+  },
+  {
+    "seed": 260901,
+    "t": 512,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 14,
+          "both_blocked_cost_available": 11
+        },
+        "assembly": {
+          "strict_cost_eligible": 1,
+          "both_blocked_cost_available": 1
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 16
+        },
+        "assembly": {
+          "strict_cost_eligible": 4,
+          "both_blocked_cost_available": 4
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 59,
+          "both_blocked_cost_available": 54
+        },
+        "assembly": {
+          "strict_cost_eligible": 31,
+          "both_blocked_cost_available": 18
+        }
+      }
+    }
+  },
+  {
+    "seed": 260901,
+    "t": 768,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 22,
+          "both_blocked_cost_available": 20
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 20,
+          "both_blocked_cost_available": 18
+        },
+        "assembly": {
+          "strict_cost_eligible": 4,
+          "both_blocked_cost_available": 3
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 70,
+          "both_blocked_cost_available": 59
+        },
+        "assembly": {
+          "strict_cost_eligible": 35,
+          "both_blocked_cost_available": 23
+        }
+      }
+    }
+  },
+  {
+    "seed": 260901,
+    "t": 768,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 10
+        },
+        "assembly": {
+          "strict_cost_eligible": 9,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 32,
+          "both_blocked_cost_available": 27
+        },
+        "assembly": {
+          "strict_cost_eligible": 10,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 81,
+          "both_blocked_cost_available": 67
+        },
+        "assembly": {
+          "strict_cost_eligible": 33,
+          "both_blocked_cost_available": 27
+        }
+      }
+    }
+  },
+  {
+    "seed": 260901,
+    "t": 768,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 17,
+          "both_blocked_cost_available": 13
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 25,
+          "both_blocked_cost_available": 18
+        },
+        "assembly": {
+          "strict_cost_eligible": 11,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 74,
+          "both_blocked_cost_available": 67
+        },
+        "assembly": {
+          "strict_cost_eligible": 25,
+          "both_blocked_cost_available": 18
+        }
+      }
+    }
+  },
+  {
+    "seed": 260901,
+    "t": 1024,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 24
+        },
+        "assembly": {
+          "strict_cost_eligible": 15,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 28,
+          "both_blocked_cost_available": 21
+        },
+        "assembly": {
+          "strict_cost_eligible": 15,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 61,
+          "both_blocked_cost_available": 53
+        },
+        "assembly": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 18
+        }
+      }
+    }
+  },
+  {
+    "seed": 260901,
+    "t": 1024,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 18
+        },
+        "assembly": {
+          "strict_cost_eligible": 15,
+          "both_blocked_cost_available": 10
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 21
+        },
+        "assembly": {
+          "strict_cost_eligible": 6,
+          "both_blocked_cost_available": 5
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 75,
+          "both_blocked_cost_available": 62
+        },
+        "assembly": {
+          "strict_cost_eligible": 32,
+          "both_blocked_cost_available": 21
+        }
+      }
+    }
+  },
+  {
+    "seed": 260901,
+    "t": 1024,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 17,
+          "both_blocked_cost_available": 16
+        },
+        "assembly": {
+          "strict_cost_eligible": 8,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 20,
+          "both_blocked_cost_available": 17
+        },
+        "assembly": {
+          "strict_cost_eligible": 9,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 72,
+          "both_blocked_cost_available": 63
+        },
+        "assembly": {
+          "strict_cost_eligible": 38,
+          "both_blocked_cost_available": 26
+        }
+      }
+    }
+  },
+  {
+    "seed": 260902,
+    "t": 512,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 20,
+          "both_blocked_cost_available": 16
+        },
+        "assembly": {
+          "strict_cost_eligible": 8,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 11
+        },
+        "assembly": {
+          "strict_cost_eligible": 7,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 57,
+          "both_blocked_cost_available": 48
+        },
+        "assembly": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 11
+        }
+      }
+    }
+  },
+  {
+    "seed": 260902,
+    "t": 768,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 24,
+          "both_blocked_cost_available": 22
+        },
+        "assembly": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 10
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 23,
+          "both_blocked_cost_available": 20
+        },
+        "assembly": {
+          "strict_cost_eligible": 22,
+          "both_blocked_cost_available": 13
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 70,
+          "both_blocked_cost_available": 53
+        },
+        "assembly": {
+          "strict_cost_eligible": 36,
+          "both_blocked_cost_available": 30
+        }
+      }
+    }
+  },
+  {
+    "seed": 260902,
+    "t": 768,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 28,
+          "both_blocked_cost_available": 24
+        },
+        "assembly": {
+          "strict_cost_eligible": 4,
+          "both_blocked_cost_available": 2
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 28,
+          "both_blocked_cost_available": 21
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 58,
+          "both_blocked_cost_available": 49
+        },
+        "assembly": {
+          "strict_cost_eligible": 25,
+          "both_blocked_cost_available": 16
+        }
+      }
+    }
+  },
+  {
+    "seed": 260902,
+    "t": 768,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 16,
+          "both_blocked_cost_available": 13
+        },
+        "assembly": {
+          "strict_cost_eligible": 5,
+          "both_blocked_cost_available": 4
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 29,
+          "both_blocked_cost_available": 23
+        },
+        "assembly": {
+          "strict_cost_eligible": 8,
+          "both_blocked_cost_available": 4
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 64,
+          "both_blocked_cost_available": 57
+        },
+        "assembly": {
+          "strict_cost_eligible": 28,
+          "both_blocked_cost_available": 22
+        }
+      }
+    }
+  },
+  {
+    "seed": 260902,
+    "t": 1024,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 25,
+          "both_blocked_cost_available": 23
+        },
+        "assembly": {
+          "strict_cost_eligible": 15,
+          "both_blocked_cost_available": 11
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 24
+        },
+        "assembly": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 87,
+          "both_blocked_cost_available": 77
+        },
+        "assembly": {
+          "strict_cost_eligible": 30,
+          "both_blocked_cost_available": 19
+        }
+      }
+    }
+  },
+  {
+    "seed": 260902,
+    "t": 1024,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 22
+        },
+        "assembly": {
+          "strict_cost_eligible": 8,
+          "both_blocked_cost_available": 4
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 37,
+          "both_blocked_cost_available": 30
+        },
+        "assembly": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 11
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 67,
+          "both_blocked_cost_available": 59
+        },
+        "assembly": {
+          "strict_cost_eligible": 19,
+          "both_blocked_cost_available": 16
+        }
+      }
+    }
+  },
+  {
+    "seed": 260902,
+    "t": 1024,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 9
+        },
+        "assembly": {
+          "strict_cost_eligible": 4,
+          "both_blocked_cost_available": 3
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 17
+        },
+        "assembly": {
+          "strict_cost_eligible": 7,
+          "both_blocked_cost_available": 4
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 64,
+          "both_blocked_cost_available": 52
+        },
+        "assembly": {
+          "strict_cost_eligible": 29,
+          "both_blocked_cost_available": 22
+        }
+      }
+    }
+  },
+  {
+    "seed": 260903,
+    "t": 512,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 20,
+          "both_blocked_cost_available": 19
+        },
+        "assembly": {
+          "strict_cost_eligible": 5,
+          "both_blocked_cost_available": 4
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 14
+        },
+        "assembly": {
+          "strict_cost_eligible": 8,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 55,
+          "both_blocked_cost_available": 51
+        },
+        "assembly": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 12
+        }
+      }
+    }
+  },
+  {
+    "seed": 260903,
+    "t": 768,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 31,
+          "both_blocked_cost_available": 23
+        },
+        "assembly": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 12
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 25,
+          "both_blocked_cost_available": 22
+        },
+        "assembly": {
+          "strict_cost_eligible": 17,
+          "both_blocked_cost_available": 12
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 81,
+          "both_blocked_cost_available": 65
+        },
+        "assembly": {
+          "strict_cost_eligible": 35,
+          "both_blocked_cost_available": 28
+        }
+      }
+    }
+  },
+  {
+    "seed": 260903,
+    "t": 768,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 17,
+          "both_blocked_cost_available": 14
+        },
+        "assembly": {
+          "strict_cost_eligible": 10,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 25,
+          "both_blocked_cost_available": 23
+        },
+        "assembly": {
+          "strict_cost_eligible": 17,
+          "both_blocked_cost_available": 12
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 60,
+          "both_blocked_cost_available": 51
+        },
+        "assembly": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 20
+        }
+      }
+    }
+  },
+  {
+    "seed": 260903,
+    "t": 768,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 19,
+          "both_blocked_cost_available": 14
+        },
+        "assembly": {
+          "strict_cost_eligible": 7,
+          "both_blocked_cost_available": 5
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 22
+        },
+        "assembly": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 80,
+          "both_blocked_cost_available": 72
+        },
+        "assembly": {
+          "strict_cost_eligible": 29,
+          "both_blocked_cost_available": 16
+        }
+      }
+    }
+  },
+  {
+    "seed": 260903,
+    "t": 1024,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 19,
+          "both_blocked_cost_available": 15
+        },
+        "assembly": {
+          "strict_cost_eligible": 10,
+          "both_blocked_cost_available": 5
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 19,
+          "both_blocked_cost_available": 16
+        },
+        "assembly": {
+          "strict_cost_eligible": 5,
+          "both_blocked_cost_available": 2
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 59,
+          "both_blocked_cost_available": 54
+        },
+        "assembly": {
+          "strict_cost_eligible": 20,
+          "both_blocked_cost_available": 11
+        }
+      }
+    }
+  },
+  {
+    "seed": 260903,
+    "t": 1024,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 29,
+          "both_blocked_cost_available": 26
+        },
+        "assembly": {
+          "strict_cost_eligible": 4,
+          "both_blocked_cost_available": 2
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 22,
+          "both_blocked_cost_available": 18
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 67,
+          "both_blocked_cost_available": 52
+        },
+        "assembly": {
+          "strict_cost_eligible": 20,
+          "both_blocked_cost_available": 14
+        }
+      }
+    }
+  },
+  {
+    "seed": 260903,
+    "t": 1024,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 17,
+          "both_blocked_cost_available": 16
+        },
+        "assembly": {
+          "strict_cost_eligible": 6,
+          "both_blocked_cost_available": 5
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 27
+        },
+        "assembly": {
+          "strict_cost_eligible": 7,
+          "both_blocked_cost_available": 5
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 80,
+          "both_blocked_cost_available": 64
+        },
+        "assembly": {
+          "strict_cost_eligible": 31,
+          "both_blocked_cost_available": 24
+        }
+      }
+    }
+  },
+  {
+    "seed": 260904,
+    "t": 512,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 11
+        },
+        "assembly": {
+          "strict_cost_eligible": 6,
+          "both_blocked_cost_available": 1
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 18
+        },
+        "assembly": {
+          "strict_cost_eligible": 10,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 39,
+          "both_blocked_cost_available": 28
+        },
+        "assembly": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 12
+        }
+      }
+    }
+  },
+  {
+    "seed": 260904,
+    "t": 768,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 20,
+          "both_blocked_cost_available": 17
+        },
+        "assembly": {
+          "strict_cost_eligible": 9,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 18
+        },
+        "assembly": {
+          "strict_cost_eligible": 4,
+          "both_blocked_cost_available": 2
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 73,
+          "both_blocked_cost_available": 61
+        },
+        "assembly": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 6
+        }
+      }
+    }
+  },
+  {
+    "seed": 260904,
+    "t": 768,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 24,
+          "both_blocked_cost_available": 20
+        },
+        "assembly": {
+          "strict_cost_eligible": 11,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 23,
+          "both_blocked_cost_available": 19
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 57,
+          "both_blocked_cost_available": 47
+        },
+        "assembly": {
+          "strict_cost_eligible": 24,
+          "both_blocked_cost_available": 19
+        }
+      }
+    }
+  },
+  {
+    "seed": 260904,
+    "t": 768,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 31,
+          "both_blocked_cost_available": 28
+        },
+        "assembly": {
+          "strict_cost_eligible": 10,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 15,
+          "both_blocked_cost_available": 11
+        },
+        "assembly": {
+          "strict_cost_eligible": 9,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 49,
+          "both_blocked_cost_available": 45
+        },
+        "assembly": {
+          "strict_cost_eligible": 23,
+          "both_blocked_cost_available": 16
+        }
+      }
+    }
+  },
+  {
+    "seed": 260904,
+    "t": 1024,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 21
+        },
+        "assembly": {
+          "strict_cost_eligible": 10,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 22,
+          "both_blocked_cost_available": 21
+        },
+        "assembly": {
+          "strict_cost_eligible": 5,
+          "both_blocked_cost_available": 4
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 69,
+          "both_blocked_cost_available": 54
+        },
+        "assembly": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 16
+        }
+      }
+    }
+  },
+  {
+    "seed": 260904,
+    "t": 1024,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 42,
+          "both_blocked_cost_available": 38
+        },
+        "assembly": {
+          "strict_cost_eligible": 15,
+          "both_blocked_cost_available": 10
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 33,
+          "both_blocked_cost_available": 28
+        },
+        "assembly": {
+          "strict_cost_eligible": 15,
+          "both_blocked_cost_available": 10
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 101,
+          "both_blocked_cost_available": 85
+        },
+        "assembly": {
+          "strict_cost_eligible": 54,
+          "both_blocked_cost_available": 32
+        }
+      }
+    }
+  },
+  {
+    "seed": 260904,
+    "t": 1024,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 16,
+          "both_blocked_cost_available": 12
+        },
+        "assembly": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 10
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 11
+        },
+        "assembly": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 13
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 81,
+          "both_blocked_cost_available": 68
+        },
+        "assembly": {
+          "strict_cost_eligible": 36,
+          "both_blocked_cost_available": 24
+        }
+      }
+    }
+  },
+  {
+    "seed": 260905,
+    "t": 512,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 16,
+          "both_blocked_cost_available": 16
+        },
+        "assembly": {
+          "strict_cost_eligible": 4,
+          "both_blocked_cost_available": 2
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 19
+        },
+        "assembly": {
+          "strict_cost_eligible": 11,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 54,
+          "both_blocked_cost_available": 48
+        },
+        "assembly": {
+          "strict_cost_eligible": 19,
+          "both_blocked_cost_available": 15
+        }
+      }
+    }
+  },
+  {
+    "seed": 260905,
+    "t": 768,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 15,
+          "both_blocked_cost_available": 10
+        },
+        "assembly": {
+          "strict_cost_eligible": 8,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 10,
+          "both_blocked_cost_available": 8
+        },
+        "assembly": {
+          "strict_cost_eligible": 11,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 54,
+          "both_blocked_cost_available": 42
+        },
+        "assembly": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 12
+        }
+      }
+    }
+  },
+  {
+    "seed": 260905,
+    "t": 768,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 13
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 24,
+          "both_blocked_cost_available": 17
+        },
+        "assembly": {
+          "strict_cost_eligible": 14,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 41,
+          "both_blocked_cost_available": 36
+        },
+        "assembly": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 12
+        }
+      }
+    }
+  },
+  {
+    "seed": 260905,
+    "t": 768,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 19,
+          "both_blocked_cost_available": 14
+        },
+        "assembly": {
+          "strict_cost_eligible": 11,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 9
+        },
+        "assembly": {
+          "strict_cost_eligible": 11,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 72,
+          "both_blocked_cost_available": 55
+        },
+        "assembly": {
+          "strict_cost_eligible": 34,
+          "both_blocked_cost_available": 24
+        }
+      }
+    }
+  },
+  {
+    "seed": 260905,
+    "t": 1024,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 14
+        },
+        "assembly": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 12
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 11
+        },
+        "assembly": {
+          "strict_cost_eligible": 9,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 42,
+          "both_blocked_cost_available": 38
+        },
+        "assembly": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 20
+        }
+      }
+    }
+  },
+  {
+    "seed": 260905,
+    "t": 1024,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 14,
+          "both_blocked_cost_available": 13
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 11
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 20,
+          "both_blocked_cost_available": 18
+        },
+        "assembly": {
+          "strict_cost_eligible": 9,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 48,
+          "both_blocked_cost_available": 39
+        },
+        "assembly": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 22
+        }
+      }
+    }
+  },
+  {
+    "seed": 260905,
+    "t": 1024,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 19,
+          "both_blocked_cost_available": 17
+        },
+        "assembly": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 14
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 15,
+          "both_blocked_cost_available": 12
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 77,
+          "both_blocked_cost_available": 60
+        },
+        "assembly": {
+          "strict_cost_eligible": 24,
+          "both_blocked_cost_available": 15
+        }
+      }
+    }
+  },
+  {
+    "seed": 260906,
+    "t": 512,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 25,
+          "both_blocked_cost_available": 23
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 21
+        },
+        "assembly": {
+          "strict_cost_eligible": 8,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 61,
+          "both_blocked_cost_available": 43
+        },
+        "assembly": {
+          "strict_cost_eligible": 30,
+          "both_blocked_cost_available": 20
+        }
+      }
+    }
+  },
+  {
+    "seed": 260906,
+    "t": 768,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 21
+        },
+        "assembly": {
+          "strict_cost_eligible": 10,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 19,
+          "both_blocked_cost_available": 16
+        },
+        "assembly": {
+          "strict_cost_eligible": 11,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 57,
+          "both_blocked_cost_available": 51
+        },
+        "assembly": {
+          "strict_cost_eligible": 31,
+          "both_blocked_cost_available": 24
+        }
+      }
+    }
+  },
+  {
+    "seed": 260906,
+    "t": 768,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 15
+        },
+        "assembly": {
+          "strict_cost_eligible": 2,
+          "both_blocked_cost_available": 2
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 22
+        },
+        "assembly": {
+          "strict_cost_eligible": 10,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 68,
+          "both_blocked_cost_available": 54
+        },
+        "assembly": {
+          "strict_cost_eligible": 22,
+          "both_blocked_cost_available": 18
+        }
+      }
+    }
+  },
+  {
+    "seed": 260906,
+    "t": 768,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 24,
+          "both_blocked_cost_available": 20
+        },
+        "assembly": {
+          "strict_cost_eligible": 9,
+          "both_blocked_cost_available": 5
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 16,
+          "both_blocked_cost_available": 13
+        },
+        "assembly": {
+          "strict_cost_eligible": 7,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 57,
+          "both_blocked_cost_available": 48
+        },
+        "assembly": {
+          "strict_cost_eligible": 14,
+          "both_blocked_cost_available": 13
+        }
+      }
+    }
+  },
+  {
+    "seed": 260906,
+    "t": 1024,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 15
+        },
+        "assembly": {
+          "strict_cost_eligible": 13,
+          "both_blocked_cost_available": 10
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 16,
+          "both_blocked_cost_available": 12
+        },
+        "assembly": {
+          "strict_cost_eligible": 17,
+          "both_blocked_cost_available": 10
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 66,
+          "both_blocked_cost_available": 54
+        },
+        "assembly": {
+          "strict_cost_eligible": 29,
+          "both_blocked_cost_available": 17
+        }
+      }
+    }
+  },
+  {
+    "seed": 260906,
+    "t": 1024,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 18
+        },
+        "assembly": {
+          "strict_cost_eligible": 6,
+          "both_blocked_cost_available": 4
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 11,
+          "both_blocked_cost_available": 9
+        },
+        "assembly": {
+          "strict_cost_eligible": 15,
+          "both_blocked_cost_available": 10
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 67,
+          "both_blocked_cost_available": 58
+        },
+        "assembly": {
+          "strict_cost_eligible": 16,
+          "both_blocked_cost_available": 9
+        }
+      }
+    }
+  },
+  {
+    "seed": 260906,
+    "t": 1024,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 25,
+          "both_blocked_cost_available": 21
+        },
+        "assembly": {
+          "strict_cost_eligible": 9,
+          "both_blocked_cost_available": 6
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 28,
+          "both_blocked_cost_available": 22
+        },
+        "assembly": {
+          "strict_cost_eligible": 19,
+          "both_blocked_cost_available": 13
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 79,
+          "both_blocked_cost_available": 63
+        },
+        "assembly": {
+          "strict_cost_eligible": 34,
+          "both_blocked_cost_available": 25
+        }
+      }
+    }
+  },
+  {
+    "seed": 260907,
+    "t": 512,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 16,
+          "both_blocked_cost_available": 14
+        },
+        "assembly": {
+          "strict_cost_eligible": 8,
+          "both_blocked_cost_available": 5
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 23
+        },
+        "assembly": {
+          "strict_cost_eligible": 11,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 60,
+          "both_blocked_cost_available": 48
+        },
+        "assembly": {
+          "strict_cost_eligible": 20,
+          "both_blocked_cost_available": 14
+        }
+      }
+    }
+  },
+  {
+    "seed": 260907,
+    "t": 768,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 22,
+          "both_blocked_cost_available": 16
+        },
+        "assembly": {
+          "strict_cost_eligible": 17,
+          "both_blocked_cost_available": 11
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 22,
+          "both_blocked_cost_available": 19
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 10
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 66,
+          "both_blocked_cost_available": 52
+        },
+        "assembly": {
+          "strict_cost_eligible": 22,
+          "both_blocked_cost_available": 17
+        }
+      }
+    }
+  },
+  {
+    "seed": 260907,
+    "t": 768,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 15
+        },
+        "assembly": {
+          "strict_cost_eligible": 17,
+          "both_blocked_cost_available": 11
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 23,
+          "both_blocked_cost_available": 21
+        },
+        "assembly": {
+          "strict_cost_eligible": 12,
+          "both_blocked_cost_available": 9
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 78,
+          "both_blocked_cost_available": 66
+        },
+        "assembly": {
+          "strict_cost_eligible": 27,
+          "both_blocked_cost_available": 20
+        }
+      }
+    }
+  },
+  {
+    "seed": 260907,
+    "t": 768,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 17,
+          "both_blocked_cost_available": 12
+        },
+        "assembly": {
+          "strict_cost_eligible": 11,
+          "both_blocked_cost_available": 5
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 17
+        },
+        "assembly": {
+          "strict_cost_eligible": 9,
+          "both_blocked_cost_available": 4
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 65,
+          "both_blocked_cost_available": 50
+        },
+        "assembly": {
+          "strict_cost_eligible": 24,
+          "both_blocked_cost_available": 17
+        }
+      }
+    }
+  },
+  {
+    "seed": 260907,
+    "t": 1024,
+    "arm": "I",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 24,
+          "both_blocked_cost_available": 18
+        },
+        "assembly": {
+          "strict_cost_eligible": 8,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 31,
+          "both_blocked_cost_available": 24
+        },
+        "assembly": {
+          "strict_cost_eligible": 9,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 73,
+          "both_blocked_cost_available": 59
+        },
+        "assembly": {
+          "strict_cost_eligible": 35,
+          "both_blocked_cost_available": 21
+        }
+      }
+    }
+  },
+  {
+    "seed": 260907,
+    "t": 1024,
+    "arm": "B",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 21,
+          "both_blocked_cost_available": 16
+        },
+        "assembly": {
+          "strict_cost_eligible": 7,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 24,
+          "both_blocked_cost_available": 21
+        },
+        "assembly": {
+          "strict_cost_eligible": 7,
+          "both_blocked_cost_available": 7
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 63,
+          "both_blocked_cost_available": 54
+        },
+        "assembly": {
+          "strict_cost_eligible": 23,
+          "both_blocked_cost_available": 14
+        }
+      }
+    }
+  },
+  {
+    "seed": 260907,
+    "t": 1024,
+    "arm": "U",
+    "groups": {
+      "outgoing": {
+        "activation": {
+          "strict_cost_eligible": 29,
+          "both_blocked_cost_available": 26
+        },
+        "assembly": {
+          "strict_cost_eligible": 18,
+          "both_blocked_cost_available": 14
+        }
+      },
+      "incoming": {
+        "activation": {
+          "strict_cost_eligible": 29,
+          "both_blocked_cost_available": 25
+        },
+        "assembly": {
+          "strict_cost_eligible": 10,
+          "both_blocked_cost_available": 8
+        }
+      },
+      "unlinked": {
+        "activation": {
+          "strict_cost_eligible": 78,
+          "both_blocked_cost_available": 66
+        },
+        "assembly": {
+          "strict_cost_eligible": 26,
+          "both_blocked_cost_available": 16
+        }
+      }
+    }
+  }
+]
