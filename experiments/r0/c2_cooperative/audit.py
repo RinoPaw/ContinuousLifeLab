@@ -2,7 +2,7 @@
 import csv,json,sys,hashlib
 from pathlib import Path
 import numpy as np
-root=Path(sys.argv[1]);N=1024;L=32;on=512*N;H=1024*N
+root=Path(sys.argv[1]).resolve();N=1024;L=32;on=512*N;H=1024*N
 def read(d,f,w):return np.fromfile(d/f,dtype='<u8').reshape(-1,w).astype(np.int64)
 def digest(p):
  with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
