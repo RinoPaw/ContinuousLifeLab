@@ -55,7 +55,7 @@ for arm in ['O','I','B','U']:
   r=metrics[bound//(16*N)]
   assert [int(r[k]) for k in ['bonds','formed','broken','forced','bond_energy','bond_heat','offered','linked_offer','used']]==[len(edges),formed,broken,forced,energy,-energy,offered,linked_used,used]
   if bound>on:
-   samples.append([bound//N,len(edges),sum(bt[occ[i]]>=on and bt[occ[k]]>=on for i,k in edges)])
+   samples.append([bound//N,len(edges),int(sum(bt[occ[i]]>=on and bt[occ[k]]>=on for i,k in edges))])
  for t,phase,k in schedule:
   while sample_index<len(metrics) and int(metrics[sample_index]['sweep'])*N<=t:
    sample(int(metrics[sample_index]['sweep'])*N);sample_index+=1
