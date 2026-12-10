@@ -32,6 +32,20 @@ All six runs passed audit_local.py against their respective plans, including geo
 |d1_arm2|1399|85|1314|16|1383|
 Totals 8311 logged eligible events, 64 skips, 8247 actual executions in these logs; duplicate sham and same history mean events are not independent samples. Both intervention policies fully realized their own predefined product/time quota in each direction. Equal within-block count is not exact event-time equality or equal resource perturbation. No biological estimate attempted.
 
-## Remaining acceptance conditions and raw evidence
-Independent prefix/snapshot ledger audit script [audit_smoke.py](audit_smoke.py) committed 8b23ec9d9afe9474191f2a65324f1d684b6a10de; its execution call was blocked, not run or verified. Do not infer full sham byte equality, treatment common-history prefixes, independent snapshot mass/energy ledger, or per-run hash manifests from the successful lineage audit alone. Logged prestate is not independent replay; completeness of suppressed opportunities is not established. Cross-device comparison to old PC baseline also unavailable. Frozen full engineering acceptance is therefore incomplete. 
-Raw runs stored at cloud root above, baseline sham/64_261600_N, branches/d{0,1}_arm{0,1,2}; six audit JSON under audits/. Directory size303M after lineage audits. source_blobs.txt/build.sha256 available. No deletion, no independently verified backup or per-run checksum manifest confirmed. No new bibliography. Next: complete outstanding acceptance through permitted execution, resolve legacy printf mismatch with separately versioned instrumentation-only fix if needed, audit exact timing and downstream renewal before new independent development histories; no gate promotion or formal seeds.
+## Independent prefix/snapshot ledger audit — completed 2026-12-10
+
+Independent audit script [audit_smoke.py](audit_smoke.py), Git blob `94afe2ab01f18a464ee83012d39120688e9eecab` (verified locally and on rino-tx via `git hash-object`; SHA256 `0265d28cdd97811558c40b13c027b368cd9598c64a8b0ef1658c7ff63f8e3d1b`), was placed at the experiment root `~/yuan-foundations/local-smoke-20261210-v1/audit_smoke.py` and executed with Python 3 / NumPy 2.3.5. No simulation was rerun, no basal law changed, no original trajectory overwritten, no formal seeds used. All assertions passed; no criterion was relaxed.
+
+Verified:
+- Both sham branches (`d0_arm0`, `d1_arm0`) are byte-identical to the reconstructed baseline across all 26 native output files each.
+- All six branches share the common pre-intervention history: 4 binary event-stream prefixes (lineage/events/flux/binding, records with update index < 1024*4096), 3 CSV prefixes (metrics/local to sweep 1024, run to t=1024*4096), and 12 pre-intervention snapshot files each.
+- Independent snapshot ledger: baseline and each branch, 6 snapshots each (42 total), recomputed from raw snapshot/bound arrays — species counts, four-component mass (free + bound + genotype composition), energy, and energy + heat = e0 + feed all match `run.csv` exactly.
+- Blocked counts re-confirmed from lineage audit records merged into the summary: 16 per treatment branch, 64 total, matching predefined quotas; sham branches 0.
+
+Outputs: per-run `manifest.json` SHA256 checksum manifests written for baseline and all six branches; summary `smoke_audit.json` at the experiment root (SHA256 `87de32525527cc046c0cce550f7bbd8fef4a23e1a5f168b08e2a865445e82bf1`), archived here as [smoke_audit_20261210.json](smoke_audit_20261210.json).
+
+## Remaining limitations and raw evidence
+
+The frozen engineering acceptance conditions for this smoke are now complete. Still not established: logged prestate is not independent replay, so completeness of suppressed opportunities is not proven; cross-device comparison to the old PC baseline remains unavailable; the legacy `%llu` printf format mismatch is unresolved and CSV portability remains a caveat (binary outputs and this independent audit are unaffected). No biological conclusion, no gate promotion, no formal seeds.
+
+Raw runs stored at cloud root above, baseline sham/64_261600_N, branches/d{0,1}_arm{0,1,2}; six audit JSON under audits/, per-run manifest.json, smoke_audit.json and audit_smoke.log at the root. Directory size ~303M. source_blobs.txt/build.sha256 available. No deletion; independently verified backup still not confirmed. No new bibliography. Next: resolve legacy printf mismatch with separately versioned instrumentation-only fix if needed, audit exact timing and downstream renewal before new independent development histories; no gate promotion or formal seeds.
