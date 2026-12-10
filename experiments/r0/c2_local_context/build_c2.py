@@ -50,10 +50,10 @@ sub('if(dec==0&&s.g>=0){int z=s.g;', 'if(dec==0&&s.g>=0){if(c2arm!="O")remove(i)
 sub('G nr=mode==0?base(z%5):rule;', '''G nr=mode==0?base(z%5):rule;
  if(partner!=EMPTY){
    bool linked=links[i][d^1]!=0;
-   double draw=(grng.next()>>11)*0x1.0p-53;
+   U raw=grng.next()>>11;double draw=raw*0x1.0p-53;
    bool access=t<512ULL*L*L||c2arm=="O"||c2arm=="I"||(c2arm=="B"&&linked)||(c2arm=="U"&&draw<uniform_context);
    offered++;linked_offer+=linked;used+=access;
-   U row[8]={t,s.id,x[k2].id,nextid,(U)linked,(U)access,(U)i,(U)(d^1)};contexts.write((char*)row,sizeof(row));
+   U row[9]={t,s.id,x[k2].id,nextid,(U)linked,(U)access,(U)i,(U)(d^1),raw};contexts.write((char*)row,sizeof(row));
    if(!access)partner=EMPTY;
  }''')
 sub('\n t++;}}','\n if(c2arm!="O")join_step();t++;}}')
