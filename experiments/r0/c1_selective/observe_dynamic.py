@@ -9,7 +9,7 @@ nb=np.stack([np.roll(grid,-1,0),np.roll(grid,1,0),np.roll(grid,-1,1),np.roll(gri
 sites=np.arange(N);tile=(sites//L//8)*4+sites%L//8
 members=[np.flatnonzero(tile==k) for k in range(16)]
 # Edge index: positive direction at canonical site.
-edge=np.stack([2*sites,2*nb[:,1],2*sites+1,2*nb[:,3]],axis=1)
+edge=np.stack([2*sites,2*nb[:,1],2*sites+1,2*nb[:,3]+1],axis=1)
 boundary=tile[:,None]!=tile[nb]
 def read(d,f,w):
  return np.fromfile(d/f,dtype='<u8').reshape(-1,w).astype(np.int64)
