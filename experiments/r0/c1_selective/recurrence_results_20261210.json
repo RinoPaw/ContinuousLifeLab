@@ -1,0 +1,1634 @@
+[
+  {
+    "run": "E_native_0_0",
+    "origin": 377,
+    "final": 367,
+    "final_eligible": 678,
+    "origin_still_eligible": 214,
+    "observed": 120,
+    "both_new": {
+      "n": 1,
+      "exact_both": 1,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 1
+    },
+    "recurrent": {
+      "n": 120,
+      "exact_both": 89,
+      "ordered_both": 92,
+      "F_both": 92,
+      "affinity_same": 110
+    },
+    "nulls": {
+      "all": {
+        "expected": 67.55810546875,
+        "variance": 45.26617838093637,
+        "strata": 1,
+        "origin_n": 377,
+        "nondegenerate_origin": 377
+      },
+      "eligible": {
+        "expected": 115.83775811209439,
+        "variance": 36.41750183354394,
+        "strata": 1,
+        "origin_n": 214,
+        "nondegenerate_origin": 214
+      },
+      "stratified": {
+        "expected": 120.97619047619047,
+        "variance": 16.864784580498867,
+        "strata": 172,
+        "origin_n": 214,
+        "nondegenerate_origin": 174
+      },
+      "age": {
+        "expected": 119.43809523809523,
+        "variance": 14.717278911564627,
+        "strata": 262,
+        "origin_n": 214,
+        "nondegenerate_origin": 151
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 1.5,
+        "variance": 0.25,
+        "strata": 172,
+        "origin_n": 10,
+        "nondegenerate_origin": 1
+      },
+      "age": {
+        "expected": 1,
+        "variance": 0,
+        "strata": 262,
+        "origin_n": 10,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "E_native_0_2",
+    "origin": 385,
+    "final": 365,
+    "final_eligible": 685,
+    "origin_still_eligible": 211,
+    "observed": 116,
+    "both_new": {
+      "n": 4,
+      "exact_both": 1,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 116,
+      "exact_both": 91,
+      "ordered_both": 94,
+      "F_both": 94,
+      "affinity_same": 105
+    },
+    "nulls": {
+      "all": {
+        "expected": 68.61572265625,
+        "variance": 45.80914773006933,
+        "strata": 1,
+        "origin_n": 385,
+        "nondegenerate_origin": 385
+      },
+      "eligible": {
+        "expected": 112.43065693430657,
+        "variance": 36.39706757970636,
+        "strata": 1,
+        "origin_n": 211,
+        "nondegenerate_origin": 211
+      },
+      "stratified": {
+        "expected": 115.53481240981242,
+        "variance": 17.232920920970162,
+        "strata": 173,
+        "origin_n": 211,
+        "nondegenerate_origin": 171
+      },
+      "age": {
+        "expected": 116.2313492063492,
+        "variance": 15.142611331569665,
+        "strata": 269,
+        "origin_n": 211,
+        "nondegenerate_origin": 149
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 4,
+        "variance": 0,
+        "strata": 173,
+        "origin_n": 12,
+        "nondegenerate_origin": 0
+      },
+      "age": {
+        "expected": 4,
+        "variance": 0,
+        "strata": 269,
+        "origin_n": 12,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "E_native_1_3",
+    "origin": 389,
+    "final": 365,
+    "final_eligible": 673,
+    "origin_still_eligible": 207,
+    "observed": 114,
+    "both_new": {
+      "n": 3,
+      "exact_both": 0,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 114,
+      "exact_both": 91,
+      "ordered_both": 95,
+      "F_both": 95,
+      "affinity_same": 106
+    },
+    "nulls": {
+      "all": {
+        "expected": 69.32861328125,
+        "variance": 46.17375779454744,
+        "strata": 1,
+        "origin_n": 389,
+        "nondegenerate_origin": 389
+      },
+      "eligible": {
+        "expected": 112.26597325408618,
+        "variance": 35.62873816867544,
+        "strata": 1,
+        "origin_n": 207,
+        "nondegenerate_origin": 207
+      },
+      "stratified": {
+        "expected": 116.44336219336219,
+        "variance": 16.524540818929346,
+        "strata": 169,
+        "origin_n": 207,
+        "nondegenerate_origin": 167
+      },
+      "age": {
+        "expected": 115.37896825396824,
+        "variance": 14.929618134290752,
+        "strata": 271,
+        "origin_n": 207,
+        "nondegenerate_origin": 149
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 3,
+        "variance": 0,
+        "strata": 169,
+        "origin_n": 9,
+        "nondegenerate_origin": 0
+      },
+      "age": {
+        "expected": 3,
+        "variance": 0,
+        "strata": 271,
+        "origin_n": 9,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "E_native_2_0",
+    "origin": 380,
+    "final": 355,
+    "final_eligible": 657,
+    "origin_still_eligible": 212,
+    "observed": 119,
+    "both_new": {
+      "n": 5,
+      "exact_both": 0,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 119,
+      "exact_both": 88,
+      "ordered_both": 92,
+      "F_both": 92,
+      "affinity_same": 109
+    },
+    "nulls": {
+      "all": {
+        "expected": 65.869140625,
+        "variance": 44.36977299819298,
+        "strata": 1,
+        "origin_n": 380,
+        "nondegenerate_origin": 380
+      },
+      "eligible": {
+        "expected": 114.55098934550989,
+        "variance": 35.71877774562655,
+        "strata": 1,
+        "origin_n": 212,
+        "nondegenerate_origin": 212
+      },
+      "stratified": {
+        "expected": 121.29587912087912,
+        "variance": 16.060441765956874,
+        "strata": 172,
+        "origin_n": 212,
+        "nondegenerate_origin": 170
+      },
+      "age": {
+        "expected": 118.92023809523809,
+        "variance": 13.707317176870747,
+        "strata": 268,
+        "origin_n": 212,
+        "nondegenerate_origin": 149
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 5,
+        "variance": 0,
+        "strata": 172,
+        "origin_n": 11,
+        "nondegenerate_origin": 0
+      },
+      "age": {
+        "expected": 5,
+        "variance": 0,
+        "strata": 268,
+        "origin_n": 11,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "E_native_2_2",
+    "origin": 390,
+    "final": 370,
+    "final_eligible": 667,
+    "origin_still_eligible": 211,
+    "observed": 121,
+    "both_new": {
+      "n": 3,
+      "exact_both": 1,
+      "ordered_both": 2,
+      "F_both": 2,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 121,
+      "exact_both": 93,
+      "ordered_both": 97,
+      "F_both": 97,
+      "affinity_same": 113
+    },
+    "nulls": {
+      "all": {
+        "expected": 70.458984375,
+        "variance": 46.75898405185955,
+        "strata": 1,
+        "origin_n": 390,
+        "nondegenerate_origin": 390
+      },
+      "eligible": {
+        "expected": 117.04647676161919,
+        "variance": 35.684496582293555,
+        "strata": 1,
+        "origin_n": 211,
+        "nondegenerate_origin": 211
+      },
+      "stratified": {
+        "expected": 121.28452380952382,
+        "variance": 16.890454674293963,
+        "strata": 170,
+        "origin_n": 211,
+        "nondegenerate_origin": 173
+      },
+      "age": {
+        "expected": 122.58214285714286,
+        "variance": 15.60048611111111,
+        "strata": 272,
+        "origin_n": 211,
+        "nondegenerate_origin": 153
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 2.1666666666666665,
+        "variance": 0.4722222222222222,
+        "strata": 170,
+        "origin_n": 11,
+        "nondegenerate_origin": 2
+      },
+      "age": {
+        "expected": 2.5,
+        "variance": 0.25,
+        "strata": 272,
+        "origin_n": 11,
+        "nondegenerate_origin": 1
+      }
+    }
+  },
+  {
+    "run": "E_native_3_1",
+    "origin": 387,
+    "final": 361,
+    "final_eligible": 646,
+    "origin_still_eligible": 200,
+    "observed": 117,
+    "both_new": {
+      "n": 3,
+      "exact_both": 0,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 117,
+      "exact_both": 89,
+      "ordered_both": 95,
+      "F_both": 95,
+      "affinity_same": 108
+    },
+    "nulls": {
+      "all": {
+        "expected": 68.21630859375,
+        "variance": 45.59583093797398,
+        "strata": 1,
+        "origin_n": 387,
+        "nondegenerate_origin": 387
+      },
+      "eligible": {
+        "expected": 111.76470588235294,
+        "variance": 34.09511547437032,
+        "strata": 1,
+        "origin_n": 200,
+        "nondegenerate_origin": 200
+      },
+      "stratified": {
+        "expected": 117.05746753246754,
+        "variance": 15.191004842019451,
+        "strata": 166,
+        "origin_n": 200,
+        "nondegenerate_origin": 164
+      },
+      "age": {
+        "expected": 117.23095238095237,
+        "variance": 13.498168934240363,
+        "strata": 266,
+        "origin_n": 200,
+        "nondegenerate_origin": 143
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 3,
+        "variance": 0,
+        "strata": 166,
+        "origin_n": 9,
+        "nondegenerate_origin": 2
+      },
+      "age": {
+        "expected": 3,
+        "variance": 0,
+        "strata": 266,
+        "origin_n": 9,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "E_random_0_0",
+    "origin": 387,
+    "final": 382,
+    "final_eligible": 678,
+    "origin_still_eligible": 217,
+    "observed": 120,
+    "both_new": {
+      "n": 1,
+      "exact_both": 1,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 1
+    },
+    "recurrent": {
+      "n": 120,
+      "exact_both": 93,
+      "ordered_both": 95,
+      "F_both": 95,
+      "affinity_same": 107
+    },
+    "nulls": {
+      "all": {
+        "expected": 72.1845703125,
+        "variance": 47.6476197464034,
+        "strata": 1,
+        "origin_n": 387,
+        "nondegenerate_origin": 387
+      },
+      "eligible": {
+        "expected": 122.26253687315634,
+        "variance": 36.3469251634258,
+        "strata": 1,
+        "origin_n": 217,
+        "nondegenerate_origin": 217
+      },
+      "stratified": {
+        "expected": 120.34126984126985,
+        "variance": 16.493680296775533,
+        "strata": 178,
+        "origin_n": 217,
+        "nondegenerate_origin": 163
+      },
+      "age": {
+        "expected": 122.08492063492064,
+        "variance": 15.245052808743285,
+        "strata": 280,
+        "origin_n": 217,
+        "nondegenerate_origin": 145
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 1,
+        "variance": 0,
+        "strata": 178,
+        "origin_n": 9,
+        "nondegenerate_origin": 0
+      },
+      "age": {
+        "expected": 1,
+        "variance": 0,
+        "strata": 280,
+        "origin_n": 9,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "E_random_0_2",
+    "origin": 388,
+    "final": 369,
+    "final_eligible": 667,
+    "origin_still_eligible": 208,
+    "observed": 114,
+    "both_new": {
+      "n": 3,
+      "exact_both": 1,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 114,
+      "exact_both": 90,
+      "ordered_both": 92,
+      "F_both": 92,
+      "affinity_same": 103
+    },
+    "nulls": {
+      "all": {
+        "expected": 69.908203125,
+        "variance": 46.477111430650346,
+        "strata": 1,
+        "origin_n": 388,
+        "nondegenerate_origin": 388
+      },
+      "eligible": {
+        "expected": 115.07046476761619,
+        "variance": 35.431762298679665,
+        "strata": 1,
+        "origin_n": 208,
+        "nondegenerate_origin": 208
+      },
+      "stratified": {
+        "expected": 114.25515873015873,
+        "variance": 16.768673840489317,
+        "strata": 181,
+        "origin_n": 208,
+        "nondegenerate_origin": 159
+      },
+      "age": {
+        "expected": 114.70277777777778,
+        "variance": 14.38871919196324,
+        "strata": 280,
+        "origin_n": 208,
+        "nondegenerate_origin": 137
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 3,
+        "variance": 0,
+        "strata": 181,
+        "origin_n": 9,
+        "nondegenerate_origin": 0
+      },
+      "age": {
+        "expected": 3,
+        "variance": 0,
+        "strata": 280,
+        "origin_n": 9,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "E_random_1_3",
+    "origin": 404,
+    "final": 367,
+    "final_eligible": 661,
+    "origin_still_eligible": 220,
+    "observed": 118,
+    "both_new": {
+      "n": 3,
+      "exact_both": 1,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 118,
+      "exact_both": 100,
+      "ordered_both": 100,
+      "F_both": 100,
+      "affinity_same": 109
+    },
+    "nulls": {
+      "all": {
+        "expected": 72.396484375,
+        "variance": 47.72426062371012,
+        "strata": 1,
+        "origin_n": 404,
+        "nondegenerate_origin": 404
+      },
+      "eligible": {
+        "expected": 122.1482602118003,
+        "variance": 36.30177080067106,
+        "strata": 1,
+        "origin_n": 220,
+        "nondegenerate_origin": 220
+      },
+      "stratified": {
+        "expected": 118.89761904761905,
+        "variance": 17.698933824112395,
+        "strata": 182,
+        "origin_n": 220,
+        "nondegenerate_origin": 167
+      },
+      "age": {
+        "expected": 119.31190476190477,
+        "variance": 15.28231250891965,
+        "strata": 289,
+        "origin_n": 220,
+        "nondegenerate_origin": 146
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 3,
+        "variance": 0,
+        "strata": 182,
+        "origin_n": 7,
+        "nondegenerate_origin": 0
+      },
+      "age": {
+        "expected": 3,
+        "variance": 0,
+        "strata": 289,
+        "origin_n": 7,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "E_random_2_0",
+    "origin": 395,
+    "final": 365,
+    "final_eligible": 663,
+    "origin_still_eligible": 219,
+    "observed": 118,
+    "both_new": {
+      "n": 4,
+      "exact_both": 0,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 3
+    },
+    "recurrent": {
+      "n": 118,
+      "exact_both": 90,
+      "ordered_both": 93,
+      "F_both": 93,
+      "affinity_same": 107
+    },
+    "nulls": {
+      "all": {
+        "expected": 70.39794921875,
+        "variance": 46.716379994116124,
+        "strata": 1,
+        "origin_n": 395,
+        "nondegenerate_origin": 395
+      },
+      "eligible": {
+        "expected": 120.56561085972851,
+        "variance": 36.34554347416623,
+        "strata": 1,
+        "origin_n": 219,
+        "nondegenerate_origin": 219
+      },
+      "stratified": {
+        "expected": 116.90753968253968,
+        "variance": 16.793804225976846,
+        "strata": 176,
+        "origin_n": 219,
+        "nondegenerate_origin": 168
+      },
+      "age": {
+        "expected": 118.88849206349207,
+        "variance": 15.591729396044872,
+        "strata": 274,
+        "origin_n": 219,
+        "nondegenerate_origin": 140
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 3.6666666666666665,
+        "variance": 0.22222222222222224,
+        "strata": 176,
+        "origin_n": 8,
+        "nondegenerate_origin": 2
+      },
+      "age": {
+        "expected": 4,
+        "variance": 0,
+        "strata": 274,
+        "origin_n": 8,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "E_random_2_2",
+    "origin": 399,
+    "final": 387,
+    "final_eligible": 691,
+    "origin_still_eligible": 221,
+    "observed": 125,
+    "both_new": {
+      "n": 7,
+      "exact_both": 1,
+      "ordered_both": 2,
+      "F_both": 2,
+      "affinity_same": 6
+    },
+    "recurrent": {
+      "n": 125,
+      "exact_both": 95,
+      "ordered_both": 99,
+      "F_both": 99,
+      "affinity_same": 113
+    },
+    "nulls": {
+      "all": {
+        "expected": 75.39697265625,
+        "variance": 49.26022617387142,
+        "strata": 1,
+        "origin_n": 399,
+        "nondegenerate_origin": 399
+      },
+      "eligible": {
+        "expected": 123.77279305354558,
+        "variance": 37.09108133872479,
+        "strata": 1,
+        "origin_n": 221,
+        "nondegenerate_origin": 221
+      },
+      "stratified": {
+        "expected": 125.13492063492063,
+        "variance": 16.066620269060746,
+        "strata": 183,
+        "origin_n": 221,
+        "nondegenerate_origin": 166
+      },
+      "age": {
+        "expected": 124.84206349206349,
+        "variance": 14.265401448199068,
+        "strata": 292,
+        "origin_n": 221,
+        "nondegenerate_origin": 146
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 6.5,
+        "variance": 0.25,
+        "strata": 183,
+        "origin_n": 12,
+        "nondegenerate_origin": 1
+      },
+      "age": {
+        "expected": 7,
+        "variance": 0,
+        "strata": 292,
+        "origin_n": 12,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "E_random_3_1",
+    "origin": 398,
+    "final": 367,
+    "final_eligible": 675,
+    "origin_still_eligible": 217,
+    "observed": 118,
+    "both_new": {
+      "n": 6,
+      "exact_both": 1,
+      "ordered_both": 2,
+      "F_both": 2,
+      "affinity_same": 4
+    },
+    "recurrent": {
+      "n": 118,
+      "exact_both": 91,
+      "ordered_both": 95,
+      "F_both": 95,
+      "affinity_same": 106
+    },
+    "nulls": {
+      "all": {
+        "expected": 71.3212890625,
+        "variance": 47.18707383523409,
+        "strata": 1,
+        "origin_n": 398,
+        "nondegenerate_origin": 398
+      },
+      "eligible": {
+        "expected": 117.98370370370371,
+        "variance": 36.58259848172164,
+        "strata": 1,
+        "origin_n": 217,
+        "nondegenerate_origin": 217
+      },
+      "stratified": {
+        "expected": 117.55158730158732,
+        "variance": 16.99339464547798,
+        "strata": 180,
+        "origin_n": 217,
+        "nondegenerate_origin": 166
+      },
+      "age": {
+        "expected": 119.28253968253968,
+        "variance": 14.989987615999521,
+        "strata": 284,
+        "origin_n": 217,
+        "nondegenerate_origin": 139
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 5,
+        "variance": 0.3333333333333333,
+        "strata": 180,
+        "origin_n": 9,
+        "nondegenerate_origin": 2
+      },
+      "age": {
+        "expected": 6,
+        "variance": 0,
+        "strata": 284,
+        "origin_n": 9,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "F_native_0_0",
+    "origin": 377,
+    "final": 367,
+    "final_eligible": 678,
+    "origin_still_eligible": 214,
+    "observed": 120,
+    "both_new": {
+      "n": 1,
+      "exact_both": 1,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 1
+    },
+    "recurrent": {
+      "n": 120,
+      "exact_both": 89,
+      "ordered_both": 92,
+      "F_both": 92,
+      "affinity_same": 110
+    },
+    "nulls": {
+      "all": {
+        "expected": 67.55810546875,
+        "variance": 45.26617838093637,
+        "strata": 1,
+        "origin_n": 377,
+        "nondegenerate_origin": 377
+      },
+      "eligible": {
+        "expected": 115.83775811209439,
+        "variance": 36.41750183354394,
+        "strata": 1,
+        "origin_n": 214,
+        "nondegenerate_origin": 214
+      },
+      "stratified": {
+        "expected": 120.97619047619047,
+        "variance": 16.864784580498867,
+        "strata": 172,
+        "origin_n": 214,
+        "nondegenerate_origin": 174
+      },
+      "age": {
+        "expected": 119.43809523809523,
+        "variance": 14.717278911564627,
+        "strata": 262,
+        "origin_n": 214,
+        "nondegenerate_origin": 151
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 1.5,
+        "variance": 0.25,
+        "strata": 172,
+        "origin_n": 10,
+        "nondegenerate_origin": 1
+      },
+      "age": {
+        "expected": 1,
+        "variance": 0,
+        "strata": 262,
+        "origin_n": 10,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "F_native_0_2",
+    "origin": 383,
+    "final": 367,
+    "final_eligible": 681,
+    "origin_still_eligible": 209,
+    "observed": 113,
+    "both_new": {
+      "n": 5,
+      "exact_both": 1,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 4
+    },
+    "recurrent": {
+      "n": 113,
+      "exact_both": 88,
+      "ordered_both": 89,
+      "F_both": 89,
+      "affinity_same": 104
+    },
+    "nulls": {
+      "all": {
+        "expected": 68.63330078125,
+        "variance": 45.82147258924867,
+        "strata": 1,
+        "origin_n": 383,
+        "nondegenerate_origin": 383
+      },
+      "eligible": {
+        "expected": 112.63289280469897,
+        "variance": 36.04797395007088,
+        "strata": 1,
+        "origin_n": 209,
+        "nondegenerate_origin": 209
+      },
+      "stratified": {
+        "expected": 115.32579365079364,
+        "variance": 17.648871724615773,
+        "strata": 175,
+        "origin_n": 209,
+        "nondegenerate_origin": 170
+      },
+      "age": {
+        "expected": 115.33769841269842,
+        "variance": 14.888673311917358,
+        "strata": 276,
+        "origin_n": 209,
+        "nondegenerate_origin": 145
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 4.5,
+        "variance": 0.25,
+        "strata": 175,
+        "origin_n": 16,
+        "nondegenerate_origin": 5
+      },
+      "age": {
+        "expected": 5,
+        "variance": 0,
+        "strata": 276,
+        "origin_n": 16,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "F_native_1_3",
+    "origin": 385,
+    "final": 353,
+    "final_eligible": 669,
+    "origin_still_eligible": 207,
+    "observed": 118,
+    "both_new": {
+      "n": 3,
+      "exact_both": 0,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 1
+    },
+    "recurrent": {
+      "n": 118,
+      "exact_both": 88,
+      "ordered_both": 92,
+      "F_both": 92,
+      "affinity_same": 110
+    },
+    "nulls": {
+      "all": {
+        "expected": 66.35986328125,
+        "variance": 44.61898014320649,
+        "strata": 1,
+        "origin_n": 385,
+        "nondegenerate_origin": 385
+      },
+      "eligible": {
+        "expected": 109.22421524663677,
+        "variance": 35.681689607974626,
+        "strata": 1,
+        "origin_n": 207,
+        "nondegenerate_origin": 207
+      },
+      "stratified": {
+        "expected": 114.36114718614718,
+        "variance": 17.403666336369255,
+        "strata": 172,
+        "origin_n": 207,
+        "nondegenerate_origin": 168
+      },
+      "age": {
+        "expected": 114.55703463203463,
+        "variance": 13.823868778227546,
+        "strata": 272,
+        "origin_n": 207,
+        "nondegenerate_origin": 138
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 3.833333333333333,
+        "variance": 0.9722222222222222,
+        "strata": 172,
+        "origin_n": 10,
+        "nondegenerate_origin": 4
+      },
+      "age": {
+        "expected": 3.5,
+        "variance": 0.25,
+        "strata": 272,
+        "origin_n": 10,
+        "nondegenerate_origin": 1
+      }
+    }
+  },
+  {
+    "run": "F_native_2_0",
+    "origin": 377,
+    "final": 362,
+    "final_eligible": 664,
+    "origin_still_eligible": 207,
+    "observed": 112,
+    "both_new": {
+      "n": 3,
+      "exact_both": 0,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 112,
+      "exact_both": 85,
+      "ordered_both": 88,
+      "F_both": 88,
+      "affinity_same": 102
+    },
+    "nulls": {
+      "all": {
+        "expected": 66.6376953125,
+        "variance": 44.78227923821402,
+        "strata": 1,
+        "origin_n": 377,
+        "nondegenerate_origin": 377
+      },
+      "eligible": {
+        "expected": 112.85240963855422,
+        "variance": 35.37955547042338,
+        "strata": 1,
+        "origin_n": 207,
+        "nondegenerate_origin": 207
+      },
+      "stratified": {
+        "expected": 110.47619047619047,
+        "variance": 14.120770975056688,
+        "strata": 174,
+        "origin_n": 207,
+        "nondegenerate_origin": 169
+      },
+      "age": {
+        "expected": 110.29761904761907,
+        "variance": 12.975039682539684,
+        "strata": 264,
+        "origin_n": 207,
+        "nondegenerate_origin": 146
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 3,
+        "variance": 0,
+        "strata": 174,
+        "origin_n": 8,
+        "nondegenerate_origin": 0
+      },
+      "age": {
+        "expected": 3,
+        "variance": 0,
+        "strata": 264,
+        "origin_n": 8,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "F_native_2_2",
+    "origin": 418,
+    "final": 361,
+    "final_eligible": 681,
+    "origin_still_eligible": 234,
+    "observed": 121,
+    "both_new": {
+      "n": 4,
+      "exact_both": 0,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 121,
+      "exact_both": 91,
+      "ordered_both": 93,
+      "F_both": 93,
+      "affinity_same": 111
+    },
+    "nulls": {
+      "all": {
+        "expected": 73.6806640625,
+        "variance": 48.329068369322655,
+        "strata": 1,
+        "origin_n": 418,
+        "nondegenerate_origin": 418
+      },
+      "eligible": {
+        "expected": 124.04405286343612,
+        "variance": 38.315758230944766,
+        "strata": 1,
+        "origin_n": 234,
+        "nondegenerate_origin": 234
+      },
+      "stratified": {
+        "expected": 125.07658730158731,
+        "variance": 19.4281498803225,
+        "strata": 174,
+        "origin_n": 234,
+        "nondegenerate_origin": 189
+      },
+      "age": {
+        "expected": 125.75753968253967,
+        "variance": 16.700179358780552,
+        "strata": 273,
+        "origin_n": 234,
+        "nondegenerate_origin": 159
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 4.5,
+        "variance": 0.25,
+        "strata": 174,
+        "origin_n": 12,
+        "nondegenerate_origin": 3
+      },
+      "age": {
+        "expected": 4.5,
+        "variance": 0.25,
+        "strata": 273,
+        "origin_n": 12,
+        "nondegenerate_origin": 1
+      }
+    }
+  },
+  {
+    "run": "F_native_3_1",
+    "origin": 382,
+    "final": 331,
+    "final_eligible": 617,
+    "origin_still_eligible": 206,
+    "observed": 110,
+    "both_new": {
+      "n": 4,
+      "exact_both": 0,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 110,
+      "exact_both": 89,
+      "ordered_both": 92,
+      "F_both": 92,
+      "affinity_same": 101
+    },
+    "nulls": {
+      "all": {
+        "expected": 61.7392578125,
+        "variance": 42.126841785503586,
+        "strata": 1,
+        "origin_n": 382,
+        "nondegenerate_origin": 382
+      },
+      "eligible": {
+        "expected": 110.51215559157212,
+        "variance": 34.17842367016496,
+        "strata": 1,
+        "origin_n": 206,
+        "nondegenerate_origin": 206
+      },
+      "stratified": {
+        "expected": 112.04033189033188,
+        "variance": 16.601445221645438,
+        "strata": 167,
+        "origin_n": 206,
+        "nondegenerate_origin": 167
+      },
+      "age": {
+        "expected": 113.84152236652236,
+        "variance": 14.98493870237106,
+        "strata": 257,
+        "origin_n": 206,
+        "nondegenerate_origin": 149
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 3.5,
+        "variance": 0.25,
+        "strata": 167,
+        "origin_n": 11,
+        "nondegenerate_origin": 3
+      },
+      "age": {
+        "expected": 4,
+        "variance": 0,
+        "strata": 257,
+        "origin_n": 11,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "F_random_0_0",
+    "origin": 387,
+    "final": 382,
+    "final_eligible": 678,
+    "origin_still_eligible": 217,
+    "observed": 120,
+    "both_new": {
+      "n": 1,
+      "exact_both": 1,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 1
+    },
+    "recurrent": {
+      "n": 120,
+      "exact_both": 93,
+      "ordered_both": 95,
+      "F_both": 95,
+      "affinity_same": 107
+    },
+    "nulls": {
+      "all": {
+        "expected": 72.1845703125,
+        "variance": 47.6476197464034,
+        "strata": 1,
+        "origin_n": 387,
+        "nondegenerate_origin": 387
+      },
+      "eligible": {
+        "expected": 122.26253687315634,
+        "variance": 36.3469251634258,
+        "strata": 1,
+        "origin_n": 217,
+        "nondegenerate_origin": 217
+      },
+      "stratified": {
+        "expected": 120.34126984126985,
+        "variance": 16.493680296775533,
+        "strata": 178,
+        "origin_n": 217,
+        "nondegenerate_origin": 163
+      },
+      "age": {
+        "expected": 122.08492063492064,
+        "variance": 15.245052808743285,
+        "strata": 280,
+        "origin_n": 217,
+        "nondegenerate_origin": 145
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 1,
+        "variance": 0,
+        "strata": 178,
+        "origin_n": 9,
+        "nondegenerate_origin": 0
+      },
+      "age": {
+        "expected": 1,
+        "variance": 0,
+        "strata": 280,
+        "origin_n": 9,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "F_random_0_2",
+    "origin": 387,
+    "final": 355,
+    "final_eligible": 685,
+    "origin_still_eligible": 207,
+    "observed": 107,
+    "both_new": {
+      "n": 4,
+      "exact_both": 1,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 3
+    },
+    "recurrent": {
+      "n": 107,
+      "exact_both": 85,
+      "ordered_both": 85,
+      "F_both": 85,
+      "affinity_same": 97
+    },
+    "nulls": {
+      "all": {
+        "expected": 67.08251953125,
+        "variance": 44.99747676329899,
+        "strata": 1,
+        "origin_n": 387,
+        "nondegenerate_origin": 387
+      },
+      "eligible": {
+        "expected": 107.27737226277372,
+        "variance": 36.116303198723536,
+        "strata": 1,
+        "origin_n": 207,
+        "nondegenerate_origin": 207
+      },
+      "stratified": {
+        "expected": 106.45863858363859,
+        "variance": 16.565309210613698,
+        "strata": 180,
+        "origin_n": 207,
+        "nondegenerate_origin": 156
+      },
+      "age": {
+        "expected": 107.28721001221001,
+        "variance": 14.510014426033198,
+        "strata": 288,
+        "origin_n": 207,
+        "nondegenerate_origin": 135
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 3.5,
+        "variance": 0.25,
+        "strata": 180,
+        "origin_n": 12,
+        "nondegenerate_origin": 3
+      },
+      "age": {
+        "expected": 4,
+        "variance": 0,
+        "strata": 288,
+        "origin_n": 12,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "F_random_1_3",
+    "origin": 385,
+    "final": 332,
+    "final_eligible": 631,
+    "origin_still_eligible": 209,
+    "observed": 111,
+    "both_new": {
+      "n": 4,
+      "exact_both": 0,
+      "ordered_both": 0,
+      "F_both": 0,
+      "affinity_same": 3
+    },
+    "recurrent": {
+      "n": 111,
+      "exact_both": 85,
+      "ordered_both": 88,
+      "F_both": 88,
+      "affinity_same": 102
+    },
+    "nulls": {
+      "all": {
+        "expected": 62.412109375,
+        "variance": 42.48450853676696,
+        "strata": 1,
+        "origin_n": 385,
+        "nondegenerate_origin": 385
+      },
+      "eligible": {
+        "expected": 109.96513470681458,
+        "variance": 34.903480912224104,
+        "strata": 1,
+        "origin_n": 209,
+        "nondegenerate_origin": 209
+      },
+      "stratified": {
+        "expected": 112.1107142857143,
+        "variance": 16.02917900551829,
+        "strata": 166,
+        "origin_n": 209,
+        "nondegenerate_origin": 164
+      },
+      "age": {
+        "expected": 113.71428571428572,
+        "variance": 14.049112395540966,
+        "strata": 270,
+        "origin_n": 209,
+        "nondegenerate_origin": 137
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 4,
+        "variance": 0,
+        "strata": 166,
+        "origin_n": 7,
+        "nondegenerate_origin": 0
+      },
+      "age": {
+        "expected": 4,
+        "variance": 0,
+        "strata": 270,
+        "origin_n": 7,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "F_random_2_0",
+    "origin": 373,
+    "final": 385,
+    "final_eligible": 678,
+    "origin_still_eligible": 213,
+    "observed": 113,
+    "both_new": {
+      "n": 3,
+      "exact_both": 0,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 113,
+      "exact_both": 83,
+      "ordered_both": 86,
+      "F_both": 86,
+      "affinity_same": 100
+    },
+    "nulls": {
+      "all": {
+        "expected": 70.11962890625,
+        "variance": 46.590661283347686,
+        "strata": 1,
+        "origin_n": 373,
+        "nondegenerate_origin": 373
+      },
+      "eligible": {
+        "expected": 120.95132743362832,
+        "variance": 35.90152112650966,
+        "strata": 1,
+        "origin_n": 213,
+        "nondegenerate_origin": 213
+      },
+      "stratified": {
+        "expected": 115.73910533910535,
+        "variance": 16.470830308860613,
+        "strata": 185,
+        "origin_n": 213,
+        "nondegenerate_origin": 165
+      },
+      "age": {
+        "expected": 115.49386724386724,
+        "variance": 13.932264549223424,
+        "strata": 291,
+        "origin_n": 213,
+        "nondegenerate_origin": 141
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 2.5,
+        "variance": 0.25,
+        "strata": 185,
+        "origin_n": 7,
+        "nondegenerate_origin": 1
+      },
+      "age": {
+        "expected": 3,
+        "variance": 0,
+        "strata": 291,
+        "origin_n": 7,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "F_random_2_2",
+    "origin": 387,
+    "final": 330,
+    "final_eligible": 645,
+    "origin_still_eligible": 213,
+    "observed": 108,
+    "both_new": {
+      "n": 5,
+      "exact_both": 0,
+      "ordered_both": 0,
+      "F_both": 0,
+      "affinity_same": 3
+    },
+    "recurrent": {
+      "n": 108,
+      "exact_both": 76,
+      "ordered_both": 79,
+      "F_both": 79,
+      "affinity_same": 96
+    },
+    "nulls": {
+      "all": {
+        "expected": 62.3583984375,
+        "variance": 42.446310784564,
+        "strata": 1,
+        "origin_n": 387,
+        "nondegenerate_origin": 387
+      },
+      "eligible": {
+        "expected": 108.97674418604652,
+        "variance": 35.701178075105226,
+        "strata": 1,
+        "origin_n": 213,
+        "nondegenerate_origin": 213
+      },
+      "stratified": {
+        "expected": 113.16459096459097,
+        "variance": 17.77451508740886,
+        "strata": 175,
+        "origin_n": 213,
+        "nondegenerate_origin": 163
+      },
+      "age": {
+        "expected": 114.30506715506715,
+        "variance": 15.738296266547183,
+        "strata": 271,
+        "origin_n": 213,
+        "nondegenerate_origin": 134
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 5,
+        "variance": 0,
+        "strata": 175,
+        "origin_n": 9,
+        "nondegenerate_origin": 2
+      },
+      "age": {
+        "expected": 5,
+        "variance": 0,
+        "strata": 271,
+        "origin_n": 9,
+        "nondegenerate_origin": 0
+      }
+    }
+  },
+  {
+    "run": "F_random_3_1",
+    "origin": 401,
+    "final": 381,
+    "final_eligible": 723,
+    "origin_still_eligible": 236,
+    "observed": 122,
+    "both_new": {
+      "n": 4,
+      "exact_both": 1,
+      "ordered_both": 1,
+      "F_both": 1,
+      "affinity_same": 2
+    },
+    "recurrent": {
+      "n": 122,
+      "exact_both": 92,
+      "ordered_both": 96,
+      "F_both": 96,
+      "affinity_same": 111
+    },
+    "nulls": {
+      "all": {
+        "expected": 74.60009765625,
+        "variance": 48.85632545341208,
+        "strata": 1,
+        "origin_n": 401,
+        "nondegenerate_origin": 401
+      },
+      "eligible": {
+        "expected": 124.36514522821577,
+        "variance": 39.68060213549317,
+        "strata": 1,
+        "origin_n": 236,
+        "nondegenerate_origin": 236
+      },
+      "stratified": {
+        "expected": 123.24764957264956,
+        "variance": 18.12382696575233,
+        "strata": 184,
+        "origin_n": 236,
+        "nondegenerate_origin": 184
+      },
+      "age": {
+        "expected": 122.50955433455432,
+        "variance": 15.452182974822627,
+        "strata": 301,
+        "origin_n": 236,
+        "nondegenerate_origin": 163
+      }
+    },
+    "both_new_nulls": {
+      "stratified": {
+        "expected": 4,
+        "variance": 0,
+        "strata": 184,
+        "origin_n": 11,
+        "nondegenerate_origin": 0
+      },
+      "age": {
+        "expected": 4,
+        "variance": 0,
+        "strata": 301,
+        "origin_n": 11,
+        "nondegenerate_origin": 0
+      }
+    }
+  }
+]
