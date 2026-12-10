@@ -18,6 +18,8 @@ R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. No furt
 
 ## Current open work
 
+- [Gemini cross-disciplinary review and adversarial synthesis](docs/research/gemini-review-20261210/REPORT.md): bistability, kinetic ratchets, externally scaffolded compartments, ultrastability, neutral variation and predictive state are distinct candidate mechanisms/rivals, not closure evidence. Prioritize local reciprocal indirect renewal versus matched dose/stock controls; parallel read-only B/C diagnostic design may proceed without gate promotion. New physical substrate proposals require owner review. Tencent manifest through #216 mirrored and hash-matched; four supplied citations not yet entered (blocked acquisition write). No new experiments or formal seeds used.
+
 - Continue broad literature acquisition, reading, citation tracing and adversarial synthesis beyond the immediate physics questions. Use the [Yuan Research skill](.agents/skills/yuan-research/SKILL.md); do not create separate acquisition queues.
 - Evaluate the local process-level causal protocol: common support, realized dose, unblocked downstream action, adequate precision, predeclared negative-result interpretation. Freeze before running new interventions. Chemical eligibility conditional-choice audit is complete; full trajectory and spatial opportunity nulls remain open.
 - Develop and review dimension/topology or other next-substrate proposals as evidence warrants. Any major basal change requires owner approval. No fixed implementation order inferred from literature interest.
