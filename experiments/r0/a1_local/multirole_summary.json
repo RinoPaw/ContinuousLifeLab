@@ -1,0 +1,602 @@
+[
+  {
+    "run": "baseline",
+    "window": [
+      512,
+      1024
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 459,
+    "actor": 124,
+    "activator": 187,
+    "partner": 131,
+    "any": 352,
+    "local_actor": 118,
+    "local_any": 330,
+    "dead_activator": 248,
+    "dead_counterpart_activator": 86,
+    "distinct_signatures": 71,
+    "effective_signatures": 9.046373824552363
+  },
+  {
+    "run": "baseline",
+    "window": [
+      512,
+      1024
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 827,
+    "actor": 141,
+    "activator": 339,
+    "partner": 141,
+    "any": 482,
+    "local_actor": 136,
+    "local_any": 465,
+    "dead_activator": 488,
+    "dead_counterpart_activator": 219,
+    "distinct_signatures": 98,
+    "effective_signatures": 10.366801570339382
+  },
+  {
+    "run": "baseline",
+    "window": [
+      1024,
+      1536
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 361,
+    "actor": 75,
+    "activator": 132,
+    "partner": 94,
+    "any": 243,
+    "local_actor": 72,
+    "local_any": 232,
+    "dead_activator": 201,
+    "dead_counterpart_activator": 73,
+    "distinct_signatures": 94,
+    "effective_signatures": 12.863587010166814
+  },
+  {
+    "run": "baseline",
+    "window": [
+      1024,
+      1536
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 595,
+    "actor": 89,
+    "activator": 182,
+    "partner": 87,
+    "any": 275,
+    "local_actor": 85,
+    "local_any": 268,
+    "dead_activator": 342,
+    "dead_counterpart_activator": 112,
+    "distinct_signatures": 147,
+    "effective_signatures": 17.329531548289197
+  },
+  {
+    "run": "baseline",
+    "window": [
+      1536,
+      1920
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 181,
+    "actor": 30,
+    "activator": 66,
+    "partner": 38,
+    "any": 110,
+    "local_actor": 30,
+    "local_any": 106,
+    "dead_activator": 93,
+    "dead_counterpart_activator": 27,
+    "distinct_signatures": 82,
+    "effective_signatures": 22.331970006816633
+  },
+  {
+    "run": "baseline",
+    "window": [
+      1536,
+      1920
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 358,
+    "actor": 22,
+    "activator": 82,
+    "partner": 25,
+    "any": 108,
+    "local_actor": 21,
+    "local_any": 103,
+    "dead_activator": 208,
+    "dead_counterpart_activator": 48,
+    "distinct_signatures": 127,
+    "effective_signatures": 29.902939804013066
+  },
+  {
+    "run": "d0_arm1",
+    "window": [
+      512,
+      1024
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 459,
+    "actor": 124,
+    "activator": 187,
+    "partner": 131,
+    "any": 352,
+    "local_actor": 118,
+    "local_any": 330,
+    "dead_activator": 248,
+    "dead_counterpart_activator": 86,
+    "distinct_signatures": 71,
+    "effective_signatures": 9.046373824552363
+  },
+  {
+    "run": "d0_arm1",
+    "window": [
+      512,
+      1024
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 827,
+    "actor": 141,
+    "activator": 339,
+    "partner": 141,
+    "any": 482,
+    "local_actor": 136,
+    "local_any": 465,
+    "dead_activator": 488,
+    "dead_counterpart_activator": 219,
+    "distinct_signatures": 98,
+    "effective_signatures": 10.366801570339382
+  },
+  {
+    "run": "d0_arm1",
+    "window": [
+      1024,
+      1536
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 329,
+    "actor": 55,
+    "activator": 126,
+    "partner": 86,
+    "any": 214,
+    "local_actor": 53,
+    "local_any": 205,
+    "dead_activator": 179,
+    "dead_counterpart_activator": 67,
+    "distinct_signatures": 94,
+    "effective_signatures": 12.442924474077481
+  },
+  {
+    "run": "d0_arm1",
+    "window": [
+      1024,
+      1536
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 605,
+    "actor": 87,
+    "activator": 183,
+    "partner": 84,
+    "any": 274,
+    "local_actor": 83,
+    "local_any": 267,
+    "dead_activator": 343,
+    "dead_counterpart_activator": 114,
+    "distinct_signatures": 146,
+    "effective_signatures": 17.76216819527345
+  },
+  {
+    "run": "d0_arm1",
+    "window": [
+      1536,
+      1920
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 178,
+    "actor": 30,
+    "activator": 62,
+    "partner": 39,
+    "any": 110,
+    "local_actor": 30,
+    "local_any": 107,
+    "dead_activator": 98,
+    "dead_counterpart_activator": 32,
+    "distinct_signatures": 76,
+    "effective_signatures": 23.059679767103347
+  },
+  {
+    "run": "d0_arm1",
+    "window": [
+      1536,
+      1920
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 377,
+    "actor": 29,
+    "activator": 74,
+    "partner": 32,
+    "any": 109,
+    "local_actor": 29,
+    "local_any": 103,
+    "dead_activator": 235,
+    "dead_counterpart_activator": 49,
+    "distinct_signatures": 130,
+    "effective_signatures": 33.735817707097084
+  },
+  {
+    "run": "d0_arm2",
+    "window": [
+      512,
+      1024
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 459,
+    "actor": 124,
+    "activator": 187,
+    "partner": 131,
+    "any": 352,
+    "local_actor": 118,
+    "local_any": 330,
+    "dead_activator": 248,
+    "dead_counterpart_activator": 86,
+    "distinct_signatures": 71,
+    "effective_signatures": 9.046373824552363
+  },
+  {
+    "run": "d0_arm2",
+    "window": [
+      512,
+      1024
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 827,
+    "actor": 141,
+    "activator": 339,
+    "partner": 141,
+    "any": 482,
+    "local_actor": 136,
+    "local_any": 465,
+    "dead_activator": 488,
+    "dead_counterpart_activator": 219,
+    "distinct_signatures": 98,
+    "effective_signatures": 10.366801570339382
+  },
+  {
+    "run": "d0_arm2",
+    "window": [
+      1024,
+      1536
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 374,
+    "actor": 82,
+    "activator": 137,
+    "partner": 95,
+    "any": 258,
+    "local_actor": 79,
+    "local_any": 246,
+    "dead_activator": 212,
+    "dead_counterpart_activator": 77,
+    "distinct_signatures": 95,
+    "effective_signatures": 12.33909668313338
+  },
+  {
+    "run": "d0_arm2",
+    "window": [
+      1024,
+      1536
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 603,
+    "actor": 93,
+    "activator": 181,
+    "partner": 90,
+    "any": 277,
+    "local_actor": 89,
+    "local_any": 270,
+    "dead_activator": 342,
+    "dead_counterpart_activator": 108,
+    "distinct_signatures": 144,
+    "effective_signatures": 17.18135425034258
+  },
+  {
+    "run": "d0_arm2",
+    "window": [
+      1536,
+      1920
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 208,
+    "actor": 26,
+    "activator": 77,
+    "partner": 42,
+    "any": 119,
+    "local_actor": 26,
+    "local_any": 115,
+    "dead_activator": 108,
+    "dead_counterpart_activator": 38,
+    "distinct_signatures": 91,
+    "effective_signatures": 21.524378109452737
+  },
+  {
+    "run": "d0_arm2",
+    "window": [
+      1536,
+      1920
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 351,
+    "actor": 27,
+    "activator": 81,
+    "partner": 29,
+    "any": 113,
+    "local_actor": 26,
+    "local_any": 109,
+    "dead_activator": 218,
+    "dead_counterpart_activator": 55,
+    "distinct_signatures": 127,
+    "effective_signatures": 28.711489163365183
+  },
+  {
+    "run": "d1_arm1",
+    "window": [
+      512,
+      1024
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 459,
+    "actor": 124,
+    "activator": 187,
+    "partner": 131,
+    "any": 352,
+    "local_actor": 118,
+    "local_any": 330,
+    "dead_activator": 248,
+    "dead_counterpart_activator": 86,
+    "distinct_signatures": 71,
+    "effective_signatures": 9.046373824552363
+  },
+  {
+    "run": "d1_arm1",
+    "window": [
+      512,
+      1024
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 827,
+    "actor": 141,
+    "activator": 339,
+    "partner": 141,
+    "any": 482,
+    "local_actor": 136,
+    "local_any": 465,
+    "dead_activator": 488,
+    "dead_counterpart_activator": 219,
+    "distinct_signatures": 98,
+    "effective_signatures": 10.366801570339382
+  },
+  {
+    "run": "d1_arm1",
+    "window": [
+      1024,
+      1536
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 349,
+    "actor": 66,
+    "activator": 130,
+    "partner": 90,
+    "any": 233,
+    "local_actor": 64,
+    "local_any": 222,
+    "dead_activator": 197,
+    "dead_counterpart_activator": 73,
+    "distinct_signatures": 97,
+    "effective_signatures": 13.112391000107655
+  },
+  {
+    "run": "d1_arm1",
+    "window": [
+      1024,
+      1536
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 579,
+    "actor": 78,
+    "activator": 185,
+    "partner": 74,
+    "any": 266,
+    "local_actor": 74,
+    "local_any": 259,
+    "dead_activator": 341,
+    "dead_counterpart_activator": 116,
+    "distinct_signatures": 145,
+    "effective_signatures": 16.95619847251024
+  },
+  {
+    "run": "d1_arm1",
+    "window": [
+      1536,
+      1920
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 180,
+    "actor": 29,
+    "activator": 54,
+    "partner": 30,
+    "any": 96,
+    "local_actor": 29,
+    "local_any": 94,
+    "dead_activator": 91,
+    "dead_counterpart_activator": 22,
+    "distinct_signatures": 93,
+    "effective_signatures": 24.695121951219512
+  },
+  {
+    "run": "d1_arm1",
+    "window": [
+      1536,
+      1920
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 377,
+    "actor": 23,
+    "activator": 83,
+    "partner": 24,
+    "any": 109,
+    "local_actor": 23,
+    "local_any": 102,
+    "dead_activator": 230,
+    "dead_counterpart_activator": 53,
+    "distinct_signatures": 122,
+    "effective_signatures": 27.170521888740204
+  },
+  {
+    "run": "d1_arm2",
+    "window": [
+      512,
+      1024
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 459,
+    "actor": 124,
+    "activator": 187,
+    "partner": 131,
+    "any": 352,
+    "local_actor": 118,
+    "local_any": 330,
+    "dead_activator": 248,
+    "dead_counterpart_activator": 86,
+    "distinct_signatures": 71,
+    "effective_signatures": 9.046373824552363
+  },
+  {
+    "run": "d1_arm2",
+    "window": [
+      512,
+      1024
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 827,
+    "actor": 141,
+    "activator": 339,
+    "partner": 141,
+    "any": 482,
+    "local_actor": 136,
+    "local_any": 465,
+    "dead_activator": 488,
+    "dead_counterpart_activator": 219,
+    "distinct_signatures": 98,
+    "effective_signatures": 10.366801570339382
+  },
+  {
+    "run": "d1_arm2",
+    "window": [
+      1024,
+      1536
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 376,
+    "actor": 76,
+    "activator": 138,
+    "partner": 96,
+    "any": 250,
+    "local_actor": 73,
+    "local_any": 240,
+    "dead_activator": 208,
+    "dead_counterpart_activator": 75,
+    "distinct_signatures": 98,
+    "effective_signatures": 12.826710215931772
+  },
+  {
+    "run": "d1_arm2",
+    "window": [
+      1024,
+      1536
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 590,
+    "actor": 89,
+    "activator": 180,
+    "partner": 88,
+    "any": 274,
+    "local_actor": 85,
+    "local_any": 267,
+    "dead_activator": 345,
+    "dead_counterpart_activator": 112,
+    "distinct_signatures": 145,
+    "effective_signatures": 17.85860865996306
+  },
+  {
+    "run": "d1_arm2",
+    "window": [
+      1536,
+      1920
+    ],
+    "source": 108,
+    "target": 313,
+    "births": 202,
+    "actor": 22,
+    "activator": 76,
+    "partner": 45,
+    "any": 113,
+    "local_actor": 21,
+    "local_any": 108,
+    "dead_activator": 109,
+    "dead_counterpart_activator": 36,
+    "distinct_signatures": 84,
+    "effective_signatures": 18.943361188486538
+  },
+  {
+    "run": "d1_arm2",
+    "window": [
+      1536,
+      1920
+    ],
+    "source": 313,
+    "target": 108,
+    "births": 382,
+    "actor": 28,
+    "activator": 81,
+    "partner": 25,
+    "any": 110,
+    "local_actor": 27,
+    "local_any": 104,
+    "dead_activator": 231,
+    "dead_counterpart_activator": 45,
+    "distinct_signatures": 127,
+    "effective_signatures": 30.45158597662771
+  }
+]
