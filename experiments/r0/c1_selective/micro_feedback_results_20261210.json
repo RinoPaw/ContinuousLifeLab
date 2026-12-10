@@ -1,0 +1,1294 @@
+[
+  {
+    "run": "E_native_0_0",
+    "all_activations": 2990,
+    "all_consumed": 521,
+    "cohort": 905,
+    "initial_active": 0,
+    "final_active": 1999,
+    "actor": {
+      "exposed": {
+        "n": 714,
+        "consumed": 113,
+        "local": 103,
+        "joined": 111
+      },
+      "unexposed": {
+        "n": 191,
+        "consumed": 29,
+        "local": 27,
+        "joined": 29
+      },
+      "overlap": 732,
+      "strata": 57,
+      "weight": 112.8442815063844,
+      "rd": [
+        0.010205217710504757,
+        0.01086697321710613,
+        0.007586967662647179
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 432,
+        "consumed": 52,
+        "local": 46,
+        "joined": 51
+      },
+      "unexposed": {
+        "n": 473,
+        "consumed": 90,
+        "local": 84,
+        "joined": 89
+      },
+      "overlap": 488,
+      "strata": 34,
+      "weight": 67.24677906385404,
+      "rd": [
+        0.027930187413699174,
+        0.018584467389706975,
+        0.026578314622546333
+      ]
+    }
+  },
+  {
+    "run": "E_native_0_2",
+    "all_activations": 2990,
+    "all_consumed": 523,
+    "cohort": 908,
+    "initial_active": 0,
+    "final_active": 1990,
+    "actor": {
+      "exposed": {
+        "n": 716,
+        "consumed": 114,
+        "local": 105,
+        "joined": 114
+      },
+      "unexposed": {
+        "n": 192,
+        "consumed": 29,
+        "local": 28,
+        "joined": 29
+      },
+      "overlap": 738,
+      "strata": 56,
+      "weight": 111.25024486634395,
+      "rd": [
+        0.0060934456317271015,
+        0.001939855564190034,
+        0.0060934456317271015
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 433,
+        "consumed": 54,
+        "local": 48,
+        "joined": 54
+      },
+      "unexposed": {
+        "n": 475,
+        "consumed": 89,
+        "local": 85,
+        "joined": 89
+      },
+      "overlap": 487,
+      "strata": 33,
+      "weight": 65.94650916276304,
+      "rd": [
+        0.0031137265790165502,
+        -0.007199239415003341,
+        0.0031137265790165502
+      ]
+    }
+  },
+  {
+    "run": "E_native_1_3",
+    "all_activations": 2987,
+    "all_consumed": 534,
+    "cohort": 895,
+    "initial_active": 0,
+    "final_active": 1978,
+    "actor": {
+      "exposed": {
+        "n": 702,
+        "consumed": 116,
+        "local": 107,
+        "joined": 116
+      },
+      "unexposed": {
+        "n": 193,
+        "consumed": 31,
+        "local": 30,
+        "joined": 31
+      },
+      "overlap": 738,
+      "strata": 57,
+      "weight": 110.59133867422325,
+      "rd": [
+        0.011966909200651564,
+        0.00749028595410477,
+        0.011966909200651564
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 422,
+        "consumed": 55,
+        "local": 48,
+        "joined": 55
+      },
+      "unexposed": {
+        "n": 473,
+        "consumed": 92,
+        "local": 89,
+        "joined": 92
+      },
+      "overlap": 459,
+      "strata": 32,
+      "weight": 63.797093621761434,
+      "rd": [
+        0.005717804940495745,
+        0.007171615960458586,
+        0.005717804940495745
+      ]
+    }
+  },
+  {
+    "run": "E_native_2_0",
+    "all_activations": 2954,
+    "all_consumed": 525,
+    "cohort": 896,
+    "initial_active": 0,
+    "final_active": 1978,
+    "actor": {
+      "exposed": {
+        "n": 705,
+        "consumed": 104,
+        "local": 93,
+        "joined": 104
+      },
+      "unexposed": {
+        "n": 191,
+        "consumed": 32,
+        "local": 30,
+        "joined": 32
+      },
+      "overlap": 735,
+      "strata": 56,
+      "weight": 110.18891749949648,
+      "rd": [
+        0.015560416613158205,
+        0.014053126271664019,
+        0.015560416613158205
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 421,
+        "consumed": 46,
+        "local": 37,
+        "joined": 46
+      },
+      "unexposed": {
+        "n": 475,
+        "consumed": 90,
+        "local": 86,
+        "joined": 90
+      },
+      "overlap": 466,
+      "strata": 32,
+      "weight": 64.45572165173542,
+      "rd": [
+        -0.00007072478141634234,
+        -0.014381880933231178,
+        -0.00007072478141634234
+      ]
+    }
+  },
+  {
+    "run": "E_native_2_2",
+    "all_activations": 2979,
+    "all_consumed": 526,
+    "cohort": 882,
+    "initial_active": 0,
+    "final_active": 1985,
+    "actor": {
+      "exposed": {
+        "n": 694,
+        "consumed": 109,
+        "local": 100,
+        "joined": 108
+      },
+      "unexposed": {
+        "n": 188,
+        "consumed": 33,
+        "local": 31,
+        "joined": 33
+      },
+      "overlap": 728,
+      "strata": 56,
+      "weight": 109.65210070509181,
+      "rd": [
+        0.0031243376741329704,
+        0.0032810027500247323,
+        0.0019475954390567188
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 412,
+        "consumed": 53,
+        "local": 44,
+        "joined": 52
+      },
+      "unexposed": {
+        "n": 470,
+        "consumed": 89,
+        "local": 87,
+        "joined": 89
+      },
+      "overlap": 434,
+      "strata": 29,
+      "weight": 60.77625936769675,
+      "rd": [
+        0.011479290673996572,
+        -0.02105578404814285,
+        0.010948523153064304
+      ]
+    }
+  },
+  {
+    "run": "E_native_3_1",
+    "all_activations": 3005,
+    "all_consumed": 523,
+    "cohort": 898,
+    "initial_active": 0,
+    "final_active": 2003,
+    "actor": {
+      "exposed": {
+        "n": 709,
+        "consumed": 106,
+        "local": 98,
+        "joined": 105
+      },
+      "unexposed": {
+        "n": 189,
+        "consumed": 33,
+        "local": 31,
+        "joined": 33
+      },
+      "overlap": 723,
+      "strata": 54,
+      "weight": 107.98474328246859,
+      "rd": [
+        0.0071711520915247505,
+        0.014537705308163312,
+        0.006178948434915683
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 423,
+        "consumed": 50,
+        "local": 41,
+        "joined": 49
+      },
+      "unexposed": {
+        "n": 475,
+        "consumed": 89,
+        "local": 88,
+        "joined": 89
+      },
+      "overlap": 450,
+      "strata": 30,
+      "weight": 63.05650072907963,
+      "rd": [
+        -0.003086697079246463,
+        -0.024276092830364776,
+        -0.003653082547855496
+      ]
+    }
+  },
+  {
+    "run": "E_random_0_0",
+    "all_activations": 2990,
+    "all_consumed": 521,
+    "cohort": 905,
+    "initial_active": 0,
+    "final_active": 1999,
+    "actor": {
+      "exposed": {
+        "n": 690,
+        "consumed": 114,
+        "local": 102,
+        "joined": 112
+      },
+      "unexposed": {
+        "n": 215,
+        "consumed": 28,
+        "local": 28,
+        "joined": 28
+      },
+      "overlap": 719,
+      "strata": 55,
+      "weight": 115.63277986589668,
+      "rd": [
+        0.04833571323925724,
+        0.030674563913121435,
+        0.044601320774430436
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 439,
+        "consumed": 51,
+        "local": 47,
+        "joined": 50
+      },
+      "unexposed": {
+        "n": 466,
+        "consumed": 91,
+        "local": 83,
+        "joined": 90
+      },
+      "overlap": 486,
+      "strata": 33,
+      "weight": 63.625381630304894,
+      "rd": [
+        -0.011018728488732811,
+        0.014290761329623612,
+        -0.013876364500641324
+      ]
+    }
+  },
+  {
+    "run": "E_random_0_2",
+    "all_activations": 2986,
+    "all_consumed": 519,
+    "cohort": 907,
+    "initial_active": 0,
+    "final_active": 1981,
+    "actor": {
+      "exposed": {
+        "n": 689,
+        "consumed": 110,
+        "local": 99,
+        "joined": 110
+      },
+      "unexposed": {
+        "n": 218,
+        "consumed": 28,
+        "local": 28,
+        "joined": 28
+      },
+      "overlap": 723,
+      "strata": 55,
+      "weight": 115.8201709395168,
+      "rd": [
+        0.04114861340710485,
+        0.025872367871071885,
+        0.04114861340710485
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 439,
+        "consumed": 50,
+        "local": 45,
+        "joined": 50
+      },
+      "unexposed": {
+        "n": 468,
+        "consumed": 88,
+        "local": 82,
+        "joined": 88
+      },
+      "overlap": 478,
+      "strata": 32,
+      "weight": 62.50024021314588,
+      "rd": [
+        -0.026703368218731132,
+        -0.013638083768645755,
+        -0.026703368218731132
+      ]
+    }
+  },
+  {
+    "run": "E_random_1_3",
+    "all_activations": 2985,
+    "all_consumed": 531,
+    "cohort": 895,
+    "initial_active": 0,
+    "final_active": 1982,
+    "actor": {
+      "exposed": {
+        "n": 679,
+        "consumed": 118,
+        "local": 107,
+        "joined": 117
+      },
+      "unexposed": {
+        "n": 216,
+        "consumed": 30,
+        "local": 30,
+        "joined": 30
+      },
+      "overlap": 731,
+      "strata": 55,
+      "weight": 113.83369810109176,
+      "rd": [
+        0.06270251583151201,
+        0.04786903112236617,
+        0.06063551702911783
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 431,
+        "consumed": 55,
+        "local": 49,
+        "joined": 54
+      },
+      "unexposed": {
+        "n": 464,
+        "consumed": 93,
+        "local": 88,
+        "joined": 93
+      },
+      "overlap": 437,
+      "strata": 29,
+      "weight": 58.26945250696866,
+      "rd": [
+        0.02410169435635607,
+        0.018043239014343477,
+        0.019054149984394635
+      ]
+    }
+  },
+  {
+    "run": "E_random_2_0",
+    "all_activations": 2955,
+    "all_consumed": 523,
+    "cohort": 894,
+    "initial_active": 0,
+    "final_active": 1975,
+    "actor": {
+      "exposed": {
+        "n": 682,
+        "consumed": 105,
+        "local": 95,
+        "joined": 105
+      },
+      "unexposed": {
+        "n": 212,
+        "consumed": 30,
+        "local": 30,
+        "joined": 30
+      },
+      "overlap": 709,
+      "strata": 54,
+      "weight": 112.90739283283249,
+      "rd": [
+        0.04849344018360246,
+        0.031697573046726095,
+        0.04849344018360246
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 428,
+        "consumed": 49,
+        "local": 44,
+        "joined": 49
+      },
+      "unexposed": {
+        "n": 466,
+        "consumed": 86,
+        "local": 81,
+        "joined": 86
+      },
+      "overlap": 451,
+      "strata": 31,
+      "weight": 59.27030532963512,
+      "rd": [
+        0.014533522438569844,
+        0.02920761624934057,
+        0.014533522438569844
+      ]
+    }
+  },
+  {
+    "run": "E_random_2_2",
+    "all_activations": 2968,
+    "all_consumed": 541,
+    "cohort": 895,
+    "initial_active": 0,
+    "final_active": 1955,
+    "actor": {
+      "exposed": {
+        "n": 679,
+        "consumed": 118,
+        "local": 105,
+        "joined": 118
+      },
+      "unexposed": {
+        "n": 216,
+        "consumed": 31,
+        "local": 31,
+        "joined": 31
+      },
+      "overlap": 696,
+      "strata": 53,
+      "weight": 112.12803129892359,
+      "rd": [
+        0.056609982233598484,
+        0.04191620749656481,
+        0.056609982233598484
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 433,
+        "consumed": 56,
+        "local": 47,
+        "joined": 56
+      },
+      "unexposed": {
+        "n": 462,
+        "consumed": 93,
+        "local": 89,
+        "joined": 93
+      },
+      "overlap": 455,
+      "strata": 31,
+      "weight": 58.27660008870285,
+      "rd": [
+        -0.003676782139495321,
+        0.0016110302172567066,
+        -0.003676782139495321
+      ]
+    }
+  },
+  {
+    "run": "E_random_3_1",
+    "all_activations": 2982,
+    "all_consumed": 535,
+    "cohort": 902,
+    "initial_active": 0,
+    "final_active": 1972,
+    "actor": {
+      "exposed": {
+        "n": 688,
+        "consumed": 107,
+        "local": 99,
+        "joined": 107
+      },
+      "unexposed": {
+        "n": 214,
+        "consumed": 34,
+        "local": 33,
+        "joined": 34
+      },
+      "overlap": 730,
+      "strata": 54,
+      "weight": 114.76644949210063,
+      "rd": [
+        0.03067071941102231,
+        0.020626165598654676,
+        0.03067071941102231
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 435,
+        "consumed": 49,
+        "local": 45,
+        "joined": 49
+      },
+      "unexposed": {
+        "n": 467,
+        "consumed": 92,
+        "local": 87,
+        "joined": 92
+      },
+      "overlap": 444,
+      "strata": 30,
+      "weight": 59.40293192102016,
+      "rd": [
+        -0.013201265812663706,
+        -0.008591905382886095,
+        -0.013201265812663706
+      ]
+    }
+  },
+  {
+    "run": "F_native_0_0",
+    "all_activations": 2990,
+    "all_consumed": 521,
+    "cohort": 905,
+    "initial_active": 0,
+    "final_active": 1999,
+    "actor": {
+      "exposed": {
+        "n": 714,
+        "consumed": 113,
+        "local": 103,
+        "joined": 111
+      },
+      "unexposed": {
+        "n": 191,
+        "consumed": 29,
+        "local": 27,
+        "joined": 29
+      },
+      "overlap": 732,
+      "strata": 57,
+      "weight": 112.8442815063844,
+      "rd": [
+        0.010205217710504757,
+        0.01086697321710613,
+        0.007586967662647179
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 432,
+        "consumed": 52,
+        "local": 46,
+        "joined": 51
+      },
+      "unexposed": {
+        "n": 473,
+        "consumed": 90,
+        "local": 84,
+        "joined": 89
+      },
+      "overlap": 488,
+      "strata": 34,
+      "weight": 67.24677906385404,
+      "rd": [
+        0.027930187413699174,
+        0.018584467389706975,
+        0.026578314622546333
+      ]
+    }
+  },
+  {
+    "run": "F_native_0_2",
+    "all_activations": 3021,
+    "all_consumed": 532,
+    "cohort": 908,
+    "initial_active": 0,
+    "final_active": 2004,
+    "actor": {
+      "exposed": {
+        "n": 715,
+        "consumed": 113,
+        "local": 100,
+        "joined": 113
+      },
+      "unexposed": {
+        "n": 193,
+        "consumed": 29,
+        "local": 29,
+        "joined": 29
+      },
+      "overlap": 755,
+      "strata": 59,
+      "weight": 112.14252175821801,
+      "rd": [
+        0.022619349409070597,
+        0.004493021958153833,
+        0.022619349409070597
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 440,
+        "consumed": 55,
+        "local": 46,
+        "joined": 55
+      },
+      "unexposed": {
+        "n": 468,
+        "consumed": 87,
+        "local": 83,
+        "joined": 87
+      },
+      "overlap": 478,
+      "strata": 31,
+      "weight": 65.24743313253276,
+      "rd": [
+        0.041367997924942446,
+        0.01647022742317859,
+        0.041367997924942446
+      ]
+    }
+  },
+  {
+    "run": "F_native_1_3",
+    "all_activations": 3028,
+    "all_consumed": 541,
+    "cohort": 886,
+    "initial_active": 0,
+    "final_active": 1999,
+    "actor": {
+      "exposed": {
+        "n": 701,
+        "consumed": 116,
+        "local": 110,
+        "joined": 115
+      },
+      "unexposed": {
+        "n": 185,
+        "consumed": 31,
+        "local": 30,
+        "joined": 31
+      },
+      "overlap": 714,
+      "strata": 55,
+      "weight": 106.32926297558652,
+      "rd": [
+        0.03415588912619943,
+        0.029193249660593428,
+        0.033528905878116785
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 414,
+        "consumed": 48,
+        "local": 45,
+        "joined": 47
+      },
+      "unexposed": {
+        "n": 472,
+        "consumed": 99,
+        "local": 95,
+        "joined": 99
+      },
+      "overlap": 472,
+      "strata": 32,
+      "weight": 65.63091891768362,
+      "rd": [
+        0.0348229033873644,
+        0.03901945214366156,
+        0.03279134058842562
+      ]
+    }
+  },
+  {
+    "run": "F_native_2_0",
+    "all_activations": 2959,
+    "all_consumed": 537,
+    "cohort": 871,
+    "initial_active": 0,
+    "final_active": 1960,
+    "actor": {
+      "exposed": {
+        "n": 685,
+        "consumed": 108,
+        "local": 101,
+        "joined": 107
+      },
+      "unexposed": {
+        "n": 186,
+        "consumed": 28,
+        "local": 27,
+        "joined": 28
+      },
+      "overlap": 685,
+      "strata": 51,
+      "weight": 104.94731817218204,
+      "rd": [
+        0.010040199369155376,
+        0.013039539731110076,
+        0.007317744992136159
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 397,
+        "consumed": 39,
+        "local": 36,
+        "joined": 39
+      },
+      "unexposed": {
+        "n": 474,
+        "consumed": 97,
+        "local": 92,
+        "joined": 96
+      },
+      "overlap": 425,
+      "strata": 32,
+      "weight": 59.250590458644,
+      "rd": [
+        -0.03269131517975488,
+        -0.0296226844638283,
+        -0.03269131517975488
+      ]
+    }
+  },
+  {
+    "run": "F_native_2_2",
+    "all_activations": 2985,
+    "all_consumed": 533,
+    "cohort": 900,
+    "initial_active": 0,
+    "final_active": 1956,
+    "actor": {
+      "exposed": {
+        "n": 712,
+        "consumed": 112,
+        "local": 108,
+        "joined": 112
+      },
+      "unexposed": {
+        "n": 188,
+        "consumed": 33,
+        "local": 31,
+        "joined": 33
+      },
+      "overlap": 742,
+      "strata": 57,
+      "weight": 104.09831598957236,
+      "rd": [
+        -0.009066076431491711,
+        0.004505067953257118,
+        -0.009066076431491711
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 426,
+        "consumed": 52,
+        "local": 47,
+        "joined": 52
+      },
+      "unexposed": {
+        "n": 474,
+        "consumed": 93,
+        "local": 92,
+        "joined": 93
+      },
+      "overlap": 471,
+      "strata": 33,
+      "weight": 61.04385477240143,
+      "rd": [
+        0.05181604928371974,
+        0.03792702164271721,
+        0.05181604928371974
+      ]
+    }
+  },
+  {
+    "run": "F_native_3_1",
+    "all_activations": 2937,
+    "all_consumed": 511,
+    "cohort": 866,
+    "initial_active": 0,
+    "final_active": 1954,
+    "actor": {
+      "exposed": {
+        "n": 680,
+        "consumed": 107,
+        "local": 101,
+        "joined": 106
+      },
+      "unexposed": {
+        "n": 186,
+        "consumed": 29,
+        "local": 29,
+        "joined": 29
+      },
+      "overlap": 642,
+      "strata": 53,
+      "weight": 102.49053804382754,
+      "rd": [
+        -0.00601696307678123,
+        -0.006713891522976204,
+        -0.0069039629173930075
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 404,
+        "consumed": 44,
+        "local": 39,
+        "joined": 43
+      },
+      "unexposed": {
+        "n": 462,
+        "consumed": 92,
+        "local": 91,
+        "joined": 92
+      },
+      "overlap": 413,
+      "strata": 30,
+      "weight": 54.47724896096039,
+      "rd": [
+        0.0013172205158779086,
+        -0.01245078770374541,
+        -0.0003515328195601276
+      ]
+    }
+  },
+  {
+    "run": "F_random_0_0",
+    "all_activations": 2990,
+    "all_consumed": 521,
+    "cohort": 905,
+    "initial_active": 0,
+    "final_active": 1999,
+    "actor": {
+      "exposed": {
+        "n": 690,
+        "consumed": 114,
+        "local": 102,
+        "joined": 112
+      },
+      "unexposed": {
+        "n": 215,
+        "consumed": 28,
+        "local": 28,
+        "joined": 28
+      },
+      "overlap": 719,
+      "strata": 55,
+      "weight": 115.63277986589668,
+      "rd": [
+        0.04833571323925724,
+        0.030674563913121435,
+        0.044601320774430436
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 439,
+        "consumed": 51,
+        "local": 47,
+        "joined": 50
+      },
+      "unexposed": {
+        "n": 466,
+        "consumed": 91,
+        "local": 83,
+        "joined": 90
+      },
+      "overlap": 486,
+      "strata": 33,
+      "weight": 63.625381630304894,
+      "rd": [
+        -0.011018728488732811,
+        0.014290761329623612,
+        -0.013876364500641324
+      ]
+    }
+  },
+  {
+    "run": "F_random_0_2",
+    "all_activations": 3019,
+    "all_consumed": 533,
+    "cohort": 908,
+    "initial_active": 0,
+    "final_active": 2004,
+    "actor": {
+      "exposed": {
+        "n": 681,
+        "consumed": 118,
+        "local": 106,
+        "joined": 117
+      },
+      "unexposed": {
+        "n": 227,
+        "consumed": 36,
+        "local": 35,
+        "joined": 36
+      },
+      "overlap": 722,
+      "strata": 57,
+      "weight": 120.01729619765543,
+      "rd": [
+        0.017196163223111075,
+        0.009977538132626026,
+        0.015529736746792016
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 438,
+        "consumed": 51,
+        "local": 46,
+        "joined": 50
+      },
+      "unexposed": {
+        "n": 470,
+        "consumed": 103,
+        "local": 95,
+        "joined": 103
+      },
+      "overlap": 430,
+      "strata": 29,
+      "weight": 60.341297462747775,
+      "rd": [
+        -0.03331078381140429,
+        -0.03373344472406687,
+        -0.03579664351789476
+      ]
+    }
+  },
+  {
+    "run": "F_random_1_3",
+    "all_activations": 2967,
+    "all_consumed": 518,
+    "cohort": 875,
+    "initial_active": 0,
+    "final_active": 1965,
+    "actor": {
+      "exposed": {
+        "n": 663,
+        "consumed": 106,
+        "local": 93,
+        "joined": 106
+      },
+      "unexposed": {
+        "n": 212,
+        "consumed": 30,
+        "local": 29,
+        "joined": 29
+      },
+      "overlap": 740,
+      "strata": 59,
+      "weight": 110.69893621042652,
+      "rd": [
+        0.05094379439175808,
+        0.03638777478129937,
+        0.05696613470945912
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 415,
+        "consumed": 52,
+        "local": 44,
+        "joined": 51
+      },
+      "unexposed": {
+        "n": 460,
+        "consumed": 84,
+        "local": 78,
+        "joined": 84
+      },
+      "overlap": 430,
+      "strata": 30,
+      "weight": 58.063021386419344,
+      "rd": [
+        0.02190932057067172,
+        0.05037403379577135,
+        0.019995691061596613
+      ]
+    }
+  },
+  {
+    "run": "F_random_2_0",
+    "all_activations": 2995,
+    "all_consumed": 539,
+    "cohort": 877,
+    "initial_active": 0,
+    "final_active": 1988,
+    "actor": {
+      "exposed": {
+        "n": 675,
+        "consumed": 102,
+        "local": 89,
+        "joined": 101
+      },
+      "unexposed": {
+        "n": 202,
+        "consumed": 29,
+        "local": 28,
+        "joined": 29
+      },
+      "overlap": 702,
+      "strata": 51,
+      "weight": 107.66068226275694,
+      "rd": [
+        0.028133486807748537,
+        0.019308263287354476,
+        0.026585413145537296
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 414,
+        "consumed": 48,
+        "local": 41,
+        "joined": 48
+      },
+      "unexposed": {
+        "n": 463,
+        "consumed": 83,
+        "local": 76,
+        "joined": 82
+      },
+      "overlap": 439,
+      "strata": 30,
+      "weight": 57.37051468621926,
+      "rd": [
+        -0.00391615029350682,
+        0.011561113617191816,
+        -0.00391615029350682
+      ]
+    }
+  },
+  {
+    "run": "F_random_2_2",
+    "all_activations": 2938,
+    "all_consumed": 532,
+    "cohort": 864,
+    "initial_active": 0,
+    "final_active": 1952,
+    "actor": {
+      "exposed": {
+        "n": 662,
+        "consumed": 114,
+        "local": 105,
+        "joined": 113
+      },
+      "unexposed": {
+        "n": 202,
+        "consumed": 26,
+        "local": 25,
+        "joined": 26
+      },
+      "overlap": 699,
+      "strata": 56,
+      "weight": 104.00503001594079,
+      "rd": [
+        0.09929577031149875,
+        0.08267529480807254,
+        0.09754760311429382
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 404,
+        "consumed": 47,
+        "local": 40,
+        "joined": 46
+      },
+      "unexposed": {
+        "n": 460,
+        "consumed": 93,
+        "local": 90,
+        "joined": 93
+      },
+      "overlap": 425,
+      "strata": 29,
+      "weight": 58.30732127197853,
+      "rd": [
+        0.054929337605531224,
+        0.050733660470964184,
+        0.051811063984795354
+      ]
+    }
+  },
+  {
+    "run": "F_random_3_1",
+    "all_activations": 2987,
+    "all_consumed": 563,
+    "cohort": 859,
+    "initial_active": 0,
+    "final_active": 1943,
+    "actor": {
+      "exposed": {
+        "n": 653,
+        "consumed": 104,
+        "local": 94,
+        "joined": 104
+      },
+      "unexposed": {
+        "n": 206,
+        "consumed": 35,
+        "local": 33,
+        "joined": 35
+      },
+      "overlap": 716,
+      "strata": 56,
+      "weight": 104.82355032782279,
+      "rd": [
+        0.01531595890104791,
+        0.022598326166523953,
+        0.01531595890104791
+      ]
+    },
+    "receiver": {
+      "exposed": {
+        "n": 406,
+        "consumed": 47,
+        "local": 42,
+        "joined": 47
+      },
+      "unexposed": {
+        "n": 453,
+        "consumed": 92,
+        "local": 85,
+        "joined": 92
+      },
+      "overlap": 452,
+      "strata": 32,
+      "weight": 59.86401183235227,
+      "rd": [
+        -0.03731567254534209,
+        -0.022556126956671176,
+        -0.03731567254534209
+      ]
+    }
+  },
+  {
+    "run": "O",
+    "all_activations": 2990,
+    "all_consumed": 521,
+    "cohort": 905,
+    "initial_active": 0,
+    "final_active": 1999,
+    "actor": {
+      "exposed": {
+        "n": 0,
+        "consumed": 0,
+        "local": 0,
+        "joined": 0
+      },
+      "unexposed": {
+        "n": 905,
+        "consumed": 142,
+        "local": 130,
+        "joined": 0
+      },
+      "overlap": 0,
+      "strata": 0,
+      "weight": 0,
+      "rd": null
+    },
+    "receiver": {
+      "exposed": {
+        "n": 0,
+        "consumed": 0,
+        "local": 0,
+        "joined": 0
+      },
+      "unexposed": {
+        "n": 905,
+        "consumed": 142,
+        "local": 130,
+        "joined": 0
+      },
+      "overlap": 0,
+      "strata": 0,
+      "weight": 0,
+      "rd": null
+    }
+  }
+]
