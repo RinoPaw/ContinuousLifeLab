@@ -4,7 +4,7 @@ This is the sole editable programme-level status and priority record. For govern
 
 ## Current status — 2026-12-10
 
-R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. Owner approved the separate C1-E/F contact physics experimental branches on 2026-12-10; any further major basal changes require approval. Current evidence is limited to the tested spatial artificial chemistries, principally 2D; do not generalize to all life or all substrates.
+R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. Owner approved separate C1-E/F contact physics and differential symmetric material transport with randomized face-map controls on 2026-12-10; further major basal changes require approval. Current evidence is limited to the tested spatial artificial chemistries, principally 2D; do not generalize to all life or all substrates.
 
 | Workstream | Current state and authoritative evidence |
 |---|---|
@@ -17,6 +17,8 @@ R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. Owner a
 | Historical embodied research and early material batches | [Archive index](docs/research/ARCHIVE_INDEX_20261209.md), [round 9 protocol](experiments/round9/README.md), [historical evidence](docs/research/EVIDENCE.md). Unresolved historical questions are retained, not current alternative roadmaps. |
 
 ## Current open work
+
+- [C1 selective transport engineering smoke](experiments/r0/c1_selective/RESULTS.md): owner-approved separate implementation; 29 runs (24 factorial+4 legacy references+1 disabled), 3,801,088 updates, all60 shared file comparisons and36 legacy sample rows exact; 225 new sample checks, 12 bijective40320-rule maps identical. At E/F native(0,2), free transport100%, activated81.43/70.75%; zero-lambda fixed random map still changes experienced affinity composition. E assembly low-conductance count structurally zero (empty receiver), F can allow direct assembly over low-conductance edge. Engineering only, one reused short history, no biological ranking or formal seeds. Next independent discovery calibration and source-specific production after separate C1 acceptance handoff. Raw98M and per-run checksums retained.
 
 - [Constructive mechanism III: spatial selectivity and matched affinity](docs/research/c1-selectivity-20261210/REPORT.md): 48 closed-material linear equilibria; at kp1/kv.05 useful flux +16.22% when production/use co-localize, -26.55% when separated despite stock +4.47%; homogeneous unchanged. Exact uniform-rule face-match counts43/12/1; fixed endpoint occupancy .55631 vs uniform m1 .73106, occupancy-matched m=.22621 does not match duration variance. Native affinity controls require discovery calibration; propose symmetric differential transport coefficients and fixed randomized rule-face map, preserve direct reaction paths initially and measure bypass. Existing C1 validation delegated separately; no new native runs or formal seeds, no additional basal change approved. Next freeze matched calibration and selective transport proposal after owner review.
 
