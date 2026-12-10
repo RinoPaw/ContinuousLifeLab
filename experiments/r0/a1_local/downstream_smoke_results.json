@@ -1,0 +1,470 @@
+[
+  {
+    "branch": "d0_arm0",
+    "A": 108,
+    "B": 313,
+    "tile": 2,
+    "rows": [
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "direct": {
+          "births": 72,
+          "active": 50,
+          "activation": 103,
+          "assembly": 56,
+          "person_sweeps": 5542.515869140625
+        },
+        "other_target": {
+          "births": 289,
+          "active": 211,
+          "activation": 429,
+          "assembly": 200,
+          "person_sweeps": 23716.820068359375
+        },
+        "target": {
+          "births": 361,
+          "active": 261,
+          "activation": 532,
+          "assembly": 256,
+          "person_sweeps": 29259.3359375
+        },
+        "background": {
+          "births": 1663,
+          "active": 1225,
+          "activation": 2692,
+          "assembly": 977,
+          "person_sweeps": 134178.00415039062
+        },
+        "reverse_births": 85
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "direct": {
+          "births": 30,
+          "active": 25,
+          "activation": 53,
+          "assembly": 25,
+          "person_sweeps": 2257.688232421875
+        },
+        "other_target": {
+          "births": 151,
+          "active": 115,
+          "activation": 209,
+          "assembly": 101,
+          "person_sweeps": 11810.49169921875
+        },
+        "target": {
+          "births": 181,
+          "active": 140,
+          "activation": 262,
+          "assembly": 126,
+          "person_sweeps": 14068.179931640625
+        },
+        "background": {
+          "births": 1400,
+          "active": 1060,
+          "activation": 2481,
+          "assembly": 885,
+          "person_sweeps": 111752.93627929688
+        },
+        "reverse_births": 21
+      }
+    ]
+  },
+  {
+    "branch": "d0_arm1",
+    "A": 108,
+    "B": 313,
+    "tile": 2,
+    "rows": [
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "direct": {
+          "births": 53,
+          "active": 35,
+          "activation": 80,
+          "assembly": 41,
+          "person_sweeps": 4047.3251953125
+        },
+        "other_target": {
+          "births": 276,
+          "active": 200,
+          "activation": 411,
+          "assembly": 185,
+          "person_sweeps": 22519.928466796875
+        },
+        "target": {
+          "births": 329,
+          "active": 235,
+          "activation": 491,
+          "assembly": 226,
+          "person_sweeps": 26567.253662109375
+        },
+        "background": {
+          "births": 1671,
+          "active": 1234,
+          "activation": 2717,
+          "assembly": 1000,
+          "person_sweeps": 135576.884765625
+        },
+        "reverse_births": 83
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "direct": {
+          "births": 30,
+          "active": 23,
+          "activation": 42,
+          "assembly": 24,
+          "person_sweeps": 2113.185302734375
+        },
+        "other_target": {
+          "births": 148,
+          "active": 114,
+          "activation": 214,
+          "assembly": 107,
+          "person_sweeps": 11782.978759765625
+        },
+        "target": {
+          "births": 178,
+          "active": 137,
+          "activation": 256,
+          "assembly": 131,
+          "person_sweeps": 13896.1640625
+        },
+        "background": {
+          "births": 1376,
+          "active": 1052,
+          "activation": 2532,
+          "assembly": 872,
+          "person_sweeps": 109908.9990234375
+        },
+        "reverse_births": 29
+      }
+    ]
+  },
+  {
+    "branch": "d0_arm2",
+    "A": 108,
+    "B": 313,
+    "tile": 2,
+    "rows": [
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "direct": {
+          "births": 79,
+          "active": 53,
+          "activation": 106,
+          "assembly": 60,
+          "person_sweeps": 5969.8203125
+        },
+        "other_target": {
+          "births": 295,
+          "active": 217,
+          "activation": 425,
+          "assembly": 205,
+          "person_sweeps": 24408.132080078125
+        },
+        "target": {
+          "births": 374,
+          "active": 270,
+          "activation": 531,
+          "assembly": 265,
+          "person_sweeps": 30377.952392578125
+        },
+        "background": {
+          "births": 1646,
+          "active": 1219,
+          "activation": 2669,
+          "assembly": 966,
+          "person_sweeps": 133270.98120117188
+        },
+        "reverse_births": 89
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "direct": {
+          "births": 26,
+          "active": 19,
+          "activation": 41,
+          "assembly": 23,
+          "person_sweeps": 2305.87109375
+        },
+        "other_target": {
+          "births": 182,
+          "active": 138,
+          "activation": 228,
+          "assembly": 122,
+          "person_sweeps": 14073.06884765625
+        },
+        "target": {
+          "births": 208,
+          "active": 157,
+          "activation": 269,
+          "assembly": 145,
+          "person_sweeps": 16378.93994140625
+        },
+        "background": {
+          "births": 1392,
+          "active": 1046,
+          "activation": 2439,
+          "assembly": 888,
+          "person_sweeps": 110525.69995117188
+        },
+        "reverse_births": 26
+      }
+    ]
+  },
+  {
+    "branch": "d1_arm0",
+    "A": 313,
+    "B": 108,
+    "tile": 2,
+    "rows": [
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "direct": {
+          "births": 85,
+          "active": 60,
+          "activation": 93,
+          "assembly": 53,
+          "person_sweeps": 6540.233154296875
+        },
+        "other_target": {
+          "births": 510,
+          "active": 363,
+          "activation": 510,
+          "assembly": 313,
+          "person_sweeps": 42935.663818359375
+        },
+        "target": {
+          "births": 595,
+          "active": 423,
+          "activation": 603,
+          "assembly": 366,
+          "person_sweeps": 49475.89697265625
+        },
+        "background": {
+          "births": 1663,
+          "active": 1225,
+          "activation": 2692,
+          "assembly": 977,
+          "person_sweeps": 134178.00415039062
+        },
+        "reverse_births": 72
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "direct": {
+          "births": 21,
+          "active": 15,
+          "activation": 27,
+          "assembly": 13,
+          "person_sweeps": 1707.462158203125
+        },
+        "other_target": {
+          "births": 337,
+          "active": 250,
+          "activation": 340,
+          "assembly": 229,
+          "person_sweeps": 28512.029296875
+        },
+        "target": {
+          "births": 358,
+          "active": 265,
+          "activation": 367,
+          "assembly": 242,
+          "person_sweeps": 30219.491455078125
+        },
+        "background": {
+          "births": 1400,
+          "active": 1060,
+          "activation": 2481,
+          "assembly": 885,
+          "person_sweeps": 111752.93627929688
+        },
+        "reverse_births": 30
+      }
+    ]
+  },
+  {
+    "branch": "d1_arm1",
+    "A": 313,
+    "B": 108,
+    "tile": 2,
+    "rows": [
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "direct": {
+          "births": 74,
+          "active": 52,
+          "activation": 80,
+          "assembly": 45,
+          "person_sweeps": 5683.043701171875
+        },
+        "other_target": {
+          "births": 505,
+          "active": 358,
+          "activation": 515,
+          "assembly": 300,
+          "person_sweeps": 42567.72021484375
+        },
+        "target": {
+          "births": 579,
+          "active": 410,
+          "activation": 595,
+          "assembly": 345,
+          "person_sweeps": 48250.763916015625
+        },
+        "background": {
+          "births": 1690,
+          "active": 1251,
+          "activation": 2729,
+          "assembly": 1028,
+          "person_sweeps": 137125.4423828125
+        },
+        "reverse_births": 64
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "direct": {
+          "births": 23,
+          "active": 16,
+          "activation": 26,
+          "assembly": 15,
+          "person_sweeps": 1896.547119140625
+        },
+        "other_target": {
+          "births": 354,
+          "active": 253,
+          "activation": 347,
+          "assembly": 236,
+          "person_sweeps": 29381.1015625
+        },
+        "target": {
+          "births": 377,
+          "active": 269,
+          "activation": 373,
+          "assembly": 251,
+          "person_sweeps": 31277.648681640625
+        },
+        "background": {
+          "births": 1377,
+          "active": 1056,
+          "activation": 2625,
+          "assembly": 890,
+          "person_sweeps": 110225.90966796875
+        },
+        "reverse_births": 29
+      }
+    ]
+  },
+  {
+    "branch": "d1_arm2",
+    "A": 313,
+    "B": 108,
+    "tile": 2,
+    "rows": [
+      {
+        "window": [
+          1024,
+          1536
+        ],
+        "direct": {
+          "births": 85,
+          "active": 60,
+          "activation": 90,
+          "assembly": 51,
+          "person_sweeps": 6425.333740234375
+        },
+        "other_target": {
+          "births": 505,
+          "active": 358,
+          "activation": 517,
+          "assembly": 320,
+          "person_sweeps": 42626.68115234375
+        },
+        "target": {
+          "births": 590,
+          "active": 418,
+          "activation": 607,
+          "assembly": 371,
+          "person_sweeps": 49052.014892578125
+        },
+        "background": {
+          "births": 1668,
+          "active": 1243,
+          "activation": 2655,
+          "assembly": 1011,
+          "person_sweeps": 135671.18481445312
+        },
+        "reverse_births": 73
+      },
+      {
+        "window": [
+          1536,
+          1920
+        ],
+        "direct": {
+          "births": 27,
+          "active": 18,
+          "activation": 30,
+          "assembly": 14,
+          "person_sweeps": 2225.430419921875
+        },
+        "other_target": {
+          "births": 355,
+          "active": 253,
+          "activation": 347,
+          "assembly": 215,
+          "person_sweeps": 29298.664794921875
+        },
+        "target": {
+          "births": 382,
+          "active": 271,
+          "activation": 377,
+          "assembly": 229,
+          "person_sweeps": 31524.09521484375
+        },
+        "background": {
+          "births": 1370,
+          "active": 1036,
+          "activation": 2407,
+          "assembly": 851,
+          "person_sweeps": 109945.04541015625
+        },
+        "reverse_births": 21
+      }
+    ]
+  }
+]
