@@ -1,0 +1,112 @@
+{
+  "planar_area": [
+    {
+      "mult": 1.05,
+      "c": 19.719981826427524,
+      "low": 0.4679185489347979,
+      "high": 0.6628738054527603,
+      "area": -0.009840015955845077
+    },
+    {
+      "mult": 1.2,
+      "c": 22.53712208734574,
+      "low": 0.3795911436786078,
+      "high": 0.7457965930373185,
+      "area": 0.009534174362984149
+    },
+    {
+      "mult": 2,
+      "c": 37.561870145576236,
+      "low": 0.2307374322481932,
+      "high": 0.8747803610584926,
+      "area": 0.15763076683599064
+    }
+  ],
+  "zero_area": {
+    "mult": 1.131718523393051,
+    "c": 21.25473210851653,
+    "low": 0.4111347907671754,
+    "high": 0.7166160062331659,
+    "area": 0
+  },
+  "counts": [
+    {
+      "mult": 1.05,
+      "groups": [
+        {
+          "kind": 0,
+          "total": 18,
+          "expand": 0,
+          "extinction_like": 17,
+          "other": 1
+        },
+        {
+          "kind": 1,
+          "total": 18,
+          "expand": 0,
+          "extinction_like": 18,
+          "other": 0
+        },
+        {
+          "kind": 2,
+          "total": 6,
+          "expand": 0,
+          "extinction_like": 6,
+          "other": 0
+        }
+      ]
+    },
+    {
+      "mult": 1.2,
+      "groups": [
+        {
+          "kind": 0,
+          "total": 18,
+          "expand": 10,
+          "extinction_like": 6,
+          "other": 2
+        },
+        {
+          "kind": 1,
+          "total": 18,
+          "expand": 0,
+          "extinction_like": 18,
+          "other": 0
+        },
+        {
+          "kind": 2,
+          "total": 6,
+          "expand": 0,
+          "extinction_like": 6,
+          "other": 0
+        }
+      ]
+    },
+    {
+      "mult": 2,
+      "groups": [
+        {
+          "kind": 0,
+          "total": 18,
+          "expand": 18,
+          "extinction_like": 0,
+          "other": 0
+        },
+        {
+          "kind": 1,
+          "total": 18,
+          "expand": 12,
+          "extinction_like": 6,
+          "other": 0
+        },
+        {
+          "kind": 2,
+          "total": 6,
+          "expand": 0,
+          "extinction_like": 6,
+          "other": 0
+        }
+      ]
+    }
+  ]
+}
