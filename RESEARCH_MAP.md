@@ -4,7 +4,7 @@ This is the sole editable programme-level status and priority record. For govern
 
 ## Current status — 2026-12-10
 
-R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. Owner approved separate C1-E/F contact physics and differential symmetric material transport with randomized face-map controls on 2026-12-10; further major basal changes require approval. Current evidence is limited to the tested spatial artificial chemistries, principally 2D; do not generalize to all life or all substrates.
+R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. Owner approved separate C1-E/F contact physics and differential symmetric material transport with randomized face-map controls on 2026-12-10; owner continuation after explicit C2-L proposal approved isolated reversible joins and local contextual access; further major basal changes require approval. Current evidence is limited to the tested spatial artificial chemistries, principally 2D; do not generalize to all life or all substrates.
 
 | Workstream | Current state and authoritative evidence |
 |---|---|
@@ -17,6 +17,8 @@ R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. Owner a
 | Historical embodied research and early material batches | [Archive index](docs/research/ARCHIVE_INDEX_20261209.md), [round 9 protocol](experiments/round9/README.md), [historical evidence](docs/research/EVIDENCE.md). Unresolved historical questions are retained, not current alternative roadmaps. |
 
 ## Current open work
+
+- [C2-L local directed joins and context access](experiments/r0/c2_local_context/RESULTS.md): owner-approved isolated C2 physical pilot, Tencent CPU4 runs L32 onset512/horizon1024 reused seed261600,4,194,304 updates. O/I16 native files exact; common prefixes and20 snapshots pass;467631 joins,13419 context rows,19577 births and consumed links replay-checked. B bonded access737/1887 vs U random730/1928 (not dose-equivalent), post-onset F63/52 vs inert95, births2612/2679 vs2677, fresh1713/1767 vs1788. B more diversity than U in one history but no production or self-renewal advantage. New-new mean edges B227.28/U230.91/I230.19. JSON scalar conversion fix only, raw49M retained. Next independent calibrated local access and motif renewal, no whole-chain readout or further law change. No formal seeds; C1 acceptance separate.
 
 - [C0 native contextual construction](experiments/r0/c0_context/RESULTS.md): new CPU-only native mode2/1/3 comparison,6 runs L32/64 reused development seed261600,31,457,280 updates, shared pre-onset prefixes and40 pre-onset files exact,42 snapshot ledgers pass. Post-onset F counts S/C/J275/51/226 and311/151/311; L64 S 4411 rules (3601 prehistory-absent),827 new-F carriers,394 later assemble,303 supply consumed activated material. Copy births more despite less activation and diversity; bounded F near saturation, no semantic closure or open-endedness claim. C0 context already operates locally; propose C2-L persistent oriented joins affecting actual adjacent-context availability, new physics requires owner approval. Raw155M retained; no formal seeds, PC/GPU or blocked C1 audit operation used. R0-A1 not passed.
 
