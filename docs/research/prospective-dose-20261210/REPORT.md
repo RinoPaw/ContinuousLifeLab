@@ -1,0 +1,36 @@
+# Prospective quota transport and timing imbalance in native sham histories — 2026-12-10
+
+Status: executed read-only reanalysis on PC of existing 80 native N/B sham histories' archived summary, no new native evolution, no treatment runs, no basal change or formal32 use. R0-A1 not passed. Single-agent self-review. Prior Bohrium review motivates moving from abstract closure models to discriminating causal tests. Current RESEARCH_MAP, a1_local/FEASIBILITY_AND_DIMENSION.md and feasibility.py, a1_function/RESULTS.md and action_decomposition_round4.json, Yuan research skill inspected. No new external literature claim.
+
+## Admission and data provenance
+1. A1 local indirect constraint renewal assay feasibility; observer/policy calibration only, not closure scoring. 
+2. Estimate how a discovery-only product/time quota transports into later sham records, compare dose/timing tradeoffs across tile, planned quota and temporal stratum sizes. Independent unit is world; both directions must fill, count all 40 worlds per arm including insufficient discovery support and failures. Descriptive, no new formal sample or hypothesis test.
+3. Poor support excludes the tested quota policy as reliably realizable on these records, not the hypothesized organization. High support is not actual counterfactual eligibility or power.
+4. Prevent inadequate/mismatched interventions from being mistaken for absence of causal coupling and prepare selective tests of endogenous production.
+
+Read-only PC file D:/yuan-experiments/r0-a1-physics-20261209/highpower/local_feasibility.json (484640 bytes, SHA256 2f1601b0e4c9017ee463c494482cbaa1110c840a68c88adb4fd5e5d778d8a8c8). 40 N + 40 B existing sham worlds, 16x16/32x32 fixed tiles, discovery512–1024 and held-forward1024–1536 sweeps, prior nominated immediate-action class pair. File contains 8 x 16 actual birth count matrices per direction, target vs unrelated background. No claim to have independently replayed raw lineages in this round. Same held-forward data have been examined before; new quota policy comparison is exploratory, not independent validation. Native trace proposal failures and treatment branches not observed here.
+
+## Executed analysis
+For each direction and stratum (coarse time block of 64,128,256,512 sweeps x ordered product), aggregate counts within block. Discovery capacity d=min(target,background). Allocate up to Q=8,16,24,32 units greedily to argmax d/(q+1) among strata with q<d, deterministic flat-index tie. No held-forward outcomes used to allocate q. For each arm actual-birth hypothetical fill sum min(q,count). Joint stratum match sum min(q,target,background). Per-world pair fill minimum over two directions; full means pair fill=Q including any discovery shortage. Mean imbalance = average absolute target minus background hypothetical total fills across world-directions. Time diagnostic for width32,Q32: within each coarse block/product, select first qualifying births (represented by original 64-sweep bin index) up to quota in each arm; compare equal-rank pairs up to matched count. Pooled absolute midpoint lag across matched pairs, not actual event time, uncertainty within each bin and incomplete arms remain. Zero at64 by construction, not exact simultaneous exposure. Do not use this post hoc pairing to estimate a treatment effect. 
+Executed on PC Python 3.14.7 + NumPy, via Base64 Reinor commands, read-only. 64 configurations (2 arms x2 widths x4 temporal strata x4 quotas), 8 timing summaries, scripts and exact outputs archived. Earlier feasibility script uses actual successful births, not fully enumerated counterfactual opportunities; no independent raw replay. 
+
+|width|Q|block|N full/40|B full/40|N median match|B median match|
+|---|---|---|---|---|---|---|
+|16|16|64|0|1|10|10|
+|16|16|512|21|22|16|16|
+|32|32|64|7|8|29|29|
+|32|32|128|17|18|31|31|
+|32|32|256|27|32|32|32|
+|32|32|512|32|35|32|32|
+
+For width32,Q32 all 40 discovery fundable in each arm, but held-forward shortfalls substantial. At64, full both 17.5% N,20% B; at256 67.5% N,80% B. Pooled approximate abs lag N/B 0/0,11.9766/11.0507,42.0205/39.9325,84.6729/83.2584 sweeps by block64/128/256/512. Average absolute target/background hypothetical total fill imbalance N/B 3.2875/2.5,2.075/1.45,1.4625/.8875,1.3125/.5125. Thus coarsening improves coverage but increases temporal mismatch; coarser bins do not prove causally better matching. In 64 block, previous median retrospective capacities49.5/53 yet full prospectively allocated Q32 achieved only7/8 of40. One cannot use retrospective capacity as a prospective dose guarantee. No formal choice of Q/time block or equivalence margin made. At width32 block64,Q8 full34/36; Q16 24/27; Q24 16/17. Lower quota may improve feasibility at the cost of smaller perturbation. Need exposure/precision analysis on newly declared development data before freezing. 
+Important: N/B are separate native conditions; cross-condition differences descriptive, not causal B superiority.
+
+## Next discriminating design (proposal, not frozen)
+- Use shared-history random assignment of candidate-edge suppression, unrelated background suppression, sham, plus separately defined resource rescue when feasible. Scope and exact chemical proposal eligibility audited. Predeclared product and broad time quotas with identical within-stratum scheduling rule, no adaptive extra dose after poor outcomes. Candidate window128 or256 (not selected), with fine-time diagnostics and sensitivity to schedule; Q16/32 competing planned doses. Quotas are maxima, not guaranteed realized equality. 
+- Primary estimand all nominated worlds under assigned policies; include underfilled quotas, quantify actual eligible/skipped events, fine timing, spatial actor/receiver distribution, ordered product, resource/charge and blocked opportunity. No outcome-dependent matching, no excluding low-exposure worlds after treatment. Secondary realized-dose associations descriptive, unless separately identified. 
+- Unblocked downstream functional renewal: distinguish direct missing births, child cohort actions, actual activation vs assembly and other producer compensation. Separate absolute totals, per-born, person-time, and source-tagged production. Retain both directions (not required by all possible closure architectures), causal dependence beyond common resource. 
+- Before native execution need exact intervention implementation, replay/smoke/prefix audits, a precision margin based on appropriate empirical development data, independent allocation of development/validation histories, declared negative result/inconclusive rules. No new formal seeds or intervention approval inferred.
+- B/C history and reader-provenance experiment remains pending; do not label the dose screen as a test of semantic closure. Keep next history test separate from primary A1. No new bibliography proposed because current task is local evidence reanalysis; canonical manifest check reported separately.
+
+Reproduce: python quota_screen.py /path/to/local_feasibility.json ; python timing_screen.py /path/to/local_feasibility.json. Results are JSON stdout; archived results.json and timing_results.json are formatted versions of PC outputs. Raw summary remains PC only; no new backup or full trajectory check. No independent confirmation.
