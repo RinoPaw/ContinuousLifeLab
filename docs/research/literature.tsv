@@ -215,3 +215,7 @@ id	status	filename	reference	source	pdf_url
 214	LOCATE	214-Rutherford-Lindquist-1998.pdf	Rutherford & Lindquist (1998) Hsp90 as a capacitor for morphological evolution	https://doi.org/10.1038/24550	-
 215	LOCATE	215-Shalizi-Crutchfield-2001.pdf	Shalizi & Crutchfield (2001) Computational Mechanics: Pattern and Prediction, Structure and Simplicity	https://doi.org/10.1023/A:1010388907793	https://arxiv.org/pdf/cond-mat/9907176
 216	LOCATE	216-Rovelli-2018.pdf	Rovelli (2018) Meaning and intentionality = information + evolution	https://doi.org/10.1007/978-3-319-75726-1_3	https://arxiv.org/pdf/1611.02420
+217	LOCATE	217-Kholodenko-2002-Untangling-Wires.pdf	Kholodenko et al. (2002) Untangling the wires: a strategy to trace functional interactions in signaling and gene networks	https://doi.org/10.1073/pnas.192442699	https://sontaglab.org/FTPDIR/unravel_pnas02_including_supporting.pdf
+218	LOCATE	218-Bender-1984-Pulse-Press.pdf	Bender, Case & Gilpin (1984) Perturbation experiments in community ecology: theory and practice	https://doi.org/10.2307/1939452	-
+219	LOCATE	219-Stepaniants-2020-Perturbation-Cascade.pdf	Stepaniants et al. (2020) Inferring causal networks of dynamical systems through transient dynamics and perturbation	https://doi.org/10.1103/PhysRevE.102.042309	https://arxiv.org/pdf/2006.13154
+220	LOCATE	220-Runge-2018-Causal-Networks.pdf	Runge (2018) Causal network reconstruction from time series: From theoretical assumptions to practical estimation	https://doi.org/10.1063/1.5025050	https://elib.dlr.de/126424/1/Runge_Chaos_2018.pdf
