@@ -1,0 +1,5511 @@
+{
+  "agg": {
+    "I": {
+      "all": {
+        "n": 10400,
+        "activation_carriers": 6698,
+        "assembly_carriers": 4504,
+        "material_carriers": 2356,
+        "offered_carriers": 5486,
+        "used_carriers": 5486,
+        "second_carriers": 3558
+      },
+      "novel": {
+        "n": 527,
+        "activation_carriers": 414,
+        "assembly_carriers": 210,
+        "material_carriers": 136,
+        "offered_carriers": 264,
+        "used_carriers": 264,
+        "second_carriers": 169
+      },
+      "existing": {
+        "n": 9873,
+        "activation_carriers": 6284,
+        "assembly_carriers": 4294,
+        "material_carriers": 2220,
+        "offered_carriers": 5222,
+        "used_carriers": 5222,
+        "second_carriers": 3389
+      },
+      "changed": {
+        "n": 5310,
+        "activation_carriers": 3570,
+        "assembly_carriers": 2213,
+        "material_carriers": 1265,
+        "offered_carriers": 2660,
+        "used_carriers": 2660,
+        "second_carriers": 1725
+      },
+      "unchanged": {
+        "n": 5090,
+        "activation_carriers": 3128,
+        "assembly_carriers": 2291,
+        "material_carriers": 1091,
+        "offered_carriers": 2826,
+        "used_carriers": 2826,
+        "second_carriers": 1833
+      },
+      "born_used": {
+        "n": 7372,
+        "activation_carriers": 4847,
+        "assembly_carriers": 3151,
+        "material_carriers": 1729,
+        "offered_carriers": 3746,
+        "used_carriers": 3746,
+        "second_carriers": 2434
+      },
+      "born_copy": {
+        "n": 3028,
+        "activation_carriers": 1851,
+        "assembly_carriers": 1353,
+        "material_carriers": 627,
+        "offered_carriers": 1740,
+        "used_carriers": 1740,
+        "second_carriers": 1124
+      }
+    },
+    "B": {
+      "all": {
+        "n": 10566,
+        "activation_carriers": 6572,
+        "assembly_carriers": 4713,
+        "material_carriers": 2364,
+        "offered_carriers": 5675,
+        "used_carriers": 3101,
+        "second_carriers": 996
+      },
+      "novel": {
+        "n": 216,
+        "activation_carriers": 169,
+        "assembly_carriers": 90,
+        "material_carriers": 55,
+        "offered_carriers": 104,
+        "used_carriers": 46,
+        "second_carriers": 14
+      },
+      "existing": {
+        "n": 10350,
+        "activation_carriers": 6403,
+        "assembly_carriers": 4623,
+        "material_carriers": 2309,
+        "offered_carriers": 5571,
+        "used_carriers": 3055,
+        "second_carriers": 982
+      },
+      "changed": {
+        "n": 2152,
+        "activation_carriers": 1419,
+        "assembly_carriers": 893,
+        "material_carriers": 557,
+        "offered_carriers": 1070,
+        "used_carriers": 573,
+        "second_carriers": 172
+      },
+      "unchanged": {
+        "n": 8414,
+        "activation_carriers": 5153,
+        "assembly_carriers": 3820,
+        "material_carriers": 1807,
+        "offered_carriers": 4605,
+        "used_carriers": 2528,
+        "second_carriers": 824
+      },
+      "born_used": {
+        "n": 3034,
+        "activation_carriers": 1948,
+        "assembly_carriers": 1300,
+        "material_carriers": 741,
+        "offered_carriers": 1537,
+        "used_carriers": 829,
+        "second_carriers": 253
+      },
+      "born_copy": {
+        "n": 7532,
+        "activation_carriers": 4624,
+        "assembly_carriers": 3413,
+        "material_carriers": 1623,
+        "offered_carriers": 4138,
+        "used_carriers": 2272,
+        "second_carriers": 743
+      }
+    },
+    "U0": {
+      "all": {
+        "n": 10510,
+        "activation_carriers": 6503,
+        "assembly_carriers": 4747,
+        "material_carriers": 2331,
+        "offered_carriers": 5673,
+        "used_carriers": 3217,
+        "second_carriers": 1091
+      },
+      "novel": {
+        "n": 195,
+        "activation_carriers": 144,
+        "assembly_carriers": 90,
+        "material_carriers": 52,
+        "offered_carriers": 100,
+        "used_carriers": 56,
+        "second_carriers": 18
+      },
+      "existing": {
+        "n": 10315,
+        "activation_carriers": 6359,
+        "assembly_carriers": 4657,
+        "material_carriers": 2279,
+        "offered_carriers": 5573,
+        "used_carriers": 3161,
+        "second_carriers": 1073
+      },
+      "changed": {
+        "n": 2171,
+        "activation_carriers": 1445,
+        "assembly_carriers": 944,
+        "material_carriers": 560,
+        "offered_carriers": 1151,
+        "used_carriers": 638,
+        "second_carriers": 206
+      },
+      "unchanged": {
+        "n": 8339,
+        "activation_carriers": 5058,
+        "assembly_carriers": 3803,
+        "material_carriers": 1771,
+        "offered_carriers": 4522,
+        "used_carriers": 2579,
+        "second_carriers": 885
+      },
+      "born_used": {
+        "n": 3116,
+        "activation_carriers": 1994,
+        "assembly_carriers": 1355,
+        "material_carriers": 760,
+        "offered_carriers": 1645,
+        "used_carriers": 911,
+        "second_carriers": 304
+      },
+      "born_copy": {
+        "n": 7394,
+        "activation_carriers": 4509,
+        "assembly_carriers": 3392,
+        "material_carriers": 1571,
+        "offered_carriers": 4028,
+        "used_carriers": 2306,
+        "second_carriers": 787
+      }
+    },
+    "U-": {
+      "all": {
+        "n": 10524,
+        "activation_carriers": 6521,
+        "assembly_carriers": 4692,
+        "material_carriers": 2304,
+        "offered_carriers": 5656,
+        "used_carriers": 2876,
+        "second_carriers": 865
+      },
+      "novel": {
+        "n": 169,
+        "activation_carriers": 133,
+        "assembly_carriers": 67,
+        "material_carriers": 40,
+        "offered_carriers": 87,
+        "used_carriers": 46,
+        "second_carriers": 11
+      },
+      "existing": {
+        "n": 10355,
+        "activation_carriers": 6388,
+        "assembly_carriers": 4625,
+        "material_carriers": 2264,
+        "offered_carriers": 5569,
+        "used_carriers": 2830,
+        "second_carriers": 854
+      },
+      "changed": {
+        "n": 1913,
+        "activation_carriers": 1286,
+        "assembly_carriers": 795,
+        "material_carriers": 466,
+        "offered_carriers": 965,
+        "used_carriers": 489,
+        "second_carriers": 142
+      },
+      "unchanged": {
+        "n": 8611,
+        "activation_carriers": 5235,
+        "assembly_carriers": 3897,
+        "material_carriers": 1838,
+        "offered_carriers": 4691,
+        "used_carriers": 2387,
+        "second_carriers": 723
+      },
+      "born_used": {
+        "n": 2692,
+        "activation_carriers": 1764,
+        "assembly_carriers": 1146,
+        "material_carriers": 634,
+        "offered_carriers": 1366,
+        "used_carriers": 700,
+        "second_carriers": 207
+      },
+      "born_copy": {
+        "n": 7832,
+        "activation_carriers": 4757,
+        "assembly_carriers": 3546,
+        "material_carriers": 1670,
+        "offered_carriers": 4290,
+        "used_carriers": 2176,
+        "second_carriers": 658
+      }
+    },
+    "U+": {
+      "all": {
+        "n": 10439,
+        "activation_carriers": 6485,
+        "assembly_carriers": 4663,
+        "material_carriers": 2289,
+        "offered_carriers": 5547,
+        "used_carriers": 3436,
+        "second_carriers": 1304
+      },
+      "novel": {
+        "n": 201,
+        "activation_carriers": 154,
+        "assembly_carriers": 80,
+        "material_carriers": 44,
+        "offered_carriers": 92,
+        "used_carriers": 62,
+        "second_carriers": 23
+      },
+      "existing": {
+        "n": 10238,
+        "activation_carriers": 6331,
+        "assembly_carriers": 4583,
+        "material_carriers": 2245,
+        "offered_carriers": 5455,
+        "used_carriers": 3374,
+        "second_carriers": 1281
+      },
+      "changed": {
+        "n": 2455,
+        "activation_carriers": 1630,
+        "assembly_carriers": 999,
+        "material_carriers": 601,
+        "offered_carriers": 1244,
+        "used_carriers": 754,
+        "second_carriers": 279
+      },
+      "unchanged": {
+        "n": 7984,
+        "activation_carriers": 4855,
+        "assembly_carriers": 3664,
+        "material_carriers": 1688,
+        "offered_carriers": 4303,
+        "used_carriers": 2682,
+        "second_carriers": 1025
+      },
+      "born_used": {
+        "n": 3523,
+        "activation_carriers": 2278,
+        "assembly_carriers": 1473,
+        "material_carriers": 836,
+        "offered_carriers": 1789,
+        "used_carriers": 1096,
+        "second_carriers": 410
+      },
+      "born_copy": {
+        "n": 6916,
+        "activation_carriers": 4207,
+        "assembly_carriers": 3190,
+        "material_carriers": 1453,
+        "offered_carriers": 3758,
+        "used_carriers": 2340,
+        "second_carriers": 894
+      }
+    }
+  },
+  "per": [
+    {
+      "seed": 260900,
+      "support": true,
+      "rate": 0.4117032392894462,
+      "u_rates": [
+        0.3963541666666667,
+        0.45806451612903226,
+        0.5175580767152891
+      ],
+      "groups": {
+        "all": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 1.2012848352830332,
+              "interpolated": 0.5437964425585946
+            },
+            "count": {
+              "center": 8,
+              "interpolated": 1.98982151376606
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 0.27635482784879173,
+              "interpolated": -0.37906492924937396
+            },
+            "count": {
+              "center": -2,
+              "interpolated": -8.76145079701314
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.13377110227840205,
+              "interpolated": 0.11802414128660743
+            },
+            "count": {
+              "center": -1,
+              "interpolated": -0.2487276892207433
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -0.7625743706318175,
+              "interpolated": -0.9988632196159415
+            },
+            "count": {
+              "center": -17,
+              "interpolated": -17.7512723107792
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -5.867286412516638,
+              "interpolated": -2.8188774063623967
+            },
+            "count": {
+              "center": -82,
+              "interpolated": -39.928750596362306
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.759932843291221,
+              "interpolated": -1.386823175038856
+            },
+            "count": {
+              "center": -38,
+              "interpolated": -19.218192230518895
+            }
+          }
+        },
+        "novel": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 17.411764705882348,
+              "interpolated": 7.836725450852768
+            },
+            "count": {
+              "center": -2,
+              "interpolated": -6.507633864675466
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -6.823529411764703,
+              "interpolated": -6.455258671186648
+            },
+            "count": {
+              "center": -7,
+              "interpolated": -7.7512723107792425
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 9.529411764705884,
+              "interpolated": 16.894826576267096
+            },
+            "count": {
+              "center": 0,
+              "interpolated": 2.253816932337732
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -8.705882352941174,
+              "interpolated": -8.092097785311068
+            },
+            "count": {
+              "center": -8,
+              "interpolated": -8.751272310779243
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -17.176470588235297,
+              "interpolated": -17.544741328813352
+            },
+            "count": {
+              "center": -8,
+              "interpolated": -8.751272310779244
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -4.8235294117647065,
+              "interpolated": -0.2815236113019566
+            },
+            "count": {
+              "center": -2,
+              "interpolated": -0.4974553784415119
+            }
+          }
+        },
+        "existing": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.9562819737952992,
+              "interpolated": 0.5592269764159639
+            },
+            "count": {
+              "center": 10,
+              "interpolated": 8.497455378441487
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 0.5177251288995564,
+              "interpolated": -0.1465561629707821
+            },
+            "count": {
+              "center": 5,
+              "interpolated": -1.01017848623394
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -0.011757080982658152,
+              "interpolated": -0.22609020022285975
+            },
+            "count": {
+              "center": -1,
+              "interpolated": -2.5025446215585134
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -0.5302502603986667,
+              "interpolated": -0.7753041632441366
+            },
+            "count": {
+              "center": -9,
+              "interpolated": -9
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -5.595070769947007,
+              "interpolated": -2.441471025679718
+            },
+            "count": {
+              "center": -74,
+              "interpolated": -31.177478285583106
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.7366230709377373,
+              "interpolated": -1.4546759371024365
+            },
+            "count": {
+              "center": -36,
+              "interpolated": -18.72073685207738
+            }
+          }
+        },
+        "changed": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 1.790404717233983,
+              "interpolated": -1.3773531743707963
+            },
+            "count": {
+              "center": -20,
+              "interpolated": -1.2181922305188948
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 0.9927633342267441,
+              "interpolated": -1.6484618267464413
+            },
+            "count": {
+              "center": -12,
+              "interpolated": -2.9847322706490758
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 1.209327258107745,
+              "interpolated": 1.2906615823516532
+            },
+            "count": {
+              "center": -6,
+              "interpolated": 4.5178123509094235
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 0.16510318949343628,
+              "interpolated": -2.822863037993244
+            },
+            "count": {
+              "center": -18,
+              "interpolated": -5.9796430275320915
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -4.9220048244438495,
+              "interpolated": -3.7362359920458417
+            },
+            "count": {
+              "center": -25,
+              "interpolated": -9.974553784415122
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -3.922808898418655,
+              "interpolated": -0.9776502100077149
+            },
+            "count": {
+              "center": -15,
+              "interpolated": -2.979643027532095
+            }
+          }
+        },
+        "unchanged": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 1.2755325677215694,
+              "interpolated": 0.9890822393034711
+            },
+            "count": {
+              "center": 28,
+              "interpolated": 3.2080137442849264
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -0.11958713375845065,
+              "interpolated": -0.04661016928847772
+            },
+            "count": {
+              "center": 10,
+              "interpolated": -5.776718526364107
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -0.0038115421118227744,
+              "interpolated": -0.2249114536411838
+            },
+            "count": {
+              "center": 5,
+              "interpolated": -4.766540040130167
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -1.218550013149823,
+              "interpolated": -0.529781807740008
+            },
+            "count": {
+              "center": 1,
+              "interpolated": -11.771629283247194
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -6.332781930241158,
+              "interpolated": -2.5803106152946285
+            },
+            "count": {
+              "center": -57,
+              "interpolated": -29.954196811947213
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.4990375856167635,
+              "interpolated": -1.457209205024311
+            },
+            "count": {
+              "center": -23,
+              "interpolated": -16.238549202986803
+            }
+          }
+        },
+        "born_used": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 2.7320168416058834,
+              "interpolated": -0.8345799806047722
+            },
+            "count": {
+              "center": -23,
+              "interpolated": -7.974553784415093
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 2.7770859277708624,
+              "interpolated": -1.2823002263635601
+            },
+            "count": {
+              "center": -10,
+              "interpolated": -7.746183067662258
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.2775306884895947,
+              "interpolated": -0.27787828229740796
+            },
+            "count": {
+              "center": -12,
+              "interpolated": -2.9847322706490758
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -0.5781889343533209,
+              "interpolated": -3.992320548896963
+            },
+            "count": {
+              "center": -28,
+              "interpolated": -18.98473227064906
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -4.445828144458282,
+              "interpolated": -5.012127487221502
+            },
+            "count": {
+              "center": -32,
+              "interpolated": -21.482187649090577
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.8672241001008123,
+              "interpolated": -1.2009971877398016
+            },
+            "count": {
+              "center": -16,
+              "interpolated": -5.482187649090584
+            }
+          }
+        },
+        "born_copy": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.7615845792449534,
+              "interpolated": 1.092347238029788
+            },
+            "count": {
+              "center": 31,
+              "interpolated": 9.964375298181153
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -1.0955256165589304,
+              "interpolated": -0.09534563615070368
+            },
+            "count": {
+              "center": 8,
+              "interpolated": -1.01526772935091
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.33275642916457926,
+              "interpolated": 0.30373139203367217
+            },
+            "count": {
+              "center": 11,
+              "interpolated": 2.7360045814283183
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -1.18354200205885,
+              "interpolated": 0.1450330359180967
+            },
+            "count": {
+              "center": 11,
+              "interpolated": 1.2334599598698333
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -6.8458504953439,
+              "interpolated": -2.0148917472595613
+            },
+            "count": {
+              "center": -50,
+              "interpolated": -18.44656294727173
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.8594071510055556,
+              "interpolated": -1.4761142182561464
+            },
+            "count": {
+              "center": -22,
+              "interpolated": -13.736004581428318
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 260901,
+      "support": true,
+      "rate": 0.44278350515463916,
+      "u_rates": [
+        0.33072100313479624,
+        0.3870967741935484,
+        0.44490644490644493
+      ],
+      "groups": {
+        "all": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 1.0960351093394394,
+              "interpolated": 1.573470141234921
+            },
+            "count": {
+              "center": 22,
+              "interpolated": 46.0819270696295
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -2.53184613256542,
+              "interpolated": 0.510364513366973
+            },
+            "count": {
+              "center": -31,
+              "interpolated": 23.90679371875524
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.5407240672509843,
+              "interpolated": 0.7802133261327526
+            },
+            "count": {
+              "center": 10,
+              "interpolated": 19.6327708278518
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -1.3281692089081147,
+              "interpolated": 2.0840797264233046
+            },
+            "count": {
+              "center": -13,
+              "interpolated": 49.61301038103659
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 0.6302579128050994,
+              "interpolated": -0.3231682448512281
+            },
+            "count": {
+              "center": 12,
+              "interpolated": 7.1836145860741
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 0.5615985312425344,
+              "interpolated": -0.06445925278643294
+            },
+            "count": {
+              "center": 9,
+              "interpolated": 3.220337503288931
+            }
+          }
+        },
+        "novel": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -0.9852216748768399,
+              "interpolated": 0.4077262757580087
+            },
+            "count": {
+              "center": 9,
+              "interpolated": 8.03672291721482
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -25.287356321839077,
+              "interpolated": 3.2145017449971363
+            },
+            "count": {
+              "center": -3,
+              "interpolated": 4.706216662281431
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -11.986863711001643,
+              "interpolated": -10.058166548584154
+            },
+            "count": {
+              "center": -1,
+              "interpolated": -1
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -16.83087027914614,
+              "interpolated": 2.5632511873852692
+            },
+            "count": {
+              "center": 1,
+              "interpolated": 5.816385413925893
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -17.569786535303777,
+              "interpolated": -5.676154033729265
+            },
+            "count": {
+              "center": -2,
+              "interpolated": 0.8898312483555362
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -18.062397372742197,
+              "interpolated": -3.9186181816806194
+            },
+            "count": {
+              "center": -4,
+              "interpolated": -0.1468916688592845
+            }
+          }
+        },
+        "existing": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 1.088316621216478,
+              "interpolated": 1.5588000351904014
+            },
+            "count": {
+              "center": 13,
+              "interpolated": 38.04520415241461
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -1.9343675367130189,
+              "interpolated": 0.5410014224596011
+            },
+            "count": {
+              "center": -28,
+              "interpolated": 19.200577056473776
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.852137993529702,
+              "interpolated": 1.0669397290716383
+            },
+            "count": {
+              "center": 11,
+              "interpolated": 20.6327708278518
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -0.8932654685885595,
+              "interpolated": 2.1586875196925206
+            },
+            "count": {
+              "center": -14,
+              "interpolated": 43.79662496711069
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 1.0865169633632021,
+              "interpolated": -0.1428979094552716
+            },
+            "count": {
+              "center": 14,
+              "interpolated": 6.293783337718594
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 0.969062822879792,
+              "interpolated": 0.03496132885238623
+            },
+            "count": {
+              "center": 13,
+              "interpolated": 3.3672291721481997
+            }
+          }
+        },
+        "changed": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.23985685961602599,
+              "interpolated": -0.9780688129345805
+            },
+            "count": {
+              "center": 24,
+              "interpolated": 0.8813500131557248
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -7.227622225446105,
+              "interpolated": 3.422608248107899
+            },
+            "count": {
+              "center": -7,
+              "interpolated": 14.192095821273938
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 3.761303738091783,
+              "interpolated": 2.329673716165054
+            },
+            "count": {
+              "center": 21,
+              "interpolated": 9.440675006577862
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -9.361187678321002,
+              "interpolated": 2.084287741362715
+            },
+            "count": {
+              "center": -11,
+              "interpolated": 10.192095821273938
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -3.1568257652691116,
+              "interpolated": 0.34092816544883675
+            },
+            "count": {
+              "center": 0,
+              "interpolated": 2.8898312483555344
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.920837564679143,
+              "interpolated": -1.672652869208017
+            },
+            "count": {
+              "center": -6,
+              "interpolated": -5.036722917214824
+            }
+          }
+        },
+        "unchanged": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 1.241635687732341,
+              "interpolated": 2.3979376126096597
+            },
+            "count": {
+              "center": -2,
+              "interpolated": 45.200577056473776
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -1.1740452855694556,
+              "interpolated": -0.4349423343136394
+            },
+            "count": {
+              "center": -24,
+              "interpolated": 9.714697897481244
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -0.503210544102739,
+              "interpolated": 0.30348048800743044
+            },
+            "count": {
+              "center": -11,
+              "interpolated": 10.192095821273938
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 1.087529570800946,
+              "interpolated": 2.053409424401636
+            },
+            "count": {
+              "center": -2,
+              "interpolated": 39.42091455976265
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 1.7985806015545798,
+              "interpolated": -0.5530648104327014
+            },
+            "count": {
+              "center": 12,
+              "interpolated": 4.293783337718594
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 1.6231835079418708,
+              "interpolated": 0.43590021432510007
+            },
+            "count": {
+              "center": 15,
+              "interpolated": 8.257060420503748
+            }
+          }
+        },
+        "born_used": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.67551237432329,
+              "interpolated": 0.31811673382362926
+            },
+            "count": {
+              "center": 34,
+              "interpolated": -6.457637476977538
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -5.24881573859242,
+              "interpolated": 3.1195411749995543
+            },
+            "count": {
+              "center": 1,
+              "interpolated": 8.706216662281435
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 1.7673288863109065,
+              "interpolated": 1.9347523961348756
+            },
+            "count": {
+              "center": 19,
+              "interpolated": 5.514120841007497
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -6.848777068832177,
+              "interpolated": 2.8950457167143
+            },
+            "count": {
+              "center": -1,
+              "interpolated": 6.7062166622814345
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -2.4796983758700684,
+              "interpolated": -0.08503484141814965
+            },
+            "count": {
+              "center": 4,
+              "interpolated": -3.7062166622814345
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.177590873936582,
+              "interpolated": -1.7469122156688623
+            },
+            "count": {
+              "center": -4,
+              "interpolated": -8.816385413925893
+            }
+          }
+        },
+        "born_copy": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 1.203785544221759,
+              "interpolated": 2.20039566726237
+            },
+            "count": {
+              "center": -12,
+              "interpolated": 52.539564546606925
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -1.4658632139700387,
+              "interpolated": -0.7710199550009378
+            },
+            "count": {
+              "center": -32,
+              "interpolated": 15.200577056473776
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -0.04180502138028075,
+              "interpolated": 0.30349077645532674
+            },
+            "count": {
+              "center": -9,
+              "interpolated": 14.118649986844275
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 0.9202081491921703,
+              "interpolated": 1.5769888986373246
+            },
+            "count": {
+              "center": -12,
+              "interpolated": 42.90679371875524
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 1.9657318267599955,
+              "interpolated": -0.5441667400931394
+            },
+            "count": {
+              "center": 8,
+              "interpolated": 10.889831248355563
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 1.7041518358376528,
+              "interpolated": 0.6638103188759015
+            },
+            "count": {
+              "center": 13,
+              "interpolated": 12.036722917214817
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 260902,
+      "support": true,
+      "rate": 0.4080787156913516,
+      "u_rates": [
+        0.34455128205128205,
+        0.40827436037016873,
+        0.4629128316188414
+      ],
+      "groups": {
+        "all": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -1.0016555034097294,
+              "interpolated": -0.9996066504742416
+            },
+            "count": {
+              "center": 8,
+              "interpolated": 8.006140465400563
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 1.9756803394658249,
+              "interpolated": 1.9746550910458467
+            },
+            "count": {
+              "center": 41,
+              "interpolated": 40.972367905697524
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 1.9305249359470906,
+              "interpolated": 1.9322524968870773
+            },
+            "count": {
+              "center": 33,
+              "interpolated": 33.01535116350141
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 3.1021119643710406,
+              "interpolated": 3.098719858829014
+            },
+            "count": {
+              "center": 59,
+              "interpolated": 58.93859534599437
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 1.8423755130366501,
+              "interpolated": 1.8456786650813406
+            },
+            "count": {
+              "center": 34,
+              "interpolated": 34.033772559703095
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.867903212050475,
+              "interpolated": -1.8567767186418056
+            },
+            "count": {
+              "center": -21,
+              "interpolated": -20.85876929578714
+            }
+          }
+        },
+        "novel": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 7.717569786535307,
+              "interpolated": 7.708495207125608
+            },
+            "count": {
+              "center": -5,
+              "interpolated": -5
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 11.822660098522164,
+              "interpolated": 11.775396664096682
+            },
+            "count": {
+              "center": 0,
+              "interpolated": -0.012280930801118473
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 4.433497536945815,
+              "interpolated": 4.408920551044563
+            },
+            "count": {
+              "center": -1,
+              "interpolated": -1.0061404654005592
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 3.6124794745484365,
+              "interpolated": 3.5648379326475492
+            },
+            "count": {
+              "center": -2,
+              "interpolated": -2.0122809308011185
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -5.090311986863711,
+              "interpolated": -5.092958739191538
+            },
+            "count": {
+              "center": -3,
+              "interpolated": -3
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -13.793103448275861,
+              "interpolated": -13.772685644604053
+            },
+            "count": {
+              "center": -4,
+              "interpolated": -3.993859534599441
+            }
+          }
+        },
+        "existing": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -0.99076452265151,
+              "interpolated": -0.9885386923583113
+            },
+            "count": {
+              "center": 13,
+              "interpolated": 13.006140465400563
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 1.739682192712415,
+              "interpolated": 1.7397077813585469
+            },
+            "count": {
+              "center": 41,
+              "interpolated": 40.98464883649865
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 1.9108512304861804,
+              "interpolated": 1.9131477159963062
+            },
+            "count": {
+              "center": 34,
+              "interpolated": 34.02149162890197
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 2.979822819704779,
+              "interpolated": 2.9774541512973585
+            },
+            "count": {
+              "center": 61,
+              "interpolated": 60.9508762767955
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 1.9318602716602626,
+              "interpolated": 1.9353040451252248
+            },
+            "count": {
+              "center": 37,
+              "interpolated": 37.033772559703095
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.6551602698386674,
+              "interpolated": -1.6442472851444432
+            },
+            "count": {
+              "center": -17,
+              "interpolated": -16.864909761187704
+            }
+          }
+        },
+        "changed": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -7.764388847207975,
+              "interpolated": -7.7579441312640185
+            },
+            "count": {
+              "center": -1,
+              "interpolated": -0.9447358113949633
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -2.4237877233544154,
+              "interpolated": -2.418294150640108
+            },
+            "count": {
+              "center": 7,
+              "interpolated": 7.03991302510363
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 2.54780971046225,
+              "interpolated": 2.550962894381165
+            },
+            "count": {
+              "center": 14,
+              "interpolated": 14.021491628901956
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -4.356080905207392,
+              "interpolated": -4.338303173569493
+            },
+            "count": {
+              "center": 5,
+              "interpolated": 5.073685584806697
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -3.90592702607524,
+              "interpolated": -3.8911871882678106
+            },
+            "count": {
+              "center": -1,
+              "interpolated": -0.9478060440952447
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -3.5001760805989797,
+              "interpolated": -3.4797870284578476
+            },
+            "count": {
+              "center": -6,
+              "interpolated": -5.947806044095252
+            }
+          }
+        },
+        "unchanged": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.5714285714285694,
+              "interpolated": 0.572116706047268
+            },
+            "count": {
+              "center": 9,
+              "interpolated": 8.950876276795498
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 3.0255021439855554,
+              "interpolated": 3.0229181227542625
+            },
+            "count": {
+              "center": 34,
+              "interpolated": 33.932454880593866
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 1.7034529451591034,
+              "interpolated": 1.7046961317579736
+            },
+            "count": {
+              "center": 19,
+              "interpolated": 18.993859534599437
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 4.881967953058002,
+              "interpolated": 4.873865059725588
+            },
+            "count": {
+              "center": 54,
+              "interpolated": 53.86490976118773
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 3.192958700067706,
+              "interpolated": 3.1935689326540952
+            },
+            "count": {
+              "center": 35,
+              "interpolated": 34.98157860379831
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.4719025050778605,
+              "interpolated": -1.4627352211304423
+            },
+            "count": {
+              "center": -15,
+              "interpolated": -14.910963251691896
+            }
+          }
+        },
+        "born_used": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -5.195061728395061,
+              "interpolated": -5.192791616943943
+            },
+            "count": {
+              "center": -2,
+              "interpolated": -1.9048227862913336
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 2.2320987654320987,
+              "interpolated": 2.234480521708676
+            },
+            "count": {
+              "center": 22,
+              "interpolated": 22.067545119406134
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 4.879012345679012,
+              "interpolated": 4.876816664111541
+            },
+            "count": {
+              "center": 26,
+              "interpolated": 26.021491628901956
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -2.3012345679012327,
+              "interpolated": -2.278421808564609
+            },
+            "count": {
+              "center": 7,
+              "interpolated": 7.150441402313675
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -2.0641975308641953,
+              "interpolated": -2.042836154258616
+            },
+            "count": {
+              "center": 1,
+              "interpolated": 1.1135986099103405
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -3.1308641975308653,
+              "interpolated": -3.111810147318222
+            },
+            "count": {
+              "center": -9,
+              "interpolated": -8.920173949792733
+            }
+          }
+        },
+        "born_copy": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.7615843799932662,
+              "interpolated": 0.7629871630077076
+            },
+            "count": {
+              "center": 10,
+              "interpolated": 9.910963251691896
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 1.835388722150313,
+              "interpolated": 1.8330121290983143
+            },
+            "count": {
+              "center": 19,
+              "interpolated": 18.904822786291334
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.6444722605483868,
+              "interpolated": 0.647606108148004
+            },
+            "count": {
+              "center": 7,
+              "interpolated": 6.993859534599437
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 5.3763708518839834,
+              "interpolated": 5.363362349810046
+            },
+            "count": {
+              "center": 52,
+              "interpolated": 51.788153943680754
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 3.4431911393065278,
+              "interpolated": 3.439535903329862
+            },
+            "count": {
+              "center": 33,
+              "interpolated": 32.92017394979274
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.3580501543319627,
+              "interpolated": -1.349936909798096
+            },
+            "count": {
+              "center": -12,
+              "interpolated": -11.938595345994415
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 260903,
+      "support": true,
+      "rate": 0.4157181571815718,
+      "u_rates": [
+        0.3618946248004258,
+        0.4191893278604413,
+        0.48560767590618337
+      ],
+      "groups": {
+        "all": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.8922589560306093,
+              "interpolated": 0.8739962046392478
+            },
+            "count": {
+              "center": -16,
+              "interpolated": -15.515324036117818
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 0.17819918926257827,
+              "interpolated": 0.23850445832674438
+            },
+            "count": {
+              "center": -18,
+              "interpolated": -16.667141099324
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.7151505478878768,
+              "interpolated": 0.7175885365444898
+            },
+            "count": {
+              "center": -1,
+              "interpolated": -0.6970775225736361
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -0.5843142230394776,
+              "interpolated": -0.5092957776770035
+            },
+            "count": {
+              "center": -32,
+              "interpolated": -30.364218621897635
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -0.8474221110518521,
+              "interpolated": -0.6371890640417739
+            },
+            "count": {
+              "center": -25,
+              "interpolated": -21.849606234765872
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 0.9469128310879498,
+              "interpolated": 1.0528715688561832
+            },
+            "count": {
+              "center": 8,
+              "interpolated": 9.514612387131791
+            }
+          }
+        },
+        "novel": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0,
+              "interpolated": 0
+            },
+            "count": {
+              "center": 8,
+              "interpolated": 8
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 16.666666666666664,
+              "interpolated": 16.666666666666664
+            },
+            "count": {
+              "center": 5,
+              "interpolated": 5
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 27.77777777777778,
+              "interpolated": 27.104616716830314
+            },
+            "count": {
+              "center": 7,
+              "interpolated": 6.939415504514729
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 5.555555555555557,
+              "interpolated": 4.882394494608093
+            },
+            "count": {
+              "center": 5,
+              "interpolated": 4.939415504514728
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 0,
+              "interpolated": -0.6731610609474643
+            },
+            "count": {
+              "center": 2,
+              "interpolated": 1.9394155045147285
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 5.555555555555555,
+              "interpolated": 4.882394494608093
+            },
+            "count": {
+              "center": 1,
+              "interpolated": 0.9394155045147284
+            }
+          }
+        },
+        "existing": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.6927146278307248,
+              "interpolated": 0.6745068868258599
+            },
+            "count": {
+              "center": -24,
+              "interpolated": -23.515324036117818
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 0.10684649856462869,
+              "interpolated": 0.16742836726874089
+            },
+            "count": {
+              "center": -23,
+              "interpolated": -21.667141099324
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.3351334496942293,
+              "interpolated": 0.34219810850477117
+            },
+            "count": {
+              "center": -8,
+              "interpolated": -7.636493027088363
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -0.6073780935958908,
+              "interpolated": -0.5272889184697149
+            },
+            "count": {
+              "center": -37,
+              "interpolated": -35.30363412641236
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -0.7990336340821003,
+              "interpolated": -0.5828011563398334
+            },
+            "count": {
+              "center": -27,
+              "interpolated": -23.7890217392806
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 0.9502480972180045,
+              "interpolated": 1.0614853668650284
+            },
+            "count": {
+              "center": 7,
+              "interpolated": 8.575196882617064
+            }
+          }
+        },
+        "changed": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 4.5175348995573685,
+              "interpolated": 4.335397156259155
+            },
+            "count": {
+              "center": 7,
+              "interpolated": 7.181753486455818
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 0.15117466802860235,
+              "interpolated": 0.09874495664318061
+            },
+            "count": {
+              "center": -3,
+              "interpolated": -2.697077522573636
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.8171603677221633,
+              "interpolated": 0.8726641338467971
+            },
+            "count": {
+              "center": 0,
+              "interpolated": 0.42409146839689527
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 2.9145386448757193,
+              "interpolated": 2.6788611148695907
+            },
+            "count": {
+              "center": 4,
+              "interpolated": 3.8788310090294544
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 7.129724208375897,
+              "interpolated": 7.145521434119061
+            },
+            "count": {
+              "center": 17,
+              "interpolated": 17.302922477426364
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 2.8614232209737835,
+              "interpolated": 2.8999342956233356
+            },
+            "count": {
+              "center": 7,
+              "interpolated": 7.181753486455815
+            }
+          }
+        },
+        "unchanged": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -0.05327079015308556,
+              "interpolated": -0.03491039944976393
+            },
+            "count": {
+              "center": -23,
+              "interpolated": -22.697077522573636
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 0.18799316388494702,
+              "interpolated": 0.277094589961294
+            },
+            "count": {
+              "center": -15,
+              "interpolated": -13.970063576750363
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.6801570851969032,
+              "interpolated": 0.665184338383142
+            },
+            "count": {
+              "center": -1,
+              "interpolated": -1.1211689909705456
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -1.4812188647685574,
+              "interpolated": -1.3255630198242017
+            },
+            "count": {
+              "center": -36,
+              "interpolated": -34.24304963092709
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -2.9066215773971855,
+              "interpolated": -2.6446704156917313
+            },
+            "count": {
+              "center": -42,
+              "interpolated": -39.152528712192236
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 0.45289262208646974,
+              "interpolated": 0.5763978089846251
+            },
+            "count": {
+              "center": 1,
+              "interpolated": 2.332858900675973
+            }
+          }
+        },
+        "born_used": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 7.540399909267755,
+              "interpolated": 7.418673799159045
+            },
+            "count": {
+              "center": 2,
+              "interpolated": 3.878119360043428
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 1.277812527924226,
+              "interpolated": 1.199064179902571
+            },
+            "count": {
+              "center": -13,
+              "interpolated": -11.667141099324027
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 1.282624086663045,
+              "interpolated": 1.372691680666474
+            },
+            "count": {
+              "center": -6,
+              "interpolated": -4.7277255948093
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 3.938604510492631,
+              "interpolated": 3.7545783316795394
+            },
+            "count": {
+              "center": -6,
+              "interpolated": -4.788310090294573
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 7.9308235326464285,
+              "interpolated": 7.94961524960836
+            },
+            "count": {
+              "center": 18,
+              "interpolated": 19.02993642324961
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 3.9420413381632224,
+              "interpolated": 3.980420656570182
+            },
+            "count": {
+              "center": 11,
+              "interpolated": 11.424091468396902
+            }
+          }
+        },
+        "born_copy": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -1.6671212947808698,
+              "interpolated": -1.6501462012968133
+            },
+            "count": {
+              "center": -18,
+              "interpolated": -19.393443396161274
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -0.3414257137661352,
+              "interpolated": -0.22188538761654542
+            },
+            "count": {
+              "center": -5,
+              "interpolated": -5
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.6242044008001457,
+              "interpolated": 0.5814158878310671
+            },
+            "count": {
+              "center": 5,
+              "interpolated": 4.030648072235664
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -2.541825786506635,
+              "interpolated": -2.352359090327127
+            },
+            "count": {
+              "center": -26,
+              "interpolated": -25.57590853160309
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -4.4544462629569,
+              "interpolated": -4.152179447696788
+            },
+            "count": {
+              "center": -43,
+              "interpolated": -40.87954265801551
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -0.27777777777777857,
+              "interpolated": -0.14033787448972568
+            },
+            "count": {
+              "center": -3,
+              "interpolated": -1.9094790812651183
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 260904,
+      "support": true,
+      "rate": 0.4258135686707115,
+      "u_rates": [
+        0.33766233766233766,
+        0.38907103825136613,
+        0.44600674915635546
+      ],
+      "groups": {
+        "all": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -0.21431855969908753,
+              "interpolated": 0.28496204099875655
+            },
+            "count": {
+              "center": 15,
+              "interpolated": 15
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 0.289182832964336,
+              "interpolated": -0.15258900744370862
+            },
+            "count": {
+              "center": 17,
+              "interpolated": 6.674661519717461
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 1.545712313199541,
+              "interpolated": 1.160346437251885
+            },
+            "count": {
+              "center": 26,
+              "interpolated": 18.901329794805804
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -0.25829740474695484,
+              "interpolated": -0.38879491122843746
+            },
+            "count": {
+              "center": 12,
+              "interpolated": 4.901329794805747
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 1.511318601046721,
+              "interpolated": -0.6700523938379135
+            },
+            "count": {
+              "center": 27,
+              "interpolated": -3.3306817858298245
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.2134277061711973,
+              "interpolated": -2.163139136752534
+            },
+            "count": {
+              "center": -13,
+              "interpolated": -25.906673100353117
+            }
+          }
+        },
+        "novel": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 12.5,
+              "interpolated": 6.046663449823441
+            },
+            "count": {
+              "center": 0,
+              "interpolated": 2.581334620070624
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -12.5,
+              "interpolated": -2.819995174735155
+            },
+            "count": {
+              "center": -5,
+              "interpolated": -0.48266441487640677
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 4.166666666666668,
+              "interpolated": 13.84667149193151
+            },
+            "count": {
+              "center": 0,
+              "interpolated": 3.2266682750882807
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -20.238095238095234,
+              "interpolated": -8.253327359195907
+            },
+            "count": {
+              "center": -7,
+              "interpolated": -1.8373307598587516
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 0,
+              "interpolated": 3.2266682750882794
+            },
+            "count": {
+              "center": -1,
+              "interpolated": 0.9360009650529681
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 4.761904761904763,
+              "interpolated": 3.839999540450968
+            },
+            "count": {
+              "center": 1,
+              "interpolated": 1
+            }
+          }
+        },
+        "existing": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -0.40518987887408997,
+              "interpolated": 0.14448006479369013
+            },
+            "count": {
+              "center": 15,
+              "interpolated": 12.418665379929394
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 0.5495926548558145,
+              "interpolated": -0.07305246900697426
+            },
+            "count": {
+              "center": 22,
+              "interpolated": 7.157325934593928
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 1.5086857192120355,
+              "interpolated": 0.9462801420023652
+            },
+            "count": {
+              "center": 26,
+              "interpolated": 15.674661519717517
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 0.12716065347644445,
+              "interpolated": -0.20154604823962075
+            },
+            "count": {
+              "center": 19,
+              "interpolated": 6.738660554664534
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 1.5345489029699557,
+              "interpolated": -0.7270449013980915
+            },
+            "count": {
+              "center": 28,
+              "interpolated": -4.266682750882808
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.3470408207250317,
+              "interpolated": -2.2747043679159793
+            },
+            "count": {
+              "center": -14,
+              "interpolated": -26.906673100353117
+            }
+          }
+        },
+        "changed": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -1.0076228861824177,
+              "interpolated": -0.9732994367297181
+            },
+            "count": {
+              "center": 14,
+              "interpolated": -3.424008685476707
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -3.5836326995531422,
+              "interpolated": -0.4285156152470364
+            },
+            "count": {
+              "center": 2,
+              "interpolated": -1.2266682750882865
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.026285814422148945,
+              "interpolated": -1.0667840373792963
+            },
+            "count": {
+              "center": 6,
+              "interpolated": -3.0346711702471865
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -6.142118636642429,
+              "interpolated": -4.8615899455223754
+            },
+            "count": {
+              "center": -2,
+              "interpolated": -11.680004825264845
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -6.378690966441777,
+              "interpolated": -5.393871993683469
+            },
+            "count": {
+              "center": -8,
+              "interpolated": -12.51733558512359
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.2211513186716907,
+              "interpolated": -2.123461500998614
+            },
+            "count": {
+              "center": -3,
+              "interpolated": -4.936000965052969
+            }
+          }
+        },
+        "unchanged": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -0.18956932898993983,
+              "interpolated": 0.6070049966668876
+            },
+            "count": {
+              "center": 1,
+              "interpolated": 18.42400868547668
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 1.2043281365189742,
+              "interpolated": -0.19523505920620465
+            },
+            "count": {
+              "center": 15,
+              "interpolated": 7.901329794805804
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 1.8017257345811473,
+              "interpolated": 1.6742955327231819
+            },
+            "count": {
+              "center": 20,
+              "interpolated": 21.936000965052955
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 1.0770406847738059,
+              "interpolated": 0.521047350142446
+            },
+            "count": {
+              "center": 14,
+              "interpolated": 16.581334620070606
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 3.201252174418311,
+              "interpolated": 0.2774068620005927
+            },
+            "count": {
+              "center": 35,
+              "interpolated": 9.186653799293765
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -0.9918797505819636,
+              "interpolated": -2.1958692180655444
+            },
+            "count": {
+              "center": -10,
+              "interpolated": -20.97067213530015
+            }
+          }
+        },
+        "born_used": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -2.2222222222222143,
+              "interpolated": -1.8862226455541133
+            },
+            "count": {
+              "center": 15,
+              "interpolated": -4.36000965052969
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -2.8104575163398664,
+              "interpolated": -1.4342890374332669
+            },
+            "count": {
+              "center": 5,
+              "interpolated": -3.3893375152295278
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -2.2222222222222214,
+              "interpolated": -4.030900794499466
+            },
+            "count": {
+              "center": 1,
+              "interpolated": -13.197340410388435
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -2.2549019607843164,
+              "interpolated": -1.0646055881196475
+            },
+            "count": {
+              "center": 9,
+              "interpolated": -1.9706721353001626
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -2.7777777777777786,
+              "interpolated": -3.885861488066208
+            },
+            "count": {
+              "center": -1,
+              "interpolated": -12.616005790317814
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.61437908496732,
+              "interpolated": -2.6000812306410186
+            },
+            "count": {
+              "center": -6,
+              "interpolated": -8.581334620070624
+            }
+          }
+        },
+        "born_copy": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.3171161312058075,
+              "interpolated": 1.0937043053857138
+            },
+            "count": {
+              "center": 0,
+              "interpolated": 19.36000965052972
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 1.5291667702993905,
+              "interpolated": 0.2541589273553484
+            },
+            "count": {
+              "center": 12,
+              "interpolated": 10.063999034947017
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 2.773776926607681,
+              "interpolated": 3.091458430632329
+            },
+            "count": {
+              "center": 25,
+              "interpolated": 32.098670205194225
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 0.6075515469162269,
+              "interpolated": -0.19097159987545353
+            },
+            "count": {
+              "center": 3,
+              "interpolated": 6.87200193010591
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 3.1292183228683115,
+              "interpolated": 0.46194067723029164
+            },
+            "count": {
+              "center": 28,
+              "interpolated": 9.285324004487961
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -0.6999165662371372,
+              "interpolated": -2.0304379186335844
+            },
+            "count": {
+              "center": -7,
+              "interpolated": -17.325338480282497
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 260905,
+      "support": true,
+      "rate": 0.39687848383500557,
+      "u_rates": [
+        0.3784084585420145,
+        0.4340448823207444,
+        0.4859865470852018
+      ],
+      "groups": {
+        "all": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.3599375929402058,
+              "interpolated": 0.061277400453704445
+            },
+            "count": {
+              "center": -9,
+              "interpolated": -1.6517494192460163
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -2.2865117866458604,
+              "interpolated": -1.8759408774455224
+            },
+            "count": {
+              "center": -39,
+              "interpolated": -25.63954439862914
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -1.4436508129982215,
+              "interpolated": -0.6370598401600382
+            },
+            "count": {
+              "center": -23,
+              "interpolated": -8.971521618560587
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -0.5896979595816774,
+              "interpolated": -0.49078490828602384
+            },
+            "count": {
+              "center": -19,
+              "interpolated": -8.311635518903245
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -0.20050705736086272,
+              "interpolated": 2.3913009987170675
+            },
+            "count": {
+              "center": -9,
+              "interpolated": 29.077298463907027
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.4779015626142709,
+              "interpolated": 0.43704693583721443
+            },
+            "count": {
+              "center": -21,
+              "interpolated": 5.0528884226732345
+            }
+          }
+        },
+        "novel": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -3.1878031878031905,
+              "interpolated": -3.0158539522643153
+            },
+            "count": {
+              "center": 0,
+              "interpolated": 6.680227800685444
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 0.20790020790020947,
+              "interpolated": 5.452351891836017
+            },
+            "count": {
+              "center": 1,
+              "interpolated": 7.0122050206169
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -9.216909216909215,
+              "interpolated": -14.805259371922777
+            },
+            "count": {
+              "center": -3,
+              "interpolated": -0.9959316597943673
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -2.7720027720027716,
+              "interpolated": 4.707788973938463
+            },
+            "count": {
+              "center": 0,
+              "interpolated": 7.348250580753989
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -8.8011088011088,
+              "interpolated": -10.262677303189271
+            },
+            "count": {
+              "center": -3,
+              "interpolated": -0.9959316597943664
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -0.1386001386001383,
+              "interpolated": -1.5141940229111692
+            },
+            "count": {
+              "center": 0,
+              "interpolated": 0
+            }
+          }
+        },
+        "existing": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.4712911149876504,
+              "interpolated": 0.16068931892318972
+            },
+            "count": {
+              "center": -9,
+              "interpolated": -8.331977219931446
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -2.36700638550591,
+              "interpolated": -2.0436536133803926
+            },
+            "count": {
+              "center": -40,
+              "interpolated": -32.651749419246016
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -1.2161265579436922,
+              "interpolated": -0.37332127111607605
+            },
+            "count": {
+              "center": -20,
+              "interpolated": -7.975589958766193
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -0.5243688123217964,
+              "interpolated": -0.5646328004877503
+            },
+            "count": {
+              "center": -19,
+              "interpolated": -15.659886099657228
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 0.08893750748428175,
+              "interpolated": 2.8140949381977975
+            },
+            "count": {
+              "center": -6,
+              "interpolated": 30.07323012370142
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.5039759726326203,
+              "interpolated": 0.5291200929415396
+            },
+            "count": {
+              "center": -21,
+              "interpolated": 5.0528884226732345
+            }
+          }
+        },
+        "changed": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.6644739027874635,
+              "interpolated": 1.411825429283077
+            },
+            "count": {
+              "center": -9,
+              "interpolated": 6.364523941576522
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -4.853981859862451,
+              "interpolated": -1.0910431229530246
+            },
+            "count": {
+              "center": -19,
+              "interpolated": -0.9633849381493036
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -1.3721386092561225,
+              "interpolated": 0.055921632455234516
+            },
+            "count": {
+              "center": -7,
+              "interpolated": 1.016273360822531
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -4.317419183361572,
+              "interpolated": -3.7188239320442307
+            },
+            "count": {
+              "center": -19,
+              "interpolated": -6.307567178697653
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -4.604804146317154,
+              "interpolated": 2.0832779856977055
+            },
+            "count": {
+              "center": -16,
+              "interpolated": 5.376728962193425
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.038240473105418,
+              "interpolated": 2.592602691445708
+            },
+            "count": {
+              "center": -4,
+              "interpolated": 6.020341701028169
+            }
+          }
+        },
+        "unchanged": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.29797044357027147,
+              "interpolated": -0.23352731679919003
+            },
+            "count": {
+              "center": 0,
+              "interpolated": -8.016273360822538
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -1.7155450107903576,
+              "interpolated": -1.98850628229534
+            },
+            "count": {
+              "center": -20,
+              "interpolated": -24.676159460479823
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -1.4472317193500785,
+              "interpolated": -0.7907191760962142
+            },
+            "count": {
+              "center": -16,
+              "interpolated": -9.987794979383096
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 0.25413754576807435,
+              "interpolated": 0.2637540675284171
+            },
+            "count": {
+              "center": 0,
+              "interpolated": -2.004068340205663
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 0.8189290970236556,
+              "interpolated": 2.530669970363867
+            },
+            "count": {
+              "center": 7,
+              "interpolated": 23.70056950171363
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.5953309570307042,
+              "interpolated": -0.019700853221433334
+            },
+            "count": {
+              "center": -17,
+              "interpolated": -0.9674532783549381
+            }
+          }
+        },
+        "born_used": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 2.2315712456557577,
+              "interpolated": 1.8525133644580194
+            },
+            "count": {
+              "center": -10,
+              "interpolated": 12.712774522330506
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -5.216755075910008,
+              "interpolated": -2.742201161330428
+            },
+            "count": {
+              "center": -32,
+              "interpolated": -5.94711157732678
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -1.2548015364916765,
+              "interpolated": -0.6568510760107422
+            },
+            "count": {
+              "center": -11,
+              "interpolated": -0.31163551890328733
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -4.949698189134814,
+              "interpolated": -3.6870617257085527
+            },
+            "count": {
+              "center": -33,
+              "interpolated": -8.28315713746386
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -3.9765867934882024,
+              "interpolated": 0.593463154473227
+            },
+            "count": {
+              "center": -23,
+              "interpolated": 3.7209112027417746
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -0.9657947686116701,
+              "interpolated": 1.4713872421878547
+            },
+            "count": {
+              "center": -6,
+              "interpolated": 5.356387261165256
+            }
+          }
+        },
+        "born_copy": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -0.43727896566474556,
+              "interpolated": -0.6057381105130162
+            },
+            "count": {
+              "center": 1,
+              "interpolated": -14.364523941576522
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -1.1621812135123903,
+              "interpolated": -1.4471514041231615
+            },
+            "count": {
+              "center": -7,
+              "interpolated": -19.69243282130236
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -1.494628903308211,
+              "interpolated": -0.6480237590823776
+            },
+            "count": {
+              "center": -12,
+              "interpolated": -8.659886099657285
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 1.0692790138630315,
+              "interpolated": 0.8128293482405269
+            },
+            "count": {
+              "center": 14,
+              "interpolated": -0.02847838143941317
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 1.27460371970286,
+              "interpolated": 3.1679278016161447
+            },
+            "count": {
+              "center": 14,
+              "interpolated": 25.356387261165253
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.733812906296503,
+              "interpolated": 0.08303855916473246
+            },
+            "count": {
+              "center": -15,
+              "interpolated": -0.3034988384920183
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 260906,
+      "support": false,
+      "rate": 0.40467339352097714,
+      "u_rates": [
+        0.40878896269800713,
+        0.46987951807228917,
+        0.5240997229916897
+      ],
+      "groups": {
+        "all": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -0.9839777081156456,
+              "interpolated": null
+            },
+            "count": {
+              "center": 6,
+              "interpolated": null
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -0.8202716823406533,
+              "interpolated": null
+            },
+            "count": {
+              "center": 3,
+              "interpolated": null
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -0.43538836642284906,
+              "interpolated": null
+            },
+            "count": {
+              "center": 1,
+              "interpolated": null
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 0.28039010797631647,
+              "interpolated": null
+            },
+            "count": {
+              "center": 20,
+              "interpolated": null
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -4.009056078021597,
+              "interpolated": null
+            },
+            "count": {
+              "center": -42,
+              "interpolated": null
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.067223963775687,
+              "interpolated": null
+            },
+            "count": {
+              "center": -23,
+              "interpolated": null
+            }
+          }
+        },
+        "novel": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -4.761904761904759,
+              "interpolated": null
+            },
+            "count": {
+              "center": 1,
+              "interpolated": null
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 9.523809523809518,
+              "interpolated": null
+            },
+            "count": {
+              "center": 2,
+              "interpolated": null
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -16.666666666666668,
+              "interpolated": null
+            },
+            "count": {
+              "center": -2,
+              "interpolated": null
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 16.666666666666664,
+              "interpolated": null
+            },
+            "count": {
+              "center": 3,
+              "interpolated": null
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 3.571428571428573,
+              "interpolated": null
+            },
+            "count": {
+              "center": 1,
+              "interpolated": null
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 13.095238095238093,
+              "interpolated": null
+            },
+            "count": {
+              "center": 2,
+              "interpolated": null
+            }
+          }
+        },
+        "existing": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -0.9678127052917489,
+              "interpolated": null
+            },
+            "count": {
+              "center": 5,
+              "interpolated": null
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -0.9136401964917837,
+              "interpolated": null
+            },
+            "count": {
+              "center": 1,
+              "interpolated": null
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -0.2507623371147858,
+              "interpolated": null
+            },
+            "count": {
+              "center": 3,
+              "interpolated": null
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 0.13377668179902003,
+              "interpolated": null
+            },
+            "count": {
+              "center": 17,
+              "interpolated": null
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -4.076971536146054,
+              "interpolated": null
+            },
+            "count": {
+              "center": -43,
+              "interpolated": null
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.2243820412005206,
+              "interpolated": null
+            },
+            "count": {
+              "center": -25,
+              "interpolated": null
+            }
+          }
+        },
+        "changed": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -4.298238493384204,
+              "interpolated": null
+            },
+            "count": {
+              "center": -38,
+              "interpolated": null
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 0.20835024487918474,
+              "interpolated": null
+            },
+            "count": {
+              "center": -16,
+              "interpolated": null
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -9.16741077468409,
+              "interpolated": null
+            },
+            "count": {
+              "center": -36,
+              "interpolated": null
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -3.451308277187003,
+              "interpolated": null
+            },
+            "count": {
+              "center": -30,
+              "interpolated": null
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -3.755716102497498,
+              "interpolated": null
+            },
+            "count": {
+              "center": -22,
+              "interpolated": null
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -0.31658413832291643,
+              "interpolated": null
+            },
+            "count": {
+              "center": -5,
+              "interpolated": null
+            }
+          }
+        },
+        "unchanged": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.2592648046095789,
+              "interpolated": null
+            },
+            "count": {
+              "center": 44,
+              "interpolated": null
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -1.207745101353801,
+              "interpolated": null
+            },
+            "count": {
+              "center": 19,
+              "interpolated": null
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 2.2836360826285826,
+              "interpolated": null
+            },
+            "count": {
+              "center": 37,
+              "interpolated": null
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 1.238172975218184,
+              "interpolated": null
+            },
+            "count": {
+              "center": 50,
+              "interpolated": null
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -4.1725791728448165,
+              "interpolated": null
+            },
+            "count": {
+              "center": -20,
+              "interpolated": null
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.6179563094369875,
+              "interpolated": null
+            },
+            "count": {
+              "center": -18,
+              "interpolated": null
+            }
+          }
+        },
+        "born_used": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -3.496503496503493,
+              "interpolated": null
+            },
+            "count": {
+              "center": -59,
+              "interpolated": null
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 3.0938758211485435,
+              "interpolated": null
+            },
+            "count": {
+              "center": -18,
+              "interpolated": null
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -4.9798686162322525,
+              "interpolated": null
+            },
+            "count": {
+              "center": -37,
+              "interpolated": null
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -2.4369569824115302,
+              "interpolated": null
+            },
+            "count": {
+              "center": -47,
+              "interpolated": null
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -4.259376986649716,
+              "interpolated": null
+            },
+            "count": {
+              "center": -39,
+              "interpolated": null
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -2.500529773257046,
+              "interpolated": null
+            },
+            "count": {
+              "center": -18,
+              "interpolated": null
+            }
+          }
+        },
+        "born_copy": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.6135053905754546,
+              "interpolated": null
+            },
+            "count": {
+              "center": 65,
+              "interpolated": null
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -2.6881437419943452,
+              "interpolated": null
+            },
+            "count": {
+              "center": 21,
+              "interpolated": null
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 1.9979345109628852,
+              "interpolated": null
+            },
+            "count": {
+              "center": 38,
+              "interpolated": null
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 1.5044982039770645,
+              "interpolated": null
+            },
+            "count": {
+              "center": 67,
+              "interpolated": null
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -3.902370549735924,
+              "interpolated": null
+            },
+            "count": {
+              "center": -3,
+              "interpolated": null
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -1.923862665032324,
+              "interpolated": null
+            },
+            "count": {
+              "center": -5,
+              "interpolated": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 260907,
+      "support": true,
+      "rate": 0.421218487394958,
+      "u_rates": [
+        0.3564463705308776,
+        0.4108164326573063,
+        0.46462513199577615
+      ],
+      "groups": {
+        "all": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 1.0657759627981633,
+              "interpolated": 0.9179955176087731
+            },
+            "count": {
+              "center": 35,
+              "interpolated": 33.646791614390395
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -1.4917940927359439,
+              "interpolated": -1.333083108145388
+            },
+            "count": {
+              "center": -5,
+              "interpolated": -2.4868987124393698
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -1.472966114697794,
+              "interpolated": -1.416411481460429
+            },
+            "count": {
+              "center": -12,
+              "interpolated": -11.033422581707441
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -1.9737341275929907,
+              "interpolated": -2.1025847133486266
+            },
+            "count": {
+              "center": -8,
+              "interpolated": -9.159892901951025
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -3.085708890234013,
+              "interpolated": -3.4624936455590394
+            },
+            "count": {
+              "center": -31,
+              "interpolated": -35.63957160780427
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 0.07632356470389112,
+              "interpolated": -0.8583774023483279
+            },
+            "count": {
+              "center": 4,
+              "interpolated": -8.178875470486204
+            }
+          }
+        },
+        "novel": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 5.347593582887697,
+              "interpolated": 3.6629270586305154
+            },
+            "count": {
+              "center": 14,
+              "interpolated": 12.06684516341489
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": 1.247771836007125,
+              "interpolated": -1.5319279290172148
+            },
+            "count": {
+              "center": 7,
+              "interpolated": 5.453476130731911
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -5.169340463458109,
+              "interpolated": -3.0635073081366393
+            },
+            "count": {
+              "center": 3,
+              "interpolated": 3
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": 16.39928698752228,
+              "interpolated": 14.335570495307238
+            },
+            "count": {
+              "center": 12,
+              "interpolated": 10.646791614390422
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": 3.565062388591798,
+              "interpolated": 1.2486459177381803
+            },
+            "count": {
+              "center": 4,
+              "interpolated": 3.0334225817074447
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 6.0606060606060606,
+              "interpolated": 3.196672969368859
+            },
+            "count": {
+              "center": 2,
+              "interpolated": 1.2267380653659554
+            }
+          }
+        },
+        "existing": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.7686471343527472,
+              "interpolated": 0.6775151718378893
+            },
+            "count": {
+              "center": 21,
+              "interpolated": 21.579946450975513
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -1.519785222364888,
+              "interpolated": -1.3045402061393077
+            },
+            "count": {
+              "center": -12,
+              "interpolated": -7.940374843171298
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -1.4543013890510075,
+              "interpolated": -1.4313303483409108
+            },
+            "count": {
+              "center": -15,
+              "interpolated": -14.033422581707441
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -2.269639313645385,
+              "interpolated": -2.3788819455362145
+            },
+            "count": {
+              "center": -20,
+              "interpolated": -19.806684516341534
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -3.0873117777518395,
+              "interpolated": -3.4444912092466
+            },
+            "count": {
+              "center": -35,
+              "interpolated": -38.67299418951171
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 0.030932648535076268,
+              "interpolated": -0.8766259749859486
+            },
+            "count": {
+              "center": 2,
+              "interpolated": -9.405613535852154
+            }
+          }
+        },
+        "changed": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 0.556160237861377,
+              "interpolated": 0.39592062832272745
+            },
+            "count": {
+              "center": -3,
+              "interpolated": -6.093047738536171
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -0.11282486925588842,
+              "interpolated": 0.021832219166284972
+            },
+            "count": {
+              "center": -3,
+              "interpolated": -4.159892901951068
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 2.4675462581963927,
+              "interpolated": 2.406845912638211
+            },
+            "count": {
+              "center": 5,
+              "interpolated": 3.8401070980489322
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -2.352066686134485,
+              "interpolated": -2.812552066231035
+            },
+            "count": {
+              "center": -10,
+              "interpolated": -13.479678705853189
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -3.002468873609601,
+              "interpolated": -3.934137778996856
+            },
+            "count": {
+              "center": -10,
+              "interpolated": -13.866309673170221
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -0.5893440229366318,
+              "interpolated": -1.6749731917703095
+            },
+            "count": {
+              "center": -2,
+              "interpolated": -5.4796787058532
+            }
+          }
+        },
+        "unchanged": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 1.2568174526788596,
+              "interpolated": 1.132967795972604
+            },
+            "count": {
+              "center": 38,
+              "interpolated": 39.73983935292665
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -1.9390083057070555,
+              "interpolated": -1.8056444680466441
+            },
+            "count": {
+              "center": -2,
+              "interpolated": 1.6729941895117122
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -2.4473318361672547,
+              "interpolated": -2.3515471765612723
+            },
+            "count": {
+              "center": -17,
+              "interpolated": -14.873529679756388
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -1.9303639539443154,
+              "interpolated": -1.977861390136276
+            },
+            "count": {
+              "center": 2,
+              "interpolated": 4.319785803902164
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -3.1867358214807666,
+              "interpolated": -3.4254352339907115
+            },
+            "count": {
+              "center": -21,
+              "interpolated": -21.773261934634036
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 0.19382953694791993,
+              "interpolated": -0.7122033439156468
+            },
+            "count": {
+              "center": 6,
+              "interpolated": -2.699196764633001
+            }
+          }
+        },
+        "born_used": {
+          "activation_carriers": {
+            "incidence": {
+              "center": -0.4422396554376249,
+              "interpolated": -1.0130320771600552
+            },
+            "count": {
+              "center": -3,
+              "interpolated": -10.73261934634047
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -2.3252832897502955,
+              "interpolated": -2.4122421196328077
+            },
+            "count": {
+              "center": -10,
+              "interpolated": -13.866309673170235
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": 0.3755832436035469,
+              "interpolated": 0.03719997079985404
+            },
+            "count": {
+              "center": 1,
+              "interpolated": -2.4796787058532033
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -2.021483874275752,
+              "interpolated": -2.846703153761851
+            },
+            "count": {
+              "center": -9,
+              "interpolated": -16.925934829998965
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -2.4021945341742317,
+              "interpolated": -3.6567591361365217
+            },
+            "count": {
+              "center": -10,
+              "interpolated": -17.732619346340442
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": -0.7293749679536479,
+              "interpolated": -2.195109413837794
+            },
+            "count": {
+              "center": -3,
+              "interpolated": -9.9593574117064
+            }
+          }
+        },
+        "born_copy": {
+          "activation_carriers": {
+            "incidence": {
+              "center": 1.7283925404783531,
+              "interpolated": 1.8255512229533295
+            },
+            "count": {
+              "center": 38,
+              "interpolated": 44.379410960730866
+            }
+          },
+          "assembly_carriers": {
+            "incidence": {
+              "center": -1.197076913127681,
+              "interpolated": -0.9521966406684754
+            },
+            "count": {
+              "center": 5,
+              "interpolated": 11.379410960730866
+            }
+          },
+          "material_carriers": {
+            "incidence": {
+              "center": -2.2202253921898993,
+              "interpolated": -1.9544275117739396
+            },
+            "count": {
+              "center": -13,
+              "interpolated": -8.553743875854252
+            }
+          },
+          "offered_carriers": {
+            "incidence": {
+              "center": -2.0112389763069345,
+              "interpolated": -1.834016346135428
+            },
+            "count": {
+              "center": 1,
+              "interpolated": 7.766041928047912
+            }
+          },
+          "used_carriers": {
+            "incidence": {
+              "center": -3.4523602871350825,
+              "interpolated": -3.4535143620568327
+            },
+            "count": {
+              "center": -21,
+              "interpolated": -17.9069522614638
+            }
+          },
+          "second_carriers": {
+            "incidence": {
+              "center": 0.3638541996398885,
+              "interpolated": -0.33789548246780576
+            },
+            "count": {
+              "center": 7,
+              "interpolated": 1.7804819412202022
+            }
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "all": {
+      "activation_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.30191758564587357,
+            "positive": 5,
+            "negative": 3,
+            "min": -1.0016555034097294,
+            "max": 1.2012848352830332
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.46512729957425086,
+            "positive": 6,
+            "negative": 1,
+            "min": -0.9996066504742416,
+            "max": 1.573470141234921
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 8.625,
+            "positive": 6,
+            "negative": 2,
+            "min": -16,
+            "max": 35
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 12.508229601117526,
+            "positive": 5,
+            "negative": 2,
+            "min": -15.515324036117818,
+            "max": 46.0819270696295
+          }
+        }
+      },
+      "assembly_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.5513758130932933,
+            "positive": 4,
+            "negative": 4,
+            "min": -2.53184613256542,
+            "max": 1.9756803394658249
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.1453076942206327,
+            "positive": 3,
+            "negative": 4,
+            "min": -1.8759408774455224,
+            "max": 1.9746550910458467
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -4.25,
+            "positive": 3,
+            "negative": 5,
+            "min": -39,
+            "max": 41
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 2.5712554481092247,
+            "positive": 3,
+            "negative": 4,
+            "min": -25.63954439862914,
+            "max": 40.972367905697524
+          }
+        }
+      },
+      "material_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.18923470905562878,
+            "positive": 5,
+            "negative": 3,
+            "min": -1.472966114697794,
+            "max": 1.9305249359470906
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.3792790880689064,
+            "positive": 5,
+            "negative": 2,
+            "min": -1.416411481460429,
+            "max": 1.9322524968870773
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 4.125,
+            "positive": 4,
+            "negative": 4,
+            "min": -23,
+            "max": 33
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 7.228386053442372,
+            "positive": 3,
+            "negative": 4,
+            "min": -11.033422581707441,
+            "max": 33.01535116350141
+          }
+        }
+      },
+      "offered_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.26428565276920946,
+            "positive": 2,
+            "negative": 6,
+            "min": -1.9737341275929907,
+            "max": 3.1021119643710406
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.09892515072804084,
+            "positive": 2,
+            "negative": 5,
+            "min": -2.1025847133486266,
+            "max": 3.098719858829014
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 0.25,
+            "positive": 3,
+            "negative": 5,
+            "min": -32,
+            "max": 59
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 6.837988024043658,
+            "positive": 3,
+            "negative": 4,
+            "min": -30.364218621897635,
+            "max": 58.93859534599437
+          }
+        }
+      },
+      "used_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -1.2532535652870616,
+            "positive": 3,
+            "negative": 5,
+            "min": -5.867286412516638,
+            "max": 1.8423755130366501
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.5249715844077062,
+            "positive": 2,
+            "negative": 5,
+            "min": -3.4624936455590394,
+            "max": 2.3913009987170675
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -14.5,
+            "positive": 3,
+            "negative": 5,
+            "min": -82,
+            "max": 34
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -4.350560659296865,
+            "positive": 3,
+            "negative": 4,
+            "min": -39.928750596362306,
+            "max": 34.033772559703095
+          }
+        }
+      },
+      "second_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.9751942951085595,
+            "positive": 3,
+            "negative": 5,
+            "min": -2.759932843291221,
+            "max": 0.9469128310879498
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.6913795972677941,
+            "positive": 2,
+            "negative": 5,
+            "min": -2.163139136752534,
+            "max": 1.0528715688561832
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -11.875,
+            "positive": 3,
+            "negative": 5,
+            "min": -38,
+            "max": 9
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -8.053524540578772,
+            "positive": 3,
+            "negative": 4,
+            "min": -25.906673100353117,
+            "max": 9.514612387131791
+          }
+        }
+      }
+    },
+    "novel": {
+      "activation_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 4.25524980634007,
+            "positive": 4,
+            "negative": 3,
+            "min": -4.761904761904759,
+            "max": 17.411764705882348
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 3.2352404985608607,
+            "positive": 5,
+            "negative": 1,
+            "min": -3.0158539522643153,
+            "max": 7.836725450852768
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 3.125,
+            "positive": 4,
+            "negative": 2,
+            "min": -5,
+            "max": 14
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 3.693928090958616,
+            "positive": 5,
+            "negative": 2,
+            "min": -6.507633864675466,
+            "max": 12.06684516341489
+          }
+        }
+      },
+      "assembly_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.6427596750872624,
+            "positive": 5,
+            "negative": 3,
+            "min": -25.287356321839077,
+            "max": 16.666666666666664
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 3.7573907418082118,
+            "positive": 4,
+            "negative": 3,
+            "min": -6.455258671186648,
+            "max": 16.666666666666664
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 0,
+            "positive": 4,
+            "negative": 3,
+            "min": -7,
+            "max": 7
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 1.9893828795962105,
+            "positive": 4,
+            "negative": 3,
+            "min": -7.7512723107792425,
+            "max": 7.0122050206169
+          }
+        }
+      },
+      "material_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.35844671100756376,
+            "positive": 4,
+            "negative": 4,
+            "min": -16.666666666666668,
+            "max": 27.77777777777778
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 4.904014586775702,
+            "positive": 4,
+            "negative": 3,
+            "min": -14.805259371922777,
+            "max": 27.104616716830314
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 0.375,
+            "positive": 2,
+            "negative": 4,
+            "min": -3,
+            "max": 7
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 1.7739755123922591,
+            "positive": 4,
+            "negative": 3,
+            "min": -1.0061404654005592,
+            "max": 6.939415504514729
+          }
+        }
+      },
+      "offered_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.7891077447365475,
+            "positive": 4,
+            "negative": 4,
+            "min": -20.238095238095234,
+            "max": 16.666666666666664
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 1.9583454199113766,
+            "positive": 5,
+            "negative": 2,
+            "min": -8.253327359195907,
+            "max": 14.335570495307238
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 0.5,
+            "positive": 4,
+            "negative": 3,
+            "min": -8,
+            "max": 12
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 2.3071370160208455,
+            "positive": 4,
+            "negative": 3,
+            "min": -8.751272310779243,
+            "max": 10.646791614390422
+          }
+        }
+      },
+      "used_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -5.187648368936403,
+            "positive": 2,
+            "negative": 4,
+            "min": -17.569786535303777,
+            "max": 3.571428571428573
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -4.967768324720632,
+            "positive": 2,
+            "negative": 5,
+            "min": -17.544741328813352,
+            "max": 3.2266682750882794
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -1.25,
+            "positive": 3,
+            "negative": 5,
+            "min": -8,
+            "max": 4
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.8497905244204189,
+            "positive": 4,
+            "negative": 3,
+            "min": -8.751272310779244,
+            "max": 3.0334225817074447
+          }
+        }
+      },
+      "second_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.9180407372598038,
+            "positive": 4,
+            "negative": 4,
+            "min": -18.062397372742197,
+            "max": 13.095238095238093
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -1.081136350867126,
+            "positive": 3,
+            "negative": 4,
+            "min": -13.772685644604053,
+            "max": 4.882394494608093
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -0.5,
+            "positive": 4,
+            "negative": 3,
+            "min": -4,
+            "max": 2
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.2102932874313648,
+            "positive": 3,
+            "negative": 3,
+            "min": -3.993859534599441,
+            "max": 1.2267380653659554
+          }
+        }
+      }
+    },
+    "existing": {
+      "activation_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.20168554567069386,
+            "positive": 5,
+            "negative": 3,
+            "min": -0.99076452265151,
+            "max": 1.088316621216478
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.3980971088040976,
+            "positive": 6,
+            "negative": 1,
+            "min": -0.9885386923583113,
+            "max": 1.5588000351904014
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 5.5,
+            "positive": 6,
+            "negative": 2,
+            "min": -24,
+            "max": 21
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 8.8143015101589,
+            "positive": 5,
+            "negative": 2,
+            "min": -23.515324036117818,
+            "max": 38.04520415241461
+          }
+        }
+      },
+      "assembly_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.4776191082553982,
+            "positive": 4,
+            "negative": 4,
+            "min": -2.36700638550591,
+            "max": 1.739682192712415
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.15995212577293824,
+            "positive": 3,
+            "negative": 4,
+            "min": -2.0436536133803926,
+            "max": 1.7397077813585469
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -4.25,
+            "positive": 4,
+            "negative": 4,
+            "min": -40,
+            "max": 41
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.5818725685130143,
+            "positive": 3,
+            "negative": 4,
+            "min": -32.651749419246016,
+            "max": 40.98464883649865
+          }
+        }
+      },
+      "material_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.20923262847875046,
+            "positive": 4,
+            "negative": 4,
+            "min": -1.4543013890510075,
+            "max": 1.9108512304861804
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.3196891251278906,
+            "positive": 4,
+            "negative": 3,
+            "min": -1.4313303483409108,
+            "max": 1.9131477159963062
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 3.75,
+            "positive": 4,
+            "negative": 4,
+            "min": -20,
+            "max": 34
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 5.454410541050111,
+            "positive": 3,
+            "negative": 4,
+            "min": -14.033422581707441,
+            "max": 34.02149162890197
+          }
+        }
+      },
+      "offered_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.19801772419625685,
+            "positive": 3,
+            "negative": 5,
+            "min": -2.269639313645385,
+            "max": 2.979822819704779
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.09835539928749171,
+            "positive": 2,
+            "negative": 5,
+            "min": -2.3788819455362145,
+            "max": 2.9774541512973585
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -0.25,
+            "positive": 3,
+            "negative": 5,
+            "min": -37,
+            "max": 61
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 4.5308510080227995,
+            "positive": 3,
+            "negative": 4,
+            "min": -35.30363412641236,
+            "max": 60.9508762767955
+          }
+        }
+      },
+      "used_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -1.1145655090561624,
+            "positive": 4,
+            "negative": 4,
+            "min": -5.595070769947007,
+            "max": 1.9318602716602626
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.3699010312566417,
+            "positive": 2,
+            "negative": 5,
+            "min": -3.4444912092466,
+            "max": 2.8140949381977975
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -13.25,
+            "positive": 3,
+            "negative": 5,
+            "min": -74,
+            "max": 37
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -3.500770134876445,
+            "positive": 3,
+            "negative": 4,
+            "min": -38.67299418951171,
+            "max": 37.033772559703095
+          }
+        }
+      },
+      "second_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.9396173258377131,
+            "positive": 3,
+            "negative": 5,
+            "min": -2.7366230709377373,
+            "max": 0.969062822879792
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.6606695394985505,
+            "positive": 3,
+            "negative": 4,
+            "min": -2.2747043679159793,
+            "max": 1.0614853668650284
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -11.375,
+            "positive": 3,
+            "negative": 5,
+            "min": -36,
+            "max": 13
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -7.843231253147408,
+            "positive": 3,
+            "negative": 4,
+            "min": -26.906673100353117,
+            "max": 8.575196882617064
+          }
+        }
+      }
+    },
+    "changed": {
+      "activation_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.6627274512147974,
+            "positive": 5,
+            "negative": 3,
+            "min": -7.764388847207975,
+            "max": 4.5175348995573685
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.7062174773477362,
+            "positive": 3,
+            "negative": 4,
+            "min": -7.7579441312640185,
+            "max": 4.335397156259155
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -3.25,
+            "positive": 3,
+            "negative": 5,
+            "min": -38,
+            "max": 24
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.39252042503733264,
+            "positive": 3,
+            "negative": 4,
+            "min": -6.093047738536171,
+            "max": 7.181753486455818
+          }
+        }
+      },
+      "assembly_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -2.1061951412921838,
+            "positive": 3,
+            "negative": 5,
+            "min": -7.227622225446105,
+            "max": 0.9927633342267441
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.2918756130956065,
+            "positive": 3,
+            "negative": 4,
+            "min": -2.418294150640108,
+            "max": 3.422608248107899
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -6.375,
+            "positive": 2,
+            "negative": 6,
+            "min": -19,
+            "max": 7
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 1.3143218482808854,
+            "positive": 2,
+            "negative": 5,
+            "min": -4.159892901951068,
+            "max": 14.192095821273938
+          }
+        }
+      },
+      "material_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.03623547038278385,
+            "positive": 6,
+            "negative": 2,
+            "min": -9.16741077468409,
+            "max": 3.761303738091783
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 1.2057065477798312,
+            "positive": 6,
+            "negative": 1,
+            "min": -1.0667840373792963,
+            "max": 2.550962894381165
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -0.375,
+            "positive": 4,
+            "negative": 3,
+            "min": -36,
+            "max": 21
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 4.317968534772916,
+            "positive": 6,
+            "negative": 1,
+            "min": -3.0346711702471865,
+            "max": 14.021491628901956
+          }
+        }
+      },
+      "offered_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -3.362567441560591,
+            "positive": 2,
+            "negative": 6,
+            "min": -9.361187678321002,
+            "max": 2.9145386448757193
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -1.9701404713040103,
+            "positive": 2,
+            "negative": 5,
+            "min": -4.8615899455223754,
+            "max": 2.6788611148695907
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -10.125,
+            "positive": 2,
+            "negative": 6,
+            "min": -30,
+            "max": 5
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -2.614611617462527,
+            "positive": 3,
+            "negative": 4,
+            "min": -13.479678705853189,
+            "max": 10.192095821273938
+          }
+        }
+      },
+      "used_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -2.8245891870347917,
+            "positive": 1,
+            "negative": 7,
+            "min": -6.378690966441777,
+            "max": 7.129724208375897
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -1.0551007668183392,
+            "positive": 3,
+            "negative": 4,
+            "min": -5.393871993683469,
+            "max": 7.145521434119061
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -8.125,
+            "positive": 1,
+            "negative": 6,
+            "min": -25,
+            "max": 17
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -1.6766460569755506,
+            "positive": 3,
+            "negative": 4,
+            "min": -13.866309673170221,
+            "max": 17.302922477426364
+          }
+        }
+      },
+      "second_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -1.4559649094699565,
+            "positive": 1,
+            "negative": 7,
+            "min": -3.922808898418655,
+            "max": 2.8614232209737835
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.633712544767637,
+            "positive": 2,
+            "negative": 5,
+            "min": -3.4797870284578476,
+            "max": 2.8999342956233356
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -4.25,
+            "positive": 1,
+            "negative": 7,
+            "min": -15,
+            "max": 7
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -1.5968223531806223,
+            "positive": 2,
+            "negative": 5,
+            "min": -5.947806044095252,
+            "max": 7.181753486455815
+          }
+        }
+      }
+    },
+    "unchanged": {
+      "activation_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.5824761760747705,
+            "positive": 6,
+            "negative": 2,
+            "min": -0.18956932898993983,
+            "max": 1.2755325677215694
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.7758102334787053,
+            "positive": 5,
+            "negative": 2,
+            "min": -0.23352731679919003,
+            "max": 2.3979376126096597
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 11.875,
+            "positive": 5,
+            "negative": 2,
+            "min": -23,
+            "max": 44
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 12.115709176080193,
+            "positive": 5,
+            "negative": 2,
+            "min": -22.697077522573636,
+            "max": 45.200577056473776
+          }
+        }
+      },
+      "assembly_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.21726342409870547,
+            "positive": 3,
+            "negative": 5,
+            "min": -1.9390083057070555,
+            "max": 3.0255021439855554
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.16727508577639277,
+            "positive": 2,
+            "negative": 5,
+            "min": -1.98850628229534,
+            "max": 3.0229181227542625
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 2.125,
+            "positive": 4,
+            "negative": 4,
+            "min": -24,
+            "max": 34
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 1.2569335998283333,
+            "positive": 4,
+            "negative": 3,
+            "min": -24.676159460479823,
+            "max": 33.932454880593866
+          }
+        }
+      },
+      "material_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.2584232757292302,
+            "positive": 4,
+            "negative": 4,
+            "min": -2.4473318361672547,
+            "max": 2.2836360826285826
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.1400683835104368,
+            "positive": 4,
+            "negative": 3,
+            "min": -2.3515471765612723,
+            "max": 1.7046961317579736
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 4.5,
+            "positive": 4,
+            "negative": 4,
+            "min": -17,
+            "max": 37
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 2.9104175186694476,
+            "positive": 3,
+            "negative": 4,
+            "min": -14.873529679756388,
+            "max": 21.936000965052955
+          }
+        }
+      },
+      "offered_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.48858948721953954,
+            "positive": 5,
+            "negative": 3,
+            "min": -1.9303639539443154,
+            "max": 4.881967953058002
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.5541242405853717,
+            "positive": 4,
+            "negative": 3,
+            "min": -1.977861390136276,
+            "max": 4.873865059725588
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 10.375,
+            "positive": 5,
+            "negative": 2,
+            "min": -36,
+            "max": 54
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 9.452599641506172,
+            "positive": 4,
+            "negative": 3,
+            "min": -34.24304963092709,
+            "max": 53.86490976118773
+          }
+        }
+      },
+      "used_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.9483747411124592,
+            "positive": 4,
+            "negative": 4,
+            "min": -6.332781930241158,
+            "max": 3.201252174418311
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.4574050443416025,
+            "positive": 3,
+            "negative": 4,
+            "min": -3.4254352339907115,
+            "max": 3.1935689326540952
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -6.375,
+            "positive": 4,
+            "negative": 4,
+            "min": -57,
+            "max": 35
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -2.673914602321312,
+            "positive": 4,
+            "negative": 3,
+            "min": -39.152528712192236,
+            "max": 34.98157860379831
+          }
+        }
+      },
+      "second_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.8632751800960023,
+            "positive": 3,
+            "negative": 5,
+            "min": -2.6179563094369875,
+            "max": 1.6231835079418708
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.6907742597210932,
+            "positive": 2,
+            "negative": 5,
+            "min": -2.1958692180655444,
+            "max": 0.5763978089846251
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -7.625,
+            "positive": 3,
+            "negative": 5,
+            "min": -23,
+            "max": 15
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -6.456702187398152,
+            "positive": 2,
+            "negative": 5,
+            "min": -20.97067213530015,
+            "max": 8.257060420503748
+          }
+        }
+      }
+    },
+    "born_used": {
+      "activation_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.22793415853678667,
+            "positive": 4,
+            "negative": 4,
+            "min": -5.195061728395061,
+            "max": 7.540399909267755
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.09466822531111571,
+            "positive": 3,
+            "negative": 4,
+            "min": -5.192791616943943,
+            "max": 7.418673799159045
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -5.75,
+            "positive": 3,
+            "negative": 5,
+            "min": -59,
+            "max": 34
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -2.1198213088828846,
+            "positive": 2,
+            "negative": 5,
+            "min": -10.73261934634047,
+            "max": 12.712774522330506
+          }
+        }
+      },
+      "assembly_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.7775548222896074,
+            "positive": 4,
+            "negative": 4,
+            "min": -5.24881573859242,
+            "max": 3.0938758211485435
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.18827809544989446,
+            "positive": 3,
+            "negative": 4,
+            "min": -2.742201161330428,
+            "max": 3.1195411749995543
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -6.875,
+            "positive": 3,
+            "negative": 5,
+            "min": -32,
+            "max": 22
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -1.69176016443218,
+            "positive": 2,
+            "negative": 5,
+            "min": -13.866309673170235,
+            "max": 22.067545119406134
+          }
+        }
+      },
+      "material_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.015648359474994322,
+            "positive": 5,
+            "negative": 3,
+            "min": -4.9798686162322525,
+            "max": 4.879012345679012
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.4651186512721611,
+            "positive": 4,
+            "negative": 3,
+            "min": -4.030900794499466,
+            "max": 4.876816664111541
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -2.375,
+            "positive": 4,
+            "negative": 4,
+            "min": -37,
+            "max": 26
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 1.1192142813294501,
+            "positive": 2,
+            "negative": 5,
+            "min": -13.197340410388435,
+            "max": 26.021491628901956
+          }
+        }
+      },
+      "offered_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -2.181579633400064,
+            "positive": 1,
+            "negative": 7,
+            "min": -6.848777068832177,
+            "max": 3.938604510492631
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -1.0313555395225404,
+            "positive": 2,
+            "negative": 5,
+            "min": -3.992320548896963,
+            "max": 3.7545783316795394
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -13.5,
+            "positive": 2,
+            "negative": 6,
+            "min": -47,
+            "max": 9
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -5.299449771301645,
+            "positive": 2,
+            "negative": 5,
+            "min": -18.98473227064906,
+            "max": 7.150441402313675
+          }
+        }
+      },
+      "used_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -1.8093545763295058,
+            "positive": 1,
+            "negative": 7,
+            "min": -4.445828144458282,
+            "max": 7.9308235326464285
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.8770772432884871,
+            "positive": 2,
+            "negative": 5,
+            "min": -5.012127487221502,
+            "max": 7.94961524960836
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -10.25,
+            "positive": 3,
+            "negative": 5,
+            "min": -39,
+            "max": 18
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -4.5246547445897916,
+            "positive": 3,
+            "negative": 4,
+            "min": -21.482187649090577,
+            "max": 19.02993642324961
+          }
+        }
+      },
+      "second_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -1.38046455352434,
+            "positive": 1,
+            "negative": 7,
+            "min": -3.1308641975308653,
+            "max": 3.9420413381632224
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.7718717566353802,
+            "positive": 2,
+            "negative": 5,
+            "min": -3.111810147318222,
+            "max": 3.980420656570182
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -6.375,
+            "positive": 1,
+            "negative": 7,
+            "min": -18,
+            "max": 11
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -3.5684229021462963,
+            "positive": 2,
+            "negative": 5,
+            "min": -9.9593574117064,
+            "max": 11.424091468396902
+          }
+        }
+      }
+    },
+    "born_copy": {
+      "activation_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.4101960381592473,
+            "positive": 6,
+            "negative": 2,
+            "min": -1.6671212947808698,
+            "max": 1.7283925404783531
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.6741573264041543,
+            "positive": 5,
+            "negative": 2,
+            "min": -1.6501462012968133,
+            "max": 2.20039566726237
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 14.375,
+            "positive": 5,
+            "negative": 2,
+            "min": -18,
+            "max": 65
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 14.628050910000395,
+            "positive": 5,
+            "negative": 2,
+            "min": -19.393443396161274,
+            "max": 52.539564546606925
+          }
+        }
+      },
+      "assembly_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.5732076150599772,
+            "positive": 2,
+            "negative": 6,
+            "min": -2.6881437419943452,
+            "max": 1.835388722150313
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.200061138158023,
+            "positive": 2,
+            "negative": 5,
+            "min": -1.4471514041231615,
+            "max": 1.8330121290983143
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 2.625,
+            "positive": 5,
+            "negative": 3,
+            "min": -32,
+            "max": 21
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 4.2630156125413885,
+            "positive": 4,
+            "negative": 3,
+            "min": -19.69243282130236,
+            "max": 18.904822786291334
+          }
+        }
+      },
+      "material_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.3270606514006609,
+            "positive": 5,
+            "negative": 3,
+            "min": -2.2202253921898993,
+            "max": 2.773776926607681
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.3321787606062974,
+            "positive": 5,
+            "negative": 2,
+            "min": -1.9544275117739396,
+            "max": 3.091458430632329
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 6.5,
+            "positive": 5,
+            "negative": 3,
+            "min": -13,
+            "max": 38
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 6.109171772112911,
+            "positive": 5,
+            "negative": 2,
+            "min": -8.659886099657285,
+            "max": 32.098670205194225
+          }
+        }
+      },
+      "offered_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": 0.4676626251200071,
+            "positive": 5,
+            "negative": 3,
+            "min": -2.541825786506635,
+            "max": 5.3763708518839834
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.502980942323998,
+            "positive": 4,
+            "negative": 3,
+            "min": -2.352359090327127,
+            "max": 5.363362349810046
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": 13.75,
+            "positive": 6,
+            "negative": 2,
+            "min": -26,
+            "max": 67
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 12.137437795345306,
+            "positive": 5,
+            "negative": 2,
+            "min": -25.57590853160309,
+            "max": 51.788153943680754
+          }
+        }
+      },
+      "used_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -1.1052853233167639,
+            "positive": 4,
+            "negative": 4,
+            "min": -6.8458504953439,
+            "max": 3.4431911393065278
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.44219255927571766,
+            "positive": 3,
+            "negative": 4,
+            "min": -4.152179447696788,
+            "max": 3.439535903329862
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -4.25,
+            "positive": 4,
+            "negative": 4,
+            "min": -50,
+            "max": 33
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": 0.17409408529292542,
+            "positive": 4,
+            "negative": 3,
+            "min": -40.87954265801551,
+            "max": 32.92017394979274
+          }
+        }
+      },
+      "second_carriers": {
+        "incidence": {
+          "center": {
+            "n": 8,
+            "mean": -0.848102648150465,
+            "positive": 2,
+            "negative": 6,
+            "min": -2.8594071510055556,
+            "max": 1.7041518358376528
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -0.6554105036578177,
+            "positive": 2,
+            "negative": 5,
+            "min": -2.0304379186335844,
+            "max": 0.6638103188759015
+          }
+        },
+        "count": {
+          "center": {
+            "n": 8,
+            "mean": -5.5,
+            "positive": 2,
+            "negative": 6,
+            "min": -22,
+            "max": 13
+          },
+          "interpolated": {
+            "n": 7,
+            "mean": -4.485101638432478,
+            "positive": 2,
+            "negative": 5,
+            "min": -17.325338480282497,
+            "max": 12.036722917214817
+          }
+        }
+      }
+    }
+  }
+}
