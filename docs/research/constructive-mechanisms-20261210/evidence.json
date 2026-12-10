@@ -1,0 +1,198 @@
+{
+  "question": "Which generic physical construction mechanisms can support endogenous constraints without prescribing organization?",
+  "date": "2026-12-10",
+  "major_model_change": false,
+  "formal_seeds": "frozen",
+  "queries": [
+    {
+      "id": "Q0",
+      "query": "Canonical corpus 178,62,120,172,61 page excerpts and existing model source",
+      "provider": "Tencent extracted text + GitHub",
+      "regime": "local",
+      "status": "method excerpts read; no corpus-wide fulltext claim"
+    },
+    {
+      "id": "Q1",
+      "query": "Ono Ikegami 1999 model self replicating cell capable self maintenance hydrophobic catalyst membrane lattice; Vasas 2010 lack evolvability self sustaining autocatalytic networks Hordijk Steel conditions evolvability autocatalytic sets",
+      "provider": "public web search",
+      "regime": "same",
+      "status": "abstracts and Ono introduction; Vasas PMC open CAPTCHA"
+    },
+    {
+      "id": "Q2",
+      "query": "Takeuchi Hogeweg Kaneko origin primordial genome spontaneous symmetry breaking 2017 catalytic template; Clark Hickinbotham Stepney semantic closure universal constructor artificial chemistry Stringmol 2017",
+      "provider": "public web search",
+      "regime": "same",
+      "status": "Takeuchi substantive model and methods; Clark abstract; PMC open CAPTCHA"
+    },
+    {
+      "id": "Q3",
+      "query": "physical self assembly programmable particles patchy particles dynamic bonds catalysis reaction diffusion dissipative assembly Boekhoven 2015; adaptive networks coevolution topology dynamics Gross Blasius 2008 physical learning Stern Murugan 2023",
+      "provider": "public web search",
+      "regime": "cross",
+      "status": "abstracts and locators"
+    },
+    {
+      "id": "Q4",
+      "query": "Enumerate scale.cpp five generators and full composition functional profiles",
+      "provider": "JavaScript exact enumeration",
+      "regime": "local",
+      "status": "executed twice; equivalent Python archived"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S178",
+      "title": "Selection of catalysts through cellular reproduction",
+      "url": "https://arxiv.org/abs/nlin/0209037",
+      "depth": "method_excerpt",
+      "anchor": "local PDF pp2–5",
+      "limit": "Material affinities and catalytic production assumed",
+      "query": "Q0"
+    },
+    {
+      "id": "S120",
+      "title": "Conditions for evolvability of autocatalytic sets",
+      "url": "https://doi.org/10.1007/s11084-014-9374-5",
+      "depth": "method_excerpt",
+      "anchor": "pp3–5,8",
+      "limit": "Minimal necessary conditions in designed example",
+      "query": "Q0"
+    },
+    {
+      "id": "S61",
+      "title": "Lack of evolvability in self-sustaining autocatalytic networks",
+      "url": "https://doi.org/10.1073/pnas.0912628107",
+      "depth": "method_excerpt",
+      "anchor": "local pp2–4 and abstract",
+      "limit": "Tested GARD model only",
+      "query": "Q0"
+    },
+    {
+      "id": "S62",
+      "title": "Semantic closure demonstrated by the evolution of a universal constructor architecture",
+      "url": "https://doi.org/10.1098/rsif.2016.1033",
+      "depth": "method_excerpt",
+      "anchor": "local pp4–6,9–10",
+      "limit": "Seed UCA supplied",
+      "query": "Q0"
+    },
+    {
+      "id": "ST",
+      "title": "The origin of a primordial genome through spontaneous symmetry breaking",
+      "url": "https://doi.org/10.1038/s41467-017-00243-x",
+      "depth": "method_excerpt",
+      "anchor": "Model, results, methods",
+      "limit": "Protocells and division supplied",
+      "query": "Q2"
+    },
+    {
+      "id": "S172",
+      "title": "Biological regulation: controlling the system from within",
+      "url": "https://doi.org/10.1007/s10539-015-9497-8",
+      "depth": "method_excerpt",
+      "anchor": "local pp5–7",
+      "limit": "Theory and chemotaxis example",
+      "query": "Q0"
+    },
+    {
+      "id": "S18",
+      "title": "Adaptive coevolutionary networks",
+      "url": "https://doi.org/10.1098/rsif.2007.1229",
+      "depth": "abstract",
+      "anchor": "abstract",
+      "limit": "Network analogy",
+      "query": "Q3"
+    },
+    {
+      "id": "S131",
+      "title": "Transient assembly of active materials fueled by a chemical reaction",
+      "url": "https://doi.org/10.1126/science.aad0194",
+      "depth": "abstract",
+      "anchor": "abstract",
+      "limit": "Dissipative assembly not closure",
+      "query": "Q3"
+    },
+    {
+      "id": "SA",
+      "title": "Exact algebraic construction audit",
+      "url": "https://github.com/RinoPaw/yuan/blob/main/docs/research/constructive-mechanisms-20261210/algebra_results.json",
+      "depth": "reproduced",
+      "anchor": "enumeration and witness",
+      "limit": "Algebraic reachability not physical access; JS executed, Python archived",
+      "query": "Q4"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Ono model generates protocell geometry from prescribed material interaction and catalysis.",
+      "type": "source_report",
+      "sources": [
+        "S178"
+      ],
+      "limit": "Does not establish emergence of primitive molecular properties."
+    },
+    {
+      "id": "C2",
+      "text": "The UCA and compartment assumptions in Clark and Takeuchi are distinct from their observed differentiation or semantic evolution.",
+      "type": "source_report",
+      "sources": [
+        "S62",
+        "ST"
+      ],
+      "limit": "Not spontaneous origins of supplied structures."
+    },
+    {
+      "id": "C3",
+      "text": "All 600 ordered immediate profiles fail congruence under at least one generator composition; group support 40320.",
+      "type": "observation",
+      "sources": [
+        "SA"
+      ],
+      "limit": "No native trajectories or proof of physical access."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "mechanism": "Physically generated reversible contacts modify local transport and their own production opportunity.",
+      "prediction": "Contact organization regenerates under turnover beyond passive trapping and matched stock.",
+      "rival": "Static or passive retention.",
+      "falsified_if": "Matched inert/replayed field reproduces all source-specific regeneration.",
+      "assumption": "Generic physically costed local contacts and transport; major change requires approval.",
+      "sources": [
+        "S178",
+        "S18",
+        "S131"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "H2",
+      "mechanism": "Variable-size construction enables structure-dependent future action.",
+      "prediction": "New internal functional accessibility beyond matched aggregate size and resource.",
+      "rival": "Aggregation or kinetic slowing.",
+      "falsified_if": "Matched inert aggregates explain new functions under tested rules.",
+      "assumption": "Finite-valence join/split with explicit budget.",
+      "sources": [
+        "S120",
+        "S61",
+        "S62"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "H3",
+      "mechanism": "Rule context distinguishes construction capacity despite identical immediate profile.",
+      "prediction": "Matched current actions yield different context-conditioned child functions.",
+      "rival": "No physically available differentiating partners.",
+      "falsified_if": "Held-forward native contexts never realize the algebraic distinction at relevant scale.",
+      "assumption": "Composition and feasible partner encounters.",
+      "sources": [
+        "SA"
+      ],
+      "status": "candidate"
+    }
+  ]
+}
