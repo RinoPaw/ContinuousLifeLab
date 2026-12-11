@@ -12,6 +12,7 @@ Yuan investigates the joint emergence of self-maintenance, self-reference and op
 - [Historical integration protocol](experiments/round9/README.md): controls, metrics and information boundaries.
 - [Evidence ledger](docs/research/EVIDENCE.md): claims, limitations and provenance.
 - [Archive index](archive/README.md): exact original history, recovered snapshot and the separate cloud diagnostics.
+- [Experiment catalog](docs/research/experiment-catalog/README.md): structured evidence and raw-data locators across GitHub, PC, and cloud.
 
 ## Run the recovered reference
 
