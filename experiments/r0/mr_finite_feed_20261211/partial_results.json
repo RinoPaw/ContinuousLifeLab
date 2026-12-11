@@ -1,0 +1,302 @@
+[
+  {
+    "name": "finite_1_0.03_8",
+    "widths": [
+      8,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_1_0.03_32",
+    "widths": [
+      32,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_1_0.3_8",
+    "widths": [
+      8,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_1_0.3_32",
+    "widths": [
+      32,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_10_0.03_8",
+    "widths": [
+      8,
+      14,
+      8,
+      0,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_10_0.03_32",
+    "widths": [
+      32,
+      38,
+      34,
+      14,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_10_0.3_8",
+    "widths": [
+      8,
+      14,
+      8,
+      0,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_10_0.3_32",
+    "widths": [
+      32,
+      38,
+      34,
+      14,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_30_0.03_8",
+    "widths": [
+      8,
+      22,
+      32,
+      50,
+      58,
+      68
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_30_0.03_32",
+    "widths": [
+      32,
+      46,
+      56,
+      74,
+      82,
+      92
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_30_0.3_8",
+    "widths": [
+      8,
+      22,
+      32,
+      50,
+      58,
+      68
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_30_0.3_32",
+    "widths": [
+      32,
+      46,
+      56,
+      74,
+      82,
+      92
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_100_0.03_8",
+    "widths": [
+      8,
+      26,
+      38,
+      64,
+      76,
+      88
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_100_0.03_32",
+    "widths": [
+      32,
+      50,
+      62,
+      88,
+      100,
+      112
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_100_0.3_8",
+    "widths": [
+      8,
+      26,
+      38,
+      64,
+      76,
+      88
+    ],
+    "localized": false
+  },
+  {
+    "name": "finite_100_0.3_32",
+    "widths": [
+      32,
+      50,
+      62,
+      88,
+      100,
+      112
+    ],
+    "localized": false
+  },
+  {
+    "name": "uniform_1_8",
+    "widths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "uniform_1_32",
+    "widths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "uniform_10_8",
+    "widths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "uniform_10_32",
+    "widths": [
+      0,
+      128,
+      128,
+      128,
+      0,
+      0
+    ],
+    "localized": false
+  },
+  {
+    "name": "uniform_30_8",
+    "widths": [
+      0,
+      0,
+      128,
+      128,
+      128,
+      128
+    ],
+    "localized": false
+  },
+  {
+    "name": "uniform_30_32",
+    "widths": [
+      0,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "localized": false
+  },
+  {
+    "name": "uniform_100_8",
+    "widths": [
+      0,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "localized": false
+  },
+  {
+    "name": "uniform_100_32",
+    "widths": [
+      0,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "localized": false
+  },
+  {
+    "name": "buffered_8",
+    "widths": [
+      8,
+      26,
+      42,
+      70,
+      84,
+      98
+    ],
+    "localized": false
+  }
+]
