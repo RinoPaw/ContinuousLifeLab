@@ -1,0 +1,338 @@
+[
+  {
+    "volume": 0.125,
+    "arm": "intact",
+    "n": 32,
+    "active": 20,
+    "alive": 23,
+    "turnover": 20,
+    "wilson95": [
+      0.4525440735307791,
+      0.7706611269054546
+    ]
+  },
+  {
+    "volume": 0.125,
+    "arm": "erase_STU",
+    "n": 32,
+    "active": 10,
+    "alive": 16,
+    "turnover": 10,
+    "wilson95": [
+      0.17952541633610017,
+      0.48566678300954924
+    ]
+  },
+  {
+    "volume": 0.125,
+    "arm": "erase_SU",
+    "n": 32,
+    "active": 8,
+    "alive": 11,
+    "turnover": 8,
+    "wilson95": [
+      0.13252400918509277,
+      0.4210655899424398
+    ]
+  },
+  {
+    "volume": 0.125,
+    "arm": "seed5",
+    "n": 32,
+    "active": 0,
+    "alive": 0,
+    "turnover": 0,
+    "wilson95": [
+      0,
+      0.10717919825506533
+    ]
+  },
+  {
+    "volume": 0.125,
+    "arm": "seed11.46",
+    "n": 32,
+    "active": 1,
+    "alive": 1,
+    "turnover": 1,
+    "wilson95": [
+      0.005537860164003344,
+      0.15744263820012042
+    ]
+  },
+  {
+    "volume": 0.125,
+    "arm": "seed20",
+    "n": 32,
+    "active": 3,
+    "alive": 3,
+    "turnover": 3,
+    "wilson95": [
+      0.032401551298367096,
+      0.24218154728387353
+    ]
+  },
+  {
+    "volume": 0.125,
+    "arm": "zero",
+    "n": 1,
+    "active": 0,
+    "alive": 0,
+    "turnover": 0,
+    "wilson95": [
+      0,
+      0.7934506856227534
+    ]
+  },
+  {
+    "volume": 0.5,
+    "arm": "intact",
+    "n": 32,
+    "active": 26,
+    "alive": 32,
+    "turnover": 26,
+    "wilson95": [
+      0.6469084479862455,
+      0.9111045531043387
+    ]
+  },
+  {
+    "volume": 0.5,
+    "arm": "erase_STU",
+    "n": 32,
+    "active": 29,
+    "alive": 32,
+    "turnover": 29,
+    "wilson95": [
+      0.7578184527161265,
+      0.9675984487016329
+    ]
+  },
+  {
+    "volume": 0.5,
+    "arm": "erase_SU",
+    "n": 32,
+    "active": 30,
+    "alive": 32,
+    "turnover": 30,
+    "wilson95": [
+      0.7985287685584593,
+      0.9826894329683585
+    ]
+  },
+  {
+    "volume": 0.5,
+    "arm": "seed5",
+    "n": 32,
+    "active": 3,
+    "alive": 3,
+    "turnover": 3,
+    "wilson95": [
+      0.032401551298367096,
+      0.24218154728387353
+    ]
+  },
+  {
+    "volume": 0.5,
+    "arm": "seed11.46",
+    "n": 32,
+    "active": 6,
+    "alive": 6,
+    "turnover": 6,
+    "wilson95": [
+      0.08889544689566137,
+      0.3530915520137545
+    ]
+  },
+  {
+    "volume": 0.5,
+    "arm": "seed20",
+    "n": 32,
+    "active": 13,
+    "alive": 14,
+    "turnover": 13,
+    "wilson95": [
+      0.25519634842665784,
+      0.5773997512461668
+    ]
+  },
+  {
+    "volume": 0.5,
+    "arm": "zero",
+    "n": 1,
+    "active": 0,
+    "alive": 0,
+    "turnover": 0,
+    "wilson95": [
+      0,
+      0.7934506856227534
+    ]
+  },
+  {
+    "volume": 1,
+    "arm": "intact",
+    "n": 32,
+    "active": 32,
+    "alive": 32,
+    "turnover": 32,
+    "wilson95": [
+      0.8928208017449346,
+      1
+    ]
+  },
+  {
+    "volume": 1,
+    "arm": "erase_STU",
+    "n": 32,
+    "active": 31,
+    "alive": 32,
+    "turnover": 31,
+    "wilson95": [
+      0.8425573617998795,
+      0.9944621398359966
+    ]
+  },
+  {
+    "volume": 1,
+    "arm": "erase_SU",
+    "n": 32,
+    "active": 31,
+    "alive": 32,
+    "turnover": 31,
+    "wilson95": [
+      0.8425573617998795,
+      0.9944621398359966
+    ]
+  },
+  {
+    "volume": 1,
+    "arm": "seed5",
+    "n": 32,
+    "active": 2,
+    "alive": 2,
+    "turnover": 2,
+    "wilson95": [
+      0.01731056703164152,
+      0.20147123144154067
+    ]
+  },
+  {
+    "volume": 1,
+    "arm": "seed11.46",
+    "n": 32,
+    "active": 10,
+    "alive": 11,
+    "turnover": 10,
+    "wilson95": [
+      0.17952541633610017,
+      0.48566678300954924
+    ]
+  },
+  {
+    "volume": 1,
+    "arm": "seed20",
+    "n": 32,
+    "active": 19,
+    "alive": 19,
+    "turnover": 19,
+    "wilson95": [
+      0.42260024875383306,
+      0.7448036515733422
+    ]
+  },
+  {
+    "volume": 1,
+    "arm": "zero",
+    "n": 1,
+    "active": 0,
+    "alive": 0,
+    "turnover": 0,
+    "wilson95": [
+      0,
+      0.7934506856227534
+    ]
+  },
+  {
+    "volume": 2,
+    "arm": "intact",
+    "n": 32,
+    "active": 32,
+    "alive": 32,
+    "turnover": 32,
+    "wilson95": [
+      0.8928208017449346,
+      1
+    ]
+  },
+  {
+    "volume": 2,
+    "arm": "erase_STU",
+    "n": 32,
+    "active": 32,
+    "alive": 32,
+    "turnover": 32,
+    "wilson95": [
+      0.8928208017449346,
+      1
+    ]
+  },
+  {
+    "volume": 2,
+    "arm": "erase_SU",
+    "n": 32,
+    "active": 32,
+    "alive": 32,
+    "turnover": 32,
+    "wilson95": [
+      0.8928208017449346,
+      1
+    ]
+  },
+  {
+    "volume": 2,
+    "arm": "seed5",
+    "n": 32,
+    "active": 1,
+    "alive": 1,
+    "turnover": 1,
+    "wilson95": [
+      0.005537860164003344,
+      0.15744263820012042
+    ]
+  },
+  {
+    "volume": 2,
+    "arm": "seed11.46",
+    "n": 32,
+    "active": 15,
+    "alive": 15,
+    "turnover": 15,
+    "wilson95": [
+      0.30869387108069224,
+      0.6355048288102494
+    ]
+  },
+  {
+    "volume": 2,
+    "arm": "seed20",
+    "n": 32,
+    "active": 26,
+    "alive": 26,
+    "turnover": 26,
+    "wilson95": [
+      0.6469084479862455,
+      0.9111045531043387
+    ]
+  },
+  {
+    "volume": 2,
+    "arm": "zero",
+    "n": 1,
+    "active": 0,
+    "alive": 0,
+    "turnover": 0,
+    "wilson95": [
+      0,
+      0.7934506856227534
+    ]
+  }
+]
