@@ -1,0 +1,17 @@
+# V2 elementary reference — frozen scope, 2026-12-11
+
+Owner granted full research decision authority after the explicit recommendation to restore multivalent contact and chemical-state-dependent interactions, while preserving explicit resource conservation and reversibility. This is a new elementary reference for revised physics, independent of the earlier blocked P3 observational pilot, which is not retried or accessed. Native simulator unchanged; no formal seeds. R0 remains authoritative.
+
+## Design and admission
+
+1. P2 prerequisite for revised V2: check whether multivalence and active-dependent contact energy can coexist with the V1 explicit-resource law, local reversibility, and thermodynamic accounting.
+2. Exhaustive open 2x2 lattice, all 11^4 states. Four predeclared variants: single-facing or three-exposed-face contact, J=0 or J=0.6 (dimensionless; chosen from prior illustrative analytic case, not yield optimized). Baseline single/J0 exactly preserves V1 energetic terms. Both geometries retain weak material adjacency energy -.15; qualifying reciprocal contact adds -.65; active-active qualifying contact additionally adds -J. Keep site energies A=.6,W=-.2, material-resource contact -.1, otherwise zero. Same V1 11 states and reversible channel menu with all sites boundary. Use exact ideal uniform proposal probabilities (ignore finite RNG modulo bias): select site and one of five actions uniformly; hop/rotation/conversion select among four directions/targets, passive toggle deterministic, boundary select one of seven choices. Only P/F/W exit, no A exit. Metropolis ratio from full energy difference with boundary reservoir work only. No new kinetic modulation.
+3. Negative result on exact algebraic checks excludes the specified reference implementation as a consistent physical substrate, not the ontology. Positive checks establish elementary consistency only, not organization. Geometry change affects equilibrium aggregation and contact opportunity; J affects equilibrium chemistry as well as driven chemistry.
+4. Separate multivalence from chemical coupling before larger experiments; preserve V1 negative evidence. This reference has no interior and cannot validate transport, organizational continuity, or P3.
+
+## Checks frozen before calculation
+
+- Enumerate every allowed non-self microchannel (retain channel identity), reverse exists with identical proposal probability, internal M/R conservation and correct species/chemical work increments; boundary only work.
+- Compute exact full configuration energies, equilibrium Gibbs probabilities for muM=0,muF=muW=.3; detailed-balance residual <=1e-12; maximum log forward/reverse ratio error <=1e-12, nonnegative self-loop, row sum <=1e-12 from 1.
+- At driven reservoirs muF=1.2,muW=-.6, stationary distribution by sparse power iteration until L1 stationarity residual <=1e-12 (maximum 100000 iterations). Verify steady-state material/resource and species balances, full channel EP = boundary work with absolute difference <=1e-9; positive net conversion and nonnegative EP. Report residual, iterations, current, work, occupancy and qualifying contact count for all four variants. Equilibrium comparisons are diagnostic. No organization scoring, seeds, optimization or parameter search.
+- Independent local calculation, source and full scalar results preserved. Report failure instead of relaxing thresholds. No changes to previous P3 protocol or blocked action. No remote run needed for this finite reference; larger spatial law remains untested.
