@@ -16,6 +16,27 @@ R0-A1 has not passed. Reserved 32 formal validation seeds remain frozen. Owner a
 | Broad theory exploration | [Research expansion and disagreement chains](docs/research/expansion-20261210/REPORT.md). Literature acquisition is governed exclusively by the live Tencent manifest; [GitHub snapshot](docs/research/literature.tsv) for reference. |
 | Historical embodied research and early material batches | [Archive index](docs/research/ARCHIVE_INDEX_20261209.md), [round 9 protocol](experiments/round9/README.md), [historical evidence](docs/research/EVIDENCE.md). Unresolved historical questions are retained, not current alternative roadmaps. |
 
+## M4 阶段研究规划 / Stage plan (2026-12-11)
+
+本节是当前阶段的唯一规划入口，供研究者及其他 AI 阅读。具体历史证据见下方记录；研究纲领和权限边界分别以 R0 与 AGENTS.md 为准。目标是建立同一连续因果历史中的功能约束再生产证据。独立参考模型的成功不能相加为统一系统的成功。
+
+| 阶段 | 科学问题 | 当前状态及验收所需证据 |
+|---|---|---|
+| P1 统一架构 | 状态、空间、物质与能量是否有一致的物理解释？ | 候选设计已形成，见 v0.5 及其前序记录；新物理假设的具体采用范围须明确。 |
+| P2 基础物理 | 同一动力学中的守恒、热力学与观察一致性是否成立？ | V0、V1 有限状态参照及独立输运基准已完成；完整耦合系统证据缺失，不能宣告整体通过。 |
+| P3 组织形成 | 是否存在无需预设功能类别的组织？ | 未开展正式验证；需区分功能结构、普通聚集、外部供给诱导的分化及被动库存。 |
+| P4 生成依赖 | 功能约束之间是否存在真实的相互生成关系？ | 缺少同一历史中的因果证据；统计相关、共同驱动或外部救援不能单独作为闭合证据。 |
+| P5 周转与修复 | 组织功能能否跨越材料更替与损伤？ | 缺少功能约束的连续历史证据；库存恢复、关系更新和组织连续性必须区分。 |
+| P6 独立验收 | 前述证据是否在独立确认中同时成立？ | 32 个正式种子冻结；未达到准入条件，不得宣告 A1 通过。 |
+
+### 研究判断与记录规范
+
+- 首要缺口：P2 完整系统的实证记录。已完成的独立参照不需重复扫描。现阶段不应以文档数量或总耗散率衡量进展。
+- 每项新结论注明证据来源、适用范围、失败结果及不确定性。区分原始数据、复现、探索和独立确认。守恒、关联和组织功能分别判定。
+- R0 三项判据须属于同一连续因果历史；M4 仅涉及 A1 的前置研究。保持评价与动力学分离，避免预设高级功能和外部目标。
+- 研究状态统一更新本文件，数值和原始证据归入相应报告。直接提交文档，不另开 PR；不得以整理工作替代实际证据。
+- 此处是科学目标、已知证据和验收问题的摘要，不是受限操作的执行交接包。此前被明确拒绝的操作不重试、不转交他人绕过；其他独立研究依其实际授权和适用规则开展。重大物理变更与正式验证遵守 R0 的准入要求。
+
 ## Current open work
 
 **P2 integration gate (2026-12-11):** Four local P2 archives (V0, V1 finite-state, passive transport, projection replay) match recorded SHA256; 35/35 manifest entries verified, including 14 in final V0 ZIP (previous count 13 corrected in its report). V1 exact reference is a continuous-time generator on path3/T4; passive observer regression is a distinct discrete-proposal binary exclusion process. Their clocks, state spaces and observation identities cannot be combined into evidence of a coupled implementation. P2 component references are complete for their declared scope; do not treat another standalone scan as an integration pass. The unresolved gate is actual end-to-end coupled-space evidence, including material/resource balances and observer equivalence within that same trajectory law. No new coupled execution or milestone advancement in this review. Respect prior action-specific denial; do not retry or bypass it. Formal seeds frozen.
