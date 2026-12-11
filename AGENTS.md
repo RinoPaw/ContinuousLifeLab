@@ -26,6 +26,15 @@ Keep the authoritative charter in one place. Other agent entry points link to it
 
 For literature search, cross-field ideation, hypothesis design and evidence audits, load [yuan-research](.agents/skills/yuan-research/SKILL.md). Use its evidence ledger and preserve competing explanations. See the [first exploratory dimension study](docs/research/skills-dimension-pilot/REPORT.md) for an example. This skill supplements R0; no physical change or formal validation is authorized by the skill itself.
 
+
+## Reinor live interface and failure classification
+
+The canonical operational contract is the live Gateway catalog, not the remembered client tool list. Reinor switched to dynamic discovery/dispatch on 2026-11-27 (RinoPaw/Reinor PR #33, commit 42da70c232a5b3fe234195165aee5002a1eab33a). The client may still advertise legacy direct tool names; their presence is not evidence that the Gateway implements them. A 2026-12-11 live probe reproduced legacy `list_devices` returning `unknown tool` while `discover`, `query(device.list)`, and `invoke(command.execute)` with Base64 command text succeeded on rino-tx (exit 0). The precise origin of any client-side stale tool metadata remains unverified.
+
+- Start each new session with `discover`; obtain current operation names, effects, schemas and revisions. Use `query` for read operations and `invoke` for authorized actions. Enumerate devices using discovered `device.list`, and use current device IDs and capabilities. Keep owner-requested Base64 UTF-8 transport for shell commands; it does not alter authorization.
+- Distinguish interface mismatch (`unknown tool`/stale revision), connection or device unavailability, remote process error (exit status/stderr), and explicit access/safety denial. An obsolete tool failure is not evidence of offline devices or denial. A specific denied action is not evidence that all unrelated operations are unavailable; respect that denial and do not circumvent it. Never recast a documented denial as an interface error without original evidence.
+- Record exact operation, error category, and result with timestamp in experiment records; do not turn historical invocation failures into permanent claims about Reinor, the device, or the research subject. Prior C0/C1/C2-X independent acceptance remains pending unless verified by an authorized independent review. Do not access previously blocked audits to test this interface.
+
 ## Single source of truth — all project records
 
 Each maintained entity has exactly one designated writable authority. This applies to research, software, data and operational decisions. A mirror, working checkout, generated index, review, cache, backup, or historical snapshot is never a competing authority. Authority is per entity, not a demand to put every kind of content in one file.
