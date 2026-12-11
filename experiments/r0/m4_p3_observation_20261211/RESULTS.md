@@ -1,0 +1,9 @@
+# P3 observational pilot — implementation status (2026-12-11)
+
+Owner requested implementation after P2 review. Frozen protocol commit a35e8a6615ebcc58fe7c69281f41a4fa97d53a62; isolated Python implementation commit ca4037b87b3ab249189199947a89f57b8c368647. No native model or R0 change, no reserved formal seeds used. Single-agent static review only; no compile/import/smoke/trajectory validation completed.
+
+The implementation records spatial contact and connected-component metrics, boundary-distance-stratified shuffled controls, conversion attempts/acceptances conditional on local material neighbors, shell-specific conversion and occupancy observations, cohort retention, and whole/interior conservation and work accounting. It uses separate dynamics and observer RNGs and an explicit observer equivalence assertion. The Python law is a reimplementation of the V1 reference rather than a cross-language bitwise reproduction. The frozen P3 pilot remains exploratory and does not establish causal function or a P3 pass.
+
+## Execution status and failures
+
+Reinor discovery and benign PC environment queries succeeded: 24 logical processors, Python and NumPy available, gcc/clang not on PATH, Numba and SciPy absent. An oversized Base64 command was rejected with invalid Base64 command length. A subsequent Git fetch returned the pinned commit, but source checkout failed with missing blob and directory errors (task 47112b36632decf64f8477ce1913e057). A subsequent source-extraction/execution request was blocked by platform safety checks. No further attempt or alternate route was used. The partial isolated directory may remain; no cleanup or additional remote action attempted. No successful simulation or smoke result, raw output or performance measurement obtained. No independent experimental review. P3 remains open; do not present the implementation as empirical evidence or retry the blocked action.
