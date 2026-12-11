@@ -1,0 +1,12 @@
+{
+"L":8,"muM":0,"muF":1.2,"muW":-0.6,"seed":203,"nprop":2000000,"observer":1,
+"accepted":532241,"ev_internal_bad":0,
+"M":43,"R":17,"NF":9,"NW":8,"M_interior":24,"R_interior":9,
+"net_bnd_M":43,"net_bnd_R":17,"net_bnd_F":1028,"net_bnd_W":-1011,
+"cross_M":24,"cross_R":9,
+"conv_fwd":10959,"conv_rev":9940,"conv_fwd_pb":9964,"conv_rev_pb":9018,
+"bndM_pb":-6,"bndR_pb":8,"bndF_pb":948,"bndW_pb":-940,"pb_steps":1800000,
+"E0":0,"E_fin":-10,"dE_cum":-10,"work":1840.2,"heat":-1850.2,
+"evhash":"22940125ce848627","snap_count":2000,"snap_M":46.1685,"snap_R":13.527,"snap_E":-7.3012,
+"final_config":[2,3,1,4,9,9,5,8,1,8,3,4,4,8,1,4,2,1,7,7,4,2,9,6,10,4,3,1,9,10,4,10,3,10,10,9,4,2,4,8,1,7,0,2,0,0,10,3,10,2,10,4,4,1,9,9,0,6,6,2,1,9,2,9]
+}
