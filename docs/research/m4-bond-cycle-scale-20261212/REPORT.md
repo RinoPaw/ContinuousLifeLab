@@ -1,0 +1,32 @@
+# Degree-matched bond cycle scale — exact mathematical reference (2026-12-12)
+
+Frozen [protocol](PROTOCOL.md) e245df94d5ac732a5380440f27f2e4ffae4074cf. Verified previous generic_bond_turnover_reference.zip SHA256 5bfa217c220ef17adf09dc087a157ca36b6770076d19f8627d79571ddbeb9e39 and all7 payload manifest entries. Independent fixed graph reference; no native law adoption, stochastic trajectories, material mobility, formal seeds, independent reviewer or retry of previously denied operation.
+
+## Method and reproduction
+Compare C3 and C4 cycles (all sites degree2) under previous material/resource/energy rules, local contextual coupled factor .1 if no other incident bond,1 otherwise. C3 all other edges incident; C4 opposite edge is not. H=.6/1.2, EQ/DRIVE, uniform .1/1/context and gross-coupled activity-matched uniform. 24 primary stationary calculations plus244 bisection evaluations,268 full physical stationary solutions using exact dihedral orbit reduction,32 retained conditions. C3:486 physical states,120 orbits,2565 tagged states,536 tagged orbits,4104 directed channels. C4:3807 physical states,603 orbits,35073 tagged states,4902 tagged orbits. Full-state channel and stationary audits after reconstruction; exact symmetry lumping and physical projection checked for all full tagged states. C3 prior 16 conditions and committors reproduced (maximum observable discrepancy4.552e-15, passage discrepancy5.294e-22). Eight gross activity matches, max mismatch9.664e-11. Same-H EQ Gibbs weights pass.
+
+Initial ensemble conditional on all sites occupied and nonzero bonds, with every original material tagged. Solve Dirichlet committor for full original-material exit before first zero-bond state (weak criterion); separately before first zero-bond or disconnected bond-bearing graph (connected criterion; isolated vertices ignored). C4 opposite two bonds form disconnected graph; C3 nonzero bonds always connected. Initial disconnected states have zero probability under the connected criterion; conditional-on-connected probability also reported. 64 committor solves and32 mean times to first zero-bond state. Failure boundary affects only observer mathematics. All-carrier replacement is a different requirement at different n. Fixed topology, generic externally supplied interaction rule and individual resource reservoirs remain; no endogenous functional constraint or useful downstream output established.
+
+## Results
+
+Probabilities in units1e-6, contextual arm:
+| H | bath | C3 weak=connected | C4 weak | C4 connected | C4 connected conditional on connected initial |
+|---|---|---:|---:|---:|---:|
+|.6|EQ|.307511|1.574776|.190685|.218351|
+|.6|DRIVE|.454472|2.974731|.265572|.301806|
+|1.2|EQ|.164924|.727495|.170784|.189171|
+|1.2|DRIVE|.276316|1.404381|.290233|.322295|
+
+C4 weak vs C3 improvement4.411..6.545x; for DRIVE5.083..6.545x. C4 connected vs C3 .584..1.050x under DRIVE, .620..1.036x under EQ. Even conditional on initially connected, contextual C4 H.6 declines vs C3 and H1.2 modestly increases. Thus size advantage in nonempty criterion does not reliably extend to graph connectivity. More material sites also make all-carrier turnover a different event, and cycle size changes available configurations; this is not a pure scale or asymptotic effect.
+
+C4 context vs activity matched: DRIVE weak probability2.168/1.860x, connected2.425/2.307x at H.6/1.2. EQ weak3.138/2.333x, connected3.311/2.775x; no drive-specific advantage. DRIVE average bonds change -5.750/-6.520%, net fuel current -18.836/-23.614%. Contextual mean time to first zero bonds increases C3->C4 from2.09655->2.87828 at H.6 DRIVE and1.59399->1.94679 at H1.2; no direct interpretation as functional lifetime. Absolute connected turnover probabilities remain below1e-6. No independent stochastic replicates.
+
+Posthoc decomposition uses the same stored weak committors and initial distributions, not new dynamics. For C4 DRIVE contextual cases, initial disconnected states contribute11.815%/9.835% of weak success probability. Among weak-success paths starting connected, only10.124%/22.921% remain connected throughout to first all-original exit. This establishes that most of the criterion gap concerns disconnection during the path, not simply initial disconnection. It does not identify actual causal history or whether separated components retain organization; R0 allows legitimate fission/fusion and multi-level identity. Connected criterion is an intentionally narrower diagnostic, not a proposed R0 amendment.
+
+## Numerical checks and decision
+All declared checks pass without tolerance change. Maximum row4.330e-15, stationary L1 6.546e-15, norm1.332e-15, LDB4.441e-16, Gibbs1.532e-16, energy2.631e-15, bond2.758e-15, material1.395e-15, fuel2.882e-15, waste3.525e-15, EP/work9.992e-16. Full physical and tagged symmetry lump error3.553e-15; tagged-to-physical generator mismatch0. Weak/connected committor residual1.749e-15/1.249e-15; lifetime residual3.509e-14. No failed execution.
+
+Prioritize distinguishability of functional continuity across dynamic relation changes, not maximizing a nonempty graph metric. Connectedness is a stronger diagnostic but may exclude legitimate fission; ultimately use causally tracked organization and independently demonstrated functional effects. Neither C3 nor C4 has validated useful transport or generation of constraint capability. No P3/P4/P5 promotion, formal32 frozen, no adopted new physical law. No need to repeat size sweeps solely for weak survival metrics.
+
+## Archive
+bond_cycle_scale_reference.zip,1492894 bytes, SHA256 65323cbeaa955f1e524972a2f1fc35de1fa6188920cffac3011e53d5b40e64d3. Six payload hashes verified and ZIP integrity passed. run.py 368d70ed1c717adae965e0105143e3f57184612749c0107278bb07262dceda86; results.json eb2ada3bfe3d6a481ec0b84dd85ae7019ca76d4c744af5fc59d208c31f605b91; decompose.py 947c8d062355c3690f5b76faace0c49ddc230dcd5ce7acfdebca9b38edb06af4; decomposition.json 787fc2244daf3b00d9e9b47f83be23f1e60cd0a2c5949180ca911154660ecb14. Full physical state probabilities, tag/orbit mapping, committors, calibration and logs included, previous archive a separate required input. NumPy2.3.5/SciPy1.17.0. Executable source/raw synchronization to GitHub outstanding.
